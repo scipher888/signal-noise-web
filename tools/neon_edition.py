@@ -510,10 +510,16 @@ def set_short_url(args):
     date = args.date
     if not daily_state.is_real_date(date):
         return fail("date is invalid")
-    try:
-        url = normalize_short_x_url(args.url)
-    except daily_state.Hold as exc:
-        return fail(str(exc))
+    url_arg = getattr(args, "url", None)
+    mp4_arg = getattr(args, "mp4", None)
+    if not url_arg and not mp4_arg:
+        return fail("set-short-url requires --url or --mp4")
+    url = None
+    if url_arg:
+        try:
+            url = normalize_short_x_url(url_arg)
+        except daily_state.Hold as exc:
+            return fail(str(exc))
     dest = os.path.join(daily_state.content_root(REPO), date)
     if not daily_state.directory_declares_root_audit(dest):
         return fail("no daily audit edition for this date")
@@ -528,12 +534,13 @@ def set_short_url(args):
     previous = raw
     created = []
     try:
-        if args.mp4:
-            created = stage_hosted_short(dest, "daily", args.mp4, edition)
+        if mp4_arg:
+            created = stage_hosted_short(dest, "daily", mp4_arg, edition)
     except (OSError, daily_state.Hold) as exc:
         _remove_created(created)
         return fail(str(exc))
-    edition["video_url"] = url
+    if url:
+        edition["video_url"] = url
     text = json.dumps(edition, indent=2, ensure_ascii=False) + "\n"
     already = text.encode("utf-8") == previous and not created
 
@@ -550,9 +557,14 @@ def set_short_url(args):
         rollback()
         return fail(str(exc))
     html_text = loaded["html"]
-    if f'href="{url}"' not in html_text:
-        rollback()
-        return fail("edition page is missing the Short link")
+    if url:
+        if f'href="{url}"' not in html_text:
+            rollback()
+            return fail("edition page is missing the Short link")
+    else:
+        if "daily-short.mp4" not in html_text:
+            rollback()
+            return fail("edition page is missing the hosted daily short")
     current = None
     if os.path.isfile(page_path) and not os.path.islink(page_path):
         with open(page_path, encoding="utf-8") as handle:
@@ -751,7 +763,7 @@ def main(argv=None):
                    help="audit kit dir (default AUDIT_OUT/kit, the upstream Mini audit layout)")
     s = sub.add_parser("set-short-url")
     s.add_argument("--date", required=True)
-    s.add_argument("--url", required=True)
+    s.add_argument("--url", default=None)
     s.add_argument("--mp4", default=None)
     a_short = sub.add_parser("set-audit-short-url")
     a_short.add_argument("--date", required=True)

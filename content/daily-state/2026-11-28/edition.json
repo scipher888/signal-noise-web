@@ -41,7 +41,9 @@
     "sources_sha256": "3bbcb2def5f81712faf153496423f34b24f619c75706b7f39f19f018c529ba2d",
     "neon_run_sha256": "2829df9a9d32d56c67017d560b9eb0fb44af525fc775f4c93ed2616206a019ea",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "e1c48664244ca30259dd056161cb9dcf55285c205060668f15b0e48ecbd7fc9a",
+    "audit_short_sha256": "342da102f1452b0e949fb1ecb180255772b32af155c9472702310d64a36778cd"
   },
   "headline": "When AI Runs Your Tools, Check What Steers It"
 }
