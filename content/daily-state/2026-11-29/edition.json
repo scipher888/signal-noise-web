@@ -41,7 +41,9 @@
     "sources_sha256": "1a9de80075d3139559eac9cda572ff644167d6e06c22aba705ae6136be10fd21",
     "neon_run_sha256": "432947b04abe7e4200f95b490b1c06c25acfb2c7e577fb5b87d9c0dc069a8b5e",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "dc125dcf63c2e655474d351fdc2412702af3032ae5157872f57376d6ff209235",
+    "audit_short_sha256": "35936065215d9087a74a2b57fd2989228b5947cbe89d4ff91628de2fa4c7b266"
   },
   "headline": "Secrecy and Soft Benchmarks Threaten AI Safety Oversight"
 }
