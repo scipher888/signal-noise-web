@@ -1,0 +1,131 @@
+UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence
+Ad
+Skip to content
+Log In
+Subscribe
+See plans
+DESwitch to German
+Open menu
+Log In
+Subscribe
+DESwitch to German
+Open menu
+See plans
+Sign In
+Subscribe Now
+The Decoder
+Discord
+LinkedIn
+Matthias Bastian
+View the LinkedIn Profile of Matthias Bastian
+Nov 28, 2026
+Short News
+UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence
+The UK Parliament wants Anthropic to hand over the unredacted version of an AI safety report. Liam Byrne, who chairs the House of Commons Business, Innovation, Science and Trade Committee, made the request in a letter dated November 27. It went to Pip White, Anthropic's head of UK and Ireland. Byrne wants a complete, unredacted copy of METR's November 5 report on how fast AI research and development at Anthropic was accelerating in October.
+METR, an AI safety organization, has said publicly that Anthropic cut major parts of the report before publication, including much of the evidence the group called "most informative." Byrne, whose inquiry centers on AI safety, wants the redacted material by December 4, along with an explanation of why it was redacted.
+METR's report described a substantial risk that AI development at Anthropic could speed up further by a factor of 1.3 to 3, and the group found no clear bottlenecks. METR says the public has to rely on the evaluators' judgment more than would be ideal because Anthropic redacted most of the evidence.
+Ad
+Ad
+THE DECODER+
+AI News Without the Hype – Curated by Humans
+Every Plus article and the full archive
+No ad banners
+Frontier Radar: 6 deep dives a year
+What is included →
+First month −50%
+Monthly
+$4.99 for the first month
+Then $9.99 a month. Cancel any time.
+Subscribe monthly
+Best value
+Yearly
+$8.25 a month
+$99 once a year.
+Subscribe yearly
+Already a subscriber? Sign in
+Source: Parliament.uk
+Comment
+Copy link
+Share
+Earlier coverage
+Nov 6, 2026
+METR finds Anthropic may have crossed its own AI acceleration warning threshold back in July
+Oct 16, 2026
+Anthropic gives METR inside access to audit its AI models and safety practices
+The Decoder newsletter
+The AI week in five minutes
+Every week, our editors pick the AI news that matters. No hype, no spam.
+Enter your email
+Sign up free
+Free and weekly. Unsubscribe any time.
+Ad
+Top
+Stories
+Z.ai follows OpenAI into loop transformer territory with its new 750B flagship model
+AI coding agents ace isolated tests but complete fewer than one in ten tasks in a simulated workplace
+OpenAI o1 co-creator Noam Brown urges promising students to drop out as AI enters a "very steep rate of progress"
+Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models
+Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks
+The AI week
+in five minutes
+Every week, our editors pick the AI news that matters. No hype, no spam.
+Your email address
+Subscribe to our Newsletter
+Most
+Popular
+OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute
+Frontier Radar #5: If AGI is so close, why is everyone leaving? The neolabs and their bets
+Anthropic says one AI agent beats many subagents now that models can handle complexity alone
+Meta's new frontier model Muse Wonder Full breaks into the AI top tier
+Anthropic's Claude Fable 5.2 doesn't generate images, it paints them
+Anthropic wants you to know Claude leads a quarter of its research, but "lead" doesn't mean what you think
+AI Community
+& Insights
+The Decoder
+Follow The Decoder for AI news, background stories and expert analyses.
+Opens LinkedIn in a new tab
+Opens Discord in a new tab
+Ad
+AI-generated from this article
+Own question
+"Ask AI" with your Decoder subscription
+AI perspectives on the topic
+More context from the archive
+Get technical terms explained
+Ask your own questions
+Subscribe now
+Already subscribed? Sign in
+wpDiscuz
+Insert
+Ask AI
+Beta
+New
+Ask a question about the article or an AI topic. You can ask follow-up questions.
+Your question
+AI answers can contain errors. The sources are linked.
+Newsletter - THE DECODER
+Every week, our editors pick the AI news that matters. No hype, no spam.
+Your email address
+Subscribe to our Newsletter
+Discord
+LinkedIn
+Information
+About
+Advertise
+Publish with us
+Login
+Topics
+AI and society
+AI in practice
+AI research
+Frontier Radar
+Short News
+Legal
+Privacy Policy
+Privacy Manager
+Imprint
+Terms and Conditions
+Cancellation & Refund
+THE DECODER by DEEP CONTENT by heise | All rights reserved 2026
+wpDiscuz
+Insert

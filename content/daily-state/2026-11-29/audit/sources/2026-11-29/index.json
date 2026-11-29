@@ -1,0 +1,55 @@
+{
+ "date": "2026-11-29",
+ "bundle_sha256": "4f9cf08f24b9d4aefffde8ea2247c84bce17d458cc69fca91efe286142d4af4e",
+ "sources": {
+  "primary-uk-parliament-unredacted-metr-report": {
+   "file": "primary-uk-parliament-unredacted-metr-report.txt",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "kind": "primary",
+   "sha256": "ae6ad8625a2a9ef5611c12074d1581f85cfcf02b522b1807c97ee8b40964ea5f"
+  },
+  "x-kalkisocial": {
+   "file": "x-kalkisocial.txt",
+   "url": "https://x.com/Kalkisocial/status/2127002147388858379",
+   "title": "X post by @Kalkisocial (Kalki)",
+   "kind": "x_post",
+   "sha256": "0198d7cf36a5e50b0b0c928380c46060a0ad30ab6122542b8b663a8eb7616662"
+  },
+  "x-furkangozukara": {
+   "file": "x-furkangozukara.txt",
+   "url": "https://x.com/FurkanGozukara/status/2127008028633243734",
+   "title": "X post by @FurkanGozukara (Furkan G\u00f6z\u00fckara)",
+   "kind": "x_post",
+   "sha256": "381ff5ae5c8840f21c9e801c079408f59e219a062ed472ca6c46491cdad7226b"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2126792926810542482",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "b868d09c5838894543313636830cc0b7fa286c894d34a9d0d06f4d915dbdfbe7"
+  },
+  "primary-uk-aisi-monitor-eval-limitations": {
+   "file": "primary-uk-aisi-monitor-eval-limitations.txt",
+   "url": "https://aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+   "title": "Attack policy selection can make monitor evaluations misleading",
+   "kind": "primary",
+   "sha256": "120c6e3f95c0a711a8eae0464077db6bb92ea576e2cd35cf54a4c72ae85508af"
+  },
+  "x-fadyeid": {
+   "file": "x-fadyeid.txt",
+   "url": "https://x.com/FadyEid/status/2126998394912583768",
+   "title": "X post by @FadyEid (Fady | AI Systems)",
+   "kind": "x_post",
+   "sha256": "6dcf081c135adb26fa0dd44931e5df2f3ac281fad6e49d0909158edad4fdef7b"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-11-29/audit/sources/2026-11-29/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "baf9b7342fadbf636c44e04e9aee497da4a3adf6c5fc07c7602cc2b99d292fe9"
+  }
+ }
+}

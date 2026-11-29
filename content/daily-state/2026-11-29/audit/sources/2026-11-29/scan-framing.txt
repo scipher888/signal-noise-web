@@ -1,0 +1,8 @@
+STORY: UK Parliament demands Anthropic's unredacted METR safety report by December 4
+verification_status: author_reported
+framing (The Decoder): News report summarizing UK House of Commons committee chair Liam Byrne's November 27 letter and METR's November 5 report; underlying Parliament PDF was not directly parsed.
+
+STORY: UK AISI study shows attack policy selection can make AI monitor evaluations misleading
+verification_status: author_reported
+framing (The Decoder): Secondary coverage detailing proxy-monitor models (Qwen 3.8 27B, GPT-5.6 Luna, GPT-5.6 Sol) and run counts from the UK AISI paper.
+framing (UK AI Security Institute (AISI)): Primary case study by UK AISI's Red Team evaluating one retired OpenAI GPT-5.4 monitor prompt and one Qwen 3.8 27B agent across 30 software-engineering tasks; authors explicitly caution against generalizing from a single test setup.

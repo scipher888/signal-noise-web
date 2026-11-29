@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-11-29",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-11-29/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "6X6hB6dzM1T7MMuvLKNglR",
+  "episode_url": "https://open.spotify.com/episode/6X6hB6dzM1T7MMuvLKNglR",
+  "verified_at": "2026-11-29T14:26Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-11-29T14:26Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-11-29",
+      "canonical_url": "https://open.spotify.com/episode/6X6hB6dzM1T7MMuvLKNglR",
+      "id": "6X6hB6dzM1T7MMuvLKNglR"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "6X6hB6dzM1T7MMuvLKNglR",
+          "title": "Secrecy and Soft Benchmarks Threaten AI Safety Oversight | Daily State of AI - 2026-11-29",
+          "uri": "spotify:episode:6X6hB6dzM1T7MMuvLKNglR"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-11-29/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "e86fdc07a000ad2d0e291886361821c811de6ffca64b2520002e2a0e995945c7",
+    "sources_sha256": "1a9de80075d3139559eac9cda572ff644167d6e06c22aba705ae6136be10fd21",
+    "neon_run_sha256": "432947b04abe7e4200f95b490b1c06c25acfb2c7e577fb5b87d9c0dc069a8b5e",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Secrecy and Soft Benchmarks Threaten AI Safety Oversight"
+}
