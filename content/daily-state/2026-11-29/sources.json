@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-29",
+  "urls": [
+    "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+    "https://x.com/Kalkisocial/status/2127002147388858379",
+    "https://x.com/FurkanGozukara/status/2127008028633243734",
+    "https://x.com/ramez/status/2126792926810542482",
+    "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+    "https://aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+    "https://x.com/FadyEid/status/2126998394912583768"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "UK Parliament demands Anthropic's unredacted METR safety report by December 4",
+      "outlets": [
+        "The Decoder",
+        "X"
+      ],
+      "urls": [
+        "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+        "https://x.com/Kalkisocial/status/2127002147388858379",
+        "https://x.com/FurkanGozukara/status/2127008028633243734",
+        "https://x.com/ramez/status/2126792926810542482"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 2,
+      "title": "UK AISI study shows attack policy selection can make AI monitor evaluations misleading",
+      "outlets": [
+        "The Decoder",
+        "UK AI Security Institute (AISI)",
+        "X"
+      ],
+      "urls": [
+        "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+        "https://aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+        "https://x.com/FadyEid/status/2126998394912583768"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}

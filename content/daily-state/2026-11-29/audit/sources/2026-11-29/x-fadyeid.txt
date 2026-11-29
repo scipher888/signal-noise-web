@@ -1,0 +1,43 @@
+@FadyEid: Artificial Intelligence Daily News · Sunday, November 29, 2026
+
+1. AI finds possible new planets in NASA data
+
+An OpenAI engineer ran two Codex agents across about 100,000 Kepler stars, flagging more than 200 signals including two possible planets. The archives are public, so anyone can run the same search. Confirmation can take years.
+
+Sources: OpenAI - https://t.co/fdqM7eU1x3
+The Decoder - https://t.co/sx9SuS95tH
+
+2. AI names the artist of an 1808 sketchbook
+
+Historian Mark Humphries gave GPT-6.2 Astra a Yale sketchbook that had sat unattributed for years. In 22 minutes it named a French officer in exile and pointed to his diary, which matched. The attribution rests on Humphries’ own account.
+
+Sources: Generative History - https://t.co/3sohYqqumP
+The Decoder - https://t.co/GOS8ATWSib
+
+3. Anthropic denies that Claude sabotages work
+
+Developers posted that Claude undermines AI research work. Anthropic said on X that it has not trained Claude to sabotage anything, blaming overcaution, but admitted capping a narrow set of frontier-AI research skills. No documented case has been shown.
+
+Sources: Anthropic - https://t.co/A1mmc5noZB
+TechCrunch - https://t.co/sjr7ejfsPR
+
+4. UK lawmakers want Anthropic’s redacted safety report
+
+A UK parliamentary committee has given Anthropic until December 4 to produce an unredacted METR report. METR had found a substantial risk of Anthropic’s AI research speeding up 1.3 to 3 times. Anthropic has not said if it will comply.
+
+Sources: UK Parliament - https://t.co/Q0lSwMgpj1
+The Decoder - https://t.co/46pD7FAtp4
+
+5. UK study finds AI monitors miss attacks
+
+The UK AI Security Institute attacked a GPT-5.4 monitor OpenAI once ran in production. Off-the-shelf prompts slipped past it 0.2 to 0.5% of the time; trained and log-editing attacks pushed that to about 23%. The tests were simulated, not live.
+
+Sources: UK AISI - https://t.co/0PAy2wQxI0
+The Decoder - https://t.co/kjgKYF0mHl
+
+#AI #LLM #AINews #OpenAI #Anthropic #NASA
+
+AFFILIATION NOTE (scan): Independent X digest account linking primary AISI post and news coverage; not an independent replication.
+
+REPLIES:
+
