@@ -3159,14 +3159,16 @@ def render_listing_html(editions):
         )
     main = (
         "<h1>Daily State of AI</h1>\n"
+        "<p class=\"intro\">For people who enjoy keeping up with AI and exploring AI-discovered angles "
+        "that may not be in the news or on social media yet. Each day, an AI workflow scans AI-related X feeds "
+        "to surface a fresh angle in the day's material, then builds a written report, audio episode, short, "
+        "and independent audit around it.</p>\n"
         + render_latest_shorts(editions)
-        + "<p class=\"intro\">Written editions of the daily spoken briefing. "
-        "Each page is the approved script, with its sources and a link to the audio.</p>\n"
         + "\n".join(rows)
     )
     return render_page(
         "Daily State of AI",
-        "Written editions of the Daily State of AI spoken briefing.",
+        "For people who enjoy keeping up with AI and exploring AI-discovered angles that may not be in the news or on social media yet.",
         "../",
         main,
         "/daily-state/",
