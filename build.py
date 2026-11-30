@@ -142,6 +142,7 @@ LOCAL_MACHINE = {
     36: "alignment-at-human-scale",
     37: "where-the-starship-catch-ranks-and-what-it-could-change",
     38: "what-intelligence-cant-tell-you-about-your-own-life",
+    39: "the-tutor-who-never-sighs",
 }
 
 # A separate page, written without AI (issue -> slug). Not a second issue and
@@ -158,13 +159,16 @@ UNAIDED = {
     36: "issue-036-written-without-ai",
     37: "issue-037-source-material",
     38: "issue-038-source-material",
+    39: "issue-039-source-material",
 }
 UNAIDED_LEAF = "Written without AI"
 # Issue 37's source mixes the author's own words with Grok Heavy research, so
 # "Written without AI" would be false there. One name per destination still holds.
 # Issue 38's source is all the author's, but it is the editorial-run input (with
 # one private link removed), so it keeps Issue 37's "Source material" name.
-UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material"}
+# Issue 39's source is all the author's editorial-run input, published verbatim,
+# so it keeps the same "Source material" name.
+UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material"}
 
 # Snapshot audit records that 404. Omit the audit leaf the same way audio is
 # omitted when there is no episode. Issue 31's record is published.
@@ -226,6 +230,7 @@ MANIFEST = {
     "my-son-his-calorie-tracker-and-the-tyranny-of-the-nanny-bot": (36, "drafts/issue-036-web-paste-2026-11-08.html", "2026-11-08", "day"),
     "what-spacex-caught-in-those-mechanical-arms-is-bigger-than-a-rocket": (37, "drafts/issue-037-web-paste-2026-11-14.html", "2026-11-14", "day"),
     "the-smartest-people-in-the-room-are-the-easiest-to-fool": (38, "drafts/issue-038-web-paste-2026-11-21.html", "2026-11-21", "day"),
+    "in-praise-of-the-ai-dilettante": (39, "drafts/issue-039-web-paste-2026-11-29.html", "2026-11-29", "day"),
 }
 
 # Pages that belong to an issue but are not its archive row or feed item.
@@ -264,6 +269,10 @@ SIDE_PAGES = {
         38, "machine", "drafts/issue-038-machine-web-paste-2026-11-21.html", "2026-11-21", "day"),
     "issue-038-source-material": (
         38, "unaided", "drafts/issue-038-source-web-paste-2026-11-21.html", "2026-11-21", "day"),
+    "the-tutor-who-never-sighs": (
+        39, "machine", "drafts/issue-039-machine-web-paste-2026-11-29.html", "2026-11-29", "day"),
+    "issue-039-source-material": (
+        39, "unaided", "drafts/issue-039-source-web-paste-2026-11-29.html", "2026-11-29", "day"),
 
 }
 
@@ -590,7 +599,7 @@ def companion_navs(issue, here="author"):
         ))
     # Issues 32 through 38: the unaided (or source) page keeps the map it already
     # published (no audio or video leaf, even after an episode or short exists).
-    show_audio = not (issue in (32, 33, 34, 35, 36, 37, 38) and here == "unaided")
+    show_audio = not (issue in (32, 33, 34, 35, 36, 37, 38, 39) and here == "unaided")
     if issue in VIDEO_SHORT and show_audio:
         author.append(companion_link(
             "Video short", VIDEO_SHORT[issue], VIDEO_SHORT_TITLE.get(issue)))
@@ -689,6 +698,15 @@ MACHINE_QUESTIONS = {
         f'<a href="{AUDIT_BASE}/issue-038/development/#machine-question">Full prompt</a>. '
         "Four identical requests contained none of the author&rsquo;s brain dump, links or drafts "
         f'(<a href="{AUDIT_BASE}/issue-038/source/metadata/isolation.json">isolation record</a>). '
+        "Grok Bot recommended the Claude Fable 5.2 essay and the author approved it; it is unchanged.",
+    ),
+    39: (
+        "For the machine only essay, let’s use the following question: “Can AI actually make learning and keeping up with complicated, boring subjects fun? If so, how?”",
+        "This question, in the author&rsquo;s own words, is the substantive prompt. "
+        "The same message also gave formatting instructions. "
+        f'<a href="{AUDIT_BASE}/issue-039/development/#machine-question">Full prompt</a>. '
+        "Four identical requests contained none of the author&rsquo;s brain dump, links or drafts "
+        f'(<a href="{AUDIT_BASE}/issue-039/source/metadata/isolation.json">isolation record</a>). '
         "Grok Bot recommended the Claude Fable 5.2 essay and the author approved it; it is unchanged.",
     ),
 }
