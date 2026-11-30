@@ -380,8 +380,8 @@ class DailyStateTests(unittest.TestCase):
         image_path = ROOT / "assets" / "preview.png"
         self.assertTrue(image_path.is_file())
         self.assertIn(page.h1, page.title)
-        self.assertNotIn("The human author owns the wording", html)
-        self.assertIn("not a human essay", html)
+        self.assertNotIn("Final say, editorial judgment, and errors are mine", html)
+        self.assertIn("published verbatim, and may contain errors", html)
 
         listing = (ROOT / "daily-state" / "index.html").read_text(encoding="utf-8")
         listed = parse_page(listing)
@@ -1604,7 +1604,7 @@ class DailyStateTests(unittest.TestCase):
             / "stop-trying-to-out-willpower-your-appetite-stuff-it-into-submission-instead"
             / "index.html"
         ).read_text(encoding="utf-8")
-        self.assertIn("The human author owns the wording", essay)
+        self.assertIn("Final say, editorial judgment, and errors are mine", essay)
 
 
 if __name__ == "__main__":
