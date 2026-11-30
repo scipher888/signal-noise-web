@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "urls": [
+    "https://qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1",
+    "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+    "https://github.com/botiverse/bottega",
+    "https://x.com/istdrc/status/2127073104988156288",
+    "https://github.com/CharlesHoskinson/selune/releases/tag/v0.2.0",
+    "https://x.com/IOHK_Charles/status/2127289975658172827"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Alibaba Qwen releases Qwen-Audio-3.1-Live full-duplex voice service with background reasoning",
+      "outlets": [
+        "QwenCloud",
+        "X"
+      ],
+      "urls": [
+        "https://qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1",
+        "https://x.com/Alibaba_Qwen/status/2127335657353969688"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Bottega open-sources an agent runtime that stores state in app windows instead of compacting context",
+      "outlets": [
+        "GitHub (botiverse)",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/botiverse/bottega",
+        "https://x.com/istdrc/status/2127073104988156288"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 3,
+      "title": "Selûne v0.2.0 ships Dreamscape SSD-authoritative and RAM-disk memory for coding agents",
+      "outlets": [
+        "GitHub (CharlesHoskinson)",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/CharlesHoskinson/selune/releases/tag/v0.2.0",
+        "https://x.com/IOHK_Charles/status/2127289975658172827"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}

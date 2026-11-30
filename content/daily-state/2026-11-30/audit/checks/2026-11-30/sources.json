@@ -1,0 +1,9 @@
+{
+ "qwen": "primary-qwen-audio-3-1-live-duplex",
+ "alibaba_qwen": "x-alibaba_qwen",
+ "bottega": "primary-bottega-app-state-agent-runtime",
+ "istdrc": "x-istdrc",
+ "selune": "primary-selune-v0-2-dreamscape-memory",
+ "iohk_charles": "x-iohk_charles",
+ "framing": "scan-framing"
+}

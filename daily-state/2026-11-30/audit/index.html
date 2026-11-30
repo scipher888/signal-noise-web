@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-11-30 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-11-30. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-11-30/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=6435ba6d">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-11-30">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-11-30. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-11-30/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-11-30">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-11-30. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body>
+<header class="site-head">
+  <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+  <nav><a href="../../../daily-state/">Daily State</a> <a href="../../../archive/">Archive</a> <a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-11-30</h1>
+<p><time datetime="2026-11-30">November 30, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 58 PASS / 10 FAIL / 19 NEEDS-HUMAN
+Takeaways 20 PASS / 7 FAIL / 1 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, the 17 FAIL rows in this audit were checked against a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. None fell below it, so nothing was edited.</p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · most AI builders have treated the conversation window as the place where an agent lives and remembers</summary>
+<p>Claim: most AI builders have treated the conversation window as the place where an agent lives and remembers</p>
+<p>Result: FAIL</p>
+<p>Source quote: Most agents make that context the agent&#x27;s memory</p>
+<p>Most agents is not a count of most AI builders.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e04-most-builders.py">checks/2026-11-30/e04-most-builders.py</a></p>
+</details>
+<details open>
+<summary>FAIL · DeepSeek V4.1 Flash at under three dollars versus four dollars and fifty cents</summary>
+<p>Claim: DeepSeek V4.1 Flash at under three dollars versus four dollars and fifty cents</p>
+<p>Result: FAIL</p>
+<p>Source quote: $2.79 against $4.52</p>
+<p>The DeepSeek row meets the under-$3 bound but lists $4.52, not $4.50.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e28-flash-cost.py">checks/2026-11-30/e28-flash-cost.py</a></p>
+</details>
+<details open>
+<summary>FAIL · because short runs never hit compaction</summary>
+<p>Claim: because short runs never hit compaction</p>
+<p>Result: FAIL</p>
+<p>Source quote: Short coding tasks are where it trails;</p>
+<p>The result reports a deficit, not zero compactions or a cause.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e42-never-compact.py">checks/2026-11-30/e42-never-compact.py</a></p>
+</details>
+<details open>
+<summary>FAIL · On wake, Dreamscape deterministically builds an eight-thousand-token prefix from SSD</summary>
+<p>Claim: On wake, Dreamscape deterministically builds an eight-thousand-token prefix from SSD</p>
+<p>Result: FAIL</p>
+<p>Source quote: Tiered Anti-Rot Context Recall &amp; Freshness Leases: Deterministic 8,192-token canonical prefix assembly from SSD (never from tmpfs), protecting owner-pinned Tier 0 rules (up to 4,096 tokens) and issuing HMAC-SHA-256 freshness leases bounded by 30 turns, 64,000 tokens, or 30 minutes of CLOCK_BOOTTIME.</p>
+<p>The unqualified size is 8,192, not 8,000.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e50-prefix-size.py">checks/2026-11-30/e50-prefix-size.py</a></p>
+</details>
+<details open>
+<summary>FAIL · up to four thousand tokens of owner-pinned rules</summary>
+<p>Claim: up to four thousand tokens of owner-pinned rules</p>
+<p>Result: FAIL</p>
+<p>Source quote: Tiered Anti-Rot Context Recall &amp; Freshness Leases: Deterministic 8,192-token canonical prefix assembly from SSD (never from tmpfs), protecting owner-pinned Tier 0 rules (up to 4,096 tokens) and issuing HMAC-SHA-256 freshness leases bounded by 30 turns, 64,000 tokens, or 30 minutes of CLOCK_BOOTTIME.</p>
+<p>An exact upper bound of 4,000 is not 4,096.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e51-rule-limit.py">checks/2026-11-30/e51-rule-limit.py</a></p>
+</details>
+<details open>
+<summary>FAIL · reclaim finished cells in a quarter of a second</summary>
+<p>Claim: reclaim finished cells in a quarter of a second</p>
+<p>Result: FAIL</p>
+<p>Source quote: When the work is done, the collector reclaims each cell in about a quarter of a second and leaves no orphans behind.</p>
+<p>The creator gives an approximate, not fixed, time per cell.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e60-reclaim.py">checks/2026-11-30/e60-reclaim.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute voice performance claims to the vendor.</summary>
+<p>Claim: Attribute voice performance claims to the vendor.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (QwenCloud): Vendor product documentation on QwenCloud describing architecture, Client and Responses modes, and WebSocket API; latency and barge-in quality are company-reported and not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/oe1-qwen-vendor.py">checks/2026-11-30/oe1-qwen-vendor.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Disclose the lack of independent voice-quality benchmarks.</summary>
+<p>Claim: Disclose the lack of independent voice-quality benchmarks.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (QwenCloud): Vendor product documentation on QwenCloud describing architecture, Client and Responses modes, and WebSocket API; latency and barge-in quality are company-reported and not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/oe2-qwen-independent.py">checks/2026-11-30/oe2-qwen-independent.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Carry the README warning about executing commands and editing files as the user.</summary>
+<p>Claim: Carry the README warning about executing commands and editing files as the user.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (botiverse)): Author-written GitHub README describing Bottega&#x27;s app-window state architecture and security warning; benchmark claims against pi are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/oe4-bottega-security.py">checks/2026-11-30/oe4-bottega-security.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Disclose the lack of independent audit for the reported measurement.</summary>
+<p>Claim: Disclose the lack of independent audit for the reported measurement.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (CharlesHoskinson)): Author-published GitHub release notes for Selûne v0.2.0; retrieval latency numbers, proof goals, and test counts are creator-reported and not independently audited.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/oe6-selune-audit.py">checks/2026-11-30/oe6-selune-audit.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Welcome back to the Daily State of AI.</summary>
+<p>Claim: Welcome back to the Daily State of AI.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Show identification and returning-show status are not established by the product sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e01-show-name.py">checks/2026-11-30/e01-show-name.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Monday, November 30th, 2026</summary>
+<p>Claim: Monday, November 30th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Monday,?\s+(?:November 30(?:th)?,? 2026|30 November 2026)/. A date embedded in a URL is not a dated episode statement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e02-episode-date.py">checks/2026-11-30/e02-episode-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · For the past year</summary>
+<p>Claim: For the past year</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:past year|last (?:year|12 months)).{0,120}(?:agents|context|memory)/. Look for a time span, not just a description of agent design.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e03-past-year.py">checks/2026-11-30/e03-past-year.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Three launches today</summary>
+<p>Claim: Three launches today</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:all three|three launches).*(?:today|30 Nov)/. Three scan entries do not by themselves date three launches.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e05-three-today.py">checks/2026-11-30/e05-three-today.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · make the opposite bet</summary>
+<p>Claim: make the opposite bet</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: It combines a foreground voice model with a configurable background reasoning model, bringing advanced reasoning to a natural, full-duplex conversational experience.</p>
+<p>Cross-story analogy; separating models need not imply moving memory out of chat.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e06-opposite-bet.py">checks/2026-11-30/e06-opposite-bet.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Pulling working memory out of the chat transcript stops agents from choking on compaction and live speech</summary>
+<p>Claim: Pulling working memory out of the chat transcript stops agents from choking on compaction and live speech</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: pi spent 569 minutes summarizing; bottega spent none.</p>
+<p>Interpretation across different systems, not a shared causal test.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e07-choking.py">checks/2026-11-30/e07-choking.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a harder engineering problem around keeping foreground interaction and background state in sync</summary>
+<p>Claim: a harder engineering problem around keeping foreground interaction and background state in sync</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @keepplugged (0 likes): @Alibaba_Qwen Splitting a fast foreground voice from a slower background agent makes the hard part the gap: what does the voice say while a tool call runs for 5 seconds?</p>
+<p>A commenter identifies a difficulty but does not measure relative engineering difficulty.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e08-harder.py">checks/2026-11-30/e08-harder.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · published today by the botiverse project</summary>
+<p>Claim: published today by the botiverse project</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:published|released)\s+(?:today|(?:on )?30 Nov(?:ember)? 2026)/. Repository ownership alone does not date publication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e10-published-today.py">checks/2026-11-30/e10-published-today.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · tackles that same failure with stricter guarantees</summary>
+<p>Claim: tackles that same failure with stricter guarantees</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: An agent working from stale context cannot flush, commit or purge.</p>
+<p>Freshness enforcement does not itself demonstrate less retrying of dead ends than Bottega.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e47-stricter.py">checks/2026-11-30/e47-stricter.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Hoskinson also shipped Jenevelle, a pure MoonBit browser runtime, and SeluneCraft</summary>
+<p>Claim: Hoskinson also shipped Jenevelle, a pure MoonBit browser runtime, and SeluneCraft</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Jenevelle v1 \+ v2 — Pure-MoonBit Web Runtime/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e62-companions.py">checks/2026-11-30/e62-companions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Jenevelle, a pure MoonBit browser runtime</summary>
+<p>Claim: Jenevelle, a pure MoonBit browser runtime</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Jenevelle v1 \+ v2 — Pure-MoonBit Web Runtime/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e63-web-runtime.py">checks/2026-11-30/e63-web-runtime.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Qwen Audio 3.1 Live launched today as a managed QwenCloud service</summary>
+<p>Claim: Qwen Audio 3.1 Live launched today as a managed QwenCloud service</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:launched|released|available) (?:today|(?:on )?30 Nov)/. Announcement and hosting are documented; verify the calendar day separately.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e67-launch-date.py">checks/2026-11-30/e67-launch-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Early reactions immediately probed the sync gap</summary>
+<p>Claim: Early reactions immediately probed the sync gap</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Does the task update along with the conversation?</p>
+<p>The reply raises the issue, but its elapsed time after launch is not shown.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e74-early-reactions.py">checks/2026-11-30/e74-early-reactions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · another asked the decisive live test: if a caller interrupts and says, actually, make that tomorrow, does the background task update and repeat the new date before booking?</summary>
+<p>Claim: another asked the decisive live test: if a caller interrupts and says, actually, make that tomorrow, does the background task update and repeat the new date before booking?</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Nikola_HQ (0 likes): @Alibaba_Qwen &quot;Actually, make that tomorrow.&quot; A small correction is a good test of live voice.</p>
+<p>Question and desired confirmation supported; calling it decisive is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e76-date-question.py">checks/2026-11-30/e76-date-question.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the decisive live test</summary>
+<p>Claim: the decisive live test</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Nikola_HQ (0 likes): @Alibaba_Qwen &quot;Actually, make that tomorrow.&quot; A small correction is a good test of live voice.</p>
+<p>Decisiveness is an editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e77-decisive.py">checks/2026-11-30/e77-decisive.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · actually, make that tomorrow</summary>
+<p>Claim: actually, make that tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /@Nikola_HQ.*“Actually, make that tomorrow\.”/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e78-tomorrow.py">checks/2026-11-30/e78-tomorrow.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Moving state out of the prompt stops models from choking on their own history</summary>
+<p>Claim: Moving state out of the prompt stops models from choking on their own history</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: pi spent 569 minutes summarizing; bottega spent none.</p>
+<p>One workload is not a general causal demonstration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e79-history.py">checks/2026-11-30/e79-history.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Keeping the foreground loop and the background truth aligned is the next test</summary>
+<p>Claim: Keeping the foreground loop and the background truth aligned is the next test</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Does the task update along with the conversation?</p>
+<p>Prioritizing the next test is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e80-next-test.py">checks/2026-11-30/e80-next-test.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will be back tomorrow</summary>
+<p>Claim: we will be back tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>A production schedule needs confirmation from the show, not a product announcement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e81-return.py">checks/2026-11-30/e81-return.py</a></p>
+</details>
+<details>
+<summary>PASS · an open-source Apache-2.0 agent runtime</summary>
+<p>Claim: an open-source Apache-2.0 agent runtime</p>
+<p>Result: PASS</p>
+<p>Source quote: @istdrc: just open-sourced yet another agent runtime: https://t.co/tqVcIu30Zg … AFFILIATION NOTE (scan): Project creator announcing their own Apache-2.0 repository; Raft performance and 569-minute pi comparison are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e09-license.py">checks/2026-11-30/e09-license.py</a></p>
+</details>
+<details>
+<summary>PASS · Ordinarily, coding agents dump every file read and shell result into one growing log</summary>
+<p>Claim: Ordinarily, coding agents dump every file read and shell result into one growing log</p>
+<p>Result: PASS</p>
+<p>Source quote: Most agents make that context the agent&#x27;s memory … Everything the agent did and saw piles up in one conversation</p>
+<p>README characterization of the usual design, not a survey.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e11-growing-log.py">checks/2026-11-30/e11-growing-log.py</a></p>
+</details>
+<details>
+<summary>PASS · then pause to ask a model to summarize it when space runs out</summary>
+<p>Claim: then pause to ask a model to summarize it when space runs out</p>
+<p>Result: PASS</p>
+<p>Source quote: when it no longer fits, a model compresses it: a long call</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e12-summary.py">checks/2026-11-30/e12-summary.py</a></p>
+</details>
+<details>
+<summary>PASS · Bottega removes compaction altogether</summary>
+<p>Claim: Bottega removes compaction altogether</p>
+<p>Result: PASS</p>
+<p>Source quote: apps at any moment, nothing ever needs compressing; bottega only chooses when</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e13-no-compaction.py">checks/2026-11-30/e13-no-compaction.py</a></p>
+</details>
+<details>
+<summary>PASS · State lives inside apps like files, an editor, a terminal, chat, notes, tasks, and a journal</summary>
+<p>Claim: State lives inside apps like files, an editor, a terminal, chat, notes, tasks, and a journal</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - botiverse/bottega: An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them at will, so it never needs compressing. · GitHub … Apps ship as code (files, editor, terminal, chat, notes, tasks, journal</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e14-apps.py">checks/2026-11-30/e14-apps.py</a></p>
+</details>
+<details>
+<summary>PASS · the model sees a freshly painted screen of those windows</summary>
+<p>Claim: the model sees a freshly painted screen of those windows</p>
+<p>Result: PASS</p>
+<p>Source quote: What the model sees is a screen of those apps&#x27; windows … The first request carries the screen, every window painted into one block of</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e15-painted-screen.py">checks/2026-11-30/e15-painted-screen.py</a></p>
+</details>
+<details>
+<summary>PASS · Between rebuilds, it appends changed windows and short receipts so prompt caches still hit</summary>
+<p>Claim: Between rebuilds, it appends changed windows and short receipts so prompt caches still hit</p>
+<p>Result: PASS</p>
+<p>Source quote: between rebuilds, each step adds only the windows that changed and a one-line note of what was done, so the provider&#x27;s cache reads the rest</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e16-changed-windows.py">checks/2026-11-30/e16-changed-windows.py</a></p>
+</details>
+<details>
+<summary>PASS · When the cache cools or context nears ninety percent</summary>
+<p>Claim: When the cache cools or context nears ninety percent</p>
+<p>Result: PASS</p>
+<p>Source quote: when the request would pass 90% of the context, or when the cache has expired</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e17-rebuild-triggers.py">checks/2026-11-30/e17-rebuild-triggers.py</a></p>
+</details>
+<details>
+<summary>PASS · context nears ninety percent</summary>
+<p>Claim: context nears ninety percent</p>
+<p>Result: PASS</p>
+<p>Source quote: when the request would pass 90% of the context, or when the cache has</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e18-context-percent.py">checks/2026-11-30/e18-context-percent.py</a></p>
+</details>
+<details>
+<summary>PASS · it discards the transcript and redraws the screen straight from app state</summary>
+<p>Claim: it discards the transcript and redraws the screen straight from app state</p>
+<p>Result: PASS</p>
+<p>Source quote: screen is rebuilt and the record dropped … The context is a screen, each app&#x27;s window drawn from that state, the</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e19-redraw.py">checks/2026-11-30/e19-redraw.py</a></p>
+</details>
+<details>
+<summary>PASS · in milliseconds with no model call</summary>
+<p>Claim: in milliseconds with no model call</p>
+<p>Result: PASS</p>
+<p>Source quote: Rebuilding takes milliseconds and no model call</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e20-milliseconds.py">checks/2026-11-30/e20-milliseconds.py</a></p>
+</details>
+<details>
+<summary>PASS · pinning notes, plans, and the journal so they cannot be closed</summary>
+<p>Claim: pinning notes, plans, and the journal so they cannot be closed</p>
+<p>Result: PASS</p>
+<p>Source quote: agent cannot close its notes, plan or journal</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e21-pinned.py">checks/2026-11-30/e21-pinned.py</a></p>
+</details>
+<details>
+<summary>PASS · author-reported tests</summary>
+<p>Claim: author-reported tests</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (botiverse)): Author-written GitHub README describing Bottega&#x27;s app-window state architecture and security warning; benchmark claims against pi are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e22-author-tests.py">checks/2026-11-30/e22-author-tests.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty simulated workdays</summary>
+<p>Claim: twenty simulated workdays</p>
+<p>Result: PASS</p>
+<p>Source quote: A month of scripted team work: 338 tasks over 20 working days, sent</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e23-workdays.py">checks/2026-11-30/e23-workdays.py</a></p>
+</details>
+<details>
+<summary>PASS · three hundred thirty-eight tasks</summary>
+<p>Claim: three hundred thirty-eight tasks</p>
+<p>Result: PASS</p>
+<p>Source quote: A month of scripted team work: 338 tasks over 20 working days, sent</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e24-task-count.py">checks/2026-11-30/e24-task-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Bottega edged past the pi harness</summary>
+<p>Claim: Bottega edged past the pi harness</p>
+<p>Result: PASS</p>
+<p>Source quote: decisions, against pi with a reply guard and pinned instructions. … Tasks passed … 333 against 332 … 329 against 323</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e25-edges-pi.py">checks/2026-11-30/e25-edges-pi.py</a></p>
+</details>
+<details>
+<summary>PASS · using Claude Opus 5.5</summary>
+<p>Claim: using Claude Opus 5.5</p>
+<p>Result: PASS</p>
+<p>Source quote: Claude Opus 5.5 … 333 against 332</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e26-opus.py">checks/2026-11-30/e26-opus.py</a></p>
+</details>
+<details>
+<summary>PASS · sixty-one dollars versus seventy-nine dollars</summary>
+<p>Claim: sixty-one dollars versus seventy-nine dollars</p>
+<p>Result: PASS</p>
+<p>Source quote: Claude Opus 5.5 … $60.88 against $78.84</p>
+<p>Opus row rounds to $61 and $79 at whole-dollar precision.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e27-opus-cost.py">checks/2026-11-30/e27-opus-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · With Qwen 3.8 27B</summary>
+<p>Claim: With Qwen 3.8 27B</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e29-qwen-model.py">checks/2026-11-30/e29-qwen-model.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-two thousand tokens</summary>
+<p>Claim: thirty-two thousand tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e30-context-size.py">checks/2026-11-30/e30-context-size.py</a></p>
+</details>
+<details>
+<summary>PASS · an eighty-nine-task week</summary>
+<p>Claim: an eighty-nine-task week</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e31-week-count.py">checks/2026-11-30/e31-week-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Bottega passed all eighty-nine</summary>
+<p>Claim: Bottega passed all eighty-nine</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks) … 89 against 89 … Tasks passed</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e32-week-passes.py">checks/2026-11-30/e32-week-passes.py</a></p>
+</details>
+<details>
+<summary>PASS · in two hundred forty-three minutes</summary>
+<p>Claim: in two hundred forty-three minutes</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks) … 243 minutes against 1,116</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e33-week-minutes.py">checks/2026-11-30/e33-week-minutes.py</a></p>
+</details>
+<details>
+<summary>PASS · A tuned pi baseline with pinned instructions and a reply guard</summary>
+<p>Claim: A tuned pi baseline with pinned instructions and a reply guard</p>
+<p>Result: PASS</p>
+<p>Source quote: decisions, against pi with a reply guard and pinned instructions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e34-pi-controls.py">checks/2026-11-30/e34-pi-controls.py</a></p>
+</details>
+<details>
+<summary>PASS · took one thousand one hundred sixteen minutes</summary>
+<p>Claim: took one thousand one hundred sixteen minutes</p>
+<p>Result: PASS</p>
+<p>Source quote: 243 minutes against 1,116 … Stock pi passed 61 and 75 of that qwen week.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e35-pi-minutes.py">checks/2026-11-30/e35-pi-minutes.py</a></p>
+</details>
+<details>
+<summary>PASS · spending five hundred sixty-nine minutes summarizing</summary>
+<p>Claim: spending five hundred sixty-nine minutes summarizing</p>
+<p>Result: PASS</p>
+<p>Source quote: pi spent 569 minutes summarizing; bottega spent none.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e36-summary-minutes.py">checks/2026-11-30/e36-summary-minutes.py</a></p>
+</details>
+<details>
+<summary>PASS · stock pi dropped to sixty-one and seventy-five passes</summary>
+<p>Claim: stock pi dropped to sixty-one and seventy-five passes</p>
+<p>Result: PASS</p>
+<p>Source quote: Stock pi passed 61 and 75 of that qwen week. … 89 against 89</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e37-stock-passes.py">checks/2026-11-30/e37-stock-passes.py</a></p>
+</details>
+<details>
+<summary>PASS · on Terminal-Bench 2.1&#x27;s short coding tasks with DeepSeek V4.1 Flash</summary>
+<p>Claim: on Terminal-Bench 2.1&#x27;s short coding tasks with DeepSeek V4.1 Flash</p>
+<p>Result: PASS</p>
+<p>Source quote: Terminal-Bench 2.1, coding tasks with DeepSeek V4.1 Flash, measured … Short coding tasks are where it trails;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e38-short-tasks.py">checks/2026-11-30/e38-short-tasks.py</a></p>
+</details>
+<details>
+<summary>PASS · Bottega solved forty-six of eighty-four</summary>
+<p>Claim: Bottega solved forty-six of eighty-four</p>
+<p>Result: PASS</p>
+<p>Source quote: of the 84 tasks every harness finished cleanly, bottega solved 46</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e39-solved.py">checks/2026-11-30/e39-solved.py</a></p>
+</details>
+<details>
+<summary>PASS · trailing Claude Code at fifty-three and pi at sixty</summary>
+<p>Claim: trailing Claude Code at fifty-three and pi at sixty</p>
+<p>Result: PASS</p>
+<p>Source quote: cleanly, bottega solved 46, Claude Code 53 and pi 60, at $13.8 against $9.7</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e40-trails.py">checks/2026-11-30/e40-trails.py</a></p>
+</details>
+<details>
+<summary>PASS · costing thirteen dollars and eighty cents against pi&#x27;s three dollars and forty cents</summary>
+<p>Claim: costing thirteen dollars and eighty cents against pi&#x27;s three dollars and forty cents</p>
+<p>Result: PASS</p>
+<p>Source quote: bottega solved 46, Claude Code 53 and pi 60, at $13.8 against $9.7 and $3.4</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e41-bench-cost.py">checks/2026-11-30/e41-bench-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · Developers on X also asked whether wiping the transcript causes small models to retry dead-end fixes unless failed attempts and their reasons are explicitly pinned in the journal</summary>
+<p>Claim: Developers on X also asked whether wiping the transcript causes small models to retry dead-end fixes unless failed attempts and their reasons are explicitly pinned in the journal</p>
+<p>Result: PASS</p>
+<p>Source quote: @DanielLenton1 (1 likes): @istdrc After a screen rebuild, does Qwen ever retry an approach it already ruled out? … Rebuild the screen, then see whether it retries the same dead end. … If it does, pin one line in the journal: what failed and why.</p>
+<p>Replies pose a test and suggest a remedy; they do not report a reproduced failure.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e43-journal-question.py">checks/2026-11-30/e43-journal-question.py</a></p>
+</details>
+<details>
+<summary>PASS · Charles Hoskinson&#x27;s version 0.2.0 release of Selune</summary>
+<p>Claim: Charles Hoskinson&#x27;s version 0.2.0 release of Selune</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Project creator (Charles Hoskinson) announcing Selûne v0.2.0; retrieval latencies, proof goals, and test counts are self-reported in the release notes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e44-selune-release.py">checks/2026-11-30/e44-selune-release.py</a></p>
+</details>
+<details>
+<summary>PASS · a zero-Python engineering platform</summary>
+<p>Claim: a zero-Python engineering platform</p>
+<p>Result: PASS</p>
+<p>Source quote: Selûne is a MoonBit 1.0 RC1 (1.0.0-rc1+3c0520448, zero Python) agentic engineering platform for concurrent coding agents with sandboxed Git worktree cells, typed edits, formal proof gates, and MARS 1.0 obligations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e45-zero-python.py">checks/2026-11-30/e45-zero-python.py</a></p>
+</details>
+<details>
+<summary>PASS · written in MoonBit 1.0 RC1</summary>
+<p>Claim: written in MoonBit 1.0 RC1</p>
+<p>Result: PASS</p>
+<p>Source quote: Selûne is a MoonBit 1.0 RC1 (1.0.0-rc1+3c0520448, zero Python) agentic engineering platform for concurrent coding agents with sandboxed Git worktree cells, typed edits, formal proof gates, and MARS 1.0 obligations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e46-moonbit.py">checks/2026-11-30/e46-moonbit.py</a></p>
+</details>
+<details>
+<summary>PASS · Its Dreamscape engine stores each workspace&#x27;s authoritative SQLite database on solid-state storage</summary>
+<p>Claim: Its Dreamscape engine stores each workspace&#x27;s authoritative SQLite database on solid-state storage</p>
+<p>Result: PASS</p>
+<p>Source quote: SSD-Authoritative + Verified Read-Only tmpfs Projection: Keeps every workspace&#x27;s authoritative SQLite database (WAL, synchronous=FULL) on SSD and projects read-only 0444 snapshots into tmpfs (sqlite3_deserialize into :memory: with FREEONCLOSE | READONLY), verifying mount registration, dev_id, capacity headroom (&lt;80%), generation, and snapshot digest with automatic SSD fallback.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e48-ssd.py">checks/2026-11-30/e48-ssd.py</a></p>
+</details>
+<details>
+<summary>PASS · serves read-only snapshots from a RAM disk</summary>
+<p>Claim: serves read-only snapshots from a RAM disk</p>
+<p>Result: PASS</p>
+<p>Source quote: SSD-Authoritative + Verified Read-Only tmpfs Projection: Keeps every workspace&#x27;s authoritative SQLite database (WAL, synchronous=FULL) on SSD and projects read-only 0444 snapshots into tmpfs (sqlite3_deserialize into :memory: with FREEONCLOSE | READONLY), verifying mount registration, dev_id, capacity headroom (&lt;80%), generation, and snapshot digest with automatic SSD fallback.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e49-ram.py">checks/2026-11-30/e49-ram.py</a></p>
+</details>
+<details>
+<summary>PASS · untrimmed at the top for cache reuse</summary>
+<p>Claim: untrimmed at the top for cache reuse</p>
+<p>Result: PASS</p>
+<p>Source quote: Your pinned rules come first and are never trimmed. … The same state always produces the same bytes, so the model&#x27;s cache reuses them.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e52-untrimmed.py">checks/2026-11-30/e52-untrimmed.py</a></p>
+</details>
+<details>
+<summary>PASS · It also issues signed freshness leases</summary>
+<p>Claim: It also issues signed freshness leases</p>
+<p>Result: PASS</p>
+<p>Source quote: Tiered Anti-Rot Context Recall &amp; Freshness Leases: Deterministic 8,192-token canonical prefix assembly from SSD (never from tmpfs), protecting owner-pinned Tier 0 rules (up to 4,096 tokens) and issuing HMAC-SHA-256 freshness leases bounded by 30 turns, 64,000 tokens, or 30 minutes of CLOCK_BOOTTIME.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e53-signed.py">checks/2026-11-30/e53-signed.py</a></p>
+</details>
+<details>
+<summary>PASS · capped at thirty turns, sixty-four thousand tokens, or thirty minutes</summary>
+<p>Claim: capped at thirty turns, sixty-four thousand tokens, or thirty minutes</p>
+<p>Result: PASS</p>
+<p>Source quote: Tiered Anti-Rot Context Recall &amp; Freshness Leases: Deterministic 8,192-token canonical prefix assembly from SSD (never from tmpfs), protecting owner-pinned Tier 0 rules (up to 4,096 tokens) and issuing HMAC-SHA-256 freshness leases bounded by 30 turns, 64,000 tokens, or 30 minutes of CLOCK_BOOTTIME.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e54-lease-limits.py">checks/2026-11-30/e54-lease-limits.py</a></p>
+</details>
+<details>
+<summary>PASS · blocking any agent with stale context from committing or purging work</summary>
+<p>Claim: blocking any agent with stale context from committing or purging work</p>
+<p>Result: PASS</p>
+<p>Source quote: An agent working from stale context cannot flush, commit or purge.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e55-stale.py">checks/2026-11-30/e55-stale.py</a></p>
+</details>
+<details>
+<summary>PASS · Dreamscape adds a hybrid retriever and closed-world knowledge graph</summary>
+<p>Claim: Dreamscape adds a hybrid retriever and closed-world knowledge graph</p>
+<p>Result: PASS</p>
+<p>Source quote: Hybrid RAG + Closed-World Knowledge Graph &amp; K15 Handoffs: Fuses SQLite FTS5 BM25, 64-dim int8 Hamming embeddings, and 1-hop graph expansion via RRF (k=60), with cycle-free ontology ingestion, bounded graph traversal, and owner-MAC-authenticated durable K15 event handoffs (strict space-free v2 codes with domain-separated v1/v2 MACs).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e56-graph.py">checks/2026-11-30/e56-graph.py</a></p>
+</details>
+<details>
+<summary>PASS · self-reported at roughly one hundred thirty microseconds per lookup</summary>
+<p>Claim: self-reported at roughly one hundred thirty microseconds per lookup</p>
+<p>Result: PASS</p>
+<p>Source quote: Full-text search, compact embeddings and graph hops are fused into one ranking that answers in about 130 microseconds. … AFFILIATION NOTE (scan): Project creator (Charles Hoskinson) announcing Selûne v0.2.0; retrieval latencies, proof goals, and test counts are self-reported in the release notes.</p>
+<p>The creator rounds hybrid retrieval latency; this is not graph-only latency or a worst-case bound.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e57-retrieval.py">checks/2026-11-30/e57-retrieval.py</a></p>
+</details>
+<details>
+<summary>PASS · locked Git worktree cells with no network</summary>
+<p>Claim: locked Git worktree cells with no network</p>
+<p>Result: PASS</p>
+<p>Source quote: Each agent gets a cell: a locked Git worktree with no branch and its own object store, sealed in a sandbox with no network.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e58-cell-network.py">checks/2026-11-30/e58-cell-network.py</a></p>
+</details>
+<details>
+<summary>PASS · bisect batch merges to quarantine broken edits</summary>
+<p>Claim: bisect batch merges to quarantine broken edits</p>
+<p>Result: PASS</p>
+<p>Source quote: Cells merges every member and validates the combined tree in a fresh sandbox. … If the tree fails, it splits the batch and tries again until the bad cell is isolated, and the good work lands.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e59-bisect.py">checks/2026-11-30/e59-bisect.py</a></p>
+</details>
+<details>
+<summary>PASS · To put the stack under load</summary>
+<p>Claim: To put the stack under load</p>
+<p>Result: PASS</p>
+<p>Source quote: Put the whole stack under load.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e61-load.py">checks/2026-11-30/e61-load.py</a></p>
+</details>
+<details>
+<summary>PASS · SeluneCraft, a playable voxel game</summary>
+<p>Claim: SeluneCraft, a playable voxel game</p>
+<p>Result: PASS</p>
+<p>Source quote: SelûneCraft is a playable Survival and Creative voxel game written in MoonBit, compiled from one source to JavaScript, Wasm-GC and native, and running live on Jenevelle and WebGL2.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e64-voxel.py">checks/2026-11-30/e64-voxel.py</a></p>
+</details>
+<details>
+<summary>PASS · compiled from one codebase to native, JavaScript, and WebAssembly</summary>
+<p>Claim: compiled from one codebase to native, JavaScript, and WebAssembly</p>
+<p>Result: PASS</p>
+<p>Source quote: SelûneCraft is a playable Survival and Creative voxel game written in MoonBit, compiled from one source to JavaScript, Wasm-GC and native, and running live on Jenevelle and WebGL2.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e65-targets.py">checks/2026-11-30/e65-targets.py</a></p>
+</details>
+<details>
+<summary>PASS · Alibaba&#x27;s Qwen team applied a parallel split to live speech</summary>
+<p>Claim: Alibaba&#x27;s Qwen team applied a parallel split to live speech</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Official Alibaba Qwen account announcing its own managed service; not an independent benchmark or open-weight release. … @Alibaba_Qwen: 🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. … - Real-time task harness: The harness integrates speech, a backend model or custom agent, tools, context, and task management to enable parallel conversation and task execution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e66-qwen-team.py">checks/2026-11-30/e66-qwen-team.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly four cents per minute</summary>
+<p>Claim: roughly four cents per minute</p>
+<p>Result: PASS</p>
+<p>Source quote: $0.00071Per second</p>
+<p>Rounded to the nearest cent per minute.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e68-price.py">checks/2026-11-30/e68-price.py</a></p>
+</details>
+<details>
+<summary>PASS · rather than an open-weight release</summary>
+<p>Claim: rather than an open-weight release</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Official Alibaba Qwen account announcing its own managed service; not an independent benchmark or open-weight release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e69-weights.py">checks/2026-11-30/e69-weights.py</a></p>
+</details>
+<details>
+<summary>PASS · Its dual-stream design runs a foreground voice model for turn-taking and interruptions</summary>
+<p>Claim: Its dual-stream design runs a foreground voice model for turn-taking and interruptions</p>
+<p>Result: PASS</p>
+<p>Source quote: - Interleaved dual-stream architecture: User audio and assistant states align on a shared timeline. … - Smarter turn-taking: The model corrects barge-ins and false stops as new audio arrives.</p>
+<p>The foreground model interprets user intent, responds naturally, and manages turn-taking, while the background model handles complex reasoning, task planning, and tool invocation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e70-foreground.py">checks/2026-11-30/e70-foreground.py</a></p>
+</details>
+<details>
+<summary>PASS · delegating reasoning and tool calls to a separate backend model without pausing the call</summary>
+<p>Claim: delegating reasoning and tool calls to a separate backend model without pausing the call</p>
+<p>Result: PASS</p>
+<p>Source quote: The foreground model interprets user intent, responds naturally, and manages turn-taking, while the background model handles complex reasoning, task planning, and tool invocation. … As tasks run in the background, the assistant can continue the conversation and smoothly incorporate progress updates and results-so it can listen, reason, speak, and act concurrently.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e71-backend.py">checks/2026-11-30/e71-backend.py</a></p>
+</details>
+<details>
+<summary>PASS · In Client mode, your own application runs workflows and returns results</summary>
+<p>Claim: In Client mode, your own application runs workflows and returns results</p>
+<p>Result: PASS</p>
+<p>Source quote: In Client mode, the client application manages conversation context, invokes its own agents or business workflows, and returns their results to the foreground model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e72-client.py">checks/2026-11-30/e72-client.py</a></p>
+</details>
+<details>
+<summary>PASS · Responses mode invokes your configured backend model inside QwenCloud</summary>
+<p>Claim: Responses mode invokes your configured backend model inside QwenCloud</p>
+<p>Result: PASS</p>
+<p>Source quote: In Responses mode, the service invokes the background reasoning model based on the specified configuration, provides relevant conversation context, and integrates the results into the ongoing voice interaction. … Qwen-Audio-3.1-Live - QwenCloud</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e73-responses.py">checks/2026-11-30/e73-responses.py</a></p>
+</details>
+<details>
+<summary>PASS · One user noticed it misheard a prompt and offered to play music</summary>
+<p>Claim: One user noticed it misheard a prompt and offered to play music</p>
+<p>Result: PASS</p>
+<p>Source quote: @TheAlFind (0 likes): @Alibaba_Qwen misheard it once and already offered to put on music lol, companion instincts are strong</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/e75-music.py">checks/2026-11-30/e75-music.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (botiverse)): Author-written GitHub README describing Bottega&#x27;s app-window state architecture and security warning; benchmark claims against pi are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/oe3-bottega-benchmarks.py">checks/2026-11-30/oe3-bottega-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (CharlesHoskinson)): Author-published GitHub release notes for Selûne v0.2.0; retrieval latency numbers, proof goals, and test counts are creator-reported and not independently audited.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/oe5-selune-creator.py">checks/2026-11-30/oe5-selune-creator.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Carry the README execution warning.</summary>
+<p>Claim: Carry the README execution warning.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (botiverse)): Author-written GitHub README describing Bottega&#x27;s app-window state architecture and security warning; benchmark claims against pi are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/ot2-bottega-security.py">checks/2026-11-30/ot2-bottega-security.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Disclose the lack of independent audit for the reported measurement.</summary>
+<p>Claim: Disclose the lack of independent audit for the reported measurement.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (CharlesHoskinson)): Author-published GitHub release notes for Selûne v0.2.0; retrieval latency numbers, proof goals, and test counts are creator-reported and not independently audited.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/ot4-selune-audit.py">checks/2026-11-30/ot4-selune-audit.py</a></p>
+</details>
+<details open>
+<summary>FAIL · by rebuilding state from app windows instead of compacting chat</summary>
+<p>Claim: by rebuilding state from app windows instead of compacting chat</p>
+<p>Result: FAIL</p>
+<p>Source quote: The context is a screen, each app&#x27;s window drawn from that state, the</p>
+<p>Direction reversed: app state persists; the screen is rebuilt from it, not state from windows.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t08-rebuild-state.py">checks/2026-11-30/t08-rebuild-state.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Selune v0.2.0 replaces chat compaction with SSD-authoritative memory, RAM-disk snapshots, and signed freshness leases</summary>
+<p>Claim: Selune v0.2.0 replaces chat compaction with SSD-authoritative memory, RAM-disk snapshots, and signed freshness leases</p>
+<p>Result: FAIL</p>
+<p>Source quote: Every compaction and every restart wipes the rules they were given, the receipts they collected and the blockers they hit.</p>
+<p>Durable recall addresses loss after compaction; eliminating compaction is not claimed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t13-replaces-compaction.py">checks/2026-11-30/t13-replaces-compaction.py</a></p>
+</details>
+<details open>
+<summary>FAIL · self-reported 130-microsecond retrieval</summary>
+<p>Claim: self-reported 130-microsecond retrieval</p>
+<p>Result: FAIL</p>
+<p>Source quote: Full-text search, compact embeddings and graph hops are fused into one ranking that answers in about 130 microseconds.</p>
+<p>The creator says about 130, not an unqualified 130.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t18-reported-latency.py">checks/2026-11-30/t18-reported-latency.py</a></p>
+</details>
+<details open>
+<summary>FAIL · 130-microsecond retrieval</summary>
+<p>Claim: 130-microsecond retrieval</p>
+<p>Result: FAIL</p>
+<p>Source quote: Verified Performance &amp; Proofs: Release benchmark on tmpfs + btrfs SSD: hybrid retrieval 129 µs p50 / 479 µs p95 (500 queries over 10,000 chunks, 4.67 MiB cache), knowledge graph 268 µs p50 / 508 µs p95 (10,000 queries over 10,000 nodes and 40,000 edges, 0 errors), 304/304 debug and release tests, 17/17 default and 47/47 machine-int moon prove goals, MARS 83 rows (70/70 EARS requirements covered, 0 diagnostics).</p>
+<p>130 is an approximation of the hybrid median, not the reported exact latency.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t20-retrieval-number.py">checks/2026-11-30/t20-retrieval-number.py</a></p>
+</details>
+<details open>
+<summary>FAIL · paired with self-reported 130-microsecond retrieval and isolated Git worktree cells</summary>
+<p>Claim: paired with self-reported 130-microsecond retrieval and isolated Git worktree cells</p>
+<p>Result: FAIL</p>
+<p>Source quote: Full-text search, compact embeddings and graph hops are fused into one ranking that answers in about 130 microseconds.</p>
+<p>The cells are documented but the retrieval number loses its approximation qualifier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t21-retrieval-cells.py">checks/2026-11-30/t21-retrieval-cells.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Selune v0.2.0</summary>
+<p>Claim: Selune v0.2.0</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Selûne v0\.2\.0 — Morning Reverie/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t12-selune-version.py">checks/2026-11-30/t12-selune-version.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (botiverse)): Author-written GitHub README describing Bottega&#x27;s app-window state architecture and security warning; benchmark claims against pi are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/ot1-bottega-benchmarks.py">checks/2026-11-30/ot1-bottega-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (CharlesHoskinson)): Author-published GitHub release notes for Selûne v0.2.0; retrieval latency numbers, proof goals, and test counts are creator-reported and not independently audited.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/ot3-selune-creator.py">checks/2026-11-30/ot3-selune-creator.py</a></p>
+</details>
+<details>
+<summary>PASS · 27B model</summary>
+<p>Claim: 27B model</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t01-model.py">checks/2026-11-30/t01-model.py</a></p>
+</details>
+<details>
+<summary>PASS · 89-task week</summary>
+<p>Claim: 89-task week</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t02-week.py">checks/2026-11-30/t02-week.py</a></p>
+</details>
+<details>
+<summary>PASS · Bottega cuts a 27B model&#x27;s 89-task week from 1,116 minutes to 243</summary>
+<p>Claim: Bottega cuts a 27B model&#x27;s 89-task week from 1,116 minutes to 243</p>
+<p>Result: PASS</p>
+<p>Source quote: qwen3.8-27b at 32k, one week (89 tasks) … 89 against 89 … 243 minutes against 1,116 … decisions, against pi with a reply guard and pinned instructions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t03-week-speed.py">checks/2026-11-30/t03-week-speed.py</a></p>
+</details>
+<details>
+<summary>PASS · 1,116 minutes</summary>
+<p>Claim: 1,116 minutes</p>
+<p>Result: PASS</p>
+<p>Source quote: 243 minutes against 1,116</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t04-pi-time.py">checks/2026-11-30/t04-pi-time.py</a></p>
+</details>
+<details>
+<summary>PASS · 243</summary>
+<p>Claim: 243</p>
+<p>Result: PASS</p>
+<p>Source quote: 243 minutes against 1,116</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t05-bottega-time.py">checks/2026-11-30/t05-bottega-time.py</a></p>
+</details>
+<details>
+<summary>PASS · in author-reported tests</summary>
+<p>Claim: in author-reported tests</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (botiverse)): Author-written GitHub README describing Bottega&#x27;s app-window state architecture and security warning; benchmark claims against pi are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t06-test-qualifier.py">checks/2026-11-30/t06-test-qualifier.py</a></p>
+</details>
+<details>
+<summary>PASS · author-reported tests</summary>
+<p>Claim: author-reported tests</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (botiverse)): Author-written GitHub README describing Bottega&#x27;s app-window state architecture and security warning; benchmark claims against pi are author-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t07-test-attribution.py">checks/2026-11-30/t07-test-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · it trails Claude Code and pi on short Terminal-Bench 2.1 coding tasks</summary>
+<p>Claim: it trails Claude Code and pi on short Terminal-Bench 2.1 coding tasks</p>
+<p>Result: PASS</p>
+<p>Source quote: Terminal-Bench 2.1, coding tasks with DeepSeek V4.1 Flash, measured … cleanly, bottega solved 46, Claude Code 53 and pi 60, at $13.8 against $9.7 … Short coding tasks are where it trails;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t09-trails.py">checks/2026-11-30/t09-trails.py</a></p>
+</details>
+<details>
+<summary>PASS · short Terminal-Bench 2.1 coding tasks</summary>
+<p>Claim: short Terminal-Bench 2.1 coding tasks</p>
+<p>Result: PASS</p>
+<p>Source quote: Terminal-Bench 2.1, coding tasks with DeepSeek V4.1 Flash, measured … Short coding tasks are where it trails;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t10-short-tasks.py">checks/2026-11-30/t10-short-tasks.py</a></p>
+</details>
+<details>
+<summary>PASS · Terminal-Bench 2.1</summary>
+<p>Claim: Terminal-Bench 2.1</p>
+<p>Result: PASS</p>
+<p>Source quote: Terminal-Bench 2.1, coding tasks with DeepSeek V4.1 Flash, measured</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t11-bench-version.py">checks/2026-11-30/t11-bench-version.py</a></p>
+</details>
+<details>
+<summary>PASS · SSD-authoritative memory</summary>
+<p>Claim: SSD-authoritative memory</p>
+<p>Result: PASS</p>
+<p>Source quote: SSD-Authoritative + Verified Read-Only tmpfs Projection: Keeps every workspace&#x27;s authoritative SQLite database (WAL, synchronous=FULL) on SSD and projects read-only 0444 snapshots into tmpfs (sqlite3_deserialize into :memory: with FREEONCLOSE | READONLY), verifying mount registration, dev_id, capacity headroom (&lt;80%), generation, and snapshot digest with automatic SSD fallback.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t14-ssd-memory.py">checks/2026-11-30/t14-ssd-memory.py</a></p>
+</details>
+<details>
+<summary>PASS · RAM-disk snapshots</summary>
+<p>Claim: RAM-disk snapshots</p>
+<p>Result: PASS</p>
+<p>Source quote: SSD-Authoritative + Verified Read-Only tmpfs Projection: Keeps every workspace&#x27;s authoritative SQLite database (WAL, synchronous=FULL) on SSD and projects read-only 0444 snapshots into tmpfs (sqlite3_deserialize into :memory: with FREEONCLOSE | READONLY), verifying mount registration, dev_id, capacity headroom (&lt;80%), generation, and snapshot digest with automatic SSD fallback.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t15-ram-snapshots.py">checks/2026-11-30/t15-ram-snapshots.py</a></p>
+</details>
+<details>
+<summary>PASS · signed freshness leases</summary>
+<p>Claim: signed freshness leases</p>
+<p>Result: PASS</p>
+<p>Source quote: A signed freshness lease ties each agent to what it actually knows.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t16-signed-leases.py">checks/2026-11-30/t16-signed-leases.py</a></p>
+</details>
+<details>
+<summary>PASS · freshness leases that block stale commits</summary>
+<p>Claim: freshness leases that block stale commits</p>
+<p>Result: PASS</p>
+<p>Source quote: A signed freshness lease ties each agent to what it actually knows. … An agent working from stale context cannot flush, commit or purge.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t17-stale-commits.py">checks/2026-11-30/t17-stale-commits.py</a></p>
+</details>
+<details>
+<summary>PASS · self-reported</summary>
+<p>Claim: self-reported</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Project creator (Charles Hoskinson) announcing Selûne v0.2.0; retrieval latencies, proof goals, and test counts are self-reported in the release notes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t19-self-reported.py">checks/2026-11-30/t19-self-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · isolated Git worktree cells</summary>
+<p>Claim: isolated Git worktree cells</p>
+<p>Result: PASS</p>
+<p>Source quote: Each agent gets a cell: a locked Git worktree with no branch and its own object store, sealed in a sandbox with no network.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/t22-isolated-cells.py">checks/2026-11-30/t22-isolated-cells.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://github.com/botiverse/bottega, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://github.com/botiverse/bottega, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/tc01-citation.py">checks/2026-11-30/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://github.com/CharlesHoskinson/selune/releases/tag/v0.2.0, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://github.com/CharlesHoskinson/selune/releases/tag/v0.2.0, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-11-30/audit/checks/2026-11-30/tc02-citation.py">checks/2026-11-30/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated spoken briefing from Signal &amp; Noise. The script is model wording, published verbatim, and it may contain errors. It is not a human essay and not a machine companion essay.</p>
+  <p><a href="../../../">Home</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../archive/">Archive</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

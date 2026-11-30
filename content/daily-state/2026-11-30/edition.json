@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-11-30",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-11-30/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "4zlZQroTIlBgJ2TTu174rF",
+  "episode_url": "https://open.spotify.com/episode/4zlZQroTIlBgJ2TTu174rF",
+  "verified_at": "2026-11-30T14:26Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-11-30T14:26Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-11-30",
+      "canonical_url": "https://open.spotify.com/episode/4zlZQroTIlBgJ2TTu174rF",
+      "id": "4zlZQroTIlBgJ2TTu174rF"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "4zlZQroTIlBgJ2TTu174rF",
+          "title": "Pulling Agent State Out of the Prompt | Daily State of AI - 2026-11-30",
+          "uri": "spotify:episode:4zlZQroTIlBgJ2TTu174rF"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-11-30/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "a0cbc856141569268c187570a14268dc3bd9bc4b755d9956eb3cf6e85da8400f",
+    "sources_sha256": "a924b458942b9c79d0cc05d88336117150dd4dfdb42a01688a1c60e7e51e1e2c",
+    "neon_run_sha256": "471a7face72c91d0574dd717402b757080d6728258864a8135b7b41aa5b9f1fe",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Pulling Agent State Out of the Prompt"
+}
