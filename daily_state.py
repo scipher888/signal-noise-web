@@ -1655,14 +1655,14 @@ def daily_footer(root):
     home = root or "/"
     return (
         "<footer class=\"site-foot\">\n"
-        "  <p>Daily State of AI is an AI-generated spoken briefing from Signal &amp; Noise. "
-        "The script is model wording, published verbatim, and it may contain errors. "
-        "It is not a human essay and not a machine companion essay.</p>\n"
-        f"  <p><a href=\"{home}\">Home</a> · "
+        "  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. "
+        "The script is model wording, published verbatim, and may contain errors.</p>\n"
+        f"  <p><a href=\"{home}\">Signal &amp; Noise</a> · "
         f"<a href=\"{root}daily-state/\">Daily State</a> · "
         f"<a href=\"{root}archive/\">Archive</a> · "
         f"<a href=\"{root}about/\">About</a> · "
-        f"<a href=\"{root}subscribe/\">Follow</a></p>\n"
+        f"<a href=\"{root}subscribe/\">Follow</a> · "
+        f"<a href=\"{root}feed.xml\">RSS</a></p>\n"
         "</footer>"
     )
 

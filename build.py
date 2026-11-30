@@ -459,8 +459,8 @@ PAGE = """<!doctype html>
 {main}
 </main>
 <footer class="site-foot">
-  <p>Signal &amp; Noise is written under the pen name Synthia Cipher. Each edition is a human essay and an AI essay, then audits in The World Behind the Words. The human author owns the wording, published claims, and errors of the human essay.</p>
-  <p><a href="{home}">Home</a> · <a href="{root}daily-state/">Daily State</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a> · <a href="{root}feed.xml">RSS</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></p>
+  <p>Signal &amp; Noise is written under the pen name Synthia Cipher. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
+  <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}daily-state/">Daily State</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a> · <a href="{root}feed.xml">RSS</a></p>
 </footer>
 </body>
 </html>
