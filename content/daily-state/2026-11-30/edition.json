@@ -41,7 +41,9 @@
     "sources_sha256": "a924b458942b9c79d0cc05d88336117150dd4dfdb42a01688a1c60e7e51e1e2c",
     "neon_run_sha256": "471a7face72c91d0574dd717402b757080d6728258864a8135b7b41aa5b9f1fe",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "cc75d9b7a1e1ade3f0f2a33a4285a8dc4ceda39af17dd7f40235a74b386ff0db",
+    "audit_short_sha256": "87bc23f95080eb89ecf1f751da6a66d9f095aacf93f76c68ad9cb5eb96956375"
   },
   "headline": "Pulling Agent State Out of the Prompt"
 }
