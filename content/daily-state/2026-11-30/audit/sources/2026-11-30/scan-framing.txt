@@ -1,0 +1,11 @@
+STORY: Alibaba Qwen releases Qwen-Audio-3.1-Live full-duplex voice service with background reasoning
+verification_status: company_reported
+framing (QwenCloud): Vendor product documentation on QwenCloud describing architecture, Client and Responses modes, and WebSocket API; latency and barge-in quality are company-reported and not independently benchmarked.
+
+STORY: Bottega open-sources an agent runtime that stores state in app windows instead of compacting context
+verification_status: author_reported
+framing (GitHub (botiverse)): Author-written GitHub README describing Bottega's app-window state architecture and security warning; benchmark claims against pi are author-reported.
+
+STORY: Selûne v0.2.0 ships Dreamscape SSD-authoritative and RAM-disk memory for coding agents
+verification_status: author_reported
+framing (GitHub (CharlesHoskinson)): Author-published GitHub release notes for Selûne v0.2.0; retrieval latency numbers, proof goals, and test counts are creator-reported and not independently audited.

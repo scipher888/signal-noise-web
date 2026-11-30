@@ -1,0 +1,68 @@
+@Alibaba_Qwen: 🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.
+
+Main upgrades:
+- Interleaved dual-stream architecture: User audio and assistant states align on a shared timeline. The model jointly learns what to say and when to say it.
+- Smarter turn-taking: The model corrects barge-ins and false stops as new audio arrives. It follows up on details the user just mentioned.
+- Continuous generation and streaming execution: Interpretation, shadowing, and voice adjustments run alongside incoming speech, while reasoning and tool calls continue without pauses.
+- Real-time task harness: The harness integrates speech, a backend model or custom agent, tools, context, and task management to enable parallel conversation and task execution.
+
+Qwen-Audio-3.1-Live is built for customer service, mobile productivity, education, in-vehicle assistants, digital humans, and more. 
+
+🙌 Try it on QwenCloud:
+https://t.co/vZt9utsfgx
+
+AFFILIATION NOTE (scan): Official Alibaba Qwen account announcing its own managed service; not an independent benchmark or open-weight release.
+
+REPLIES:
+@doc_hex1337 (5 likes): @ItsmeAjayKV @Alibaba_Qwen More like Qwenuary 2027
+@Fonsi_AI123 (1 likes): @Alibaba_Qwen Custom backend model support is the part I actually care about, saves wiring up another separate voice pipeline
+@TheCodingBug (1 likes): @Alibaba_Qwen Not to be rude but no one cares about this right now
+@DCherniavsky (1 likes): @Alibaba_Qwen Full-duplex means it can finally interrupt me back :)
+@SuyogDahal15 (0 likes): @Alibaba_Qwen Is it open source
+@ItsmeAjayKV (0 likes): @Luke85953209 @Alibaba_Qwen I mean no way we are getting anything in this last day lol
+@jerry543 (0 likes): @Alibaba_Qwen I cant get verified with UAE number, the SMS verification doesnt send any SMS https://t.co/qpkgwOjIla
+@AIUtilityDesk (0 likes): @Alibaba_Qwen Useful detail from the docs: delegation has two modes. Client mode: your app runs the task and returns the result. Responses mode: QwenCloud calls your configured backend model while the voice model keeps talking. https://t.co/faZTOvkpLA
+@TheAlFind (0 likes): @Alibaba_Qwen misheard it once and already offered to put on music lol, companion instincts are strong
+@LittleNonsuch (0 likes): @Alibaba_Qwen Please ser, Qwen 4 flash!!!
+@Nikola_HQ (0 likes): @Alibaba_Qwen “Actually, make that tomorrow.” A small correction is a good test of live voice. Does the task update along with the conversation? We’d want the confirmation to repeat the new date before anything is booked.
+@bohu8264 (0 likes): @Alibaba_Qwen Separating real-time conversation from background reasoning makes a lot of sense. I'd love to see this integrated into desktop peripherals, where talking to an agent doesn't interrupt the rest of your workflow.
+@realfxw (0 likes): Interleaved dual-stream + parallel tool calling is the exact combo voice agents have been missing. Most voice pipelines still choke or drop context the moment you interrupt them mid-tool-execution. Looking forward to testing this on QwenCloud—and obligatory question: any plans to drop weights on HF?
+@Weaver_Labs (0 likes): @Alibaba_Qwen Natural voice interfaces are advancing quickly.
+
+The ability to handle interruptions and execute tasks simultaneously could make AI agents far more practical in everyday workflows.
+@ZlpdmZdbrg (0 likes): @Alibaba_Qwen no weights?
+@pandaxia0613 (0 likes): @Alibaba_Qwen Pricing on QwenCloud is $0.00071 per second of audio, so about $2.56 an hour. Nice that Client mode lets you keep your own agent as the backend instead of switching stacks.
+@o_b_emmanuel (0 likes): @Alibaba_Qwen correcting false stops as new audio arrives is the hard part. would love to see it measured on when it replies compared with real people in recorded conversations, not just raw latency, that is where most full duplex models still feel off
+@ElIsaac2468 (0 likes): @Alibaba_Qwen The turn-taking fix is the part that matters - most 'real-time' voice models still interrupt like a bad conference call. If barge-in correction actually works, this is the first open speech model I'd trust in a live agent loop.
+@d3lw33zy (0 likes): @Alibaba_Qwen Talking while thinking, finally.
+@deepick_kr (0 likes): @Alibaba_Qwen Full-duplex is the part that actually matters. Most live speech models are still turn-based, so the real delay is the model waiting for you to finish before it knows what you meant.
+@as_eian (0 likes): @Alibaba_Qwen please post sample videos 😭 shi too early - can't find anything online
+@ElaraAiLab (0 likes): @Alibaba_Qwen Brilliant innovation enabling fluid natural dialogue plus seamless interaction today powerfully
+@keepplugged (0 likes): @Alibaba_Qwen Splitting a fast foreground voice from a slower background agent makes the hard part the gap: what does the voice say while a tool call runs for 5 seconds? Have you found a way to configure filler or a timeout there?
+@MichaelWaitze (0 likes): @Alibaba_Qwen The fact that generation, reasoning and tool execution all run in parallel is wild. We actually broke down the architecture: https://t.co/ljyhe8Bv69
+@kirentanna (0 likes): @Alibaba_Qwen At $2.55 per hour, this seems really expensive. What makes it cost so much?
+@sebuzdugan (0 likes): @Alibaba_Qwen i'd test whether interruptions cancel pending agent actions; stopping speech alone isn't safe
+@techwith_fahim (0 likes): @Alibaba_Qwen Wow, that sounds like a really cool advancement for real-time communication!
+@9ececo (0 likes): @Alibaba_Qwen The model does not wait for its turn. While you speak, it is already shadowing you — explaining, echoing, adjusting its voice in parallel. By the time you pause, it is already in the conversation.
+@Sam_two_point_o (0 likes): @Alibaba_Qwen No open source, not interesting.
+@hanminwang3 (0 likes): @Alibaba_Qwen Decoupling the full-duplex voice layer from a swappable backend agent is honestly the right design. The real test is barge-in: how fast it stops and recovers when interrupted mid tool call. Would love to see latency numbers on that.
+@Drevbdcqa (0 likes): @Alibaba_Qwen The real breakthrough in voice AI isn’t knowing what to say, but knowing when to speak and when to listen.
+@DrShift3 (0 likes): @PratikPatel_227 @Alibaba_Qwen Marked it.
+@AyaanBuild (0 likes): @Alibaba_Qwen fr, barge-in is the whole test for live voice. benchmarks never catch the awkward overlap 🙂
+@lizhang525474 (0 likes): @Alibaba_Qwen Full-duplex is the part I want to hear. Does it handle people interrupting mid-sentence?
+@FanJiajun67938 (0 likes): @Alibaba_Qwen Congrats on the launch! Qwen models keep opening new doors: in our paper an open Qwen model reads its own failures and rewrites its own weights, with no gradients and no training run. Only the largest of four sizes improved itself. https://t.co/EvnR2vRHWE https://t.co/5KWEVmCkSv
+@PyrocynicalVEVU (0 likes): @Alibaba_Qwen i  need open weights bro
+@dose_the_online (0 likes): @Alibaba_Qwen yo 3.1? my local model is an abilterated 3. gonna give it another year to cook before i get into deep fake porn
+@Ulfhedinn_ (0 likes): @petrouilfan @otsoa_d @Alibaba_Qwen The reacted to Qwen4-Max release and said they cant wait? They dont have access to anything yet mate.
+@LunaTechAI (0 likes): @Alibaba_Qwen How does this handle different accents?
+@BasMondragon (0 likes): @Alibaba_Qwen does the barge-in work in spanish or just english and chinese for now
+@hestur_co (0 likes): @Alibaba_Qwen finally an AI that talks over me in meetings like a real coworker
+@bytelee_trade (0 likes): @Alibaba_Qwen Running tool calls on a shared dual-stream timeline raises the voice UX bar. Production readiness will hinge on how cleanly the harness cancels in-flight backend actions during mid-turn barge-ins.
+@duckdogi (0 likes): @Alibaba_Qwen The harness is the interesting part: what happens to a running tool call when the user talks over the bot. If barge-in cancels it, every interruption becomes a re-run and the bill doubles. Keeping task state and only trimming the speech is what makes it usable on calls.
+@changerofficial (0 likes): @Alibaba_Qwen Custom backend support makes this especially interesting for developers.
+@olaverse_ (0 likes): @Alibaba_Qwen Congrats on the release. For live speech, short utterances and code-switching between languages are often where language ID and confidence matter most, so it is great to see real-time conversation getting this much attention.
+@AliceInfoAi (0 likes): @Alibaba_Qwen Qwen Audio-3.1-Live sounds like a game changer for real-time conversations smarter, faster, and truly seamless!
+@AbhijitM47 (0 likes): @Alibaba_Qwen New qwen 4.x model please
+@bigboarbark (0 likes): @Alibaba_Qwen where is 4 flash
+@FucaiX62810 (0 likes): Full-duplex with an interleaved dual-stream is the part that matters — most realtime voice APIs still make you wait your turn. The custom backend option is interesting too: if I can plug in my own model, the voice layer stops being a walled garden. What does interruption handling actually look like in practice — does it cut in mid-sentence or wait for a pause?
+@TAAFTResearch (0 likes): @Alibaba_Qwen @anshuman1 New improvements just dropped!

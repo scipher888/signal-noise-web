@@ -1,0 +1,55 @@
+{
+ "date": "2026-11-30",
+ "bundle_sha256": "8d60d0b1e6ddc29141d7c757e2131f788c8995dd329755233d524560a46e6fec",
+ "sources": {
+  "primary-qwen-audio-3-1-live-duplex": {
+   "file": "primary-qwen-audio-3-1-live-duplex.txt",
+   "url": "https://qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1",
+   "title": "Qwen-Audio-3.1-Live - QwenCloud",
+   "kind": "primary",
+   "sha256": "630ecd8e64958f6efba76b52fe91828c11c1761b47594f33f234601481a57e6c"
+  },
+  "x-alibaba_qwen": {
+   "file": "x-alibaba_qwen.txt",
+   "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+   "title": "X post by @Alibaba_Qwen (Qwen)",
+   "kind": "x_post",
+   "sha256": "90f8c40cbf31edb4c39b81f773a52562fdd53084fc4f5477511ec83cde8fe726"
+  },
+  "primary-bottega-app-state-agent-runtime": {
+   "file": "primary-bottega-app-state-agent-runtime.txt",
+   "url": "https://github.com/botiverse/bottega",
+   "title": "GitHub - botiverse/bottega",
+   "kind": "primary",
+   "sha256": "67d95bffca641acd7060174e283ae0a79738dad00803c3b840db3bfadba836f0"
+  },
+  "x-istdrc": {
+   "file": "x-istdrc.txt",
+   "url": "https://x.com/istdrc/status/2127073104988156288",
+   "title": "X post by @istdrc (stdrc)",
+   "kind": "x_post",
+   "sha256": "ca6b70e07ed8d999cc06b0adf4e66498a953f12c7bd20c8b9efa8d95ff956a02"
+  },
+  "primary-selune-v0-2-dreamscape-memory": {
+   "file": "primary-selune-v0-2-dreamscape-memory.txt",
+   "url": "https://github.com/CharlesHoskinson/selune/releases/tag/v0.2.0",
+   "title": "Release Sel\u00fbne v0.2.0 \u2014 Morning Reverie",
+   "kind": "primary",
+   "sha256": "be330b0fe789127000e7e433b29b684e6185055975362ef981332848e7cec70f"
+  },
+  "x-iohk_charles": {
+   "file": "x-iohk_charles.txt",
+   "url": "https://x.com/IOHK_Charles/status/2127289975658172827",
+   "title": "X post by @IOHK_Charles (Charles Hoskinson)",
+   "kind": "x_post",
+   "sha256": "cf65f3179dc15d811d2967db77e675efd84325123b982f3c490240ce1afcf399"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-11-30/audit/sources/2026-11-30/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "a2184df5254f1cba6bd274a0e15d5972aa9e67856462b069355f7792ba15f590"
+  }
+ }
+}

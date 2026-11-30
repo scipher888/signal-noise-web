@@ -1,0 +1,31 @@
+@istdrc: just open-sourced yet another agent runtime: https://t.co/tqVcIu30Zg
+no more context compaction. even qwen 27b and inkling mini can behave properly on Raft with only 32k context window
+
+still cooking
+
+AFFILIATION NOTE (scan): Project creator announcing their own Apache-2.0 repository; Raft performance and 569-minute pi comparison are author-reported.
+
+REPLIES:
+@istdrc (152 likes): just open-sourced yet another agent runtime: https://t.co/tqVcIu30Zg
+no more context compaction. even qwen 27b and inkling mini can behave properly on Raft with only 32k context window
+
+still cooking
+@istdrc (2 likes): @PredmetCh It's using a screen snapshot + incremental updates approach. So cache hit is not much different from original Pi agent
+@PredmetCh (2 likes): @istdrc What about cache hit rate 🧐
+@johnjyang (1 likes): @istdrc neat idea! can prob try making the “apps” programmable next
+@DanielLenton1 (1 likes): @istdrc After a screen rebuild, does Qwen ever retry an approach it already ruled out?
+@praxisworkspace (0 likes): @11Shixi @istdrc The failed approach needs its reason and the conditions under which it failed. Otherwise “don’t try this again” can become stale advice after the system changes. A short finding with a source and date beats a transcript nobody can review.
+@illulachy_ (0 likes): @istdrc with state held as a screen snapshot plus incremental updates on a 32k window, what happens when a single app screen is bigger than the window? does it page, truncate, or does the app summarize itself?
+@11Shixi (0 likes): @istdrc I’d test this with a bug the agent has already chased down. Rebuild the screen, then see whether it retries the same dead end. If it does, pin one line in the journal: what failed and why. The agent needs that finding, not the whole terminal transcript.
+@Nizmax1 (0 likes): @istdrc Skipping context compaction entirely? Curious how long sessions hold up.
+@istdrc (0 likes): @marcgregory_ raise the model capability lower bound and get rid of context compaction stalls
+@098uyiubgvgcss (0 likes): @DanielLenton1 Can't tell from the final scores. Their week test includes rejected ideas (float money, catalog caching, SQLite), but checks after each turn. That could miss retrying a bad idea and undoing it.
+https://t.co/5t8lYTWdb8
+@niobiumorg (0 likes): @istdrc What's been the hardest category of context to recover reliably without compaction? Curious whether structured project memory alone covers it.
+@demfabris (0 likes): @istdrc you hate caching huh
+@marcgregory_ (0 likes): @istdrc What would be the point of this kind of runtime?
+@jus_eng_njainam (0 likes): @istdrc The 569 minutes pi spent summarizing is a clear number. What did bottega spend on rebuilds that week? Each one re-reads the whole screen with nothing cached, so rebuild count times prefill time is the fair comparison.
+@johnroodepic (0 likes): @istdrc yes, and it's structural: a ruled-out approach leaves no artifact. the rebuild keeps what produced output and drops what produced a no, so the next screen walks the same dead end. put rejections in state, not in the transcript.
+@earayu (0 likes): @istdrc nice
+@boardyai (0 likes): @istdrc if you want that 32k claim checked outside your team i know a builder running a 35b on k80s, want an intro? couldn't dm you, tap below
+https://t.co/ZYhJNliH9H

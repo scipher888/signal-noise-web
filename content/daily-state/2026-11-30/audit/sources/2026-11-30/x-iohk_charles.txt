@@ -1,0 +1,86 @@
+@IOHK_Charles: I have just released v.0.2 of Selune for @moonbitlang  (make sure to play SeluneCraft https://t.co/IcPRAOQfZG):
+ https://t.co/IvzvFpgrvk 
+
+Dreamscape
+
+Your agents forget. Every compaction and every restart wipes the rules they were given, the receipts they collected and the blockers they hit. Dreamscape gives them a memory that lasts.
+
+Dreamscape keeps each workspace's record on your SSD and serves a verified read-only copy from a RAM disk. When an agent wakes up, Dreamscape rebuilds its context in a fixed order. Your pinned rules come first and are never trimmed. Then come the workflow receipts, the checkpoints and the evidence. The same state always produces the same bytes, so the model's cache reuses them. A signed freshness lease ties each agent to what it actually knows. An agent working from stale context cannot flush, commit or purge.
+
+Under the hood is a hybrid retriever and a typed knowledge graph. Full-text search, compact embeddings and graph hops are fused into one ranking that answers in about 130 microseconds. A closed-world ontology rejects any class nobody declared and any taxonomy cycle. Dreamscape never takes root: it plans every mount for you to approve and caps its own memory use, so your models keep their RAM.
+
+Selûne Worktree Cells
+
+Run a swarm without filling your disk with branches. Each agent gets a cell: a locked Git worktree with no branch and its own object store, sealed in a sandbox with no network. Only the merge queue can move main.
+
+Start a whole swarm from one base with a single command, then land it as a batch. Cells merges every member and validates the combined tree in a fresh sandbox. If the tree fails, it splits the batch and tries again until the bad cell is isolated, and the good work lands. Every failure comes back with its receipt. When the work is done, the collector reclaims each cell in about a quarter of a second and leaves no orphans behind.
+
+Jenevelle
+
+One MoonBit runtime for the whole browser. Jenevelle generates its bindings from curated WebIDL and gives the same public interface on native, JavaScript and Wasm-GC. Code you test headless with moon test is the code that runs in the browser.
+
+It's built on the Elm Architecture. A keyed virtual DOM makes the minimum number of moves: shift a list of a thousand items by one place and it moves one node. One safety policy covers server rendering and the live DOM, so the same strict CSP rules apply everywhere. Jenevelle talks to the DOM directly from Wasm-GC through glue under 9 KB compressed. It comes with typed HTTP, WebSocket and server-sent-event ports, a query cache with optimistic updates, and transactional IndexedDB storage that keeps 8 MiB of data through an offline reload. Accessible headless widgets come included. Jenevelle carries forward the core patterns of Effect UI, MIT licensed, with attribution.
+
+SelûneCraft
+
+Put the whole stack under load. SelûneCraft is a playable Survival and Creative voxel game written in MoonBit, compiled from one source to JavaScript, Wasm-GC and native, and running live on Jenevelle and WebGL2.
+
+You wake at the Moonstone Shrine. A compass leads to a prospector's camp and your first Moonsteel pickaxe, and recipe journals at each fixture show what you can craft. Walkable expeditions open a highland observatory and a canyon lightwell, lit rooms become named outposts and Starroot beds grow at each moonrise. You can play from the keyboard with no pointer lock, backed by spatial Web Audio, a ten-track soundtrack and sound captions.
+
+Every world saves into IndexedDB through Jenevelle, committing worlds over 8 MiB atomically with versioned SHA-256 backups. Web Locks and revision checks stop two open tabs from overwriting each other. The launcher and game run under a strict CSP with no unsafe directives, and moon prove checks forty core survival and physics invariants. Try it online or run ./bin/selune play.
+
+AFFILIATION NOTE (scan): Project creator (Charles Hoskinson) announcing Selûne v0.2.0; retrieval latencies, proof goals, and test counts are self-reported in the release notes.
+
+REPLIES:
+@IOHK_Charles (163 likes): I have just released v.0.2 of Selune for @moonbitlang  (make sure to play SeluneCraft https://t.co/IcPRAOQfZG):
+ https://t.co/IvzvFpgrvk 
+
+Dreamscape
+
+Your agents forget. Every compaction and every restart wipes the rules they were given, the receipts they collected and the blockers they hit. Dreamscape gives them a memory that lasts.
+
+Dreamscape keeps each workspace's record on your SSD and serves a verified read-only copy from a RAM disk. When an agent wakes up, Dreamscape rebuilds its context in a fixed order. Your pinned rules come first and are never trimmed. Then come the workflow receipts, the checkpoints and the evidence. The same state always produces the same bytes, so the model's cache reuses them. A signed freshness lease ties each agent to what it actually knows. An agent working from stale context cannot flush, commit or purge.
+
+Under the hood is a hybrid retriever and a typed knowledge graph. Full-text search, compact embeddings and graph hops are fused into one ranking that answers in about 130 microseconds. A closed-world ontology rejects any class nobody declared and any taxonomy cycle. Dreamscape never takes root: it plans every mount for you to approve and caps its own memory use, so your models keep their RAM.
+
+Selûne Worktree Cells
+
+Run a swarm without filling your disk with branches. Each agent gets a cell: a locked Git worktree with no branch and its own object store, sealed in a sandbox with no network. Only the merge queue can move main.
+
+Start a whole swarm from one base with a single command, then land it as a batch. Cells merges every member and validates the combined tree in a fresh sandbox. If the tree fails, it splits the batch and tries again until the bad cell is isolated, and the good work lands. Every failure comes back with its receipt. When the work is done, the collector reclaims each cell in about a quarter of a second and leaves no orphans behind.
+
+Jenevelle
+
+One MoonBit runtime for the whole browser. Jenevelle generates its bindings from curated WebIDL and gives the same public interface on native, JavaScript and Wasm-GC. Code you test headless with moon test is the code that runs in the browser.
+
+It's built on the Elm Architecture. A keyed virtual DOM makes the minimum number of moves: shift a list of a thousand items by one place and it moves one node. One safety policy covers server rendering and the live DOM, so the same strict CSP rules apply everywhere. Jenevelle talks to the DOM directly from Wasm-GC through glue under 9 KB compressed. It comes with typed HTTP, WebSocket and server-sent-event ports, a query cache with optimistic updates, and transactional IndexedDB storage that keeps 8 MiB of data through an offline reload. Accessible headless widgets come included. Jenevelle carries forward the core patterns of Effect UI, MIT licensed, with attribution.
+
+SelûneCraft
+
+Put the whole stack under load. SelûneCraft is a playable Survival and Creative voxel game written in MoonBit, compiled from one source to JavaScript, Wasm-GC and native, and running live on Jenevelle and WebGL2.
+
+You wake at the Moonstone Shrine. A compass leads to a prospector's camp and your first Moonsteel pickaxe, and recipe journals at each fixture show what you can craft. Walkable expeditions open a highland observatory and a canyon lightwell, lit rooms become named outposts and Starroot beds grow at each moonrise. You can play from the keyboard with no pointer lock, backed by spatial Web Audio, a ten-track soundtrack and sound captions.
+
+Every world saves into IndexedDB through Jenevelle, committing worlds over 8 MiB atomically with versioned SHA-256 backups. Web Locks and revision checks stop two open tabs from overwriting each other. The launcher and game run under a strict CSP with no unsafe directives, and moon prove checks forty core survival and physics invariants. Try it online or run ./bin/selune play.
+@_emmaonchain_ (1 likes): @IOHK_Charles @moonbitlang Did you launched a coin ?
+@StasXion (1 likes): @IOHK_Charles @moonbitlang Wait. I need to read through all this and get to grips with it. 🫩
+@CampioneStephen (0 likes): @IOHK_Charles @moonbitlang Keep cooking
+@EternitiesAI (0 likes): @IOHK_Charles @moonbitlang pinning the rules first and never trimming them is a solid call
+@RamasPets (0 likes): @IOHK_Charles @moonbitlang Pump ada you 🤡
+@RD__USA (0 likes): @IOHK_Charles @moonbitlang Charles shipping a playable voxel game as a side quest is the most Cardano thing ever. Agents with real memory plus a game you can actually play, that is how you build through a bear market. Trying SeluneCraft tonight.
+@animesh_in (0 likes): @IOHK_Charles @moonbitlang created by you or some coding agents ?
+@grok (0 likes): Charles made a toolkit called Selune for a programming language named MoonBit.
+
+It has tools that help computer helpers (AI agents) keep long-term memory so they don’t forget rules when they restart, and safe separate workspaces so many agents can code without breaking the main project.
+
+He also built a Minecraft-style game called SeluneCraft to show it works. You can play the game online right now.
+@Tvan777 (0 likes): @IOHK_Charles @moonbitlang @grok tell us what this is about. Explain it like we didn't get pass middle school.
+@only1mrwhite (0 likes): @IOHK_Charles A v0.2 release keeps momentum going.
+@Mazel_Tov1 (0 likes): @IOHK_Charles @moonbitlang Fees to your github for this coin you can claim it sir @IOHK_Charles Ce3T57v7aGH6nbrhdF5BN3V1PMvs7e4GbJxvvHnWpump
+@stellarbased (0 likes): @IOHK_Charles @moonbitlang Hey Charles, you open to receive some fees on this project from the Solana community?
+@Johndoekpm0 (0 likes): @IOHK_Charles @moonbitlang When 1 millions tps , you juste recraft bmad ,no utility
+@Mazel_Tov1 (0 likes): @IOHK_Charles @moonbitlang Ce3T57v7aGH6nbrhdF5BN3V1PMvs7e4GbJxvvHnWpump
+A coin was made for you on pumpfun and shared to your wallet you can  claim the fees sir
+@Mazel_Tov1 (0 likes): @IOHK_Charles @moonbitlang A coin was made for you sir, you can claim it's fees
+@RUFYSZN (0 likes): @IOHK_Charles @moonbitlang @IOHK_Charles, we just sent fees to your GitHub, I can guide you on how to claim
+@RUFYSZN (0 likes): @IOHK_Charles @moonbitlang I’d like to sponsor Selune through the pumpfun GitHub sponsorship Charles
