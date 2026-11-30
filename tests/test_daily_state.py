@@ -1317,17 +1317,18 @@ class DailyStateTests(unittest.TestCase):
         teaser = daily_state.render_home_teaser(loaded)
         self.assertIn("daily-state/%s/" % date, teaser)
         self.assertIn("All editions", teaser)
-        nav = re.search(r"<nav>.*?</nav>", home, re.S).group(0)
-        self.assertIn("daily-state/", nav)
-        self.assertIn("Daily State", nav)
+        header = re.search(r'<header class="site-head">.*?</header>', home, re.S).group(0)
+        self.assertIn("daily-state/", header)
+        self.assertIn("Daily State", header)
+        self.assertNotIn("archive/", header)
         essay = (
             ROOT / "p" / "the-smartest-people-in-the-room-are-the-easiest-to-fool" / "index.html"
         ).read_text(encoding="utf-8")
-        essay_nav = re.search(r"<nav>.*?</nav>", essay, re.S).group(0)
-        self.assertIn("daily-state/", essay_nav)
+        essay_header = re.search(r'<header class="site-head">.*?</header>', essay, re.S).group(0)
+        self.assertIn("daily-state/", essay_header)
         edition = (ROOT / "daily-state" / date / "index.html").read_text(encoding="utf-8")
-        edition_nav = re.search(r"<nav>.*?</nav>", edition, re.S).group(0)
-        self.assertIn("daily-state/", edition_nav)
+        edition_header = re.search(r'<header class="site-head">.*?</header>', edition, re.S).group(0)
+        self.assertIn("daily-state/", edition_header)
 
     def test_source_link_label_makes_x_posts_readable(self):
         self.assertEqual(
