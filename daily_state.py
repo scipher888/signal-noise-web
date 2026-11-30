@@ -1661,8 +1661,7 @@ def daily_footer(root):
         f"<a href=\"{root}daily-state/\">Daily State</a> · "
         f"<a href=\"{root}archive/\">Archive</a> · "
         f"<a href=\"{root}about/\">About</a> · "
-        f"<a href=\"{root}subscribe/\">Follow</a> · "
-        f"<a href=\"{root}feed.xml\">RSS</a></p>\n"
+        f"<a href=\"{root}subscribe/\">Follow</a></p>\n"
         "</footer>"
     )
 
