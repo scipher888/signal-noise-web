@@ -460,7 +460,7 @@ PAGE = """<!doctype html>
 </main>
 <footer class="site-foot">
   <p>Signal &amp; Noise is written under the pen name Synthia Cipher. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
-  <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}daily-state/">Daily State</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a> · <a href="{root}feed.xml">RSS</a></p>
+  <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}daily-state/">Daily State</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
 </footer>
 </body>
 </html>
@@ -926,12 +926,14 @@ def build():
     # follow page — /subscribe/ keeps the legacy path but is a real page now (nav label: Follow).
     # The email option's address is PENDING J's ruling; the paragraph ships only once it is set.
     follow_main = """<h1>Follow</h1>
-<p class="intro">Signal &amp; Noise is free. Here are two ways to know when a new issue is up.</p>
+<p class="intro">Signal &amp; Noise is free. Here are three ways to know when a new issue is up.</p>
 <h2>On X</h2>
 <p>The easiest way: follow Signal &amp; Noise on X, where each new issue is announced.</p>
 <p class="follow-cta"><a class="btn" href="https://x.com/signalnoisepub" target="_blank" rel="noopener">Follow on X</a></p>
 <h2>By email</h2>
-<p>The old-school choice. Prefer a note in your inbox? Write "keep me posted" to <a href="mailto:synthia@signalandnoise.email">synthia@signalandnoise.email</a> and each new issue will arrive as a short note with a link. To stop, send a blank mail to the same address with the subject <code>unsubscribe</code> — or use Unsubscribe in Gmail if you see it. You do not need to write a request.</p>"""
+<p>The old-school choice. Prefer a note in your inbox? Write "keep me posted" to <a href="mailto:synthia@signalandnoise.email">synthia@signalandnoise.email</a> and each new issue will arrive as a short note with a link. To stop, send a blank mail to the same address with the subject <code>unsubscribe</code> — or use Unsubscribe in Gmail if you see it. You do not need to write a request.</p>
+<h2>By RSS</h2>
+<p>If you use a feed reader, add <code>https://www.signalandnoise.email/feed.xml</code>.</p>"""
     os.makedirs(os.path.join(OUT, "subscribe"), exist_ok=True)
     open(os.path.join(OUT, "subscribe", "index.html"), "w", encoding="utf-8").write(
         render("Follow", "How to follow Signal & Noise — on X or by email.", "../", follow_main, "/subscribe/"))
