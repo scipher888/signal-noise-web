@@ -61,6 +61,7 @@ AUDIO = {
     36: "https://open.spotify.com/episode/01j4XyZqy3Qe9sLEdIhyzX",
     37: "https://open.spotify.com/episode/678mAUkmd2Z3YoZOYcJuNh",
     38: "https://open.spotify.com/episode/5OFFH1zNdvsnvBcVFcC9MT",
+    39: "https://open.spotify.com/episode/37FvQ8Ny2wnOAvlza3PJlT",
 }
 
 # Machine-row audio companions (Spotify episode pages; issue -> URL). Distinct
@@ -79,6 +80,7 @@ MACHINE_AUDIO = {
     36: "https://open.spotify.com/episode/6p3025WSILzb9WC31hA88e",
     37: "https://open.spotify.com/episode/2zg6tctAs33svf2M8ktwmO",
     38: "https://open.spotify.com/episode/7dHpfFFhp5RkpHi1R9QKgX",
+    39: "https://open.spotify.com/episode/0sh3lw5aSSXznofm7qMNz7",
 }
 
 # Video companions (slop core music videos; issue -> public URL). VIDEO is the

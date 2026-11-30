@@ -113,9 +113,20 @@ class Issue39(unittest.TestCase):
             self.assertNotIn("Written without AI", nav)
         self.assertNotIn("essay-sources", source)
 
-    def test_no_audio_yet(self):
-        for p in (AUTHOR, MACHINE, SOURCE):
-            self.assertNotIn("Audio companion", p.read_text(encoding="utf-8"))
+    def test_audio_companions(self):
+        a = "https://open.spotify.com/episode/37FvQ8Ny2wnOAvlza3PJlT"
+        m = "https://open.spotify.com/episode/0sh3lw5aSSXznofm7qMNz7"
+        for p in (AUTHOR, MACHINE):
+            page = p.read_text(encoding="utf-8")
+            for nav in re.findall(r'<nav class="cnav[^"]*".*?</nav>', page, re.S):
+                self.assertIn(f'<a href="{a}">Audio companion</a>', nav)
+                self.assertIn(f'<a href="{m}">Audio companion</a>', nav)
+            self.assertEqual(page.count("Audio companion"), 4)
+            self.assertNotIn("open.spotify.com/embed", page)
+        src = SOURCE.read_text(encoding="utf-8")
+        self.assertNotIn("Audio companion", src)
+        self.assertNotIn(a, src)
+        self.assertNotIn(m, src)
 
     def test_published_essays_match_freeze_hashes(self):
         author_page = AUTHOR.read_text(encoding="utf-8")
