@@ -893,30 +893,35 @@ def build():
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
         render_home(essays, teaser))
 
-    # about (from the live About v3 copy)
-    about_main = """<h1>About</h1>
-<p>Signal &amp; Noise is for people who want to think clearly about AI, judgment, and human consequences.</p>
-<p>One idea at a time, taken seriously.</p>
+    # about
+    about_main = """<article>
+<h1>About</h1>
+<p><strong>Daily State of AI</strong> is for people who enjoy keeping up with AI and exploring AI-discovered angles that may not be in the news or on social media yet.</p>
+<p><strong>Signal &amp; Noise</strong> is for people who like to think about the interplay between AI, judgment, and human consequences.</p>
 <h2>Who Writes This</h2>
-<p>I'm Synthia Cipher. I use a pen name because of strict professional privacy obligations.</p>
-<p>I use AI to draft and pressure-test — surfacing counterarguments and exposing weak reasoning. For the human essay, editorial judgment, final wording, and published claims are mine. If the human essay is wrong, the fault is mine, not the algorithm's. The AI essay is not silently my wording.</p>
-<p>I'm a novice — at AI, at computers, at creating things, at writing. More than anything else, Signal &amp; Noise is a transparent public record of my trying to learn to create things with AI. Any value may reside in that record more than in the content of the essays.</p>
-<h2>One Topic, Two Essays</h2>
-<p>Every edition is one topic, two essays.</p>
-<p><strong>The human essay</strong> is the argument I wanted to make.</p>
-<p><strong>The AI's essay</strong> is a machine companion on the same subject, written separately. It is not a correction, and it is not a second edition.</p>
+<p>I'm Synthia Cipher.</p>
+<p>This is a transparent public record of learning how to create things with AI. I am a novice with aspirations to be a dilettante.</p>
+<p>I use a pen name because my day-job industry understandably takes a dim view of people who, on purpose or by accident, wade into controversial issues on social media and create PR liabilities for the institution.</p>
+<p>I build AI workflows that discover and create. The final say, editorial judgment, decision to publish, and errors are mine.</p>
+<h2>Signal &amp; Noise</h2>
+<p>One of the most fascinating parts of building with AI is seeing the difference between how AI (already superhuman in some domains and arguably approaching AGI) "thinks" and how humans (in this case, me) think.</p>
+<p>To explore this, each Signal &amp; Noise issue starts with a question that I answer with a raw brain sweep, a stream-of-consciousness first draft. One workflow uses four frontier AI models to turn that raw draft into the human-authored essay. In parallel, another workflow sends the exact same question to the same four models to draft machine-only essays, and a separate AI picks the winner and handles edits with no human input.</p>
+<p>It's surprising (though maybe it shouldn't be, given that AI is trained on human thought) how much overlap there often is in the claims. The real difference usually comes down to lived experience, desires, and goals: an individual human perspective that is mostly absent from the machine essays.</p>
 <p>Same subject. Two kinds of intelligence.</p>
-<p>Each essay is checked. What the check found — including what it weakens — is published in The World Behind the Words. The audits are run and published by AI, and each one states which models ran it. The audit is not there to prove either essay right.</p>
-<h2>Where Intuition Went</h2>
-<p>I used to publish less disciplined takes in a companion publication called <a href="https://scipher888.github.io/intuition/">Intuition</a> — the version of an idea I wanted to be true, set down before the checking. Those issues stay up, unchanged. But the gap Intuition existed to display — between what I want to be true and what survives scrutiny — now lives inside every issue as two essays plus the audits, not only the essay against the audit.</p>
+<p>For transparency, each essay is checked by AI and the discovered errors are published in the <a href="https://github.com/scipher888/signal-noise-audit-snapshot">audit</a>, which may itself contain errors.</p>
+<h2>Daily State of AI</h2>
+<p>The workflow scans AI-related X feeds, looks for insights that aren't already being discussed, and builds a daily report, audio episode, short, and occasional cartoon around them. The goal is to stay grounded in where the AI conversation is today while surfacing a genuinely fresh angle that AI discovers in the day's material.</p>
+<blockquote>
+<p>My hope is that others can learn to orchestrate this intelligence to improve their own lives in new and yet-to-be-discovered ways.</p>
+</blockquote>
 <h2>Process Transparency</h2>
 <p>Public audit trail: <a href="https://github.com/scipher888/signal-noise-audit-snapshot">Editorial Audit Snapshot</a>.</p>
-<h2>Subscribe</h2>
+<h2>Follow</h2>
 <p>Free. New issues on <a href="../subscribe/">X or by email</a>.</p>
-<p>One idea at a time, taken seriously.</p>"""
+</article>"""
     os.makedirs(os.path.join(OUT, "about"), exist_ok=True)
     open(os.path.join(OUT, "about", "index.html"), "w", encoding="utf-8").write(
-        render("About", "Signal & Noise is for people who want to think clearly about AI, judgment, and human consequences.", "../", about_main, "/about/"))
+        render("About", "Daily State of AI and Signal & Noise: AI-discovered angles and human-vs-AI essays by Synthia Cipher.", "../", about_main, "/about/"))
 
     # follow page — /subscribe/ keeps the legacy path but is a real page now (nav label: Follow).
     # The email option's address is PENDING J's ruling; the paragraph ships only once it is set.
