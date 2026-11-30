@@ -91,8 +91,13 @@ _DECISION_LEGACY = ("accepted", "overruled", "partially")
 _DECISION_ALLOWED = frozenset(set(_DECISION_CANONICAL) | set(_DECISION_LEGACY) | {"total"})
 LISTING_REL = "daily-state/index.html"
 HOME_REL = "index.html"
+SHOW_HOME_TEASER = False
 TEASER_SECTION_RE = re.compile(
     r'<section class="[^"]*\bdaily-latest\b[^"]*">.*?</section>',
+    re.S,
+)
+TEASER_SECTION_LINE_RE = re.compile(
+    r'<section class="[^"]*\bdaily-latest\b[^"]*">.*?</section>\n?',
     re.S,
 )
 GREETING_RE = re.compile(r"^Welcome to the Daily State of AI\b", re.I)
@@ -3056,12 +3061,16 @@ def render_home_teaser(editions):
 
 
 def render_home_teaser_from_repo(repo):
+    if not SHOW_HOME_TEASER:
+        return ""
     return render_home_teaser(load_editions(repo))
 
 
 def apply_home_teaser(page, teaser):
-    """Replace the Daily State card on the homepage, or insert it above Recent."""
+    """Replace the Daily State card on the homepage, insert it above Recent, or remove it if empty."""
     teaser = teaser.strip()
+    if not teaser:
+        return TEASER_SECTION_LINE_RE.sub("", page, count=1)
     if TEASER_SECTION_RE.search(page):
         return TEASER_SECTION_RE.sub(teaser, page, count=1)
     marker = '<section class="recent">'
@@ -3085,16 +3094,19 @@ def _write_text_atomic(path, text):
 
 
 def commit_home_teaser(repo, loaded, write):
-    """Refresh index.html's Daily State card. Not part of list_output_files()."""
+    """Refresh (or remove) index.html's Daily State card. Not part of list_output_files()."""
     path = os.path.join(repo, HOME_REL)
     if not os.path.isfile(path) or os.path.islink(path):
         raise Hold("missing homepage")
     with open(path, encoding="utf-8") as handle:
         current = handle.read()
-    expected = apply_home_teaser(current, render_home_teaser(loaded))
+    teaser = render_home_teaser(loaded) if SHOW_HOME_TEASER else ""
+    expected = apply_home_teaser(current, teaser)
     if current == expected:
         return {"wrote": 0, "noop": True}
     if not write:
+        if not SHOW_HOME_TEASER:
+            raise Hold("homepage should not contain a Daily State teaser")
         raise Hold("homepage teaser does not match the latest edition")
     _write_text_atomic(path, expected)
     return {"wrote": 1, "noop": False}
@@ -3443,7 +3455,7 @@ def publish(repo, *, write=True, allow_correction=False):
     if not os.path.isfile(home_path) or os.path.islink(home_path):
         raise Hold("missing homepage")
     with open(home_path, encoding="utf-8") as handle:
-        apply_home_teaser(handle.read(), render_home_teaser(loaded))
+        apply_home_teaser(handle.read(), render_home_teaser(loaded) if SHOW_HOME_TEASER else "")
     result = commit_output(repo, files, write=write, allow_correction=allow_correction)
     home = commit_home_teaser(repo, loaded, write=write)
     wrote = result["wrote"] + home["wrote"]

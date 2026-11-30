@@ -2,7 +2,7 @@
 
 Daily State of AI publishes one immutable page per edition at `/daily-state/YYYY-MM-DD/`. The 2026-11-08 page is `https://www.signalandnoise.email/daily-state/2026-11-08/`. These pages are the approved spoken script, its sources, and a plain link to the canonical Spotify episode. They are not Signal & Noise issues, and they are not added to the essay archive or `feed.xml`.
 
-The site header and both footers link to `/daily-state/`. The homepage has a card for the latest parent edition (never a Neon raw variant): the date, a short lede, links to the edition, Spotify, and Audit when that page exists, and "All editions →". The `/daily-state/` listing is grouped by month, newest first.
+The site header and both footers link to `/daily-state/`. The homepage currently omits the Daily State card (`SHOW_HOME_TEASER = False` in `daily_state.py`) so the landing page stays focused on Signal & Noise essays. The `/daily-state/` listing is grouped by month, newest first.
 
 Merging generated HTML to the published branch is what makes a page public. This repository's GitHub Pages deployment follows that branch. The check workflow only reads the tree and runs tests. It does not deploy, and it does not grant deployment permissions.
 

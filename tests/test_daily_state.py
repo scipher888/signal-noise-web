@@ -1221,16 +1221,13 @@ class DailyStateTests(unittest.TestCase):
         }
         self.assertEqual(daily_state.edition_lede(greeting_only), "A story title")
 
-    def test_new_date_updates_listing_and_teaser_without_rewriting_earlier_pages(self):
+    def test_new_date_updates_listing_without_rewriting_earlier_pages_or_adding_teaser(self):
         self.copy_edition()
         daily_state.publish(str(self.root), write=True)
         original_edition = (self.generated() / DATE / "index.html").read_bytes()
         edition_mtime = (self.generated() / DATE / "index.html").stat().st_mtime_ns
         first_home = (self.root / "index.html").read_text(encoding="utf-8")
-        teaser = daily_state.TEASER_SECTION_RE.search(first_home).group(0)
-        self.assertIn("daily-state/2026-11-08/", teaser)
-        self.assertIn("Audio on Spotify", teaser)
-        self.assertNotIn("audit/", teaser)
+        self.assertIsNone(daily_state.TEASER_SECTION_RE.search(first_home))
         listing = (self.generated() / "index.html").read_text(encoding="utf-8")
         self.assertIn("<h2>November 2026</h2>", listing)
         self.assertNotIn("December 2026", listing)
@@ -1243,19 +1240,25 @@ class DailyStateTests(unittest.TestCase):
         self.assertLess(listing.index("December 2026"), listing.index("November 2026"))
         self.assertLess(listing.index("2026-12-01/"), listing.index("2026-11-08/"))
         home = (self.root / "index.html").read_text(encoding="utf-8")
-        teaser = daily_state.TEASER_SECTION_RE.search(home).group(0)
-        self.assertIn("daily-state/2026-12-01/", teaser)
-        self.assertNotIn("daily-state/2026-11-08/", teaser)
+        self.assertIsNone(daily_state.TEASER_SECTION_RE.search(home))
         self.assertEqual((self.generated() / DATE / "index.html").read_bytes(), original_edition)
         self.assertEqual((self.generated() / DATE / "index.html").stat().st_mtime_ns, edition_mtime)
 
-    def test_check_holds_when_teaser_is_stale_and_writes_nothing(self):
+    def test_check_holds_when_unexpected_teaser_is_present_and_writes_nothing(self):
         self.copy_edition()
         daily_state.publish(str(self.root), write=True)
         home = self.root / "index.html"
         edition = self.generated() / DATE / "index.html"
         listing = self.generated() / "index.html"
-        home.write_text(home.read_text(encoding="utf-8").replace("2026-11-08", "2026-11-01"), encoding="utf-8")
+        stale_card = '<section class="latest daily-latest"><p>stale</p></section>\n'
+        home.write_text(
+            home.read_text(encoding="utf-8").replace(
+                '<section class="recent">',
+                stale_card + '<section class="recent">',
+                1,
+            ),
+            encoding="utf-8",
+        )
         stamps = {
             home: home.stat().st_mtime_ns,
             edition: edition.stat().st_mtime_ns,
@@ -1302,22 +1305,17 @@ class DailyStateTests(unittest.TestCase):
         self.assertIn('<p class="ds-headline">%s</p>' % neon["edition"]["headline"], html)
         self.assertIn('<a href="2026-11-20/neon/">%s</a>' % neon["edition"]["headline"], listing)
 
-    def test_published_homepage_teaser_matches_latest_parent_edition(self):
+    def test_published_homepage_omits_daily_state_card_and_keeps_nav_links(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         loaded = daily_state.load_editions(str(ROOT))
         latest = daily_state.latest_parent_edition(loaded)
         self.assertIsNotNone(latest)
         date = latest["date"]
         self.assertFalse(latest.get("variant"))
-        match = daily_state.TEASER_SECTION_RE.search(home)
-        self.assertIsNotNone(match)
-        teaser = match.group(0)
-        self.assertEqual(teaser, daily_state.render_home_teaser(loaded))
+        self.assertIsNone(daily_state.TEASER_SECTION_RE.search(home))
+        # render_home_teaser() still renders a valid card if re-enabled later.
+        teaser = daily_state.render_home_teaser(loaded)
         self.assertIn("daily-state/%s/" % date, teaser)
-        episode_url = (latest.get("edition") or {}).get("episode_url")
-        if episode_url:
-            self.assertIn(episode_url, teaser)
-        self.assertIn("daily-state/%s/audit/" % date, teaser)
         self.assertIn("All editions", teaser)
         nav = re.search(r"<nav>.*?</nav>", home, re.S).group(0)
         self.assertIn("daily-state/", nav)
