@@ -448,8 +448,12 @@ PAGE = """<!doctype html>
 </head>
 <body>
 <header class="site-head">
-  <a class="masthead" href="{home}"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
-  <nav><a href="{root}daily-state/">Daily State</a> <a href="{root}archive/">Archive</a> <a href="{root}about/">About</a> <a href="{root}subscribe/">Follow</a></nav>
+  <div class="mastheads">
+    <a class="masthead"{sn_current} href="{home}"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead"{ds_current} href="{root}daily-state/">Daily State</a>
+  </div>
+  <nav><a href="{root}about/">About</a> <a href="{root}subscribe/">Follow</a></nav>
 </header>
 <main>
 {main}
@@ -482,9 +486,16 @@ def render(title, desc, root, main, path, ogtype="website"):
     (e.g. "/about/") — it feeds the canonical link and the og:url.
     Homepage `root` is empty, so Home links use "/" instead of an empty href."""
     home = root or "/"
+    if path.startswith("/daily-state/"):
+        sn_current, ds_current = "", ' aria-current="page"'
+    elif path == "/" or path.startswith("/p/") or path.startswith("/archive/"):
+        sn_current, ds_current = ' aria-current="page"', ""
+    else:
+        sn_current, ds_current = "", ""
     return PAGE.format(title=html.escape(title), desc=html.escape(desc, quote=True),
                        root=root, home=home, main=main, url=BASE_URL + path,
-                       ogtype=ogtype, ogimage=preview_image_url())
+                       ogtype=ogtype, ogimage=preview_image_url(),
+                       sn_current=sn_current, ds_current=ds_current)
 
 
 # Night Observatory hero — rebuilt from the original brand sources
