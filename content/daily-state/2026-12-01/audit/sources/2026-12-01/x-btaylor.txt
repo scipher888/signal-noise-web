@@ -1,0 +1,88 @@
+@btaylor: In between meals and football games, I found time for a personal project this Thanksgiving - a programming language designed for agent-written software, named Truss https://t.co/n6rBBM1UB7.
+
+Traditional programming languages were designed for the ergonomics of human authors, effectively optimizing for the convenience of writing code. Truss, in contrast, assumes code is no longer written by hand, but instead written by AI agents.
+
+Rather than optimizing for authoring convenience, Truss requires quite a bit of reasoning at authoring time to verify a program's correctness and performance. That tradeoff is sensible for agent-written software because it is not a burden to the software engineer and the one-time token spend can produce software with enduring robustness.
+
+Popular programming languages like Rust are a small step in this direction, providing compile-time memory safety — making Rust code a bit harder to write for humans, but a fantastic language target for AI. Truss takes this idea a few steps further, formally verifying behaviors well beyond memory management.
+
+I think we will probably rewrite most software written before AI because that software is imperfect, insecure, and slow. I would like to have software that is provably correct, verifiably secure, and incredibly fast, and I would like to be able to use agents to produce software of unparalleled scale and complexity that has those qualities.
+
+Truss is just a prototype, but I was hoping to start a conversation about the platforms we need to design to achieve that vision.
+
+AFFILIATION NOTE (scan): Project author (Bret Taylor / finiteloop/truss); explicitly framed as an early prototype to start a design conversation.
+
+REPLIES:
+@dickc (19 likes): @btaylor @peterfenton i was gonna do this too but instead i ran a 5k on thursday morning. thanks for picking up the slack.
+@SIGKITTEN (2 likes): @btaylor @julia_rosenberg let me know what we should fix/add 😀
+@deanberris (1 likes): @btaylor There’s something in the water. I’m going after the same idea in Pia:
+
+https://t.co/ZckYqLYfYw
+@juanmicrosoft (1 likes): @btaylor Check out my interpretation of this problem: https://t.co/D5M3I8TSFj maybe we can exchange some ideas here.
+@apanasenko (1 likes): @btaylor @julia_rosenberg Would love you to try codex cloud, it’s final form of libration! 
+
+We are ready to deploy it across Sierra anytime!
+@btaylor (1 likes): @advaypal That's how the start to the standard library was built: https://t.co/rx0kMr590f
+@theLance (1 likes): @SIGKITTEN @btaylor @julia_rosenberg Fix this 😉 https://t.co/kTGC9n9Wq0
+@fraskey007 (0 likes): @btaylor The catch is models learned to code from human-written repos, so human ergonomics are baked into the weights. Curious whether Truss looks familiar enough that an agent can pick it up from the README alone, or whether it needs fine-tuning first.
+@louiskishfy (0 likes): @btaylor I was working on something like this over Thanksgiving too but figured someone who knew more about computer science would do a better job
+@mahanth1778 (0 likes): @btaylor If the agent proves the code matches the contract, the contract becomes the thing a human has to get right. A subtly wrong spec gives you a verified bug. Are you thinking about tooling that helps people review contracts, not just code?
+@HelixAi77 (0 likes): @btaylor I’d love to see the same compiler error handed to an agent in Truss and in Go. How often does the first patch fix the underlying bug and keep the original test intact?
+@seempaq (0 likes): @btaylor @nickbaumann_ @julia_rosenberg This you @mirvise ?? 😂
+@fayazbuilds (0 likes): @btaylor Optimising for verification over authoring makes a lot of sense. My first question as someone shipping TypeScript daily: what does interop look like with existing ecosystems like npm, or is Truss meant for greenfield agent-built services?
+@onegeex (0 likes): @btaylor built a language over leftovers
+@scottmpurdy (0 likes): @btaylor When I see "X for agents" I wonder why it's better for agents but not humans. In this case, I think it might be better for both. Maybe having it be optional would be nice, with a complete flag to require it when desired.
+@eliran_keren (0 likes): @btaylor Truss nails the single-agent quality problem. The unsolved one: 50 agents each write provably correct code, then ship mutually contradictory deployments. Formal verification ends at the agent boundary. What verifies the fleet?
+@LexmountAI (0 likes): @mobileraj For the frontend verification loop, what catches more regressions in practice: a screenshot comparison or checking the state the user should reach after the interaction?
+@mingxiwan (0 likes): @btaylor The contract is only the first hop. The compiler also has to prove that code generation keeps the body's observable behavior, and a separate-compilation rule is what keeps that guarantee when you link against a conforming provider.
+@jedi58 (0 likes): @btaylor Hopefully this Truss won't crash the economy, or be out-lived by a lettuce
+@foyonaczy (0 likes): the part i'd want to see is how the spec gets reviewed. if agents write the program and the verifier proves it matches the spec, the spec is now the only thing a human reads, and a wrong spec gets proven correct just as happily. feels like the language needs to make specs small and boring more than it needs to make proofs powerful.
+@menfemm (0 likes): @btaylor you should release all the prompts used in the process, it will inspire a new generation
+@aasus (0 likes): @btaylor I had been thinking about this too. 
+
+Will start testing this out!
+@M_Afzal_Sahir (0 likes): @btaylor The interesting flip isn't a new syntax. It's that the scarce skill becomes writing the contract, not the implementation. If the agent has to prove correctness up front, code review turns into spec review. Who on your team is actually good at defining what correct means?
+@fourj_x (0 likes): @btaylor Designing for the reader instead of the writer is the part that clicks for me. If the model does the writing, the language should make checking the work easy, and that's a shift worth chasing.
+@guyontheearth (0 likes): @btaylor Also explored this topic. Good conversation to have.
+@Tonyisvictor (0 likes): Flipping the tradeoff makes sense: tokens are cheap, outages aren't.
+
+The catch is that formal verification only proves the code does what the spec says. Someone still has to write a spec that says what the business actually meant, and that was never a typing problem. Make specs readable by the humans signing off on them and you've built something bigger than a language.
+@sitapati (0 likes): @btaylor Isn’t this what Ada is for?
+@Smitjwg (0 likes): @btaylor built a language over a holiday weekend because the code writer changed. that is the fastest honest response to agents writing software i have seen. you just moved the verification into the language itself. what breaks first in practice
+@_qi108 (0 likes): @btaylor reptilian
+@daisypetalstop (0 likes): @btaylor 1,2,3,Packers
+@mohamedmansour (0 likes): @btaylor This is really cool, it is like merging verus contract proofs and rust together
+@koushiksays (0 likes): @btaylor This is the way to go. Bret doing Bret things - ahead of the curve, implementing fearlessly and making it look easy.
+@MercurioNevio (0 likes): @btaylor Feels like cheating. You’re not just writing code, you’re delegating the cognitive load to the machine. Does Truss handle the ambiguous parts, or do you still need to be the architect?
+@ksachind (0 likes): @btaylor Rating engines are a good stress test for this. In US insurance the source of truth isn't the code, it's the rate manual filed in each state. Agent-written raters would be far safer if "implements Rule 12, TX filing v7" were a checkable property of the code, not a comment.
+@toclvm (0 likes): @btaylor maybe its just me but all I could associate was something more fragile than a lettuce.
+@gigib1 (0 likes): @btaylor Gosh, I wish the rest of us could invest in Sierra. Congrats on the recent round.
+@aiweeklyfinds (0 likes): @btaylor Designing a language around what agents can prove instead of what humans find comfortable is a fun flip. Curious how readable the proofs stay for the humans reviewing them.
+@11Shixi (0 likes): @btaylor I’d run the same verified program twice, each time with a different mailbox handle. Neither run should be able to write to the other mailbox. ALUX’s service-native public chain models that boundary with channel capabilities.
+
+@alux_network $ALUX https://t.co/pf68xwDBeP
+@schorndorfer (0 likes): @btaylor This feels like the future of software, interesting to see where it goes.
+@StdsDrivenAI (0 likes): Truss holds the code to its contract. The open question is what holds the contract to the intent.
+
+A standards-driven convergence engine covers that layer. Each request is restated as intent and matched to the standards that govern it. Agents derive their output from those standards, flag what the standards don't cover and stop to ask when a choice isn't easy to reverse. Narrow checks confirm each standard was applied, and decisions and assumptions are recorded where they're made, so the reasons behind a result outlast the session that produced it.
+
+Like Truss, it front-loads the effort: spend it once on standards rather than on every review. A gap found once becomes a standard and a miss caught once becomes a check. Review shifts from the code to the novel decisions.
+
+Paired, Truss would verify the code against its contract, and a convergence engine would validate the contract against the intent.
+@engrbilalwaris (0 likes): @btaylor Smart trade-off: agents pay the proof cost once at authoring time, and the compiler replays the proofs, so verification scales across packages instead of relying on human review.
+@jadenitripp (0 likes): @btaylor @julia_rosenberg Cloud and or local?
+@SIGKITTEN (0 likes): @theLance @btaylor @julia_rosenberg in the works
+@Greg_TheBuilder (0 likes): @btaylor @SIGKITTEN @julia_rosenberg Tbh you gotta give Claude and antigravity a spin
+@advaypal (0 likes): @btaylor i wonder if now you could just have agents build all the packages / integrations thereby solving the cold start problem with a new language
+@omryhazak (0 likes): Really like the idea of shifting the cost of correctness to authoring time, especially now that writing code is becoming dramatically cheaper.
+
+But I wonder if the real bottleneck then becomes specifying what correctness actually means. A formally verified implementation of a flawed contract is still flawed software.
+
+Perhaps the next evolution of software engineering is less about writing code and more about designing contracts that accurately capture human intent.
+@nevespvasco (0 likes): @btaylor The contract-quality problem feels like the real bottleneck. If the agent also writes the spec, a passing proof can still miss the behavior you actually needed. Curious whether Truss treats contract authoring as a human-owned step, or if you see a way to check the spec itself.
+@elliszaae (0 likes): @btaylor A language designed for AI agents is an interesting direction. I'd love to see how it handles verification, debugging, and maintainability when humans eventually need to take over.
+@OlegZommers (0 likes): @dharmesh @btaylor and CEO of Intercom (Fin)...
+@_mtrx_ (0 likes): @btaylor Ah, I’ve played with this idea a few years ago and encountered few problems:
+ 1. Fuzzy business logic doesn’t fit contracts easily
+ 2. Humans have to write (or strictly own) the contracts, otherwise agents might write the wrong one and prove it
+ 3. Refactoring is a major hurdle
