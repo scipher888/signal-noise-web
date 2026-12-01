@@ -1,0 +1,25 @@
+Inside companies that moved fast on AI, teams of two or three people have quietly become ten to a hundred times more productive than a year ago. Yet instead of lifting the whole business, those tiny groups are stepping on legal, marketing, engineering, and sales, sparking turf fights inside firms built for collective work.
+
+This is the Daily State of AI for Tuesday, December 1st, 2026.
+
+An essay and a code prototype from the past twenty-four hours diagnose why solo AI speed stops translating once it meets real systems. Wharton professor Ethan Mollick argues that AI remains a single-player product inside multiplayer firms, while Bret Taylor argues that programming languages themselves are still built for lone human writers. Both point toward redesigning the medium around shared work: clear roles and handoffs for teams, and formal contracts for code.
+
+On his One Useful Thing newsletter, Mollick writes that giving ten thousand employees ten thousand private AI accounts yields no organizational edge. With collaborator Lilach Mollick, he maps four ways firms try to go multiplayer, depending on whether AI acts as a participant or shared infrastructure, and whether reporting lines stay intact.
+
+The most common experiment puts AI into group chat as a teammate, like Anthropic's Claude Tag in Slack. Yet a five-month Google study placing an AI teammate on more than twenty real teams revealed sharp social blind spots. The agent completed useful work, but missed hierarchy norms, posted an unfinished draft link in public when casually asked, pinged senior leaders over minor snags, and privately messaged an engineering lead to take blunt feedback offline. A Stanford-led benchmark similarly found that when one teammate pushed hard for personal priorities, the AI often sided with them against the group.
+
+Turning team habits into shared instruction files, called skills, preserves reporting lines while encoding local preferences. Still, Mollick notes a catch: as models improve, detailed tactical recipes lose leverage. By September, both OpenAI and Anthropic advised trimming skill instructions back, and OpenAI found newer specialized models gained less from the same files. Uber's biggest wins came from skills opening internal documents and data, pointing toward team charters rather than step-by-step scripts.
+
+Operators replying on X echoed that gap on the ground. In procurement, one purchase crosses budget owners, finance, legal, operations, and suppliers. On a factory floor or in a CRM, making one laptop faster leaves messy handoffs intact, raising basic questions over who owns an agent's permissions and overnight runs.
+
+Mollick's disruptive quadrants hand whole workstreams to agent swarms or wire data into an organizational operating system. He cites a personal project where twenty-five thousand agents organized themselves and wrote two and a half million lines of code without human turf battles, though he prefers twilight factories where facilitator and auditor agents bring humans in at key moments. Ambient agents like Meta's Muse and OpenAI's dots hint at bypassing span-of-control limits set around five or six reports in 1933. Yet Anthropic interviews at fifty-eight companies showed over half of AI uses paid off through expansion rather than layoffs, even though cost-cutting is single-player while expansion requires multiplayer coordination.
+
+Bret Taylor is attacking the software side of that mismatch with Truss, an open-source prototype language built over Thanksgiving. Traditional languages optimize for human typing convenience. Rust nudged forward with compile-time memory safety, harder for humans yet great for AI. Truss pushes further, assuming agents write the code while humans inspect contracts.
+
+Every Truss package starts with a contract defining return behavior, termination, and allowed memory reads and writes. Implementations generate an accompanying proof file verifying conformance, trading extra tokens upfront so downstream compilers check proofs an order of magnitude faster. Standard library examples cover sorting tables without losing any key's payload, streaming hashes matching single-pass checks across any split, and ZIP extraction reporting exact confirmed counts on mid-stream failures.
+
+Taylor frames Truss strictly as an early conversation starter, and developers on X flagged two real catches. Because models trained on human repositories, agents may need fine-tuning to write Truss reliably from documentation alone. More fundamentally, proving code satisfies a contract shifts the human burden upstream: write a subtly wrong specification, and the agent builds a verified bug.
+
+Solo speed is the easy part now. Whether inside a five-person workflow or a compiled package, the hard work is writing the shared rules and contracts that let everything connect.
+
+Thanks for listening to the Daily State of AI, and we will see you tomorrow.

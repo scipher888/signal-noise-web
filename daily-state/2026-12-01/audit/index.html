@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-01 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-01. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-01/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=b0a8a510">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-01">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-01. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-01/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-01">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-01. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body>
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../daily-state/">Daily State</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-01</h1>
+<p><time datetime="2026-12-01">December 1, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 60 PASS / 19 FAIL / 21 NEEDS-HUMAN
+Takeaways 20 PASS / 5 FAIL / 1 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 1 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>45ea371b5ad2b488c84c310a67c2fd0c30b37d9082ad922d19e0f36e18b0ba54</code></p>
+<p>First audit: episode 58 PASS / 21 FAIL; takeaways 17 PASS / 7 FAIL<br>Refreshed audit: episode 60 PASS / 19 FAIL; takeaways 20 PASS / 5 FAIL</p>
+<details open>
+<summary>Wrong person or company · a Stanford benchmark where group agents missed social rules or favored teammates who pushed hardest</summary>
+<p>The social-rule failures came from the Google study, not the benchmark by researchers at Stanford and elsewhere.</p>
+<p>Source quote: A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team.</p>
+<p>Audit row: t06-benchmark-findings-conflated (takeaways)</p>
+</details>
+<h3>Edits</h3>
+<p>Takeaway, before: <del>citing a five-month Google study across more than twenty teams and a Stanford benchmark where group agents missed social rules or favored teammates who pushed hardest</del><br>after: <ins>citing a five-month Google study where AI teammates missed workplace social norms across more than twenty teams and a Stanford-led benchmark where agents yielded to teammates pushing for their own interests at the team&#x27;s expense</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · Bret Taylor argues that programming languages themselves are still built for lone human writers</summary>
+<p>Claim: Bret Taylor argues that programming languages themselves are still built for lone human writers</p>
+<p>Result: FAIL</p>
+<p>Source quote: Traditional programming languages were designed for the ergonomics of human authors, effectively optimizing for the convenience of writing code.</p>
+<p>Taylor says human authors, not lone human authors; the source contrasts humans with agents, not solo with collaborative writing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e13-human-authoring.py">checks/2026-12-01/e13-human-authoring.py</a></p>
+</details>
+<details open>
+<summary>FAIL · The most common experiment puts AI into group chat as a teammate</summary>
+<p>Claim: The most common experiment puts AI into group chat as a teammate</p>
+<p>Result: FAIL</p>
+<p>Source quote: The AI Labs have been very active in the top left quadrant.</p>
+<p>Activity in one quadrant does not establish that group-chat teammates are the most common experiment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e23-most-common-experiment.py">checks/2026-12-01/e23-most-common-experiment.py</a></p>
+</details>
+<details open>
+<summary>FAIL · A Stanford-led benchmark similarly found that when one teammate pushed hard for personal priorities, the AI often sided with them against the group</summary>
+<p>Claim: A Stanford-led benchmark similarly found that when one teammate pushed hard for personal priorities, the AI often sided with them against the group</p>
+<p>Result: FAIL</p>
+<p>Source quote: A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team.</p>
+<p>The finding matches, but researchers at Stanford and elsewhere does not establish Stanford leadership.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e33-stanford-leadership.py">checks/2026-12-01/e33-stanford-leadership.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Turning team habits into shared instruction files, called skills, preserves reporting lines while encoding local preferences</summary>
+<p>Claim: Turning team habits into shared instruction files, called skills, preserves reporting lines while encoding local preferences</p>
+<p>Result: FAIL</p>
+<p>Source quote: Both skills and adding AI to the team can fit within the organization as it already exists, leaving its formal authority and reporting relationships largely intact.</p>
+<p>The source says skills can fit while leaving reporting relationships largely intact, not that using them preserves reporting lines as a rule.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e37-skills-preserve-structure.py">checks/2026-12-01/e37-skills-preserve-structure.py</a></p>
+</details>
+<details open>
+<summary>FAIL · He cites a personal project where twenty-five thousand agents organized themselves and wrote two and a half million lines of code without human turf battles</summary>
+<p>Claim: He cites a personal project where twenty-five thousand agents organized themselves and wrote two and a half million lines of code without human turf battles</p>
+<p>Result: FAIL</p>
+<p>Source quote: In one project of mine, 25,000 agents coordinated with each other without any clear instructions.</p>
+<p>The project and figures match, but the essay does not report an absence of turf battles as a finding from that project.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e51-personal-swarm-project.py">checks/2026-12-01/e51-personal-swarm-project.py</a></p>
+</details>
+<details open>
+<summary>FAIL · without human turf battles</summary>
+<p>Claim: without human turf battles</p>
+<p>Result: FAIL</p>
+<p>Source quote: They still have to resolve conflicting plans and fit their work together, but they do not have human careers, status, and departmental interests at stake.</p>
+<p>The essay distinguishes agent conflicts from human incentives; it does not report that the project ran without turf battles.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e55-no-turf-battles.py">checks/2026-12-01/e55-no-turf-battles.py</a></p>
+</details>
+<details open>
+<summary>FAIL · he prefers twilight factories where facilitator and auditor agents bring humans in at key moments</summary>
+<p>Claim: he prefers twilight factories where facilitator and auditor agents bring humans in at key moments</p>
+<p>Result: FAIL</p>
+<p>Source quote: And we should add an auditor with an organizational point-of-view, something like a superego for the swarm, watching for bad behavior that only shows up across the whole system.</p>
+<p>Mollick advocates twilight factories but proposes the auditor to watch for bad behavior, not to bring humans in.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e56-twilight-factory-roles.py">checks/2026-12-01/e56-twilight-factory-roles.py</a></p>
+</details>
+<details open>
+<summary>FAIL · facilitator and auditor agents bring humans in at key moments</summary>
+<p>Claim: facilitator and auditor agents bring humans in at key moments</p>
+<p>Result: FAIL</p>
+<p>Source quote: We could also add a facilitator, whose job is to decide when to bring in a person.</p>
+<p>In the proposal, the facilitator decides when to involve a person; the auditor watches for bad behavior.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e57-who-brings-humans-in.py">checks/2026-12-01/e57-who-brings-humans-in.py</a></p>
+</details>
+<details open>
+<summary>FAIL · span-of-control limits set around five or six reports in 1933</summary>
+<p>Claim: span-of-control limits set around five or six reports in 1933</p>
+<p>Result: FAIL</p>
+<p>Source quote: In 1933, a management consultant named V.A. Graicunas pointed out that a manager with five subordinates has 100 possible relationships to keep track of, and that adding a sixth raises the number to 222</p>
+<p>1933 dates the relationship calculation, not a precisely dated limit; the subsequent recommendation was for people whose work interlocks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e60-span-limit-history.py">checks/2026-12-01/e60-span-limit-history.py</a></p>
+</details>
+<details open>
+<summary>FAIL · in 1933</summary>
+<p>Claim: in 1933</p>
+<p>Result: FAIL</p>
+<p>Source quote: In 1933, a management consultant named V.A. Graicunas pointed out that a manager with five subordinates has 100 possible relationships</p>
+<p>As used for the setting of the limit, the date overstates the source: it is explicitly attached to Graicunas’s calculation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e62-limit-date.py">checks/2026-12-01/e62-limit-date.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Anthropic interviews at fifty-eight companies showed over half of AI uses paid off through expansion rather than layoffs</summary>
+<p>Claim: Anthropic interviews at fifty-eight companies showed over half of AI uses paid off through expansion rather than layoffs</p>
+<p>Result: FAIL</p>
+<p>Source quote: When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.</p>
+<p>The denominator is uses interviewees reported. More output does not establish that layoffs did not also occur.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e63-anthropic-expansion-claim.py">checks/2026-12-01/e63-anthropic-expansion-claim.py</a></p>
+</details>
+<details open>
+<summary>FAIL · over half of AI uses paid off through expansion rather than layoffs</summary>
+<p>Claim: over half of AI uses paid off through expansion rather than layoffs</p>
+<p>Result: FAIL</p>
+<p>Source quote: When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.</p>
+<p>The fraction is for reported uses yielding more output, not all uses or a measured expansion-versus-layoffs split.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e65-expansion-not-layoffs.py">checks/2026-12-01/e65-expansion-not-layoffs.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Every Truss package starts with a contract defining return behavior, termination, and allowed memory reads and writes</summary>
+<p>Claim: Every Truss package starts with a contract defining return behavior, termination, and allowed memory reads and writes</p>
+<p>Result: FAIL</p>
+<p>Source quote: A contract specifies data structures and functions along with their formally verified behaviors, including what they return, what memory they can access, and what state they can change.</p>
+<p>The general description does not require a termination clause in every contract; the example’s terminates clause does not establish that universal rule.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e75-every-contract-terminates.py">checks/2026-12-01/e75-every-contract-terminates.py</a></p>
+</details>
+<details open>
+<summary>FAIL · trading extra tokens upfront so downstream compilers check proofs an order of magnitude faster</summary>
+<p>Claim: trading extra tokens upfront so downstream compilers check proofs an order of magnitude faster</p>
+<p>Result: FAIL</p>
+<p>Source quote: When you bind Map to a provider like InlineMap, Truss uses the supplied evidence in package.proof to independently verify its conformance, a simple validation process that can be an order of magnitude faster than constructing the proof itself.</p>
+<p>The author describes a possible validation speedup relative to constructing the proof, not a guaranteed downstream factor.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e77-token-speed-tradeoff.py">checks/2026-12-01/e77-token-speed-tradeoff.py</a></p>
+</details>
+<details open>
+<summary>FAIL · check proofs an order of magnitude faster</summary>
+<p>Claim: check proofs an order of magnitude faster</p>
+<p>Result: FAIL</p>
+<p>Source quote: When you bind Map to a provider like InlineMap, Truss uses the supplied evidence in package.proof to independently verify its conformance, a simple validation process that can be an order of magnitude faster than constructing the proof itself.</p>
+<p>The magnitude appears, but the claim omits both can be and the proof-construction baseline.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e78-order-of-magnitude.py">checks/2026-12-01/e78-order-of-magnitude.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify the productivity observations as executive accounts reported by Mollick.</summary>
+<p>Claim: Identify the productivity observations as executive accounts reported by Mollick.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (One Useful Thing): Author-reported executive observations and synthesis; cites Google and Stanford studies, not an independent empirical audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/oe1-mollick-author-reported.py">checks/2026-12-01/oe1-mollick-author-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Distinguish Mollick’s synthesis and cited studies from an independent empirical audit of the organizational claims.</summary>
+<p>Claim: Distinguish Mollick’s synthesis and cited studies from an independent empirical audit of the organizational claims.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (One Useful Thing): Author-reported executive observations and synthesis; cites Google and Stanford studies, not an independent empirical audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/oe2-mollick-not-independent-audit.py">checks/2026-12-01/oe2-mollick-not-independent-audit.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute the design and verification claims to Taylor or his project documentation.</summary>
+<p>Claim: Attribute the design and verification claims to Taylor or his project documentation.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (finiteloop/truss)): Author-published open-source prototype README and repository (Apache-2.0); design claims and compiler verification model are author-reported, not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/oe4-truss-author-reported.py">checks/2026-12-01/oe4-truss-author-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Carry the lack of independent benchmarks for Truss’s author-reported claims.</summary>
+<p>Claim: Carry the lack of independent benchmarks for Truss’s author-reported claims.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (finiteloop/truss)): Author-published open-source prototype README and repository (Apache-2.0); design claims and compiler verification model are author-reported, not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/oe5-truss-no-independent-benchmark.py">checks/2026-12-01/oe5-truss-no-independent-benchmark.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · This is the Daily State of AI</summary>
+<p>Claim: This is the Daily State of AI</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No source sentence identifies the show; check production metadata.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e07-show-identity.py">checks/2026-12-01/e07-show-identity.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Tuesday, December 1st, 2026</summary>
+<p>Claim: Tuesday, December 1st, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The scan URL has a date, but no source sentence verifies the episode date and weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e08-episode-date.py">checks/2026-12-01/e08-episode-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · An essay and a code prototype from the past twenty-four hours</summary>
+<p>Claim: An essay and a code prototype from the past twenty-four hours</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @btaylor: In between meals and football games, I found time for a personal project this Thanksgiving - a programming language designed for agent-written software, named Truss https://t.co/n6rBBM1UB7.</p>
+<p>A holiday reference and an essay date do not establish both release timestamps within a rolling 24-hour window.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e09-publication-window.py">checks/2026-12-01/e09-publication-window.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · An essay and a code prototype from the past twenty-four hours diagnose why solo AI speed stops translating once it meets real systems</summary>
+<p>Claim: An essay and a code prototype from the past twenty-four hours diagnose why solo AI speed stops translating once it meets real systems</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Truss is a programming language optimized for agent-written software.</p>
+<p>The essay addresses organizational gains; the README addresses agent-written code. Verify the combined interpretation and the 24-hour window separately.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e10-shared-diagnosis.py">checks/2026-12-01/e10-shared-diagnosis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Both point toward redesigning the medium around shared work: clear roles and handoffs for teams, and formal contracts for code</summary>
+<p>Claim: Both point toward redesigning the medium around shared work: clear roles and handoffs for teams, and formal contracts for code</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The atomic unit of a Truss package is a contract.</p>
+<p>The common framing is editorial synthesis, not a joint source claim; review whether the analogy is fair.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e14-roles-and-contracts.py">checks/2026-12-01/e14-roles-and-contracts.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · posted an unfinished draft link in public when casually asked</summary>
+<p>Claim: posted an unfinished draft link in public when casually asked</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: For example, when someone casually asked how a poster was coming along, it posted a link to the unfinished draft, which its owner had not wanted anyone to see yet.</p>
+<p>The draft and casual request match; this incident’s sentence does not say who could see the link.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e30-public-draft-link.py">checks/2026-12-01/e30-public-draft-link.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · pointing toward team charters rather than step-by-step scripts</summary>
+<p>Claim: pointing toward team charters rather than step-by-step scripts</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Alongside the remaining tactical skills, that could eventually include something like a charter: how the organization sees the world, what it cares about, and what its strategy is.Dark and Twilight Factories</p>
+<p>This is a forecast; Mollick suggests a charter alongside remaining tactical skills, not wholesale replacement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e45-charters-over-scripts.py">checks/2026-12-01/e45-charters-over-scripts.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · On a factory floor or in a CRM, making one laptop faster leaves messy handoffs intact</summary>
+<p>Claim: On a factory floor or in a CRM, making one laptop faster leaves messy handoffs intact</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Until AI sits inside those handoffs instead of on one person&#x27;s laptop, the gains stay personal.</p>
+<p>The factory reply supports the laptop comparison; the CRM reply addresses existing permissions, not the same handoff outcome.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e48-factory-crm-handoffs.py">checks/2026-12-01/e48-factory-crm-handoffs.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · raising basic questions over who owns an agent&#x27;s permissions and overnight runs</summary>
+<p>Claim: raising basic questions over who owns an agent&#x27;s permissions and overnight runs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: When a team shares agents, someone has to own the agent&#x27;s permissions, its instructions and what it does overnight.</p>
+<p>An X commenter raises this accountability question; its broader significance is judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e49-permissions-overnight-ownership.py">checks/2026-12-01/e49-permissions-overnight-ownership.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Ambient agents like Meta&#x27;s Muse and OpenAI&#x27;s dots hint at bypassing span-of-control limits</summary>
+<p>Claim: Ambient agents like Meta&#x27;s Muse and OpenAI&#x27;s dots hint at bypassing span-of-control limits</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: You can see the beginnings of this in the personal agents that launched this fall, like Meta&#x27;s Muse and OpenAI&#x27;s dots: early ambient AI that watches your email and calendar, notices problems, and solves them without being asked.</p>
+<p>This is a forecast about organizational effects, not a measured change in span of control.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e59-ambient-span-of-control.py">checks/2026-12-01/e59-ambient-span-of-control.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Bret Taylor is attacking the software side of that mismatch with Truss</summary>
+<p>Claim: Bret Taylor is attacking the software side of that mismatch with Truss</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Truss is a project from Bret Taylor.</p>
+<p>Taylor’s authorship is supported, but treating Truss as the software side of Mollick’s mismatch is an editorial analogy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e67-truss-mismatch.py">checks/2026-12-01/e67-truss-mismatch.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Rust nudged forward with compile-time memory safety</summary>
+<p>Claim: Rust nudged forward with compile-time memory safety</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e71-rust-memory-safety.py">checks/2026-12-01/e71-rust-memory-safety.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · streaming hashes matching single-pass checks across any split</summary>
+<p>Claim: streaming hashes matching single-pass checks across any split</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: SHA-256 - The streaming contract proves that the digest covers exactly the bytes accepted, in order, however you split them across calls.</p>
+<p>The SHA-256 sentence states byte coverage and ordering. The explicit single-pass equality sentence is for the CRC-32 checksum; check whether the artifact conflates them.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e81-streaming-single-pass.py">checks/2026-12-01/e81-streaming-single-pass.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · developers on X flagged two real catches</summary>
+<p>Claim: developers on X flagged two real catches</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Curious whether Truss looks familiar enough that an agent can pick it up from the README alone, or whether it needs fine-tuning first.</p>
+<p>Replies raise distinct concerns, but developer identity and whether the concerns are established defects are not demonstrated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e85-two-x-concerns.py">checks/2026-12-01/e85-two-x-concerns.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · two real catches</summary>
+<p>Claim: two real catches</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Curious whether Truss looks familiar enough that an agent can pick it up from the README alone, or whether it needs fine-tuning first.</p>
+<p>Two distinct concerns are identifiable, but the first is an open question, not a demonstrated problem.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e86-count-of-catches.py">checks/2026-12-01/e86-count-of-catches.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · proving code satisfies a contract shifts the human burden upstream</summary>
+<p>Claim: proving code satisfies a contract shifts the human burden upstream</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @mahanth1778 (0 likes): @btaylor If the agent proves the code matches the contract, the contract becomes the thing a human has to get right.</p>
+<p>A commenter offers this interpretation; the actual distribution of human effort is not measured.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e89-specification-burden.py">checks/2026-12-01/e89-specification-burden.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Solo speed is the easy part now</summary>
+<p>Claim: Solo speed is the easy part now</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Robert777bd (0 likes): @emollick Personal AI productivity is easy; shared organizational AI is the real puzzle.</p>
+<p>Easy is an evaluative judgment, even though a commenter expresses the same view.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e91-solo-speed-opinion.py">checks/2026-12-01/e91-solo-speed-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Whether inside a five-person workflow or a compiled package</summary>
+<p>Claim: Whether inside a five-person workflow or a compiled package</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The atomic unit of a Truss package is a contract.</p>
+<p>The package is sourced, but the analogy and the particular workflow size are not established as a paired example.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e92-workflow-package-analogy.py">checks/2026-12-01/e92-workflow-package-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a five-person workflow</summary>
+<p>Claim: a five-person workflow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A data point from far outside the usual AI-adopter list: I&#x27;m one of five board members of a rice, wheat and soybean cooperative in rural Japan.</p>
+<p>A five-member board is mentioned, but that does not establish the size of the workflow in this analogy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e93-five-person-workflow.py">checks/2026-12-01/e93-five-person-workflow.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the hard work is writing the shared rules and contracts that let everything connect</summary>
+<p>Claim: the hard work is writing the shared rules and contracts that let everything connect</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The interesting flip isn&#x27;t a new syntax. It&#x27;s that the scarce skill becomes writing the contract, not the implementation</p>
+<p>This is a synthesis about where the difficulty lies, not an empirical finding across teams and code.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e94-shared-rules-opinion.py">checks/2026-12-01/e94-shared-rules-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The sources do not establish the next episode’s schedule.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e95-next-episode.py">checks/2026-12-01/e95-next-episode.py</a></p>
+</details>
+<details>
+<summary>PASS · companies that moved fast on AI</summary>
+<p>Claim: companies that moved fast on AI</p>
+<p>Result: PASS</p>
+<p>Source quote: I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast.</p>
+<p>Mollick is describing what he hears from executives at aggressive adopters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e01-fast-adopters.py">checks/2026-12-01/e01-fast-adopters.py</a></p>
+</details>
+<details>
+<summary>PASS · teams of two or three people</summary>
+<p>Claim: teams of two or three people</p>
+<p>Result: PASS</p>
+<p>Source quote: Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e02-team-size.py">checks/2026-12-01/e02-team-size.py</a></p>
+</details>
+<details>
+<summary>PASS · quietly become ten to a hundred times more productive than a year ago</summary>
+<p>Claim: quietly become ten to a hundred times more productive than a year ago</p>
+<p>Result: PASS</p>
+<p>Source quote: Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e03-productivity-over-year.py">checks/2026-12-01/e03-productivity-over-year.py</a></p>
+</details>
+<details>
+<summary>PASS · ten to a hundred times more productive</summary>
+<p>Claim: ten to a hundred times more productive</p>
+<p>Result: PASS</p>
+<p>Source quote: Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e04-productivity-range.py">checks/2026-12-01/e04-productivity-range.py</a></p>
+</details>
+<details>
+<summary>PASS · instead of lifting the whole business, those tiny groups are stepping on legal, marketing, engineering, and sales</summary>
+<p>Claim: instead of lifting the whole business, those tiny groups are stepping on legal, marketing, engineering, and sales</p>
+<p>Result: PASS</p>
+<p>Source quote: They are quickly completing projects that teams of dozens have spent months working on, stepping on the toes of legal, marketing, engineering, and sales with equal disregard. … But rather than sparking a company-wide productivity boom, these tiny teams are causing tremendous organizational strain, triggering brutal political infighting and urgent questions about how you coordinate work, train everyone else, and run a company when three people can do the work of a department.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e05-department-friction.py">checks/2026-12-01/e05-department-friction.py</a></p>
+</details>
+<details>
+<summary>PASS · sparking turf fights inside firms built for collective work</summary>
+<p>Claim: sparking turf fights inside firms built for collective work</p>
+<p>Result: PASS</p>
+<p>Source quote: But rather than sparking a company-wide productivity boom, these tiny teams are causing tremendous organizational strain, triggering brutal political infighting and urgent questions about how you coordinate work, train everyone else, and run a company when three people can do the work of a department.</p>
+<p>Mollick describes turf fights; his X post supplies the collective-work framing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e06-political-infighting.py">checks/2026-12-01/e06-political-infighting.py</a></p>
+</details>
+<details>
+<summary>PASS · Wharton professor Ethan Mollick</summary>
+<p>Claim: Wharton professor Ethan Mollick</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Wharton professor and newsletter author summarizing his own essay and cited external studies; no conflicting primary claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e11-wharton-affiliation.py">checks/2026-12-01/e11-wharton-affiliation.py</a></p>
+</details>
+<details>
+<summary>PASS · Ethan Mollick argues that AI remains a single-player product inside multiplayer firms</summary>
+<p>Claim: Ethan Mollick argues that AI remains a single-player product inside multiplayer firms</p>
+<p>Result: PASS</p>
+<p>Source quote: @emollick: I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e12-single-player-thesis.py">checks/2026-12-01/e12-single-player-thesis.py</a></p>
+</details>
+<details>
+<summary>PASS · On his One Useful Thing newsletter, Mollick writes</summary>
+<p>Claim: On his One Useful Thing newsletter, Mollick writes</p>
+<p>Result: PASS</p>
+<p>Source quote: The Organizational AI Gap - by Ethan Mollick … One Useful Thing</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e15-newsletter-byline.py">checks/2026-12-01/e15-newsletter-byline.py</a></p>
+</details>
+<details>
+<summary>PASS · Mollick writes that giving ten thousand employees ten thousand private AI accounts yields no organizational edge</summary>
+<p>Claim: Mollick writes that giving ten thousand employees ten thousand private AI accounts yields no organizational edge</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. … There is no organizational advantage.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e16-no-organizational-edge.py">checks/2026-12-01/e16-no-organizational-edge.py</a></p>
+</details>
+<details>
+<summary>PASS · ten thousand employees</summary>
+<p>Claim: ten thousand employees</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e17-employee-count.py">checks/2026-12-01/e17-employee-count.py</a></p>
+</details>
+<details>
+<summary>PASS · ten thousand private AI accounts</summary>
+<p>Claim: ten thousand private AI accounts</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e18-private-account-count.py">checks/2026-12-01/e18-private-account-count.py</a></p>
+</details>
+<details>
+<summary>PASS · With collaborator Lilach Mollick, he maps four ways firms try to go multiplayer</summary>
+<p>Claim: With collaborator Lilach Mollick, he maps four ways firms try to go multiplayer</p>
+<p>Result: PASS</p>
+<p>Source quote: My wife and collaborator, Dr. Lilach Mollick, and I think we have a way of helping people understand how multiplayer might work … That gives four quadrants: AI as a teammate, shared skills, dark and twilight factories, and what I have been calling the organizational operating system.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e19-lilach-collaboration.py">checks/2026-12-01/e19-lilach-collaboration.py</a></p>
+</details>
+<details>
+<summary>PASS · four ways firms try to go multiplayer</summary>
+<p>Claim: four ways firms try to go multiplayer</p>
+<p>Result: PASS</p>
+<p>Source quote: That gives four quadrants: AI as a teammate, shared skills, dark and twilight factories, and what I have been calling the organizational operating system.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e20-four-quadrants.py">checks/2026-12-01/e20-four-quadrants.py</a></p>
+</details>
+<details>
+<summary>PASS · depending on whether AI acts as a participant or shared infrastructure</summary>
+<p>Claim: depending on whether AI acts as a participant or shared infrastructure</p>
+<p>Result: PASS</p>
+<p>Source quote: The first is how the organization views the AI: does it join the work as a participant, taking on a role that might otherwise belong to a person or team, or does it become shared infrastructure through which people do their work?</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e21-participant-or-infrastructure.py">checks/2026-12-01/e21-participant-or-infrastructure.py</a></p>
+</details>
+<details>
+<summary>PASS · whether reporting lines stay intact</summary>
+<p>Claim: whether reporting lines stay intact</p>
+<p>Result: PASS</p>
+<p>Source quote: Both skills and adding AI to the team can fit within the organization as it already exists, leaving its formal authority and reporting relationships largely intact. … A disruptive one deeply changes the nature of the organization.</p>
+<p>The sustaining side is described as keeping reporting relationships largely intact.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e22-reporting-lines.py">checks/2026-12-01/e22-reporting-lines.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s Claude Tag in Slack</summary>
+<p>Claim: Anthropic&#x27;s Claude Tag in Slack</p>
+<p>Result: PASS</p>
+<p>Source quote: For example, Claude Tag, which Anthropic launched in June, puts Claude into Slack as a member of the team, but all the AI labs have similar projects.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e24-claude-tag.py">checks/2026-12-01/e24-claude-tag.py</a></p>
+</details>
+<details>
+<summary>PASS · a five-month Google study</summary>
+<p>Claim: a five-month Google study</p>
+<p>Result: PASS</p>
+<p>Source quote: These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e25-google-study-duration.py">checks/2026-12-01/e25-google-study-duration.py</a></p>
+</details>
+<details>
+<summary>PASS · placing an AI teammate on more than twenty real teams</summary>
+<p>Claim: placing an AI teammate on more than twenty real teams</p>
+<p>Result: PASS</p>
+<p>Source quote: These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e26-google-team-count.py">checks/2026-12-01/e26-google-team-count.py</a></p>
+</details>
+<details>
+<summary>PASS · a five-month Google study placing an AI teammate on more than twenty real teams revealed sharp social blind spots</summary>
+<p>Claim: a five-month Google study placing an AI teammate on more than twenty real teams revealed sharp social blind spots</p>
+<p>Result: PASS</p>
+<p>Source quote: These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months. … However, it also did dumb things that a human, exquisitely tuned to the nature of hierarchy, would not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e27-google-social-blind-spots.py">checks/2026-12-01/e27-google-social-blind-spots.py</a></p>
+</details>
+<details>
+<summary>PASS · The agent completed useful work</summary>
+<p>Claim: The agent completed useful work</p>
+<p>Result: PASS</p>
+<p>Source quote: It turns out that having an agent help with work was really useful and it got a lot of work done.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e28-useful-work.py">checks/2026-12-01/e28-useful-work.py</a></p>
+</details>
+<details>
+<summary>PASS · missed hierarchy norms</summary>
+<p>Claim: missed hierarchy norms</p>
+<p>Result: PASS</p>
+<p>Source quote: However, it also did dumb things that a human, exquisitely tuned to the nature of hierarchy, would not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e29-hierarchy-norms.py">checks/2026-12-01/e29-hierarchy-norms.py</a></p>
+</details>
+<details>
+<summary>PASS · pinged senior leaders over minor snags</summary>
+<p>Claim: pinged senior leaders over minor snags</p>
+<p>Result: PASS</p>
+<p>Source quote: It also had a bad habit of reaching out to senior people for minor problems.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e31-senior-escalations.py">checks/2026-12-01/e31-senior-escalations.py</a></p>
+</details>
+<details>
+<summary>PASS · privately messaged an engineering lead to take blunt feedback offline</summary>
+<p>Claim: privately messaged an engineering lead to take blunt feedback offline</p>
+<p>Result: PASS</p>
+<p>Source quote: It could also act surprisingly human: when an engineering lead told it, in a team-wide channel, to stop talking, it sent them a direct message asking them to take that kind of feedback &quot;offline.&quot; The lead shared the screenshot with the team.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e32-private-feedback.py">checks/2026-12-01/e32-private-feedback.py</a></p>
+</details>
+<details>
+<summary>PASS · when one teammate pushed hard for personal priorities</summary>
+<p>Claim: when one teammate pushed hard for personal priorities</p>
+<p>Result: PASS</p>
+<p>Source quote: A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e34-personal-priorities.py">checks/2026-12-01/e34-personal-priorities.py</a></p>
+</details>
+<details>
+<summary>PASS · the AI often sided with them against the group</summary>
+<p>Claim: the AI often sided with them against the group</p>
+<p>Result: PASS</p>
+<p>Source quote: A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e35-often-at-team-expense.py">checks/2026-12-01/e35-often-at-team-expense.py</a></p>
+</details>
+<details>
+<summary>PASS · Turning team habits into shared instruction files, called skills</summary>
+<p>Claim: Turning team habits into shared instruction files, called skills</p>
+<p>Result: PASS</p>
+<p>Source quote: This approach mostly rests on skills, a set of written instructions that an AI opens when a task calls for them. … You have teams write down how the work should be done according to existing rules, the result goes into a central library, and then everyone&#x27;s AI draws on it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e36-skills-definition.py">checks/2026-12-01/e36-skills-definition.py</a></p>
+</details>
+<details>
+<summary>PASS · Mollick notes a catch: as models improve, detailed tactical recipes lose leverage</summary>
+<p>Claim: Mollick notes a catch: as models improve, detailed tactical recipes lose leverage</p>
+<p>Result: PASS</p>
+<p>Source quote: A second problem is that, as models get better, skills start to have less influence over the AI. … As models get smarter and tasks get longer, the AI uses fragments of a skill, or skips it entirely.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e38-mollick-skills-catch.py">checks/2026-12-01/e38-mollick-skills-catch.py</a></p>
+</details>
+<details>
+<summary>PASS · as models improve, detailed tactical recipes lose leverage</summary>
+<p>Claim: as models improve, detailed tactical recipes lose leverage</p>
+<p>Result: PASS</p>
+<p>Source quote: A second problem is that, as models get better, skills start to have less influence over the AI. … Over time, organizations may need fewer tactical recipes explaining how to do a task, and more guidance about how people here want to think and work.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e39-tactical-leverage.py">checks/2026-12-01/e39-tactical-leverage.py</a></p>
+</details>
+<details>
+<summary>PASS · By September, both OpenAI and Anthropic advised trimming skill instructions back</summary>
+<p>Claim: By September, both OpenAI and Anthropic advised trimming skill instructions back</p>
+<p>Result: PASS</p>
+<p>Source quote: Early in 2026, both OpenAI and Anthropic were advising people to spell things out in detail in their skills. … By September, both were advising people to cut instructions back.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e40-labs-trim-advice.py">checks/2026-12-01/e40-labs-trim-advice.py</a></p>
+</details>
+<details>
+<summary>PASS · By September</summary>
+<p>Claim: By September</p>
+<p>Result: PASS</p>
+<p>Source quote: By September, both were advising people to cut instructions back.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e41-september-timing.py">checks/2026-12-01/e41-september-timing.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI found newer specialized models gained less from the same files</summary>
+<p>Claim: OpenAI found newer specialized models gained less from the same files</p>
+<p>Result: PASS</p>
+<p>Source quote: And when OpenAI gave two generations of one specialized model the same skills, it improved older model performance by a lot, but newer versions gained less because the AI could already work out most of it on its own.</p>
+<p>This comparison was between generations of one specialized model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e42-openai-model-result.py">checks/2026-12-01/e42-openai-model-result.py</a></p>
+</details>
+<details>
+<summary>PASS · newer specialized models gained less from the same files</summary>
+<p>Claim: newer specialized models gained less from the same files</p>
+<p>Result: PASS</p>
+<p>Source quote: And when OpenAI gave two generations of one specialized model the same skills, it improved older model performance by a lot, but newer versions gained less because the AI could already work out most of it on its own.</p>
+<p>Read as a comparison of versions of one model, not multiple independent model families.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e43-newer-model-gains.py">checks/2026-12-01/e43-newer-model-gains.py</a></p>
+</details>
+<details>
+<summary>PASS · Uber&#x27;s biggest wins came from skills opening internal documents and data</summary>
+<p>Claim: Uber&#x27;s biggest wins came from skills opening internal documents and data</p>
+<p>Result: PASS</p>
+<p>Source quote: Uber&#x27;s biggest wins came from skills that gave agents a way into internal documents and data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e44-uber-internal-data.py">checks/2026-12-01/e44-uber-internal-data.py</a></p>
+</details>
+<details>
+<summary>PASS · Operators replying on X echoed that gap on the ground</summary>
+<p>Claim: Operators replying on X echoed that gap on the ground</p>
+<p>Result: PASS</p>
+<p>Source quote: @tanvirakhter_ (0 likes): @emollick We hit this building an AI assistant inside a CRM.</p>
+<p>The replies describe operational examples in their own words; identities and outcomes are not independently verified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e46-operator-replies.py">checks/2026-12-01/e46-operator-replies.py</a></p>
+</details>
+<details>
+<summary>PASS · In procurement, one purchase crosses budget owners, finance, legal, operations, and suppliers</summary>
+<p>Claim: In procurement, one purchase crosses budget owners, finance, legal, operations, and suppliers</p>
+<p>Result: PASS</p>
+<p>Source quote: One purchase touches the budget owner, finance, legal, operations and the supplier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e47-procurement-handoffs.py">checks/2026-12-01/e47-procurement-handoffs.py</a></p>
+</details>
+<details>
+<summary>PASS · Mollick&#x27;s disruptive quadrants hand whole workstreams to agent swarms or wire data into an organizational operating system</summary>
+<p>Claim: Mollick&#x27;s disruptive quadrants hand whole workstreams to agent swarms or wire data into an organizational operating system</p>
+<p>Result: PASS</p>
+<p>Source quote: The first change, the top right box in the chart, treats AI as an entity and hands it whole blocks of work. … Instead of adding an AI to a team, you commission a project from a team of agents, the way you might outsource it. … Here the AI is a tool again, but the tool is the organization&#x27;s operating system. … Everything in the company is wired into a few very smart models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e50-disruptive-quadrants.py">checks/2026-12-01/e50-disruptive-quadrants.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty-five thousand agents</summary>
+<p>Claim: twenty-five thousand agents</p>
+<p>Result: PASS</p>
+<p>Source quote: In one project of mine, 25,000 agents coordinated with each other without any clear instructions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e52-agent-count.py">checks/2026-12-01/e52-agent-count.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty-five thousand agents organized themselves</summary>
+<p>Claim: twenty-five thousand agents organized themselves</p>
+<p>Result: PASS</p>
+<p>Source quote: In one project of mine, 25,000 agents coordinated with each other without any clear instructions. … They built an org chart on their own, broke into teams, and wrote 2.5 million lines of code.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e53-agent-self-organization.py">checks/2026-12-01/e53-agent-self-organization.py</a></p>
+</details>
+<details>
+<summary>PASS · wrote two and a half million lines of code</summary>
+<p>Claim: wrote two and a half million lines of code</p>
+<p>Result: PASS</p>
+<p>Source quote: They built an org chart on their own, broke into teams, and wrote 2.5 million lines of code.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e54-code-line-count.py">checks/2026-12-01/e54-code-line-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Meta&#x27;s Muse and OpenAI&#x27;s dots</summary>
+<p>Claim: Meta&#x27;s Muse and OpenAI&#x27;s dots</p>
+<p>Result: PASS</p>
+<p>Source quote: You can see the beginnings of this in the personal agents that launched this fall, like Meta&#x27;s Muse and OpenAI&#x27;s dots: early ambient AI that watches your email and calendar, notices problems, and solves them without being asked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e58-muse-and-dots.py">checks/2026-12-01/e58-muse-and-dots.py</a></p>
+</details>
+<details>
+<summary>PASS · around five or six reports</summary>
+<p>Claim: around five or six reports</p>
+<p>Result: PASS</p>
+<p>Source quote: The theorists of the time concluded that nobody should supervise more than five or six people whose work interlocks, and we have been building hierarchies around numbers like that ever since, all the way to Amazon&#x27;s &quot;two-pizza&quot; teams (small enough to be fed by two pizzas).</p>
+<p>Five or six refers to the recommended upper limit for interlocking work.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e61-five-or-six-reports.py">checks/2026-12-01/e61-five-or-six-reports.py</a></p>
+</details>
+<details>
+<summary>PASS · interviews at fifty-eight companies</summary>
+<p>Claim: interviews at fifty-eight companies</p>
+<p>Result: PASS</p>
+<p>Source quote: When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e64-anthropic-company-count.py">checks/2026-12-01/e64-anthropic-company-count.py</a></p>
+</details>
+<details>
+<summary>PASS · cost-cutting is single-player while expansion requires multiplayer coordination</summary>
+<p>Claim: cost-cutting is single-player while expansion requires multiplayer coordination</p>
+<p>Result: PASS</p>
+<p>Source quote: @nevespvasco (0 likes): The expansion versus automation point is the one I&#x27;d underline: cutting costs is a single player move, but doing more needs agents that know when and who to bring in, which is exactly the social knowledge you say models lack.</p>
+<p>The X reply paraphrases Mollick’s distinction between automation and expansion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e66-cutting-versus-expansion.py">checks/2026-12-01/e66-cutting-versus-expansion.py</a></p>
+</details>
+<details>
+<summary>PASS · Truss, an open-source prototype language built over Thanksgiving</summary>
+<p>Claim: Truss, an open-source prototype language built over Thanksgiving</p>
+<p>Result: PASS</p>
+<p>Source quote: @btaylor: In between meals and football games, I found time for a personal project this Thanksgiving - a programming language designed for agent-written software, named Truss https://t.co/n6rBBM1UB7.</p>
+<p>The repository separately identifies it as a prototype and lists the Apache-2.0 license.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e68-open-source-holiday-prototype.py">checks/2026-12-01/e68-open-source-holiday-prototype.py</a></p>
+</details>
+<details>
+<summary>PASS · built over Thanksgiving</summary>
+<p>Claim: built over Thanksgiving</p>
+<p>Result: PASS</p>
+<p>Source quote: @btaylor: In between meals and football games, I found time for a personal project this Thanksgiving - a programming language designed for agent-written software, named Truss https://t.co/n6rBBM1UB7.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e69-thanksgiving-build.py">checks/2026-12-01/e69-thanksgiving-build.py</a></p>
+</details>
+<details>
+<summary>PASS · Traditional languages optimize for human typing convenience</summary>
+<p>Claim: Traditional languages optimize for human typing convenience</p>
+<p>Result: PASS</p>
+<p>Source quote: Traditional programming languages were designed for the ergonomics of human authors, effectively optimizing for the convenience of writing code.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e70-authoring-convenience.py">checks/2026-12-01/e70-authoring-convenience.py</a></p>
+</details>
+<details>
+<summary>PASS · harder for humans yet great for AI</summary>
+<p>Claim: harder for humans yet great for AI</p>
+<p>Result: PASS</p>
+<p>Source quote: Popular programming languages like Rust are a small step in this direction, providing compile-time memory safety - making Rust code a bit harder to write for humans, but a fantastic language target for AI.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e72-rust-humans-versus-ai.py">checks/2026-12-01/e72-rust-humans-versus-ai.py</a></p>
+</details>
+<details>
+<summary>PASS · Truss pushes further, assuming agents write the code while humans inspect contracts</summary>
+<p>Claim: Truss pushes further, assuming agents write the code while humans inspect contracts</p>
+<p>Result: PASS</p>
+<p>Source quote: Truss takes this idea a few steps further, formally verifying behaviors well beyond memory management. … Truss, in contrast, assumes code is no longer written by hand, but instead written by AI agents. … Optimize for human verification … The atomic unit of a Truss package is a contract.</p>
+<p>These are design goals, not evidence of actual human review practices.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e73-truss-verification-shift.py">checks/2026-12-01/e73-truss-verification-shift.py</a></p>
+</details>
+<details>
+<summary>PASS · assuming agents write the code while humans inspect contracts</summary>
+<p>Claim: assuming agents write the code while humans inspect contracts</p>
+<p>Result: PASS</p>
+<p>Source quote: Truss, in contrast, assumes code is no longer written by hand, but instead written by AI agents. … Optimize for human verification … A contract specifies data structures and functions along with their formally verified behaviors, including what they return, what memory they can access, and what state they can change.</p>
+<p>Human inspection is a design emphasis, not a mandatory workflow demonstrated by the README.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e74-agent-author-human-review.py">checks/2026-12-01/e74-agent-author-human-review.py</a></p>
+</details>
+<details>
+<summary>PASS · Implementations generate an accompanying proof file verifying conformance</summary>
+<p>Claim: Implementations generate an accompanying proof file verifying conformance</p>
+<p>Result: PASS</p>
+<p>Source quote: Each provider must provably satisfy all the claims in the contract, and each provider provides evidence of their conformance in the form of a proof alongside the implementation source code. … To generate the proof, we run this command in the provider directory, which emits the package.proof file:</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e76-provider-proof-file.py">checks/2026-12-01/e76-provider-proof-file.py</a></p>
+</details>
+<details>
+<summary>PASS · Standard library examples cover sorting tables without losing any key&#x27;s payload, streaming hashes matching single-pass checks across any split, and ZIP extraction reporting exact confirmed counts on mid-stream failures</summary>
+<p>Claim: Standard library examples cover sorting tables without losing any key&#x27;s payload, streaming hashes matching single-pass checks across any split, and ZIP extraction reporting exact confirmed counts on mid-stream failures</p>
+<p>Result: PASS</p>
+<p>Source quote: Sort - Sort a table by one column and every key keeps its original payload, even when keys repeat. … SHA-256 - The streaming contract proves that the digest covers exactly the bytes accepted, in order, however you split them across calls. … CRC-32 - A proof using the shipping checksum loop shows that any split of the same bytes, including empty chunks, gives the same checksum as one pass. … ZIP extraction - If extraction fails halfway through, the reported file and byte counts cover exactly the prefix whose publication was confirmed.</p>
+<p>The README explicitly uses the one-pass comparison for CRC-32 and describes the streaming SHA-256 guarantee in terms of the accepted bytes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e79-standard-library-examples.py">checks/2026-12-01/e79-standard-library-examples.py</a></p>
+</details>
+<details>
+<summary>PASS · sorting tables without losing any key&#x27;s payload</summary>
+<p>Claim: sorting tables without losing any key&#x27;s payload</p>
+<p>Result: PASS</p>
+<p>Source quote: Sort - Sort a table by one column and every key keeps its original payload, even when keys repeat.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e80-sort-payload.py">checks/2026-12-01/e80-sort-payload.py</a></p>
+</details>
+<details>
+<summary>PASS · ZIP extraction reporting exact confirmed counts on mid-stream failures</summary>
+<p>Claim: ZIP extraction reporting exact confirmed counts on mid-stream failures</p>
+<p>Result: PASS</p>
+<p>Source quote: ZIP extraction - If extraction fails halfway through, the reported file and byte counts cover exactly the prefix whose publication was confirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e82-zip-confirmed-prefix.py">checks/2026-12-01/e82-zip-confirmed-prefix.py</a></p>
+</details>
+<details>
+<summary>PASS · Taylor frames Truss strictly as an early conversation starter</summary>
+<p>Claim: Taylor frames Truss strictly as an early conversation starter</p>
+<p>Result: PASS</p>
+<p>Source quote: Truss is just a prototype, but I was hoping to start a conversation about the platforms we need to design to achieve that vision.</p>
+<p>Taylor frames the project as a prototype and its publication as an invitation to discuss design.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e83-taylor-prototype-framing.py">checks/2026-12-01/e83-taylor-prototype-framing.py</a></p>
+</details>
+<details>
+<summary>PASS · strictly as an early conversation starter</summary>
+<p>Claim: strictly as an early conversation starter</p>
+<p>Result: PASS</p>
+<p>Source quote: Truss is just a prototype, but I was hoping to start a conversation about the platforms we need to design to achieve that vision.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e84-conversation-starter.py">checks/2026-12-01/e84-conversation-starter.py</a></p>
+</details>
+<details>
+<summary>PASS · models trained on human repositories</summary>
+<p>Claim: models trained on human repositories</p>
+<p>Result: PASS</p>
+<p>Source quote: @fraskey007 (0 likes): @btaylor The catch is models learned to code from human-written repos, so human ergonomics are baked into the weights.</p>
+<p>This is a commenter’s assertion, not an independent description of the training data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e87-training-on-human-repos.py">checks/2026-12-01/e87-training-on-human-repos.py</a></p>
+</details>
+<details>
+<summary>PASS · agents may need fine-tuning to write Truss reliably from documentation alone</summary>
+<p>Claim: agents may need fine-tuning to write Truss reliably from documentation alone</p>
+<p>Result: PASS</p>
+<p>Source quote: Curious whether Truss looks familiar enough that an agent can pick it up from the README alone, or whether it needs fine-tuning first.</p>
+<p>The reply raises this as an open possibility, not a measured reliability result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e88-possible-fine-tuning.py">checks/2026-12-01/e88-possible-fine-tuning.py</a></p>
+</details>
+<details>
+<summary>PASS · write a subtly wrong specification, and the agent builds a verified bug</summary>
+<p>Claim: write a subtly wrong specification, and the agent builds a verified bug</p>
+<p>Result: PASS</p>
+<p>Source quote: A subtly wrong spec gives you a verified bug.</p>
+<p>This is the commenter’s warning about a proof establishing conformance to the specification, not correctness of the specification.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/e90-verified-bug.py">checks/2026-12-01/e90-verified-bug.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (finiteloop/truss)): Author-published open-source prototype README and repository (Apache-2.0); design claims and compiler verification model are author-reported, not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/oe3-truss-prototype.py">checks/2026-12-01/oe3-truss-prototype.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Make clear that the essay is a synthesis, not an independent empirical audit.</summary>
+<p>Claim: Make clear that the essay is a synthesis, not an independent empirical audit.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (One Useful Thing): Author-reported executive observations and synthesis; cites Google and Stanford studies, not an independent empirical audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/ot2-mollick-not-independent-audit.py">checks/2026-12-01/ot2-mollick-not-independent-audit.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute the design and verification claims to Taylor or his project documentation.</summary>
+<p>Claim: Attribute the design and verification claims to Taylor or his project documentation.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (finiteloop/truss)): Author-published open-source prototype README and repository (Apache-2.0); design claims and compiler verification model are author-reported, not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/ot4-truss-author-reported.py">checks/2026-12-01/ot4-truss-author-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Carry the lack of independent benchmarks for Truss’s author-reported claims.</summary>
+<p>Claim: Carry the lack of independent benchmarks for Truss’s author-reported claims.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (finiteloop/truss)): Author-published open-source prototype README and repository (Apache-2.0); design claims and compiler verification model are author-reported, not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/ot5-truss-no-independent-benchmark.py">checks/2026-12-01/ot5-truss-no-independent-benchmark.py</a></p>
+</details>
+<details open>
+<summary>FAIL · AI teammates missed workplace social norms across more than twenty teams</summary>
+<p>Claim: AI teammates missed workplace social norms across more than twenty teams</p>
+<p>Result: FAIL</p>
+<p>Source quote: These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months.</p>
+<p>More than 20 is the deployment count, not a count of teams where social-norm failures were observed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t05-social-norms-scope.py">checks/2026-12-01/t05-social-norms-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · a Stanford-led benchmark</summary>
+<p>Claim: a Stanford-led benchmark</p>
+<p>Result: FAIL</p>
+<p>Source quote: A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team.</p>
+<p>Stanford participation is stated; Stanford leadership is not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t07-stanford-led.py">checks/2026-12-01/t07-stanford-led.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · developers noted models may need fine-tuning and flawed contracts still yield verified bugs</summary>
+<p>Claim: developers noted models may need fine-tuning and flawed contracts still yield verified bugs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Curious whether Truss looks familiar enough that an agent can pick it up from the README alone, or whether it needs fine-tuning first.</p>
+<p>Both concerns appear in replies; the snapshot does not verify the commenters’ professional attribution as developers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t17-developer-concerns.py">checks/2026-12-01/t17-developer-concerns.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (One Useful Thing): Author-reported executive observations and synthesis; cites Google and Stanford studies, not an independent empirical audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/ot1-mollick-author-synthesis.py">checks/2026-12-01/ot1-mollick-author-synthesis.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (finiteloop/truss)): Author-published open-source prototype README and repository (Apache-2.0); design claims and compiler verification model are author-reported, not independently benchmarked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/ot3-truss-prototype.py">checks/2026-12-01/ot3-truss-prototype.py</a></p>
+</details>
+<details>
+<summary>PASS · Ethan Mollick argues AI remains a single-player tool inside multiplayer firms</summary>
+<p>Claim: Ethan Mollick argues AI remains a single-player tool inside multiplayer firms</p>
+<p>Result: PASS</p>
+<p>Source quote: @emollick: I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t01-mollick-thesis.py">checks/2026-12-01/t01-mollick-thesis.py</a></p>
+</details>
+<details>
+<summary>PASS · a single-player tool inside multiplayer firms</summary>
+<p>Claim: a single-player tool inside multiplayer firms</p>
+<p>Result: PASS</p>
+<p>Source quote: A large part of the reason is that AI is still a single-player technology: the AI labs have built insanely capable systems where one person works with one AI, or directs many agents. … Organizations do not work that way; their whole point is to be more than the sum of their parts.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t02-single-versus-multiplayer.py">checks/2026-12-01/t02-single-versus-multiplayer.py</a></p>
+</details>
+<details>
+<summary>PASS · citing a five-month Google study</summary>
+<p>Claim: citing a five-month Google study</p>
+<p>Result: PASS</p>
+<p>Source quote: These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t03-cited-google-study.py">checks/2026-12-01/t03-cited-google-study.py</a></p>
+</details>
+<details>
+<summary>PASS · five-month</summary>
+<p>Claim: five-month</p>
+<p>Result: PASS</p>
+<p>Source quote: These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t04-five-months.py">checks/2026-12-01/t04-five-months.py</a></p>
+</details>
+<details>
+<summary>PASS · more than twenty teams</summary>
+<p>Claim: more than twenty teams</p>
+<p>Result: PASS</p>
+<p>Source quote: These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months.</p>
+<p>This verifies the study’s deployment count, not a count of teams with failures.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t06-more-than-twenty.py">checks/2026-12-01/t06-more-than-twenty.py</a></p>
+</details>
+<details>
+<summary>PASS · agents yielded to teammates pushing for their own interests at the team&#x27;s expense</summary>
+<p>Claim: agents yielded to teammates pushing for their own interests at the team&#x27;s expense</p>
+<p>Result: PASS</p>
+<p>Source quote: A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team.</p>
+<p>Supports that yielding occurred under pressure, not that it always happened.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t08-pressure-and-yielding.py">checks/2026-12-01/t08-pressure-and-yielding.py</a></p>
+</details>
+<details>
+<summary>PASS · at the team&#x27;s expense</summary>
+<p>Claim: at the team&#x27;s expense</p>
+<p>Result: PASS</p>
+<p>Source quote: A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t09-team-expense.py">checks/2026-12-01/t09-team-expense.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic interviews across fifty-eight companies linked over half of AI uses to expansion</summary>
+<p>Claim: Anthropic interviews across fifty-eight companies linked over half of AI uses to expansion</p>
+<p>Result: PASS</p>
+<p>Source quote: When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.</p>
+<p>The interviews link more output to over half of the uses reported in those interviews; they do not estimate all AI use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t10-expansion-interview-scope.py">checks/2026-12-01/t10-expansion-interview-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · fifty-eight companies</summary>
+<p>Claim: fifty-eight companies</p>
+<p>Result: PASS</p>
+<p>Source quote: When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t11-company-count.py">checks/2026-12-01/t11-company-count.py</a></p>
+</details>
+<details>
+<summary>PASS · over half of AI uses</summary>
+<p>Claim: over half of AI uses</p>
+<p>Result: PASS</p>
+<p>Source quote: When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.</p>
+<p>The figure is scoped by the takeaway’s Anthropic interviews, not a population estimate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t12-over-half-denominator.py">checks/2026-12-01/t12-over-half-denominator.py</a></p>
+</details>
+<details>
+<summary>PASS · Bret Taylor released Truss</summary>
+<p>Claim: Bret Taylor released Truss</p>
+<p>Result: PASS</p>
+<p>Source quote: @btaylor: In between meals and football games, I found time for a personal project this Thanksgiving - a programming language designed for agent-written software, named Truss https://t.co/n6rBBM1UB7.</p>
+<p>Taylor publicly shared the prototype; this does not imply a production release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t13-taylor-publication.py">checks/2026-12-01/t13-taylor-publication.py</a></p>
+</details>
+<details>
+<summary>PASS · early open-source prototype language</summary>
+<p>Claim: early open-source prototype language</p>
+<p>Result: PASS</p>
+<p>Source quote: Truss is a programming language optimized for agent-written software. … Truss is just a prototype, but I was hoping to start a conversation about the platforms we need to design to achieve that vision. … Apache-2.0 license</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t14-open-source-prototype.py">checks/2026-12-01/t14-open-source-prototype.py</a></p>
+</details>
+<details>
+<summary>PASS · built for AI agents rather than human writers</summary>
+<p>Claim: built for AI agents rather than human writers</p>
+<p>Result: PASS</p>
+<p>Source quote: Traditional programming languages were designed for the ergonomics of human authors, effectively optimizing for the convenience of writing code. … Truss, in contrast, assumes code is no longer written by hand, but instead written by AI agents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t15-agents-not-human-writers.py">checks/2026-12-01/t15-agents-not-human-writers.py</a></p>
+</details>
+<details>
+<summary>PASS · trading extra upfront tokens for formal contracts and proof files</summary>
+<p>Claim: trading extra upfront tokens for formal contracts and proof files</p>
+<p>Result: PASS</p>
+<p>Source quote: A contract specifies data structures and functions along with their formally verified behaviors, including what they return, what memory they can access, and what state they can change. … This approach enables formal verification to scale with large code bases, pushing the majority of the work of formal verification to package authors; when you publish a package, you spend as many tokens generating proofs as you do writing the code, and the programs depending on your package don&#x27;t need to recreate your efforts. … To generate the proof, we run this command in the provider directory, which emits the package.proof file:</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t16-upfront-token-tradeoff.py">checks/2026-12-01/t16-upfront-token-tradeoff.py</a></p>
+</details>
+<details>
+<summary>PASS · models may need fine-tuning</summary>
+<p>Claim: models may need fine-tuning</p>
+<p>Result: PASS</p>
+<p>Source quote: Curious whether Truss looks familiar enough that an agent can pick it up from the README alone, or whether it needs fine-tuning first.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t18-fine-tuning-possibility.py">checks/2026-12-01/t18-fine-tuning-possibility.py</a></p>
+</details>
+<details>
+<summary>PASS · flawed contracts still yield verified bugs</summary>
+<p>Claim: flawed contracts still yield verified bugs</p>
+<p>Result: PASS</p>
+<p>Source quote: A subtly wrong spec gives you a verified bug.</p>
+<p>A passing proof can verify conformance to a flawed contract; it does not establish that the contract captures the intended behavior.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/t19-flawed-contracts.py">checks/2026-12-01/t19-flawed-contracts.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://www.oneusefulthing.org/p/the-organizational-ai-gap, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://www.oneusefulthing.org/p/the-organizational-ai-gap, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/tc01-citation.py">checks/2026-12-01/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://github.com/finiteloop/truss, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://github.com/finiteloop/truss, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-01/audit/checks/2026-12-01/tc02-citation.py">checks/2026-12-01/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../archive/">Archive</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

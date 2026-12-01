@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "urls": [
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://x.com/emollick/status/2127528579454107995",
+    "https://github.com/finiteloop/truss",
+    "https://x.com/btaylor/status/2127403713572806907"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "The organizational AI gap: single-player tools in multiplayer firms",
+      "outlets": [
+        "One Useful Thing",
+        "X"
+      ],
+      "urls": [
+        "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "https://x.com/emollick/status/2127528579454107995"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 2,
+      "title": "Truss: a programming language designed for AI agents, not human authors",
+      "outlets": [
+        "GitHub (finiteloop/truss)",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/finiteloop/truss",
+        "https://x.com/btaylor/status/2127403713572806907"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}

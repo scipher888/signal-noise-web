@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-01",
+ "bundle_sha256": "bef028d14dbe5f5786caa049f07839a40c91ffe9081bc0846ba017be355cb554",
+ "sources": {
+  "primary-mollick-organizational-ai-gap": {
+   "file": "primary-mollick-organizational-ai-gap.txt",
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "title": "The Organizational AI Gap",
+   "kind": "primary",
+   "sha256": "0b8c17df69b4507beda54580e65b0767a6e85c9e4e59f3bbf9283625d7d36d7f"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2127528579454107995",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "2b1f91fd05d706703c3ead52c8f233dc5291660267e66adf10d630f9ff617e7d"
+  },
+  "primary-btaylor-truss-agent-language": {
+   "file": "primary-btaylor-truss-agent-language.txt",
+   "url": "https://github.com/finiteloop/truss",
+   "title": "Truss is a programming language designed for agent-written software",
+   "kind": "primary",
+   "sha256": "628e1adac9c36670aff11f3324b4d176d761ea58006280bdc6105cba156106d6"
+  },
+  "x-btaylor": {
+   "file": "x-btaylor.txt",
+   "url": "https://x.com/btaylor/status/2127403713572806907",
+   "title": "X post by @btaylor (Bret Taylor)",
+   "kind": "x_post",
+   "sha256": "a26b3b3286c1c536fd074f7fb06db5619dd87e9f0e0c8d562424438a7b06b90f"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-01/audit/sources/2026-12-01/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "964eb682a3cb95d8727aede54c601d694813560b6a4d04bf22d1302f1d51f48e"
+  }
+ }
+}

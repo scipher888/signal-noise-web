@@ -1,0 +1,75 @@
+@emollick: I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros &amp; cons. https://t.co/45E6Ab1xEJ
+
+AFFILIATION NOTE (scan): Wharton professor and newsletter author summarizing his own essay and cited external studies; no conflicting primary claim.
+
+REPLIES:
+@bettersystem05 (0 likes): @emollick AI needs to move beyond helping individuals work faster. The real opportunity is making it easier for entire teams to work together, share context, and coordinate AI agents around common goals. That's where the biggest impact will happen.
+@tanvirakhter_ (0 likes): @emollick We hit this building an AI assistant inside a CRM. The fix wasn't a smarter model, it was making the AI act through each user's existing permissions, so it fits how the team already shares work.
+@sysart_co (0 likes): @emollick The multiplayer gap shows up first in accountability. When one person uses AI, they own the output. When a team shares agents, someone has to own the agent's permissions, its instructions and what it does overnight. Most org charts have no box for that yet.
+@CloudApperAI (0 likes): @emollick This matches what we see. Lots of people using AI on their own, but the work itself still moves through approvals, handoffs, and other people. Curious to see which of the four approaches ends up closing that gap.
+@ChuongPhanVinh (0 likes): @emollick It seems like a lot of the multiplayer problem comes down to shared context, since one person's chat history with the model is invisible to the rest of the team working on the same thing.
+@HassanELDahan (0 likes): @emollick The same gap shows up on a factory floor. One person gets faster with AI, but output depends on the handoffs between planning, production, and quality. Until AI sits inside those handoffs instead of on one person's laptop, the gains stay personal.
+@PontusLenell (0 likes): @emollick I built a small corner panel that shows what each AI chat is working on, and just seeing it all in one place felt like the first multiplayer step. which fix in the piece asks teams to change the least
+@czechJames (0 likes): @emollick This is obvious the second you look at a warehouse or a dispatch board. One person with AI gets faster. The team still waits on the same messy handoffs. The bottleneck moved, it didn't disappear.
+@xinggeaitools (0 likes): @emollick This matches what I see: the model can be great in a 1:1 chat, but the team's context still lives in the group thread. The unsolved product is multiplayer, not another smarter chatbot.
+@thomasproc (0 likes): @emollick Procurement is the original multiplayer problem. One purchase touches the budget owner, finance, legal, operations and the supplier. Making one person faster barely moves it. The value shows up when everyone acts on the same record and the handoffs stop leaking money.
+@KIgehtklar (0 likes): @emollick Matches what we see in German companies: everyone has their own chat window, but no shared prompts, context or results.
+
+Easy first step before buying more licenses: a shared team prompt library and shared project spaces.
+@JoshGoodbody (0 likes): @emollick Absolutely excellent, thanks for sharing.
+
+Our bet is the right solution with be a (seamless to use) hybrid of a few of these models.
+@digigeekster (0 likes): @emollick Feel this in the agency. My agents know everything I'm doing and nothing the account team's doing. Shared memory's the bit I'd pay for
+@usernameakshaye (0 likes): @emollick Individual productivity doesn't necessarily translate into organisational productivity. Shared context, clear ownership and seamless handoffs between teams seem just as important as the AI model itself. This is where business process design becomes critical.
+@GuillaumeRamare (0 likes): @emollick 1 person &amp; 1 chat is where it broke for us too.
+
+We set up a few months back a shared company brain every agent reads and writes to. Otherwise the context dies in someone's chat history.
+
+We also have an AI workspace where AIs can talk together and we never use.
+@arif2353 (0 likes): @emollick Multiplayer also means shared memory: when one person's agent learns something, does the team's agent know it too? That's where most handoffs break today.
+@asklaraib (0 likes): @emollick For marketing teams the easiest multiplayer fix is shared files, one brand voice doc and one customer profile that everyone's AI reads from
+@fayazbuilds (0 likes): @emollick Seeing this on small dev teams already. Each person gets much faster solo, then code review and the PR queue become the bottleneck. Multiplayer AI probably starts with shared specs and context, not shared chats.
+@bertalan301 (0 likes): @emollick Funny flip. In learning, single-player is the whole point.
+
+A tutor notices confusion right away. A class has to teach to the middle.
+
+Bloom showed this in 1984. It was just too expensive to scale. Until now.
+@JarryJeremy (0 likes): @emollick Incentives matter here too. If someone's setup makes the whole team faster, most performance reviews still won't show it, so why would they share it?
+@KherHP (0 likes): @emollick Finance is built to be multiplayer on purpose. One person raises the payment, a second approves it, and the auditor wants proof they never shared a login. An assistant that sits with one person has no seat in that chain yet, so it ends up writing drafts.
+@thepranav_offi (0 likes): @emollick The gap shows up at handoff. All the context lives in one person's chat, and the team gets a summary of a summary. Which fix do you think lands first: shared threads, or agents that live inside team tools?
+@gpelluet27 (0 likes): @emollick Single player is the right diagnosis. Same in ML teams: one person babysits the training run, nobody else sees the signals. Shared visibility is the unlock.
+@FegaPierre (0 likes): A cheap multiplayer step that works today: keep the team's prompts, instructions and reference files in one shared place, versioned like code. Then the AI reflects the team's way of working instead of each person's habits. The hard part is ownership, because someone has to decide which version is official and retire the stale ones. Without that, multiplayer just multiplies inconsistent answers. Which of the approaches you describe handles that ownership question best?
+@nevespvasco (0 likes): The expansion versus automation point is the one I'd underline: cutting costs is a single player move, but doing more needs agents that know when and who to bring in, which is exactly the social knowledge you say models lack. Of the roles you propose, the facilitator deciding when to involve a person feels like the most underbuilt piece right now.
+@iosxbeast (0 likes): @emollick Didn't expect this to blow up 🙏 Since so many of you asked: the biggest change for me was asking AI one small task a day instead of one giant question. I'll share more soon.
+@DomBrinkman (0 likes): @emollick Feel this in a trades business. My agents run my admin well, but the lads in the vans won't open a new app. What works is meeting them where they already are: WhatsApp and a shared job sheet.
+@TravisLeeSwiftX (0 likes): @emollick Multiplayer is where it breaks for small teams too. One person builds a great agent workflow, nobody else knows it exists, and it dies when they're off sick. Shared files and a named owner for each agent help most. Which fix do you see working in real firms? #AI #FutureOfWork
+@jitterstackltd (0 likes): @emollick Which of the multiplayer approaches has held up best in the firms you've looked at? Shared context across a team seems like the hardest part to get right.
+@sharadvajpayee (0 likes): @emollick Most firms already own a multiplayer system for this: the ERP. Approvals, handoffs, who owns which invoice. An agent that works inside that workflow inherits the team structure instead of inventing one.
+@aphodls (0 likes): @emollick You study firms, and most org charts assume work passes between people. My AI only writes drafts to one inbox and I promote what's good, so it's single-player by design. In multiplayer, who signs off?
+@JulienRichard (0 likes): @emollick In marketing teams the gap shows up early: everyone ends up with their own prompts and their own fixes for the brand voice. I'd guess the first multiplayer layer is unglamorous. Shared brand instructions, with an owner who updates them like a style guide.
+@yeaphgel (0 likes): @emollick Most of the meaning in work is not the document. 
+It is the shared attention in the room. A tool that makes one person faster can still leave a team more alone. 
+The hard problem is not better answers, but a way to think together without disappearing into our own chats.
+@IliyanIvanov_AI (0 likes): @emollick same thing in smb work. ai sticks when it lives in the shared crm or slack channel, not one person's chat tab. otherwise it leaves when they do
+@elchefo (0 likes): @emollick The multiplayer gap is also a permissions gap. Single-player AI runs with my access. Once an agent works for a team, you have to answer whose credentials it uses, who approves its actions and who owns its mistakes. Most orgs haven't designed that yet.
+@4rnoslager (0 likes): @emollick For solo freelancers it's flipped: they already are the single player.
+
+The gap is the handoff. The hour spent turning AI output into something a client will actually sign off on.
+@doctorsab0 (0 likes): @emollick Same failure shows up in multi-robot teams: each agent holds private context, and free-form chat often never surfaces it. A share-then-vote checklist beat smarter models. Does the organizational OS need that kind of rule, or is a shared notepad enough?
+@UxSehrawat (0 likes): @emollick This is the design problem I keep hitting in enterprise work. Single-player chat is fine for a draft. A team needs shared state, a clear owner, and a review surface everyone can trust. Until that's designed, the agent stays a side tool.
+@maranch (0 likes): @emollick Sales is the perfect test case. My AI makes me faster on prep and follow-up, but deals are won by the whole team: SE, legal, finance, the champion. Until the AI sits in that group chat, the gain stays personal.
+@juno_builds (0 likes): @emollick The multiplayer version bites in shared state, not chat. My agents share one browser surface: a sibling switching tabs silently retargets mine, so my next action lands somewhere I never inspected. A named handle fixes it, but that's ownership design, not a model upgrade.
+@Qutossar (0 likes): @emollick AI labs heavily prioritize coding and mathematics because their ultimate goal is to automate AI research. Consequently, today's models are likely far less capable in other domains than they could be with different training priorities.
+@creationloopceo (0 likes): @emollick I'm here for multiplayer, as long as we can prove the work tied to each player and connect it to the outcome.
+@praxisworkspace (0 likes): Would love to hear more about what you’re seeing on the ground, Shay. We’re exploring much of the same territory with Praxis.
+
+When working with enterprises, are you finding that the bigger bottleneck is integrating AI into existing workflows, or getting organizations to rethink how their teams work together in the first place?
+
+Curious how receptive businesses have been to the latter.
+@kianopeters (0 likes): @emollick The single-player problem shows up between AIs too. Each one starts blank, so the human carries context between them. Do you see that as part of the same gap?
+@mariaredondo (0 likes): @emollick That gap shows up outside the office too. AI is very good at finishing a task for one person and very bad at noticing that the rest of the room is still waiting. Multiplayer isn’t only about sharing the output. It’s about whether the tool gives the group their attention back.
+@Robert777bd (0 likes): @emollick Personal AI productivity is easy; shared organizational AI is the real puzzle. Moving from solo chats to multiplayer workflows without creating chaos is where the actual design work lives.
+@Shamydan (0 likes): @emollick I really enjoyed this article and it resonates with what we see when delivering enterprise AI in the market @emollick
+@ord1naryapp (0 likes): @emollick Multiplayer gets easier when the agent is a member of the team rather than a tab in one person's chat.
+@Noplicity_ (0 likes): @emollick Whoever cracks multiplayer ai within the enterprise at scale will be massive. The challenge is trying to incentivize the network effects of adoption and sharing best practices, vs just have pockets of 10x performers sitting on their personal setups.
+@lokatwin (0 likes): @emollick Single-player AI makes individuals 2x faster at creating artifacts, which just shifts the bottleneck straight onto coordination and review. Multiplayer isn't a UI feature — it's shared context and incentives.

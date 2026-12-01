@@ -1,0 +1,7 @@
+STORY: The organizational AI gap: single-player tools in multiplayer firms
+verification_status: author_reported
+framing (One Useful Thing): Author-reported executive observations and synthesis; cites Google and Stanford studies, not an independent empirical audit.
+
+STORY: Truss: a programming language designed for AI agents, not human authors
+verification_status: author_reported
+framing (GitHub (finiteloop/truss)): Author-published open-source prototype README and repository (Apache-2.0); design claims and compiler verification model are author-reported, not independently benchmarked.
