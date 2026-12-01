@@ -144,8 +144,9 @@ HEADLINE_OPTIONAL = frozenset({"headline"})
 # link; when absent, neither page renders that link. A hosted audit-short.mp4
 # still plays on the listing, the edition page, and the audit page without an
 # X URL.
-AUDIT_EDITION_OPTIONAL = frozenset({"headline", "audit_short_url"})
+AUDIT_EDITION_OPTIONAL = frozenset({"headline", "audit_short_url", "cartoon_short_url"})
 AUDIT_SHORT_URL_ERROR = "audit short url must be https://x.com/signalnoisepub/status/<id>"
+CARTOON_SHORT_URL_ERROR = "cartoon short url must be https://x.com/signalnoisepub/status/<id>"
 SHORT_X_HOSTS = {"x.com", "www.x.com"}
 SHORT_X_USER = "signalnoisepub"
 SHORT_STATUS_URL_ERROR = "short url must be https://x.com/signalnoisepub/status/<id>"
@@ -179,6 +180,7 @@ ROOT_AUDIT_REQUIRED_FILES = ("edition.json", "script.txt", "sources.json", "neon
 HOSTED_SHORTS = (
     ("daily", "daily-short.mp4", "daily-short.jpg", "daily_short_sha256", "Daily short"),
     ("audit", "audit-short.mp4", "audit-short.jpg", "audit_short_sha256", "Audit short"),
+    ("cartoon", "cartoon-short.mp4", "cartoon-short.jpg", "cartoon_short_sha256", "Cartoon short"),
 )
 HOSTED_SHORT_HASH_KEYS = frozenset(item[3] for item in HOSTED_SHORTS)
 ROOT_AUDIT_OPTIONAL_FILES = ("short.mp4", "headline.txt") + tuple(
@@ -1209,17 +1211,21 @@ def normalize_signalnoisepub_status_url(url, error=SHORT_STATUS_URL_ERROR):
 
 def validate_optional_audit_short_url(edition):
     """Absent or empty is fine. A present value must already be the normalized X status URL."""
-    if "audit_short_url" not in edition:
-        return
-    value = edition["audit_short_url"]
-    if value is None:
-        raise Hold(AUDIT_SHORT_URL_ERROR)
-    try:
-        normalized = normalize_signalnoisepub_status_url(value, AUDIT_SHORT_URL_ERROR)
-    except Hold:
-        raise Hold(AUDIT_SHORT_URL_ERROR)
-    if value != normalized:
-        raise Hold(AUDIT_SHORT_URL_ERROR)
+    for field, err in (
+        ("audit_short_url", AUDIT_SHORT_URL_ERROR),
+        ("cartoon_short_url", CARTOON_SHORT_URL_ERROR),
+    ):
+        if field not in edition:
+            continue
+        value = edition[field]
+        if value is None:
+            raise Hold(err)
+        try:
+            normalized = normalize_signalnoisepub_status_url(value, err)
+        except Hold:
+            raise Hold(err)
+        if value != normalized:
+            raise Hold(err)
 
 
 def render_audit_short_link(edition, shorts=None):
@@ -2239,11 +2245,12 @@ def load_hosted_shorts(directory, iso_date, edition, files, raw, spotify):
 
 
 def short_x_urls(edition):
-    """The posted X URLs for the daily and audit shorts, when recorded."""
+    """The posted X URLs for the hosted shorts, when recorded."""
     daily = edition.get("video_url")
     return {
         "daily": daily if type(daily) is str and is_x_post_url(daily) else None,
         "audit": edition.get("audit_short_url") or None,
+        "cartoon": edition.get("cartoon_short_url") or None,
     }
 
 

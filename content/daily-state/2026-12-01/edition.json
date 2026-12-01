@@ -43,7 +43,8 @@
     "episode_sha256": null,
     "short_sha256": null,
     "daily_short_sha256": "c6dc5b22ece9b8b7c310ec0e174186bf35e7db984160743a2a8cad7d5f36f6df",
-    "audit_short_sha256": "7e37fc58cb796a7d93b42594bc84b998fbc09d5b81bcb708c45f598ef7aa34d4"
+    "audit_short_sha256": "7e37fc58cb796a7d93b42594bc84b998fbc09d5b81bcb708c45f598ef7aa34d4",
+    "cartoon_short_sha256": "21f9a5c5f95ad96835b96f4f4561f1e62cbe6220ab6e0d0cb9b53cf2cb3dacc3"
   },
   "headline": "Why Solo AI Needs Multiplayer Teams and Code Contracts"
 }
