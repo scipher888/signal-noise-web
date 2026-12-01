@@ -325,6 +325,33 @@ class HostedShortsTest(unittest.TestCase):
         # The listing is refreshed by the next set-* call, not by prune itself.
         self.assertEqual(self.prune("2026-12-23"), [])
 
+    def test_website_only_cartoon_short_hosts_alongside_daily_and_audit_shorts(self):
+        self.set_both()
+        cartoon_bytes = MP4 + b"cartoon"
+        cartoon = self.repo.root / "cartoon.mp4"
+        cartoon.write_bytes(cartoon_bytes)
+        self.assertEqual(self.run_tool(
+            "set-cartoon-short", "--date", DATE, "--mp4", str(cartoon)), 0)
+        edition = self.edition()
+        self.assertNotIn("cartoon_short_url", edition)
+        self.assertEqual(edition["hashes"]["cartoon_short_sha256"], sha(cartoon_bytes))
+        self.assertEqual((self.repo.edition_dir() / "cartoon-short.mp4").read_bytes(), cartoon_bytes)
+        cartoon_src = f"/content/daily-state/{DATE}/cartoon-short.mp4"
+        page = self.page()
+        self.assertEqual(page.count("<video "), 3)
+        self.assertEqual(page.count(f'src="{cartoon_src}"'), 1)
+        self.assertIn("<figcaption>Cartoon short</figcaption>", page)
+        self.assertLess(page.index(AUDIT_SRC), page.index(cartoon_src))
+        # Audit page stays scoped to the audit short only.
+        audit = self.audit_page()
+        self.assertEqual(audit.count("<video "), 1)
+        self.assertNotIn("cartoon-short.mp4", audit)
+        # Rerun is a no-op.
+        before = (self.repo.edition_dir() / "edition.json").read_bytes()
+        self.assertEqual(self.run_tool(
+            "set-cartoon-short", "--date", DATE, "--mp4", str(cartoon)), 0)
+        self.assertEqual((self.repo.edition_dir() / "edition.json").read_bytes(), before)
+
 
 class PublishedShortsTest(unittest.TestCase):
     """The live repo: 2026-11-25 leads with both hosted shorts; older pages are untouched."""

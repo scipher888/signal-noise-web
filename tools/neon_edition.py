@@ -692,6 +692,91 @@ def set_audit_short_url(args):
     return 0
 
 
+def set_cartoon_short(args):
+    date = args.date
+    if not daily_state.is_real_date(date):
+        return fail("date is invalid")
+    url_arg = getattr(args, "url", None)
+    mp4_arg = getattr(args, "mp4", None)
+    if not url_arg and not mp4_arg:
+        return fail("set-cartoon-short requires --url or --mp4")
+    url = None
+    if url_arg:
+        try:
+            url = normalize_short_x_url(url_arg)
+        except daily_state.Hold as exc:
+            return fail(str(exc).replace("short url must be", "cartoon short url must be"))
+    dest = os.path.join(daily_state.content_root(REPO), date)
+    if not daily_state.directory_declares_root_audit(dest):
+        return fail("no daily audit edition for this date")
+    edition_path = os.path.join(dest, "edition.json")
+    try:
+        raw = daily_state.read_stable(edition_path)
+        edition = json.loads(raw.decode("utf-8"))
+    except (OSError, ValueError, UnicodeDecodeError, daily_state.Hold):
+        return fail("edition.json is missing or unreadable")
+    edition_rel = f"daily-state/{date}/index.html"
+    edition_page_path = os.path.join(REPO, edition_rel)
+    previous = raw
+    created = []
+    try:
+        if mp4_arg:
+            created = stage_hosted_short(dest, "cartoon", mp4_arg, edition)
+    except (OSError, daily_state.Hold) as exc:
+        _remove_created(created)
+        return fail(str(exc))
+    if url:
+        edition["cartoon_short_url"] = url
+    text = json.dumps(edition, indent=2, ensure_ascii=False) + "\n"
+    already = text.encode("utf-8") == previous and not created
+
+    def rollback():
+        _remove_created(created)
+        if not already:
+            daily_state._write_text_atomic(edition_path, previous.decode("utf-8"))
+
+    if not already:
+        daily_state._write_text_atomic(edition_path, text)
+    try:
+        loaded = daily_state.load_edition(REPO, date)
+    except daily_state.Hold as exc:
+        rollback()
+        return fail(str(exc))
+    edition_html = loaded["html"]
+    if mp4_arg and "cartoon-short.mp4" not in edition_html:
+        rollback()
+        return fail("edition page is missing the hosted cartoon short")
+    if url and f'href="{url}"' not in edition_html:
+        rollback()
+        return fail("edition page is missing the cartoon short link")
+
+    current_edition = None
+    if os.path.isfile(edition_page_path) and not os.path.islink(edition_page_path):
+        with open(edition_page_path, encoding="utf-8") as handle:
+            current_edition = handle.read()
+    pruned = prune_hosted_shorts(date) if args.mp4 else []
+    listing_stale = refresh_listing_needed()
+    if already and current_edition == edition_html and not listing_stale and not pruned:
+        payload = {"noop": True, "date": date}
+        if url:
+            payload["cartoon_short_url"] = url
+        print(json.dumps(payload))
+        return 0
+    wrote = [os.path.relpath(path, REPO) for path in created] + pruned
+    if current_edition != edition_html:
+        os.makedirs(os.path.dirname(edition_page_path), exist_ok=True)
+        daily_state._write_text_atomic(edition_page_path, edition_html)
+        wrote.append(edition_rel)
+    listing = refresh_listing()
+    if listing:
+        wrote.append(listing)
+    payload = {"date": date, "wrote": wrote}
+    if url:
+        payload["cartoon_short_url"] = url
+    print(json.dumps(payload))
+    return 0
+
+
 
 def set_headline(args):
     date = args.date
@@ -769,6 +854,10 @@ def main(argv=None):
     a_short.add_argument("--date", required=True)
     a_short.add_argument("--url", default=None)
     a_short.add_argument("--mp4", default=None)
+    c_short = sub.add_parser("set-cartoon-short")
+    c_short.add_argument("--date", required=True)
+    c_short.add_argument("--url", default=None)
+    c_short.add_argument("--mp4", default=None)
     h = sub.add_parser("set-headline")
     h.add_argument("--date", required=True)
     h.add_argument("--headline", required=True)
@@ -782,6 +871,8 @@ def main(argv=None):
         return set_short_url(args)
     if args.cmd == "set-audit-short-url":
         return set_audit_short_url(args)
+    if args.cmd == "set-cartoon-short":
+        return set_cartoon_short(args)
     return set_headline(args)
 
 
