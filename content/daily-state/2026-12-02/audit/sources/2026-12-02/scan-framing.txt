@@ -1,0 +1,13 @@
+STORY: Amazon releases 1.1T open-weight coding model Ergo
+verification_status: company_reported
+framing (Hugging Face (Amazon FMR)): Developer-reported model card and benchmarks; includes some public leaderboard rows alongside internal FMR-Bench runs.
+framing (AWS): Company-reported product page, pricing, and relative open-weight benchmark claims.
+
+STORY: Google DeepMind open-sources CellGemma on Gemma 4
+verification_status: company_reported
+framing (Google DeepMind): Lab-reported overview; benchmark results across 32 evaluations are developer-reported.
+framing (Hugging Face (Google DeepMind)): Developer-reported model card under Apache 2.0 license.
+
+STORY: PocketRL trains 7B RLVR models on a single RTX 5090 for $4.71
+verification_status: author_reported
+framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.

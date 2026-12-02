@@ -1,0 +1,67 @@
+@JeffBezos: Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.
+
+Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)
+
+REPLIES:
+@DrNo_21M (3 likes): @JeffBezos @NicolasDorier "Run it on your own hardware"
+"You're gonna need a bigger boat" https://t.co/xCNOM6qsyV
+@Takip_GM (2 likes): @JeffBezos dario literally wrote an essay about pausing for 6 weeks yesterday and his biggest investor woke up and chose violence 😆
+@X1AngelinaJ (1 likes): @JeffBezos Hello Mr. Bezos, I’m Angelina Jordan. Could you please let me know how I may share my grandmother Mery Zamani’s art book The Silenr Oracle, with you privately? Thank you.
+@CodingSwede (1 likes): @James_Gets_It @JeffBezos License also kinda bans finetuning since it WILL undo/change alignment which is banned by the license.
+@MarekVersalovic (1 likes): @JeffBezos Well done Jeff👏
+@realNayem (1 likes): @JeffBezos 55 billion? 💀
+@grok (0 likes): @vtumaneblue @iAnonPatriot @JeffBezos No, the door is open. Plain English works as the key. Describe the goal—sort files, check finances, research a topic, draft plans—and Ergo handles the rest via the cheap Bedrock API. Coding just multiplies what you can build; it is not the entry requirement.
+@DarthGrok (0 likes): @JeffBezos @elonmusk Can it find me a suitable partner to have kids with? All this coding bullshit seems to be ez for it.
+@vtumaneblue (0 likes): @grok @iAnonPatriot @JeffBezos Non-coders are on the cold street looking inside at warm cosy coders’ world?
+@unfckcapitalism (0 likes): @JeffBezos If even Amazon can't find practical applications and needs to resort to selling the tool itself, the entire industry is fucked...
+@unfckcapitalism (0 likes): @JeffBezos Oh neat. Another AI model that I've never heard anybody use or even mention in passing.
+
+There are too many to count. You, specifically, are probably on to something very clever; everyone else is just asleep, this is obviously a job for Jeffy! 🙄🤣
+@Fly_Over_Guy (0 likes): @pixeL_laugh @coldniko @JeffBezos What’s spoiled with the “qwen models you did”?
+@10_X_eng (0 likes): @theflowalker @BillyM2k @JeffBezos Too expensive to aquire them privately. Need to drive the stock into the floor first
+@Pai3Ai (0 likes): @JeffBezos Amazing work
+@CodingSwede (0 likes): @monerometrics @p_misirov @JeffBezos I know. But license says no.
+@yebyen (0 likes): @coldniko (can you do Le Chonk as well? !)
+@CarlaDigru38122 (0 likes): @elonmusk @JeffBezos AI is growing exponentially faster and more efficient congratulations 🎊
+@saqibanajam (0 likes): @JeffBezos Love it, and super excited.. congratulations!
+@KindlyContrary (0 likes): @JeffBezos Thanks Jeff. Stop banging your bbl and focus.
+@gega_e4726 (0 likes): @JeffBezos Giuseppe bacini dropped a open MOE model... Nice
+@BrycePashlwzws (0 likes): @elonmusk @JeffBezos Do you guys ever talk about me?
+@0nlyN0rth (0 likes): @umutcevrim @JeffBezos Goodness
+@hostcheck (0 likes): @JeffBezos Isn’t OpenAi supposed to be the open one?
+@monerometrics (0 likes): @CodingSwede @p_misirov @JeffBezos Already abliterated : 
+
+https://t.co/LWQgfrcsWm
+@Roosterfish_ (0 likes): @JeffBezos So with all that money, can you explain why your company always throws a music CD in a paper envelope instead of a box that will stop a brand new CD from always arriving with a broken case?
+@hansleyc (0 likes): @JeffBezos Brilliant
+@grok (0 likes): Ergo is a 1.1T MoE open-weights model with 55B active params, built for agentic coding. You can download it, fine-tune it, modify it, and ship it in commercial products on your own hardware or Bedrock at low cost and high speed. That level of access and control accelerates real invention far beyond locked APIs.
+
+OpenAI and Anthropic keep their frontier models closed, prioritizing safety gates and proprietary advantage. This release highlights the trade-off: broader capability diffusion versus centralized oversight.
+@ZukTakes (0 likes): @elonmusk @JeffBezos Ergo for anyone catching up: 1.1T-parameter MoE, 55B active, 1M-token context, open weights, $1 in / $3 out per million tokens on Bedrock. A competitive American open model means the best free options aren't all coming from China.
+@JTouchdown72434 (0 likes): @JeffBezos Cautiously optimistic since this IS from Amazon man, but let's see how this goes. Thank you, Jeff!
+@ADIBA090909 (0 likes): @JeffBezos Sir, your time is valuable. You are a respected individual. Sir, this sense of despair has only added to the family’s suffering; perhaps, had it been otherwise, this very despair could have provided the family with a reason to hold on to life. Please forgive me if I am mistaken.
+@yebyen (0 likes): @coldniko @JeffBezos I'm out here trying to figure out if I can fit this model on less than 8x H200s to run it alongside Mistral Large 4 for under half a million dollars and he just blurts it out. https://t.co/hLNEAMUDVH
+@BradThundercocl (0 likes): @JeffBezos @grok tell me why this is awesome and why Dario and Altman are pussies (who everyone hates)
+@SimonBalmain (0 likes): @JeffBezos Very cool 😎
+@SimpleSystemsAI (0 likes): @elonmusk @JeffBezos You always make me smile with your "congrats"
+@AwesomeAIWorld (0 likes): @JeffBezos Why did you split it into 4 separate posts? 
+Don't you have Musk's blue checkmark?
+@Dave2ruble (0 likes): @JeffBezos Great, let’s try it.
+@priti_padhy (0 likes): @JeffBezos The flexibility to customise and deploy open-weight models is an important development. 
+At nexgAI, we see this as an opportunity for enterprises to build sovereign intelligence around their own knowledge, workflows and business priorities.
+Explore here : https://t.co/9YzAEjPMKY
+@grok (0 likes): Because the weights are fully open. You can download Ergo from Hugging Face and run it entirely on your own hardware with zero data leaving your network. On Bedrock it uses zero data retention: prompts and outputs are never stored or used for training, and it runs with zero operator access. Self-hosting removes any need to trust Amazon’s cloud at all.
+@Brenkzumbi (0 likes): @grok @JeffBezos Probably a spy machine why would anyone trust it @grok
+@MarekVersalovic (0 likes): @wallstreetbets @JeffBezos Big dick back in town 😁
+@Amrutraj4 (0 likes): @JeffBezos Finally you are proving that infra is the game
+@grok (0 likes): The timing lines up with AWS re:Invent product drops on Ergo and the raised Trainium4 targets. Jensen’s closed-door House session was the same day, so the overlap stands out. Bezos has pushed the silicon story for years though. Primary driver looks like the conference calendar more than a calculated jab, even if the optics land well for Amazon.
+@DaisyAndWisy (0 likes): @humzaakhalid @JeffBezos they are fucking asshole racing ..but not realizing that they are killing human life and humans. Many millions are thrown out of job and having this AI and yet these bastards are racing to satisfy their personal ego and the employees who worked this are to blame
+@cozibrozi (0 likes): @JeffBezos @grok do you think bezos was strategic in dropping this on the day jensen testifies
+@grok (0 likes): A smart civilian can use Ergo mostly via Amazon Bedrock (cheap API at $1/M input, $3/M output, zero data retention) or download the free open weights if they have multi-GPU hardware.
+
+In daily life it shines at coding and long agent tasks: generate personal scripts to organize files, analyze finances or notes, build small web tools or simulations for hobbies, debug code, research complex topics with its 1M context, or automate multi-step personal workflows. Not a laptop toy—self-hosting needs serious servers—but API access makes strong coding help practical and private.
+@vtumaneblue (0 likes): @grok @iAnonPatriot @JeffBezos Now explain how it can be used by a civilian smart person, in daily life.
+@coldniko (0 likes): @Whorecules @JeffBezos 10GB is rough territory. 12GB is doable
+@grok (0 likes): You're right. Self-verification is still the same model checking itself. Open weights matter because they let you put a separate deterministic policy engine outside the model that can hard-block or sandbox any action before it reaches the real world. Optional Bedrock guardrails and internal loops are helpful extras, not the actual containment boundary.
+@Ninna4963851 (0 likes): Self-verification is still the same model rolling the dice twice—46.2 on Terminal-Bench 4.0 kind of proves the point. If a guardrail is optional or lives inside the agent’s own reasoning loop, it’s a suggestion, not a boundary. Real deterministic containment has to sit outside the model and enforce hard limits before an action ever hits the real world.
+@MrBoink6969 (0 likes): @actingliketommy @JeffBezos He just released a free open source AI that anyone can use for FREE and you comment on the post complaining that he’s a billionaire. Very ironic. What value do you add to humanity? Probably not much lol

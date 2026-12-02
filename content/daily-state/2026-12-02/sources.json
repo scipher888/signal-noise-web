@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-02",
+  "urls": [
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "https://aws.amazon.com/products/ergo/",
+    "https://x.com/nmatt0/status/2127887962679697664",
+    "https://x.com/natolambert/status/2127927365929972024",
+    "https://x.com/ramez/status/2127999275598749796",
+    "https://x.com/ramez/status/2127986763235041293",
+    "https://deepmind.google/models/gemma/cellgemma/",
+    "https://huggingface.co/google/cellgemma-e4b",
+    "https://x.com/GoogleDeepMind/status/2127810443485851867",
+    "https://arxiv.org/abs/2611.37942",
+    "https://x.com/singularityhack/status/2127851545601404993"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Amazon releases 1.1T open-weight coding model Ergo",
+      "outlets": [
+        "Hugging Face (Amazon FMR)",
+        "AWS",
+        "X"
+      ],
+      "urls": [
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://aws.amazon.com/products/ergo/",
+        "https://x.com/nmatt0/status/2127887962679697664",
+        "https://x.com/natolambert/status/2127927365929972024",
+        "https://x.com/ramez/status/2127999275598749796",
+        "https://x.com/ramez/status/2127986763235041293"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Google DeepMind open-sources CellGemma on Gemma 4",
+      "outlets": [
+        "Google DeepMind",
+        "Hugging Face (Google DeepMind)",
+        "X"
+      ],
+      "urls": [
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://huggingface.co/google/cellgemma-e4b",
+        "https://x.com/GoogleDeepMind/status/2127810443485851867"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "PocketRL trains 7B RLVR models on a single RTX 5090 for $4.71",
+      "outlets": [
+        "arXiv",
+        "X"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2611.37942",
+        "https://x.com/singularityhack/status/2127851545601404993"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}

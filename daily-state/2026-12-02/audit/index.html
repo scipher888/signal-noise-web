@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-02 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-02. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-02/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=b0a8a510">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-02">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-02. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-02/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-02">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-02. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body>
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../daily-state/">Daily State</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-02</h1>
+<p><time datetime="2026-12-02">December 2, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 48 PASS / 9 FAIL / 35 NEEDS-HUMAN
+Takeaways 20 PASS / 1 FAIL / 6 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 1 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>9614b0b93c832e99f0f7ae96acd752a9e73b4f1c37c124cd370298ec758b2e48</code></p>
+<p>First audit: episode 30 PASS / 14 FAIL; takeaways 20 PASS / 2 FAIL<br>Refreshed audit: episode 48 PASS / 9 FAIL; takeaways 20 PASS / 1 FAIL</p>
+<details open>
+<summary>Wrong person or company · According to figures shared in the release thread, that raised a Qwen 2.5 Math 7B model from thirty point two percent to seventy-nine point nine percent on MATH-500</summary>
+<p>The script credits the figures to PocketRL’s release thread, but they appeared in a Grok reply to an independent commentator’s thread.</p>
+<p>Source quote: MATH-500: 79.9% vs 30.2%</p>
+<p>Audit row: e19-math-score-provenance (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>According to figures shared in the release thread, that raised a Qwen 2.5 Math 7B model from thirty point two percent to seventy-nine point nine percent on MATH-500</del><br>after: <ins>According to a Grok benchmark summary shared in an X thread amplifying the paper, that raised a Qwen 2.5 Math 7B model from thirty point two percent to seventy-nine point nine percent on MATH-500</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · GPU rentals run roughly thirty cents an hour</summary>
+<p>Claim: GPU rentals run roughly thirty cents an hour</p>
+<p>Result: FAIL</p>
+<p>Source quote: @Marcinald (0 likes): @MathmoKiwi @singularityhack you can rent for 30 cents per hour</p>
+<p>A reply saying a card can be rented at that rate is narrower than a claim about typical GPU rental prices.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e27-gpu-rental-rate.py">checks/2026-12-02/e27-gpu-rental-rate.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Rather than wasting capacity predicting thousands of steady background genes, CellGemma only ranks the genes that shift up or down from a dataset average</summary>
+<p>Claim: Rather than wasting capacity predicting thousands of steady background genes, CellGemma only ranks the genes that shift up or down from a dataset average</p>
+<p>Result: FAIL</p>
+<p>Source quote: Rather than predicting the full response, CellGemma predicts the residual from a mean-shift baseline.</p>
+<p>The source contrasts the full response with residuals from a mean-shift prediction; it does not say that thousands of steady genes were wasting capacity or that the baseline is raw average expression.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e38-residual-versus-background.py">checks/2026-12-02/e38-residual-versus-background.py</a></p>
+</details>
+<details open>
+<summary>FAIL · On Bedrock, Ergo runs at over four hundred tokens per second</summary>
+<p>Claim: On Bedrock, Ergo runs at over four hundred tokens per second</p>
+<p>Result: FAIL</p>
+<p>Source quote: Amazon Ergo generates 400 output tokens per second on Amazon Bedrock, helping your agents spend less time waiting and more time working.</p>
+<p>AWS states 400 output tokens per second, not over 400, for standard service.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e58-bedrock-standard-throughput.py">checks/2026-12-02/e58-bedrock-standard-throughput.py</a></p>
+</details>
+<details open>
+<summary>FAIL · inside zero-data-retention AWS Nitro enclaves</summary>
+<p>Claim: inside zero-data-retention AWS Nitro enclaves</p>
+<p>Result: FAIL</p>
+<p>Source quote: It runs on infrastructure built on AWS Nitro, which provides zero operator access (ZOA), meaning no one at Amazon can access customers&#x27; workloads.</p>
+<p>AWS says Nitro-based infrastructure with zero operator access and separately states zero data retention on Bedrock. It does not claim execution inside Nitro Enclaves.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e59-nitro-enclave-scope.py">checks/2026-12-02/e59-nitro-enclave-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · As researcher Nathan Lambert and analyst Ramez Naam observed on X, cloud giants now have every incentive to fund giant open weights that drive compute demand</summary>
+<p>Claim: As researcher Nathan Lambert and analyst Ramez Naam observed on X, cloud giants now have every incentive to fund giant open weights that drive compute demand</p>
+<p>Result: FAIL</p>
+<p>Source quote: @ramez: With https://t.co/4HHPlpIPh9, you can use Amazon&#x27;s new open model, Ergo, in a completely secure and private enclave, where no one, including Amazon, can see your prompts or output.</p>
+<p>Lambert discusses support for cloud businesses or products. Naam’s supplied post discusses a private hosting option, not hyperscaler funding incentives or compute demand.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e80-lambert-naam-attribution.py">checks/2026-12-02/e80-lambert-naam-attribution.py</a></p>
+</details>
+<details open>
+<summary>FAIL · The gap between four dollars on one card and a trillion parameters in the cloud</summary>
+<p>Claim: The gap between four dollars on one card and a trillion parameters in the cloud</p>
+<p>Result: FAIL</p>
+<p>Source quote: This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models.</p>
+<p>The one-card run cost $4.71, not $4. To the nearest whole dollar it is $5. Ergo is available in the cloud but is not cloud-only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e82-single-card-versus-cloud.py">checks/2026-12-02/e82-single-card-versus-cloud.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify the technical model-card claims as coming from CellGemma’s developer documentation.</summary>
+<p>Claim: Identify the technical model-card claims as coming from CellGemma’s developer documentation.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Hugging Face (Google DeepMind)): Developer-reported model card under Apache 2.0 license.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/oe4-cellgemma-model-card-provenance.py">checks/2026-12-02/oe4-cellgemma-model-card-provenance.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute the main PocketRL performance figures to the authors or their preprint.</summary>
+<p>Claim: Attribute the main PocketRL performance figures to the authors or their preprint.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/oe6-pocketrl-author-reported.py">checks/2026-12-02/oe6-pocketrl-author-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Disclose that the PocketRL results have not been independently replicated.</summary>
+<p>Claim: Disclose that the PocketRL results have not been independently replicated.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/oe7-pocketrl-no-independent-replication.py">checks/2026-12-02/oe7-pocketrl-no-independent-replication.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · six hundred twenty-six gigabytes of weights built for an enterprise cloud</summary>
+<p>Claim: six hundred twenty-six gigabytes of weights built for an enterprise cloud</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Amazon Ergo is an open weight model that you can run on Amazon Bedrock or deploy yourself using weights downloaded from Hugging Face.</p>
+<p>Verify the weight size and the claimed enterprise-cloud design intent; Bedrock availability alone establishes neither.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e02-cloud-weight-size.py">checks/2026-12-02/e02-cloud-weight-size.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Those two numbers sit at opposite ends</summary>
+<p>Claim: Those two numbers sit at opposite ends</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The two figures measure different things: a training-run cost and a weight footprint. The claim supplies no common scale.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e03-opposite-ends.py">checks/2026-12-02/e03-opposite-ends.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Wednesday, December 2nd, 2026</summary>
+<p>Claim: Wednesday, December 2nd, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\bWednesday,?\s+December\s+2(?:nd)?,?\s+2026\b/. Verify the episode date in a dated source; a paper submission date does not establish it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e04-episode-date.py">checks/2026-12-02/e04-episode-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · on the Daily State of AI</summary>
+<p>Claim: on the Daily State of AI</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\bDaily State of AI\b/. The show name needs a source identification independent of the artifact.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e05-show-name.py">checks/2026-12-02/e05-show-name.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Instead of one race toward bigger chatbots, open-weight AI is splitting along hardware economics</summary>
+<p>Claim: Instead of one race toward bigger chatbots, open-weight AI is splitting along hardware economics</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The releases illustrate different hardware trade-offs but do not establish a field-wide split or a prior single race.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e06-hardware-economics-split.py">checks/2026-12-02/e06-hardware-economics-split.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · One camp is stripping memory and wasted tokens out of specialized models so researchers can work on a single desk GPU</summary>
+<p>Claim: One camp is stripping memory and wasted tokens out of specialized models so researchers can work on a single desk GPU</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Together, these methods reduce memory use for training a 7B model by 84%.</p>
+<p>A memory reduction in one project does not establish a coordinated camp or show that token savings enabled single-GPU operation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e07-single-desk-gpu-camp.py">checks/2026-12-02/e07-single-desk-gpu-camp.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · trillion-parameter open weights designed to pull agent workloads onto hyperscaler infrastructure</summary>
+<p>Claim: trillion-parameter open weights designed to pull agent workloads onto hyperscaler infrastructure</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Amazon Ergo is built for software engineering and agentic workflows.</p>
+<p>Agentic design and hosted availability do not establish an intent to draw workloads onto a hyperscaler.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e08-hyperscaler-design-intent.py">checks/2026-12-02/e08-hyperscaler-design-intent.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Reinforcement learning with verifiable rewards has become standard for sharpening math and reasoning models</summary>
+<p>Claim: Reinforcement learning with verifiable rewards has become standard for sharpening math and reasoning models</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Abstract:It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models.</p>
+<p>The abstract says RLVR post-training is common for LLMs, not that it is standard specifically for math and reasoning models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e11-rlvr-standard-for-math.py">checks/2026-12-02/e11-rlvr-standard-for-math.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · keeping full optimizer states and separate inference weights usually demands expensive multi-GPU clusters</summary>
+<p>Claim: keeping full optimizer states and separate inference weights usually demands expensive multi-GPU clusters</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Abstract:It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models.</p>
+<p>A memory and cost bottleneck does not establish how often the stated setup requires a multi-GPU cluster.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e12-multi-gpu-usual-requirement.py">checks/2026-12-02/e12-multi-gpu-usual-requirement.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · finish post-training on one RTX 5090 in under eight hours for four dollars and seventy-one cents in rented compute</summary>
+<p>Claim: finish post-training on one RTX 5090 in under eight hours for four dollars and seventy-one cents in rented compute</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models.</p>
+<p>The abstract gives time, card count, and cost, but does not identify the charge as rented compute.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e14-run-time-card-and-cost.py">checks/2026-12-02/e14-run-time-card-and-cost.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Critics on X quickly added two reality checks</summary>
+<p>Claim: Critics on X quickly added two reality checks</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Einkaufskorbens (10 likes): @singularityhack Someone finetune a pretrained 7b model for some steps to make it better at a specific task.</p>
+<p>The replies contain both objections, but the snapshot does not provide timestamps to verify “quickly.”</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e25-x-reality-checks.py">checks/2026-12-02/e25-x-reality-checks.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · buying an RTX 5090 is still far from four dollars</summary>
+<p>Claim: buying an RTX 5090 is still far from four dollars</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Where can I buy an RTX 5090 for $4.71? ;-)</p>
+<p>The rhetorical reply distinguishes a purchase from a run, but no purchase price is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e28-card-purchase-cost.py">checks/2026-12-02/e28-card-purchase-cost.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Google DeepMind used a parallel lesson in restraint for biology</summary>
+<p>Claim: Google DeepMind used a parallel lesson in restraint for biology</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations.</p>
+<p>The parallel with PocketRL is an editorial analogy, not a stated design relationship.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e29-parallel-restraint.py">checks/2026-12-02/e29-parallel-restraint.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Instead of letting a general tokenizer chop unfamiliar gene names into subword pieces, DeepMind added nearly twenty thousand dedicated human gene tokens</summary>
+<p>Claim: Instead of letting a general tokenizer chop unfamiliar gene names into subword pieces, DeepMind added nearly twenty thousand dedicated human gene tokens</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: CellGemma is built on Gemma 4 E4B and extends the base tokenizer with 20K human protein-coding gene symbols.</p>
+<p>The tokenization contrast is supported for the added symbols, but the rounded 20K does not establish a count just below 20,000.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e34-tokenization-comparison.py">checks/2026-12-02/e34-tokenization-comparison.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · DeepMind added nearly twenty thousand dedicated human gene tokens</summary>
+<p>Claim: DeepMind added nearly twenty thousand dedicated human gene tokens</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: CellGemma is built on Gemma 4 E4B and extends the base tokenizer with 20K human protein-coding gene symbols.</p>
+<p>The model card attributes the extension to DeepMind but gives a rounded 20K, not a verified count below 20,000.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e35-gene-token-attribution.py">checks/2026-12-02/e35-gene-token-attribution.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · nearly twenty thousand dedicated human gene tokens</summary>
+<p>Claim: nearly twenty thousand dedicated human gene tokens</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @galinilin (0 likes): @GoogleDeepMind Heads-up if you run this with llama.cpp: CellGemma&#x27;s 20,256 gene-symbol tokens don&#x27;t survive a stock GGUF conversion, so genes get split into sub-words the model never saw.</p>
+<p>The model card rounds to 20K; the only exact count in the snapshot is an unverified reply and is above 20,000.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e36-gene-token-count.py">checks/2026-12-02/e36-gene-token-count.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · turning each cell into an ordered gene sentence paired with drug structures or protein networks</summary>
+<p>Claim: turning each cell into an ordered gene sentence paired with drug structures or protein networks</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: the baseline cell, as a ranked list of its top 1,000 expressed genes (Source:)</p>
+<p>Verify the claimed protein-network input; the ranked cell and drug-structure inputs do not establish it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e37-ranked-cell-and-perturbation-input.py">checks/2026-12-02/e37-ranked-cell-and-perturbation-input.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · thousands of steady background genes</summary>
+<p>Claim: thousands of steady background genes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\bthousands of (?:steady|unchanged|stable) (?:background )?genes\b/. The number of input genes and vocabulary size do not count steady background genes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e39-background-gene-count.py">checks/2026-12-02/e39-background-gene-count.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · beat the baseline average across all thirty-two benchmark splits on ten datasets</summary>
+<p>Claim: beat the baseline average across all thirty-two benchmark splits on ten datasets</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: CellGemma&#x27;s performance has been validated across 10 perturbation benchmarks spanning 32 held-out generalization splits (including unseen perturbations, unseen drug mechanisms of action, unseen donors, unseen cell lines, and unseen combinations).</p>
+<p>The count sentence alone does not prove a win on every split; verify the full table if it is not available as a single match.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e43-all-splits-beat-baseline.py">checks/2026-12-02/e43-all-splits-beat-baseline.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · as biologists on X noted, virtual screening is a filter rather than a verdict, and every promising cancer compound still has to prove itself in real cells</summary>
+<p>Claim: as biologists on X noted, virtual screening is a filter rather than a verdict, and every promising cancer compound still has to prove itself in real cells</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @ChakibBouabd (0 likes): @GoogleDeepMind Virtual screening is a filter, not a verdict.</p>
+<p>The reply supports the filter analogy, but the snapshot does not establish that its author is a biologist or attribute the universal cancer-compound claim to biologists on X.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e45-biologists-on-x.py">checks/2026-12-02/e45-biologists-on-x.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Amazon&#x27;s release heads in the exact opposite direction</summary>
+<p>Claim: Amazon&#x27;s release heads in the exact opposite direction</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A frontier open weight model for software engineering and agentic workflows</p>
+<p>“Exact opposite” is an editorial contrast without a defined comparison axis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e48-amazon-opposite-direction.py">checks/2026-12-02/e48-amazon-opposite-direction.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Even heavily quantized, the weights take six hundred twenty-six gigabytes</summary>
+<p>Claim: Even heavily quantized, the weights take six hundred twenty-six gigabytes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\bquantiz\w*\b.*\b626\s*(?:GB|gigabytes)\b|\b626\s*(?:GB|gigabytes)\b.*\bquantiz\w*\b/. Parameter count alone does not verify a particular quantized weight footprint.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e54-quantized-weight-size.py">checks/2026-12-02/e54-quantized-weight-size.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · full precision tops two point two terabytes</summary>
+<p>Claim: full precision tops two point two terabytes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\bfull.precision\b.*(?:over|more than|exceeds|tops)\s+2\.2\s*(?:TB|terabytes)\b/. The weight dtype and storage basis are not established by parameter count alone.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e55-full-precision-size.py">checks/2026-12-02/e55-full-precision-size.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Few teams will host that locally</summary>
+<p>Claim: Few teams will host that locally</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Amazon Ergo is an open weight model that you can run on Amazon Bedrock or deploy yourself using weights downloaded from Hugging Face.</p>
+<p>The option to self-host does not quantify or forecast uptake.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e56-few-local-hosters.py">checks/2026-12-02/e56-few-local-hosters.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · which suits Amazon fine</summary>
+<p>Claim: which suits Amazon fine</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial inference about Amazon’s interests.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e57-amazon-benefit.py">checks/2026-12-02/e57-amazon-benefit.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Globally, its four wins over rivals rely on three internal Amazon benchmarks plus FrontierSWE v2 at thirty-one point five percent</summary>
+<p>Claim: Globally, its four wins over rivals rely on three internal Amazon benchmarks plus FrontierSWE v2 at thirty-one point five percent</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Among all open weight models we compared, it ranks first on four of those seven benchmarks.</p>
+<p>AWS states four wins in its comparison set but does not identify the winning rows or give the FrontierSWE v2 score in this snapshot. It does not establish a universal global ranking.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e67-four-global-wins-breakdown.py">checks/2026-12-02/e67-four-global-wins-breakdown.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · FrontierSWE v2 at thirty-one point five percent</summary>
+<p>Claim: FrontierSWE v2 at thirty-one point five percent</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /FrontierSWE v2\s*[:=–—-]?\s*(?:Ergo\s*[:=]?\s*)?31\.5\s*%/. The benchmark name alone does not verify the score.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e69-frontierswe-score.py">checks/2026-12-02/e69-frontierswe-score.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · China&#x27;s Kimi K3.1 Pro leads on DeepSWE, Terminal-Bench 4.0, and ProgramBench</summary>
+<p>Claim: China&#x27;s Kimi K3.1 Pro leads on DeepSWE, Terminal-Bench 4.0, and ProgramBench</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: At launch, we tested it on four public coding benchmarks, DeepSWE, FrontierSWE v2, Terminal-Bench 4.0, and ProgramBench, and on our three internal FMR-Bench benchmarks, AI SWE, Ultra Long Horizon, and Code Quality.</p>
+<p>The public test list does not identify Kimi or the winner of any row.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e70-kimi-three-leads.py">checks/2026-12-02/e70-kimi-three-leads.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · China&#x27;s Kimi K3.1 Pro</summary>
+<p>Claim: China&#x27;s Kimi K3.1 Pro</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /China(?:&#x27;s|’s) Kimi K3\.1 Pro|Kimi K3\.1 Pro.*(?:Chinese|China-based) (?:developer|company)/. The exact model and national attribution are not given in the benchmark summary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e71-kimi-country-attribution.py">checks/2026-12-02/e71-kimi-country-attribution.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Ergo is also text-only</summary>
+<p>Claim: Ergo is also text-only</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\btext[- ]only\b|supported modalities\s*[:=]?\s*text\s*\(only\)/. Text-token pricing does not establish exclusive modality support.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e72-ergo-text-only.py">checks/2026-12-02/e72-ergo-text-only.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · forces reasoning tokens on every prompt</summary>
+<p>Claim: forces reasoning tokens on every prompt</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\breasoning tokens\b.*(?:every|all) (?:prompt|request)s?\b|\balways\b.*\breasoning tokens\b|\breasoning\b.*cannot be disabled/. Needs evidence that reasoning is mandatory, not merely supported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e73-forced-reasoning.py">checks/2026-12-02/e73-forced-reasoning.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · cloud giants now have every incentive to fund giant open weights that drive compute demand</summary>
+<p>Claim: cloud giants now have every incentive to fund giant open weights that drive compute demand</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @natolambert: The most reasonable path for American open weights is for hyperscalers like Amazon, Microsoft, meta, Google to release strong models to support their cloud businesses (or products).</p>
+<p>An analyst’s strategic judgment does not establish that cloud providers have every incentive or that compute demand will rise.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e81-cloud-incentives-opinion.py">checks/2026-12-02/e81-cloud-incentives-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · is no contradiction</summary>
+<p>Claim: is no contradiction</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial interpretation of the two deployment approaches.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e83-no-contradiction.py">checks/2026-12-02/e83-no-contradiction.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Open AI now serves both ends of the machine room</summary>
+<p>Claim: Open AI now serves both ends of the machine room</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>This is an editorial metaphor; “Open AI” is also ambiguous with the company name.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e84-machine-room-ends.py">checks/2026-12-02/e84-machine-room-ends.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Verify the next episode’s schedule; the supplied sources do not document it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e85-tomorrow-signoff.py">checks/2026-12-02/e85-tomorrow-signoff.py</a></p>
+</details>
+<details>
+<summary>PASS · Four dollars and seventy-one cents on one consumer graphics card</summary>
+<p>Claim: Four dollars and seventy-one cents on one consumer graphics card</p>
+<p>Result: PASS</p>
+<p>Source quote: This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models.</p>
+<p>This is the reported cost of the run, not of buying the card.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e01-single-card-cost.py">checks/2026-12-02/e01-single-card-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · an arXiv preprint called PocketRL</summary>
+<p>Claim: an arXiv preprint called PocketRL</p>
+<p>Result: PASS</p>
+<p>Source quote: Title:PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 … arXiv:2611.37942 (cs)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e09-pocketrl-preprint.py">checks/2026-12-02/e09-pocketrl-preprint.py</a></p>
+</details>
+<details>
+<summary>PASS · open-sourced by researchers Stephen Chung and Wenyu Du</summary>
+<p>Claim: open-sourced by researchers Stephen Chung and Wenyu Du</p>
+<p>Result: PASS</p>
+<p>Source quote: Authors:Stephen Chung, Wenyu Du … We open-source our PocketRL code base.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e10-pocketrl-authors.py">checks/2026-12-02/e10-pocketrl-authors.py</a></p>
+</details>
+<details>
+<summary>PASS · PocketRL cuts memory use for a seven-billion-parameter model by eighty-four percent</summary>
+<p>Claim: PocketRL cuts memory use for a seven-billion-parameter model by eighty-four percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Together, these methods reduce memory use for training a 7B model by 84%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e13-seven-billion-memory-cut.py">checks/2026-12-02/e13-seven-billion-memory-cut.py</a></p>
+</details>
+<details>
+<summary>PASS · training a twenty-seven-billion-parameter model on four cards without CPU offloading</summary>
+<p>Claim: training a twenty-seven-billion-parameter model on four cards without CPU offloading</p>
+<p>Result: PASS</p>
+<p>Source quote: We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e15-four-card-run.py">checks/2026-12-02/e15-four-card-run.py</a></p>
+</details>
+<details>
+<summary>PASS · without CPU offloading</summary>
+<p>Claim: without CPU offloading</p>
+<p>Result: PASS</p>
+<p>Source quote: We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e16-no-cpu-offload.py">checks/2026-12-02/e16-no-cpu-offload.py</a></p>
+</details>
+<details>
+<summary>PASS · Two engineering tricks drive the drop</summary>
+<p>Claim: Two engineering tricks drive the drop</p>
+<p>Result: PASS</p>
+<p>Source quote: PocketRL combines two ideas. … Together, these methods reduce memory use for training a 7B model by 84%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e17-two-techniques.py">checks/2026-12-02/e17-two-techniques.py</a></p>
+</details>
+<details>
+<summary>PASS · instead of random gradient compression, PocketRL projects each layer&#x27;s gradients and optimizer state onto a small basis fitted to its input activations</summary>
+<p>Claim: instead of random gradient compression, PocketRL projects each layer&#x27;s gradients and optimizer state onto a small basis fitted to its input activations</p>
+<p>Result: PASS</p>
+<p>Source quote: First, we project each layer&#x27;s gradient and optimizer state onto a small basis fitted to the layer&#x27;s input activations by a QR factorisation, which we call ActGRA, and show that such a basis retains far more of the gradient than the random projections used in prior work.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e18-activation-fitted-projection.py">checks/2026-12-02/e18-activation-fitted-projection.py</a></p>
+</details>
+<details>
+<summary>PASS · trains directly on sixteen-bit weights using half an extra byte per weight to track rounding errors</summary>
+<p>Claim: trains directly on sixteen-bit weights using half an extra byte per weight to track rounding errors</p>
+<p>Result: PASS</p>
+<p>Source quote: Second, we propose training on 16-bit weights with half an extra byte per weight that carries the rounding error, which prevents small updates from being lost.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e19-sixteen-bit-rounding.py">checks/2026-12-02/e19-sixteen-bit-rounding.py</a></p>
+</details>
+<details>
+<summary>PASS · reuses those exact weights for inference</summary>
+<p>Claim: reuses those exact weights for inference</p>
+<p>Result: PASS</p>
+<p>Source quote: The same 16-bit weights are used for inference, which saves further memory.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e20-inference-weight-reuse.py">checks/2026-12-02/e20-inference-weight-reuse.py</a></p>
+</details>
+<details>
+<summary>PASS · According to a Grok benchmark summary shared in an X thread amplifying the paper</summary>
+<p>Claim: According to a Grok benchmark summary shared in an X thread amplifying the paper</p>
+<p>Result: PASS</p>
+<p>Source quote: @grok (2 likes): @CoronaKibosh @singularityhack PocketRL-7B (new) vs base Qwen2.5-Math-7B (old): … AFFILIATION NOTE (scan): Independent X commentator amplifying the preprint; not a peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e21-grok-summary-attribution.py">checks/2026-12-02/e21-grok-summary-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · raised a Qwen 2.5 Math 7B model from thirty point two percent to seventy-nine point nine percent on MATH-500</summary>
+<p>Claim: raised a Qwen 2.5 Math 7B model from thirty point two percent to seventy-nine point nine percent on MATH-500</p>
+<p>Result: PASS</p>
+<p>Source quote: @grok (2 likes): @CoronaKibosh @singularityhack PocketRL-7B (new) vs base Qwen2.5-Math-7B (old): … MATH-500: 79.9% vs 30.2%</p>
+<p>These are the new-versus-base figures in the Grok reply.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e22-math-five-hundred-scores.py">checks/2026-12-02/e22-math-five-hundred-scores.py</a></p>
+</details>
+<details>
+<summary>PASS · matching comparable seven-billion-parameter reasoning models that cost fifty-four to over a thousand dollars to train</summary>
+<p>Claim: matching comparable seven-billion-parameter reasoning models that cost fifty-four to over a thousand dollars to train</p>
+<p>Result: PASS</p>
+<p>Source quote: Six-math avg: 43.0% vs 13.4% … Matches the mean of other released 7B RL models (42.1% avg) at far lower cost ($4.71 vs $54-$1077) and 84% less memory.</p>
+<p>The comparison is to the other models’ mean, not a match on every benchmark or to every model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e23-comparable-model-cost.py">checks/2026-12-02/e23-comparable-model-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · fifty-four to over a thousand dollars to train</summary>
+<p>Claim: fifty-four to over a thousand dollars to train</p>
+<p>Result: PASS</p>
+<p>Source quote: Matches the mean of other released 7B RL models (42.1% avg) at far lower cost ($4.71 vs $54-$1077) and 84% less memory.</p>
+<p>This is the training-cost comparison reported by Grok.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e24-comparison-cost-range.py">checks/2026-12-02/e24-comparison-cost-range.py</a></p>
+</details>
+<details>
+<summary>PASS · PocketRL post-trains an already pretrained model rather than building one from scratch</summary>
+<p>Claim: PocketRL post-trains an already pretrained model rather than building one from scratch</p>
+<p>Result: PASS</p>
+<p>Source quote: @Einkaufskorbens (10 likes): @singularityhack Someone finetune a pretrained 7b model for some steps to make it better at a specific task. … @grok (2 likes): @CoronaKibosh @singularityhack PocketRL-7B (new) vs base Qwen2.5-Math-7B (old):</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e26-post-training-not-scratch.py">checks/2026-12-02/e26-post-training-not-scratch.py</a></p>
+</details>
+<details>
+<summary>PASS · CellGemma, released under an Apache 2.0 license on Gemma 4 E4B</summary>
+<p>Claim: CellGemma, released under an Apache 2.0 license on Gemma 4 E4B</p>
+<p>Result: PASS</p>
+<p>Source quote: License: Apache 2.0 | Authors: Google DeepMind … CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e30-cellgemma-license-and-base.py">checks/2026-12-02/e30-cellgemma-license-and-base.py</a></p>
+</details>
+<details>
+<summary>PASS · carries four point five billion effective parameters</summary>
+<p>Claim: carries four point five billion effective parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: Effective Parameters 4.5B</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e31-effective-parameters.py">checks/2026-12-02/e31-effective-parameters.py</a></p>
+</details>
+<details>
+<summary>PASS · a research lab can run it on one modern workstation GPU</summary>
+<p>Claim: a research lab can run it on one modern workstation GPU</p>
+<p>Result: PASS</p>
+<p>Source quote: Apache 2.0 on Hugging Face, and it runs on one workstation GPU.</p>
+<p>This is a reply’s claim; it does not specify a GPU model or memory requirement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e32-workstation-gpu.py">checks/2026-12-02/e32-workstation-gpu.py</a></p>
+</details>
+<details>
+<summary>PASS · Rather than holding conversations, CellGemma predicts how human cells react to drugs, gene edits, and immune signals before scientists run wet-lab experiments</summary>
+<p>Claim: Rather than holding conversations, CellGemma predicts how human cells react to drugs, gene edits, and immune signals before scientists run wet-lab experiments</p>
+<p>Result: PASS</p>
+<p>Source quote: CellGemma is a non-conversational model. … It was pre-trained on non-perturbation single-cell RNA-seq data from scBaseCount, HCA, and CellxGene on tasks such as cell type annotation, then fine-tuned on 10 public perturbation datasets spanning small-molecule treatments, single and combinatorial CRISPR perturbations, cytokines, and clinical studies. … In Silico Compound Screening: Computes predicted transcriptional shifts across diverse small molecules to prioritize lead compounds prior to in vitro testing.</p>
+<p>The model predicts gene-expression responses, not every kind of cellular response.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e33-cell-response-scope.py">checks/2026-12-02/e33-cell-response-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · CellGemma only ranks the genes that shift up or down from a dataset average</summary>
+<p>Claim: CellGemma only ranks the genes that shift up or down from a dataset average</p>
+<p>Result: PASS</p>
+<p>Source quote: a dataset-wide mean-shift prediction, as a ranked gene list (Mean Global prediction:). … Output: A ranked list of residual differentially expressed genes relative to the mean-shift prediction (+GENE for upregulated, -GENE for downregulated).</p>
+<p>“Dataset average” here means the dataset-wide mean-shift prediction, not raw average expression.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e40-ranked-residual-baseline.py">checks/2026-12-02/e40-ranked-residual-baseline.py</a></p>
+</details>
+<details>
+<summary>PASS · passing those shifts to lightweight decoders</summary>
+<p>Claim: passing those shifts to lightweight decoders</p>
+<p>Result: PASS</p>
+<p>Source quote: Stage 2 (ExpressionDecoder): Lightweight dataset-specific MLP decoders (decoders/&lt;dataset&gt;/) that map Stage 1 ranked gene outputs and baseline expression into continuous post-perturbation gene expression and log-fold change (LFC) vectors.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e41-lightweight-decoders.py">checks/2026-12-02/e41-lightweight-decoders.py</a></p>
+</details>
+<details>
+<summary>PASS · DeepMind reports it beat the baseline average across all thirty-two benchmark splits on ten datasets</summary>
+<p>Claim: DeepMind reports it beat the baseline average across all thirty-two benchmark splits on ten datasets</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Google DeepMind): Lab-reported overview; benchmark results across 32 evaluations are developer-reported.</p>
+<p>This verifies attribution only. The comparison and dataset count are checked separately.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e42-deepmind-benchmark-attribution.py">checks/2026-12-02/e42-deepmind-benchmark-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · all thirty-two benchmark splits on ten datasets</summary>
+<p>Claim: all thirty-two benchmark splits on ten datasets</p>
+<p>Result: PASS</p>
+<p>Source quote: CellGemma&#x27;s performance has been validated across 10 perturbation benchmarks spanning 32 held-out generalization splits (including unseen perturbations, unseen drug mechanisms of action, unseen donors, unseen cell lines, and unseen combinations). … It was pre-trained on non-perturbation single-cell RNA-seq data from scBaseCount, HCA, and CellxGene on tasks such as cell type annotation, then fine-tuned on 10 public perturbation datasets spanning small-molecule treatments, single and combinatorial CRISPR perturbations, cytokines, and clinical studies.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e44-benchmark-split-count.py">checks/2026-12-02/e44-benchmark-split-count.py</a></p>
+</details>
+<details>
+<summary>PASS · virtual screening is a filter rather than a verdict</summary>
+<p>Claim: virtual screening is a filter rather than a verdict</p>
+<p>Result: PASS</p>
+<p>Source quote: @ChakibBouabd (0 likes): @GoogleDeepMind Virtual screening is a filter, not a verdict.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e46-screening-is-a-filter.py">checks/2026-12-02/e46-screening-is-a-filter.py</a></p>
+</details>
+<details>
+<summary>PASS · every promising cancer compound still has to prove itself in real cells</summary>
+<p>Claim: every promising cancer compound still has to prove itself in real cells</p>
+<p>Result: PASS</p>
+<p>Source quote: In Silico Compound Screening: Computes predicted transcriptional shifts across diverse small molecules to prioritize lead compounds prior to in vitro testing. … All biological hypotheses and candidate targets should be independently validated in laboratory settings.</p>
+<p>This supports experimental confirmation of screening hits, not clinical efficacy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e47-lab-validation.py">checks/2026-12-02/e47-lab-validation.py</a></p>
+</details>
+<details>
+<summary>PASS · Ergo, built by Amazon Frontier Model Research</summary>
+<p>Claim: Ergo, built by Amazon Frontier Model Research</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hugging Face (Amazon FMR)): Developer-reported model card and benchmarks; includes some public leaderboard rows alongside internal FMR-Bench runs.</p>
+<p>The scan identifies Amazon FMR as the developer; the AWS page’s FMR-Bench name alone would not establish team authorship.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e49-frontier-model-research-team.py">checks/2026-12-02/e49-frontier-model-research-team.py</a></p>
+</details>
+<details>
+<summary>PASS · a one point one trillion parameter mixture-of-experts coding model</summary>
+<p>Claim: a one point one trillion parameter mixture-of-experts coding model</p>
+<p>Result: PASS</p>
+<p>Source quote: 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.</p>
+<p>AWS identifies software engineering as a target use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e50-total-parameters-and-moe.py">checks/2026-12-02/e50-total-parameters-and-moe.py</a></p>
+</details>
+<details>
+<summary>PASS · mixture-of-experts coding model</summary>
+<p>Claim: mixture-of-experts coding model</p>
+<p>Result: PASS</p>
+<p>Source quote: Total parameters, mixture-of-experts transformer … Amazon Ergo is built for software engineering and agentic workflows.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e51-moe-coding-model.py">checks/2026-12-02/e51-moe-coding-model.py</a></p>
+</details>
+<details>
+<summary>PASS · fifty-five billion active parameters per token</summary>
+<p>Claim: fifty-five billion active parameters per token</p>
+<p>Result: PASS</p>
+<p>Source quote: 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e52-active-parameters.py">checks/2026-12-02/e52-active-parameters.py</a></p>
+</details>
+<details>
+<summary>PASS · a one-million-token context window</summary>
+<p>Claim: a one-million-token context window</p>
+<p>Result: PASS</p>
+<p>Source quote: 1M Context window in tokens</p>
+<p>Context length, not the 128K maximum output length.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e53-context-window.py">checks/2026-12-02/e53-context-window.py</a></p>
+</details>
+<details>
+<summary>PASS · a preview Turbo mode hitting two thousand two hundred</summary>
+<p>Claim: a preview Turbo mode hitting two thousand two hundred</p>
+<p>Result: PASS</p>
+<p>Source quote: In Turbo mode, available in limited preview, Ergo generates 2,200 output tokens per second.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e60-turbo-throughput.py">checks/2026-12-02/e60-turbo-throughput.py</a></p>
+</details>
+<details>
+<summary>PASS · a preview Turbo mode</summary>
+<p>Claim: a preview Turbo mode</p>
+<p>Result: PASS</p>
+<p>Source quote: In Turbo mode, available in limited preview, Ergo generates 2,200 output tokens per second.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e61-turbo-preview.py">checks/2026-12-02/e61-turbo-preview.py</a></p>
+</details>
+<details>
+<summary>PASS · one dollar per million input tokens</summary>
+<p>Claim: one dollar per million input tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Ergo is priced at $1 per million input tokens, $3 per million output tokens, and $0.03 per million cached input tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e62-input-price.py">checks/2026-12-02/e62-input-price.py</a></p>
+</details>
+<details>
+<summary>PASS · three dollars per million output tokens</summary>
+<p>Claim: three dollars per million output tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Ergo is priced at $1 per million input tokens, $3 per million output tokens, and $0.03 per million cached input tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e63-output-price.py">checks/2026-12-02/e63-output-price.py</a></p>
+</details>
+<details>
+<summary>PASS · Amazon reports Ergo ranks first among American open-weight coding models across all seven benchmarks it tested</summary>
+<p>Claim: Amazon reports Ergo ranks first among American open-weight coding models across all seven benchmarks it tested</p>
+<p>Result: PASS</p>
+<p>Source quote: Among U.S. open weight models, Ergo ranks first on all seven coding benchmarks.</p>
+<p>This is AWS’s report, not independent confirmation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e64-amazon-rank-attribution.py">checks/2026-12-02/e64-amazon-rank-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · Ergo ranks first among American open-weight coding models across all seven benchmarks it tested</summary>
+<p>Claim: Ergo ranks first among American open-weight coding models across all seven benchmarks it tested</p>
+<p>Result: PASS</p>
+<p>Source quote: Among U.S. open weight models, Ergo ranks first on all seven coding benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e65-us-rank-scope.py">checks/2026-12-02/e65-us-rank-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · all seven benchmarks it tested</summary>
+<p>Claim: all seven benchmarks it tested</p>
+<p>Result: PASS</p>
+<p>Source quote: At launch, we tested it on four public coding benchmarks, DeepSWE, FrontierSWE v2, Terminal-Bench 4.0, and ProgramBench, and on our three internal FMR-Bench benchmarks, AI SWE, Ultra Long Horizon, and Code Quality. … Among U.S. open weight models, Ergo ranks first on all seven coding benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e66-seven-benchmarks.py">checks/2026-12-02/e66-seven-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · three internal Amazon benchmarks</summary>
+<p>Claim: three internal Amazon benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: At launch, we tested it on four public coding benchmarks, DeepSWE, FrontierSWE v2, Terminal-Bench 4.0, and ProgramBench, and on our three internal FMR-Bench benchmarks, AI SWE, Ultra Long Horizon, and Code Quality.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e68-amazon-internal-count.py">checks/2026-12-02/e68-amazon-internal-count.py</a></p>
+</details>
+<details>
+<summary>PASS · In informal developer tests</summary>
+<p>Claim: In informal developer tests</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent developer sharing preliminary informal testing; not a formal benchmark replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e74-informal-test.py">checks/2026-12-02/e74-informal-test.py</a></p>
+</details>
+<details>
+<summary>PASS · Matt Brown reported it ran roughly twice as fast as Opus 4.8 on a small three-run case and logged zero refusals on a separate private set</summary>
+<p>Claim: Matt Brown reported it ran roughly twice as fast as Opus 4.8 on a small three-run case and logged zero refusals on a separate private set</p>
+<p>Result: PASS</p>
+<p>Source quote: In my simple unscientific test case it completed in about half the time as Opus 4.8. (n=3): … In my larger private benchmark set, Ergo did extremely well and had ZERO refusals. https://t.co/gC81T0eyhJ</p>
+<p>The snapshot identifies @nmatt0 as Matt Brown; these are self-reported results from distinct sets.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e75-matt-brown-results.py">checks/2026-12-02/e75-matt-brown-results.py</a></p>
+</details>
+<details>
+<summary>PASS · ran roughly twice as fast as Opus 4.8 on a small three-run case</summary>
+<p>Claim: ran roughly twice as fast as Opus 4.8 on a small three-run case</p>
+<p>Result: PASS</p>
+<p>Source quote: In my simple unscientific test case it completed in about half the time as Opus 4.8. (n=3):</p>
+<p>This compares elapsed time on one case, not general throughput.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e76-half-completion-time.py">checks/2026-12-02/e76-half-completion-time.py</a></p>
+</details>
+<details>
+<summary>PASS · a small three-run case</summary>
+<p>Claim: a small three-run case</p>
+<p>Result: PASS</p>
+<p>Source quote: In my simple unscientific test case it completed in about half the time as Opus 4.8. (n=3):</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e77-three-run-sample.py">checks/2026-12-02/e77-three-run-sample.py</a></p>
+</details>
+<details>
+<summary>PASS · logged zero refusals on a separate private set</summary>
+<p>Claim: logged zero refusals on a separate private set</p>
+<p>Result: PASS</p>
+<p>Source quote: In my simple unscientific test case it completed in about half the time as Opus 4.8. (n=3): … In my larger private benchmark set, Ergo did extremely well and had ZERO refusals. https://t.co/gC81T0eyhJ</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e78-zero-refusals.py">checks/2026-12-02/e78-zero-refusals.py</a></p>
+</details>
+<details>
+<summary>PASS · a separate private set</summary>
+<p>Claim: a separate private set</p>
+<p>Result: PASS</p>
+<p>Source quote: In my simple unscientific test case it completed in about half the time as Opus 4.8. (n=3): … In my larger private benchmark set, Ergo did extremely well and had ZERO refusals. https://t.co/gC81T0eyhJ</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/e79-distinct-private-set.py">checks/2026-12-02/e79-distinct-private-set.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (AWS): Company-reported product page, pricing, and relative open-weight benchmark claims.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/oe1-ergo-company-reported.py">checks/2026-12-02/oe1-ergo-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hugging Face (Amazon FMR)): Developer-reported model card and benchmarks; includes some public leaderboard rows alongside internal FMR-Bench runs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/oe2-ergo-internal-and-public.py">checks/2026-12-02/oe2-ergo-internal-and-public.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Google DeepMind): Lab-reported overview; benchmark results across 32 evaluations are developer-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/oe3-cellgemma-developer-reporting.py">checks/2026-12-02/oe3-cellgemma-developer-reporting.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/oe5-pocketrl-preprint-status.py">checks/2026-12-02/oe5-pocketrl-preprint-status.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Disclose that the PocketRL results have not been independently replicated.</summary>
+<p>Claim: Disclose that the PocketRL results have not been independently replicated.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/ot5-pocketrl-no-independent-replication.py">checks/2026-12-02/ot5-pocketrl-no-independent-replication.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · built to drive Bedrock cloud workloads</summary>
+<p>Claim: built to drive Bedrock cloud workloads</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Amazon Ergo is built for software engineering and agentic workflows.</p>
+<p>Support for Bedrock inference does not establish that driving Bedrock workloads was the purpose for building Ergo.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t04-bedrock-design-intent.py">checks/2026-12-02/t04-bedrock-design-intent.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · trails Kimi K3.1 Pro on three of four public coding tests</summary>
+<p>Claim: trails Kimi K3.1 Pro on three of four public coding tests</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: At launch, we tested it on four public coding benchmarks, DeepSWE, FrontierSWE v2, Terminal-Bench 4.0, and ProgramBench, and on our three internal FMR-Bench benchmarks, AI SWE, Ultra Long Horizon, and Code Quality.</p>
+<p>The number of public tests is supported, but the snapshot does not supply the Kimi-versus-Ergo rows.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t07-kimi-head-to-head.py">checks/2026-12-02/t07-kimi-head-to-head.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · three of four public coding tests</summary>
+<p>Claim: three of four public coding tests</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: At launch, we tested it on four public coding benchmarks, DeepSWE, FrontierSWE v2, Terminal-Bench 4.0, and ProgramBench, and on our three internal FMR-Bench benchmarks, AI SWE, Ultra Long Horizon, and Code Quality.</p>
+<p>Four public tests are confirmed. The “three” in this source counts internal tests, not public losses to Kimi.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t08-three-of-four-losses.py">checks/2026-12-02/t08-three-of-four-losses.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · remains text-only</summary>
+<p>Claim: remains text-only</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /\btext[- ]only\b|supported modalities\s*[:=]?\s*text\s*\(only\)/. The supplied AWS specifications do not list modalities.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t10-text-only-modality.py">checks/2026-12-02/t10-text-only-modality.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · one rented RTX 5090</summary>
+<p>Claim: one rented RTX 5090</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading.</p>
+<p>One RTX 5090 is confirmed; its rental status is not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t15-one-rented-card.py">checks/2026-12-02/t15-one-rented-card.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · rented RTX 5090</summary>
+<p>Claim: rented RTX 5090</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Marcinald (0 likes): @MathmoKiwi @singularityhack you can rent for 30 cents per hour</p>
+<p>The reply suggests a rental option; it does not establish that the reported run used a rented card.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t16-rental-status.py">checks/2026-12-02/t16-rental-status.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (AWS): Company-reported product page, pricing, and relative open-weight benchmark claims.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/ot1-ergo-company-reported.py">checks/2026-12-02/ot1-ergo-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hugging Face (Amazon FMR)): Developer-reported model card and benchmarks; includes some public leaderboard rows alongside internal FMR-Bench runs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/ot2-ergo-public-internal-scope.py">checks/2026-12-02/ot2-ergo-public-internal-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/ot3-pocketrl-preprint-status.py">checks/2026-12-02/ot3-pocketrl-preprint-status.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/ot4-pocketrl-author-reported.py">checks/2026-12-02/ot4-pocketrl-author-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · Amazon released Ergo</summary>
+<p>Claim: Amazon released Ergo</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Amazon releases 1.1T open-weight coding model Ergo</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t01-amazon-release.py">checks/2026-12-02/t01-amazon-release.py</a></p>
+</details>
+<details>
+<summary>PASS · 1.1-trillion-parameter</summary>
+<p>Claim: 1.1-trillion-parameter</p>
+<p>Result: PASS</p>
+<p>Source quote: 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t02-total-parameter-count.py">checks/2026-12-02/t02-total-parameter-count.py</a></p>
+</details>
+<details>
+<summary>PASS · open-weight coding model</summary>
+<p>Claim: open-weight coding model</p>
+<p>Result: PASS</p>
+<p>Source quote: A frontier open weight model for software engineering and agentic workflows</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t03-open-weight-coding.py">checks/2026-12-02/t03-open-weight-coding.py</a></p>
+</details>
+<details>
+<summary>PASS · one dollar input and three dollars output per million tokens</summary>
+<p>Claim: one dollar input and three dollars output per million tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Ergo is priced at $1 per million input tokens, $3 per million output tokens, and $0.03 per million cached input tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t05-token-prices.py">checks/2026-12-02/t05-token-prices.py</a></p>
+</details>
+<details>
+<summary>PASS · company-reported benchmarks</summary>
+<p>Claim: company-reported benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (AWS): Company-reported product page, pricing, and relative open-weight benchmark claims.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t06-company-benchmarks.py">checks/2026-12-02/t06-company-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · public coding tests</summary>
+<p>Claim: public coding tests</p>
+<p>Result: PASS</p>
+<p>Source quote: At launch, we tested it on four public coding benchmarks, DeepSWE, FrontierSWE v2, Terminal-Bench 4.0, and ProgramBench, and on our three internal FMR-Bench benchmarks, AI SWE, Ultra Long Horizon, and Code Quality.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t09-public-coding-benchmarks.py">checks/2026-12-02/t09-public-coding-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · In an arXiv preprint</summary>
+<p>Claim: In an arXiv preprint</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint; open-source codebase announced without independent replication yet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t11-arxiv-preprint.py">checks/2026-12-02/t11-arxiv-preprint.py</a></p>
+</details>
+<details>
+<summary>PASS · PocketRL cuts reinforcement-learning memory use by 84 percent</summary>
+<p>Claim: PocketRL cuts reinforcement-learning memory use by 84 percent</p>
+<p>Result: PASS</p>
+<p>Source quote: We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading. … Together, these methods reduce memory use for training a 7B model by 84%.</p>
+<p>The 84% figure applies to the reported 7B RLVR setup, not reinforcement learning in general.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t12-rl-memory-cut.py">checks/2026-12-02/t12-rl-memory-cut.py</a></p>
+</details>
+<details>
+<summary>PASS · post-train a 7-billion-parameter model</summary>
+<p>Claim: post-train a 7-billion-parameter model</p>
+<p>Result: PASS</p>
+<p>Source quote: Abstract:It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. … We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t13-seven-billion-post-training.py">checks/2026-12-02/t13-seven-billion-post-training.py</a></p>
+</details>
+<details>
+<summary>PASS · 7-billion-parameter</summary>
+<p>Claim: 7-billion-parameter</p>
+<p>Result: PASS</p>
+<p>Source quote: We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t14-seven-billion-model-size.py">checks/2026-12-02/t14-seven-billion-model-size.py</a></p>
+</details>
+<details>
+<summary>PASS · under eight hours</summary>
+<p>Claim: under eight hours</p>
+<p>Result: PASS</p>
+<p>Source quote: This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t17-under-eight-hours.py">checks/2026-12-02/t17-under-eight-hours.py</a></p>
+</details>
+<details>
+<summary>PASS · for 4.71 dollars</summary>
+<p>Claim: for 4.71 dollars</p>
+<p>Result: PASS</p>
+<p>Source quote: This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t18-four-seventy-one.py">checks/2026-12-02/t18-four-seventy-one.py</a></p>
+</details>
+<details>
+<summary>PASS · critics note it fine-tunes an existing pretrained model rather than training from scratch</summary>
+<p>Claim: critics note it fine-tunes an existing pretrained model rather than training from scratch</p>
+<p>Result: PASS</p>
+<p>Source quote: @Einkaufskorbens (10 likes): @singularityhack Someone finetune a pretrained 7b model for some steps to make it better at a specific task.</p>
+<p>An X critic explicitly makes this distinction; the snapshot does not establish broad agreement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t19-critic-attribution.py">checks/2026-12-02/t19-critic-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · fine-tunes an existing pretrained model rather than training from scratch</summary>
+<p>Claim: fine-tunes an existing pretrained model rather than training from scratch</p>
+<p>Result: PASS</p>
+<p>Source quote: @Einkaufskorbens (10 likes): @singularityhack Someone finetune a pretrained 7b model for some steps to make it better at a specific task. … @grok (2 likes): @CoronaKibosh @singularityhack PocketRL-7B (new) vs base Qwen2.5-Math-7B (old):</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/t20-not-training-from-scratch.py">checks/2026-12-02/t20-not-training-from-scratch.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://huggingface.co/Amazon-FMR/Ergo, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://huggingface.co/Amazon-FMR/Ergo, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/tc01-citation.py">checks/2026-12-02/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://arxiv.org/abs/2611.37942, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://arxiv.org/abs/2611.37942, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-02/audit/checks/2026-12-02/tc02-citation.py">checks/2026-12-02/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../archive/">Archive</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

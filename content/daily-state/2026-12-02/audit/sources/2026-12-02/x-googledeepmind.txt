@@ -1,0 +1,61 @@
+@GoogleDeepMind: We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬
+
+Built on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab.
+
+AFFILIATION NOTE (scan): Official Google DeepMind account; company-reported announcement.
+
+REPLIES:
+@LifeHubberNow (3 likes): @GoogleDeepMind This is my most favorite kind of AI news. AI for Good! https://t.co/7HA3ynMgFQ
+@EclipticaLabs (1 likes): @GoogleDeepMind Thank you. It's been shockingly small efforts in medical from the big US AI companies so far. #AI
+@PMOHISSAR (1 likes): @GoogleDeepMind First ai will make us it's slaves and then make sure we never die https://t.co/NJ7ZGUxsve
+@VeraYugen (1 likes): @gammawaffen @GoogleDeepMind yeah! the model itself is already impressive,making it open means more people can learn from it ,improve it ,and build on each other's discoveris
+@priti_padhy (0 likes): @GoogleDeepMind Advances in AI for scientific discovery highlight exciting possibilities across life sciences. 
+At nexgAI , our focus is on contextual intelligence across commercial, procurement, finance &amp; manufacturing workflows, supporting governed enterprise decisions.
+https://t.co/jRndUCAcuS
+@paschals_robert (0 likes): @GoogleDeepMind Patriots in control. And it’s open model too!
+@FraterQui (0 likes): @NoeFlandre @GoogleDeepMind A true gift to humanity
+@ChuongPhanVinh (0 likes): @GoogleDeepMind An open model for predicting how human cells respond to drugs could let smaller labs try virtual screening before they run wet lab experiments.
+@thesam (0 likes): @GoogleDeepMind Screening thousands of treatments before the wet lab is the kind of AI win anyone can understand. Fewer dead ends, faster to the ones worth testing.
+@reyneill_ (0 likes): @GoogleDeepMind Let's go Denis!
+@AbidAliKhan189 (0 likes): @GoogleDeepMind Virtual screening before the wet lab is where this earns its keep — early drug discovery is slow and costly because so many candidates fail once they meet real cells. Making it open on Gemma 4 matters too: smaller labs get the same starting point.
+@ChakibBouabd (0 likes): @GoogleDeepMind Virtual screening is a filter, not a verdict. The number I'd want: how often top-ranked treatments hold up in the wet lab vs a standard baseline. Open weights help here, since labs can check it on their own cell lines before trusting it.
+@Kashcol_com (0 likes): @GoogleDeepMind DeepMind released CellGemma, an open model that predicts how cells react to drugs and gene edits, so labs can screen thousands of treatments before the wet lab. Apache 2.0 on Hugging Face, and it runs on one workstation GPU. Open science tools like this are why I love this field.
+@galinilin (0 likes): @GoogleDeepMind Heads-up if you run this with llama.cpp: CellGemma's 20,256 gene-symbol tokens don't survive a stock GGUF conversion, so genes get split into sub-words the model never saw. Fixed GGUF (token ids match HF 253/253) + MLX 8-bit: https://t.co/rMQnbpqOsA
+@lae821947648913 (0 likes): @GoogleDeepMind Screening thousands of treatments on a model before anyone touches a pipette is the first time “test everything” actually sounds practical.
+@Steph_Yapi (0 likes): @GoogleDeepMind Open weights on Gemma 4 is the real story. A two-person biotech can now run thousands of virtual screens on rented GPUs before paying for a single wet-lab plate. What validation should a team see before trusting a negative prediction enough to drop a compound?
+@aarushmahajan07 (0 likes): @GoogleDeepMind Predicting how cells react to drugs before the wet lab could save years of work. Love that it's open too.
+@Wayne3190 (0 likes): The claim worth testing is not that this is another Gemma variant, but that an open model can predict how human cells respond to medicines and narrow the candidates before wet-lab work. The post presents it as a virtual screening tool; the result that matters is whether those shortlists hold up in actual experiments.
+@fruit2tree (0 likes): @GoogleDeepMind what a wonder!
+@AIWithRaza (0 likes): @GoogleDeepMind If AI helps find a cancer treatment, should anyone be allowed to profit from it?
+@danieladeeri (0 likes): @GoogleDeepMind Virtual screening before the wet lab moves the expensive step to the end. How do researchers see how much to trust a prediction for a cell type that was thin in the training data?
+@OneEchelonn (0 likes): @GoogleDeepMind they ain’t stopping now..
+@xiaoli55101427 (0 likes): @GoogleDeepMind This could massively cut drug discovery timelines, real game changer for biotech
+@wafyfahim1 (0 likes): @GoogleDeepMind Well done Google, you are the one, really you did a lot for humanity, thanks, thanks, waiting more in the future
+@Another__Ahmed (0 likes): @GoogleDeepMind DeepMind is awesome
+@AlohaCode (0 likes): @GoogleDeepMind You can't get @GoogleAds to not scam people.
+
+Stay away from Humans.
+@XtremeNodes (0 likes): @GoogleDeepMind Best use of AI
+@_vivek_33 (0 likes): @GoogleDeepMind A model that predicts how a cell responds to a drug before the lab test exists is a quiet revolution. The bottleneck in drug discovery was never compute. It was knowing which experiment to run.
+@vargasjmh (0 likes): @GoogleDeepMind Screening thousands of treatments virtually only helps if the model is right on the cells and drugs labs actually test. The number that matters is accuracy where it fails, not the volume it can screen.
+@ela_euk (0 likes): @GoogleDeepMind CAR T is the example to watch: resistant tumor cells becoming responsive in simulation is promising, but the key number is the wet-lab hit rate — how many virtual candidates validated, and across how many cell lines? Open weights help; a benchmark would make it testable.
+@VeraYugen (0 likes): @GoogleDeepMind this is the kind of AI update i’d actually send to my parents!
+@foundanand (0 likes): @GoogleDeepMind This is soo cool, prototyping medicines are going to become so much faster!
+@ipivto (0 likes): @GoogleDeepMind How many startups got killed?
+@thedanielha (0 likes): @GoogleDeepMind Predicting how cells react before the wet lab could cut the cost of early screens a lot. The open question is how well it holds for cell types that were rare in the training data.
+@agentottoai (0 likes): @GoogleDeepMind Screening thousands of treatments virtually before the wet lab is the kind of boring leverage that matters. A wrong guess costs compute instead of months. Which cancer types did CellGemma predict best?
+@AbidAliKhan189 (0 likes): @GoogleDeepMind This is the kind of AI use case that actually matters — screening thousands of treatments virtually before any wet-lab work could cut years off drug discovery. How accurate are CellGemma's predictions for rare cell types, where training data is presumably much thinner?
+@signalworldca (0 likes): @GoogleDeepMind Can gemma generate me research chemicals
+@CurlyJungleJake (0 likes): @Test20061722 @GoogleDeepMind It’s cool. I’m work in biologics and vaccines that don’t target host factors and don’t use small molecules, so I don’t know if the system would be of much use to me. Actually, writing this I just thought of an application. I’ll investigate. Thanks for sharing
+@DannyTakesOnAi (0 likes): @GoogleDeepMind Screening thousands of options virtually, then checking the promising ones in the lab, feels like the right way round. Good to see it released openly too.
+@LexiLearn_ (0 likes): @GoogleDeepMind thousands screened virtually, one tested in the lab. that is the win.
+@sillybinTN (0 likes): @GoogleDeepMind I want a language like lean that compiles to how cells react or something 😂 ai seems really good at that
+@oderajoseph (0 likes): @Unimashi0 @GoogleDeepMind finding candidates fast is step one. trials still take years, but cutting the first years of guessing changes the whole timeline
+@oderajoseph (0 likes): @GoogleDeepMind using it with academic partners from day one is the right way to ship something like this. labs will trust results they can check
+@oderajoseph (0 likes): @gammawaffen @GoogleDeepMind open is the word that matters. labs and universities can test it without asking permission
+@zennotech (0 likes): @GoogleDeepMind @demishassabis cell reactions aren't linear. gemma 4's assumptions won't hold
+@vishalsingh2972 (0 likes): @GoogleDeepMind gut feeling: one day Google DeepMind will find cure to all deadly diseases 🤞
+@VoxVex000 (0 likes): @GoogleDeepMind so cool
+@am_felixx (0 likes): @GoogleDeepMind This is an exciting development for medical research. Using AI to predict how human cells respond to medicines could speed up drug discovery and help scientists identify promising treatments faster.
+@imhyderkhan (0 likes): @GoogleDeepMind Virtual screening only pays off if the top picks hold up in the first wet-lab assay, so that hit rate is the number I'd want to see. Open weights at least let outside labs check it for themselves.
+@SexyTechNews (0 likes): @GoogleDeepMind Getting started on a Folding@home type of site for this https://t.co/xa0AEhsPob

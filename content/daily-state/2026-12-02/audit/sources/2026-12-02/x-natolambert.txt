@@ -1,0 +1,6 @@
+@natolambert: The most reasonable path for American open weights is for hyperscalers like Amazon, Microsoft, meta, Google to release strong models to support their cloud businesses (or products). Pleasant surprise with Ergo today by Amazon!
+
+AFFILIATION NOTE (scan): Researcher at Allen Institute for AI (Ai2); independent of Amazon.
+
+REPLIES:
+
