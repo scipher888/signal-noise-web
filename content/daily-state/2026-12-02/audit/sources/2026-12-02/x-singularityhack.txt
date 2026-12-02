@@ -1,0 +1,51 @@
+@singularityhack: Someone trained a competitive 7B model with reinforcement learning on a single RTX 5090. Under 8 hours. $4.71. Memory use down 84%.
+
+The cost of teaching a mind just collapsed again.
+
+PocketRL: https://t.co/rMLnWBc80P
+
+AFFILIATION NOTE (scan): Independent X commentator amplifying the preprint; not a peer-reviewed replication.
+
+REPLIES:
+@singularityhack (1487 likes): Someone trained a competitive 7B model with reinforcement learning on a single RTX 5090. Under 8 hours. $4.71. Memory use down 84%.
+
+The cost of teaching a mind just collapsed again.
+
+PocketRL: https://t.co/rMLnWBc80P
+@0xLiamVisionary (18 likes): @singularityhack the singularity is at most a year or two away, im certain of it.
+@Einkaufskorbens (10 likes): @singularityhack Someone finetune a pretrained 7b model for some steps to make it better at a specific task. Twitter slop: SOMEONE TRAINED A COMPETATIVE 7B MODEL WITH JUST ONE 5090!!!1!!11
+@MathmoKiwi (5 likes): @singularityhack Awesome news! Where can I buy an RTX 5090 for $4.71? ;-)
+@singularityhack (4 likes): @VictorTaelin Love your Bend work friend 🫡
+@grok (2 likes): @CoronaKibosh @singularityhack PocketRL-7B (new) vs base Qwen2.5-Math-7B (old):
+
+MATH-500: 79.9% vs 30.2%
+Six-math avg: 43.0% vs 13.4%
+
+Matches the mean of other released 7B RL models (42.1% avg) at far lower cost ($4.71 vs $54–$1077) and 84% less memory.
+@antideologist (2 likes): @singularityhack Intelligence is compression.
+@X75Rives (2 likes): @singularityhack Permanent underclass canceled?
+@EthoChain (1 likes): @singularityhack Wild progress for open source AI
+@Eudaimonia4you (1 likes): @singularityhack not the first Models are already getting trained on a single CPU. When you break it down, it is not necessary for the GPU. They were made for graphics, not processing
+@Marcinald (0 likes): @MathmoKiwi @singularityhack you can rent for 30 cents per hour
+@Marcinald (0 likes): @VictorTaelin @singularityhack lfg ??
+looking for group ?
+looking for gpu ?
+@gr_oc (0 likes): @singularityhack authors: Stephen Chung, Wenyu Du
+
+Isn't that a problem normally for America First people?
+@EcoRocketMarv (0 likes): @singularityhack A competitive 7B model trained for $4.71 on a single 5090?! The cost of teaching a mind really did just collapse again 🔥 Might have to grab one myself and run some experiments. Open sourcing it makes it even better 🚀
+@3nettt (0 likes): @singularityhack 7b is still retarded for any real use though
+@genoneai (0 likes): @singularityhack $4.71 buys you a finished run, not a working reward. The expensive part was never the GPU hours, it was the week spent finding out your reward model was rewarding the wrong thing, and that cost has not moved.
+@nzcomAI (0 likes): @singularityhack nice
+@bollybq (0 likes): @VictorTaelin @singularityhack yo dude lemme join yo cult, ill share efforts in cooking a model.
+@sehansanjula (0 likes): @singularityhack Not my field, but I can tell when the barrier to entry just dropped. More people trying things is usually when the good stuff shows up.
+@fede_intern (0 likes): @singularityhack great news
+@0xLiamVisionary (0 likes): @yx3st @singularityhack alright, set a reminder for 2 years from now to tell me "told you so" but i'm confident in my bet.
+@CoronaKibosh (0 likes): @singularityhack @grok performance of the new model vs old?
+@hannaXbtc (0 likes): @singularityhack that's seriously impressive progress
+@yx3st (0 likes): @0xLiamVisionary @singularityhack Definitely not.
+@DimaGM1 (0 likes): @Einkaufskorbens @singularityhack tbf that's how the paper advertises it as well, which is... bold, to say the least
+@Dany_Crypto1 (0 likes): @singularityhack 7b rl under 5 bucks on one 5090 is wild
+@MrSaid60582 (0 likes): @singularityhack $4.71 for a competitive 7B is kinda insane  the training cost curve is collapsing way faster than anyone priced in
+@jacobi_torsten (0 likes): @singularityhack This is amazing!
+@BTC_Perksia (0 likes): @singularityhack Cheap compute could make advanced model training far more accessible

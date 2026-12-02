@@ -1,0 +1,11 @@
+@nmatt0: Initial results: IT CAN CYBER!
+
+In my simple unscientific test case it completed in about half the time as Opus 4.8. (n=3):
+https://t.co/ICKAqsq8T8
+
+In my larger private benchmark set, Ergo did extremely well and had ZERO refusals. https://t.co/gC81T0eyhJ
+
+AFFILIATION NOTE (scan): Independent developer sharing preliminary informal testing; not a formal benchmark replication.
+
+REPLIES:
+

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-02",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-02/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "6jPG4fiBBLrAUjXWCuQV2r",
+  "episode_url": "https://open.spotify.com/episode/6jPG4fiBBLrAUjXWCuQV2r",
+  "verified_at": "2026-12-02T16:18Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-02T16:18Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-02",
+      "canonical_url": "https://open.spotify.com/episode/6jPG4fiBBLrAUjXWCuQV2r",
+      "id": "6jPG4fiBBLrAUjXWCuQV2r"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "6jPG4fiBBLrAUjXWCuQV2r",
+          "title": "Open Models Split Between Single GPUs and Cloud Giants | Daily State of AI - 2026-12-02",
+          "uri": "spotify:episode:6jPG4fiBBLrAUjXWCuQV2r"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-02/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "17e0389b6b2966f51db7a7d7938a7bfc6ffd4ceb7800c338ac65f44cc0656446",
+    "sources_sha256": "315c129c261e91d867a1a2908e8348309199d25b3cdcda3c2972c03efa71de4d",
+    "neon_run_sha256": "ac7c3a18676bc1cbc600275c9abfa36d144c246dddcf71af80fd9c5cedc02e48",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Open Models Split Between Single GPUs and Cloud Giants"
+}

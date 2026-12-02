@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-02",
+ "status": "ok",
+ "pipeline": "neon",
+ "model": "antigravity/gemini-4-neon",
+ "reasoning_effort": "high",
+ "system_prompt": null,
+ "editor": null,
+ "qa": null,
+ "edits_after_generation": "ethical floor fix: 1 surgical edit(s) before TTS for 1 floor violation(s); before/after text in audit/audit.json ethical_floor",
+ "fallback": "none (fail closed)",
+ "prompts": {
+  "episode": "Here are today's AI news reports and X threads, along with our recent aired episodes.\n\nFind the sharpest, genuinely fresh angle in today's material—one that doesn't echo recent episodes in thesis or framing—and write today's Daily State of AI around it. Let the material choose the structure, and vary the opening and narrative shape from recent days.\n\nIt's a spoken audio episode, about 700 words (roughly five minutes read aloud). Plain spoken text only.\n",
+  "critique": "Review this draft against the sources, recent episodes, and the goal. List the most important problems—including any thematic or structural echo of recent days—and say what to change.",
+  "revise": "Revise using the critique. Reply with only the revised episode."
+ },
+ "model_attempts": [
+  {
+   "stage": "episode",
+   "model": "antigravity/gemini-4-neon",
+   "reasoning_effort": "high",
+   "outcome": "ok",
+   "cost_usd": 0.0
+  }
+ ],
+ "words": 754,
+ "duration_seconds": 301.48,
+ "bundle_sha256": "1e479917c2c3637967615d927ad951f34378151718a0abafc597f33bd55d0a91",
+ "script_sha256": "17e0389b6b2966f51db7a7d7938a7bfc6ffd4ceb7800c338ac65f44cc0656446",
+ "ethical_floor": {
+  "version": 1,
+  "checked": true,
+  "triggered": true,
+  "status": "fixed",
+  "error": null,
+  "audit_runs": 2,
+  "fail_rows_reviewed": 16,
+  "audit_counts": {
+   "initial": {
+    "episode": {
+     "PASS": 30,
+     "FAIL": 14,
+     "NEEDS-HUMAN": 29,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 20,
+     "FAIL": 2,
+     "NEEDS-HUMAN": 6,
+     "ERROR": 0
+    }
+   },
+   "final": {
+    "episode": {
+     "PASS": 48,
+     "FAIL": 9,
+     "NEEDS-HUMAN": 35,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 20,
+     "FAIL": 1,
+     "NEEDS-HUMAN": 6,
+     "ERROR": 0
+    }
+   }
+  },
+  "pre_fix": {
+   "script_sha256": "9614b0b93c832e99f0f7ae96acd752a9e73b4f1c37c124cd370298ec758b2e48",
+   "takeaways_sha256": "890165da62cc6242b1b7a2d97a4cb2e5ac33eb250088ebba81a0725f6d0eb6d8",
+   "audit_sha256": "2862bc630401932be239f3913a07662215bec6d1688df8446f9ac4313dfff4e1",
+   "files": "audit/pre_floor/"
+  },
+  "post_fix": {
+   "script_sha256": "17e0389b6b2966f51db7a7d7938a7bfc6ffd4ceb7800c338ac65f44cc0656446",
+   "takeaways_sha256": "51ec2b2423e66e6bb1e9577338c017573e0794dfaed38dc8813e4a5c925dff0c"
+  },
+  "cost_usd": 0.528968,
+  "seconds": 0.0,
+  "violations": [
+   {
+    "id": "e19-math-score-provenance",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "According to figures shared in the release thread, that raised a Qwen 2.5 Math 7B model from thirty point two percent to seventy-nine point nine percent on MATH-500"
+   }
+  ],
+  "edits": 1
+ },
+ "script_sha256_before_ethical_floor": "9614b0b93c832e99f0f7ae96acd752a9e73b4f1c37c124cd370298ec758b2e48",
+ "material": {
+  "source": "box_material",
+  "sha256": "b4c49a06d566070bf2b24c21ba5b890cab6a54cde386c14a1744c5f90b08d43f",
+  "chars": 70062
+ },
+ "audit": {
+  "gate": false,
+  "status": "ran before TTS (ethical floor check)"
+ }
+}

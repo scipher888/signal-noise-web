@@ -1,0 +1,6 @@
+@ramez: With https://t.co/4HHPlpIPh9, you can use Amazon's new open model, Ergo, in a completely secure and private enclave, where no one, including Amazon, can see your prompts or output. Check it out. https://t.co/wv5hIpzvIt
+
+AFFILIATION NOTE (scan): Commentator quoting Maple.ai; not an independent security audit of the enclave.
+
+REPLIES:
+

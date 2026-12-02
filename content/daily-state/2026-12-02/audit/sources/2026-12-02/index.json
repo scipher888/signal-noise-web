@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-02",
+ "bundle_sha256": "1e479917c2c3637967615d927ad951f34378151718a0abafc597f33bd55d0a91",
+ "sources": {
+  "primary-amazon-ergo-open-weights": {
+   "file": "primary-amazon-ergo-open-weights.txt",
+   "url": "https://aws.amazon.com/products/ergo/",
+   "title": "Open-Weight LLM - Amazon Ergo - AWS",
+   "kind": "primary",
+   "sha256": "be9c37e9d7c4fa0690b050f8117da8879617b37e446838070514ed96e2d50c24"
+  },
+  "x-nmatt0": {
+   "file": "x-nmatt0.txt",
+   "url": "https://x.com/nmatt0/status/2127887962679697664",
+   "title": "X post by @nmatt0 (Matt Brown)",
+   "kind": "x_post",
+   "sha256": "c8e70686861ec6b82bf5299c5653c63aa71b425b8c495f198a555ae59a71fbc5"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2127927365929972024",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "1337bbea7c135e529f7bf4e96e1a3b3717c17de23518f236264918f68d5b7d01"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2127986763235041293",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "bb2d0a249bf71a189e44e722043ecb403aa988166dedc013ad7c0b46ec2951cb"
+  },
+  "primary-deepmind-cellgemma-open": {
+   "file": "primary-deepmind-cellgemma-open.txt",
+   "url": "https://huggingface.co/google/cellgemma-e4b",
+   "title": "google/cellgemma-e4b Model Card",
+   "kind": "primary",
+   "sha256": "fc2693fe5842144708fa6fc1ea4adac90dc6eb5d2e542da0913e9ce14bc5de2b"
+  },
+  "x-googledeepmind": {
+   "file": "x-googledeepmind.txt",
+   "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+   "title": "X post by @GoogleDeepMind (Google DeepMind)",
+   "kind": "x_post",
+   "sha256": "f9fcce692dfb38563d51347cecb3ba2b8a81d8e2148e209db3b705425b26a8ae"
+  },
+  "primary-pocketrl-single-gpu-rlvr": {
+   "file": "primary-pocketrl-single-gpu-rlvr.txt",
+   "url": "https://arxiv.org/abs/2611.37942",
+   "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+   "kind": "primary",
+   "sha256": "a6898d48dd3f15cb8c7c99ac7a0cc7f1b42c93b0d6a0cefe67c5137d87d4e324"
+  },
+  "x-singularityhack": {
+   "file": "x-singularityhack.txt",
+   "url": "https://x.com/singularityhack/status/2127851545601404993",
+   "title": "X post by @singularityhack (0xJustice.eth \ud83d\udc79\ud83d\udd25)",
+   "kind": "x_post",
+   "sha256": "40473bd8ad084669a40e489774ba759160b8d5bd7b1fe213298b05d30dc1c9b2"
+  },
+  "x-jeffbezos": {
+   "file": "x-jeffbezos.txt",
+   "url": "https://x.com/JeffBezos/status/2127828099622695164",
+   "title": "X post by @JeffBezos",
+   "kind": "x_post",
+   "sha256": "44b97e84378cbf4265cf2e4afaf15e7f9802d84d9febb4d43394e3b821415f49"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-02/audit/sources/2026-12-02/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "5b31797cd48e1deedfdfe2d0c758b4494c141d4acda4bc952b0afa617a5c1f0f"
+  }
+ }
+}

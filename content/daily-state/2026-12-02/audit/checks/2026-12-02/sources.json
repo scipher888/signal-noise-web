@@ -1,0 +1,12 @@
+{
+ "amazon": "primary-amazon-ergo-open-weights",
+ "nmatt0": "x-nmatt0",
+ "natolambert": "x-natolambert",
+ "ramez": "x-ramez",
+ "deepmind": "primary-deepmind-cellgemma-open",
+ "googledeepmind": "x-googledeepmind",
+ "pocketrl": "primary-pocketrl-single-gpu-rlvr",
+ "singularityhack": "x-singularityhack",
+ "jeffbezos": "x-jeffbezos",
+ "framing": "scan-framing"
+}
