@@ -41,7 +41,9 @@
     "sources_sha256": "315c129c261e91d867a1a2908e8348309199d25b3cdcda3c2972c03efa71de4d",
     "neon_run_sha256": "ac7c3a18676bc1cbc600275c9abfa36d144c246dddcf71af80fd9c5cedc02e48",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "0d691eea08686ee882de1a409f66e31d1542880f124776f0e72c7a054e046dd4",
+    "audit_short_sha256": "813aa9f4e322c751de163ada42808c9576f3bf0c62f394a4dc55803f3701378a"
   },
   "headline": "Open Models Split Between Single GPUs and Cloud Giants"
 }
