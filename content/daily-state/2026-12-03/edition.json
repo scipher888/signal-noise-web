@@ -41,7 +41,9 @@
     "sources_sha256": "5a490db59ced237e37838dac7ef2a79c86e6b27ec92e5145ee5d15ffa656dbb0",
     "neon_run_sha256": "4ac3e4aa42cb507e3879453bb0797bf7e6ade39b4bb336686aa6c90d09bb081d",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "de2d59ed972cff5201f2ede0f0cf833c5c94bcfc2152f4aa11bdc21199f334db",
+    "audit_short_sha256": "fddb589c282d1d7fce6ec67c504078d73e1abda45096a0eeab0facff9bcb07ff"
   },
   "headline": "Closed AI Encryption Warnings Trigger Automated Stack Audits"
 }
