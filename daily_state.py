@@ -144,9 +144,15 @@ HEADLINE_OPTIONAL = frozenset({"headline"})
 # link; when absent, neither page renders that link. A hosted audit-short.mp4
 # still plays on the listing, the edition page, and the audit page without an
 # X URL.
-AUDIT_EDITION_OPTIONAL = frozenset({"headline", "audit_short_url", "cartoon_short_url"})
+AUDIT_EDITION_OPTIONAL = frozenset({"headline", "audit_short_url", "cartoon_short_url", "cartoon"})
 AUDIT_SHORT_URL_ERROR = "audit short url must be https://x.com/signalnoisepub/status/<id>"
 CARTOON_SHORT_URL_ERROR = "cartoon short url must be https://x.com/signalnoisepub/status/<id>"
+CARTOON_URL_ERROR = "cartoon url must be https://x.com/signalnoisepub/status/<id>"
+CARTOON_IMAGE_FILES = ("cartoon.jpg", "cartoon.png")
+CARTOON_HASH_KEY = "cartoon_sha256"
+CARTOON_REQUIRED_KEYS = frozenset({"file"})
+CARTOON_OPTIONAL_KEYS = frozenset({"caption", "x_url"})
+CARTOON_CAPTION_MAX_CHARS = 280
 SHORT_X_HOSTS = {"x.com", "www.x.com"}
 SHORT_X_USER = "signalnoisepub"
 SHORT_STATUS_URL_ERROR = "short url must be https://x.com/signalnoisepub/status/<id>"
@@ -183,9 +189,10 @@ HOSTED_SHORTS = (
     ("cartoon", "cartoon-short.mp4", "cartoon-short.jpg", "cartoon_short_sha256", "Cartoon short"),
 )
 HOSTED_SHORT_HASH_KEYS = frozenset(item[3] for item in HOSTED_SHORTS)
+ROOT_AUDIT_OPTIONAL_HASH_KEYS = HOSTED_SHORT_HASH_KEYS | frozenset({CARTOON_HASH_KEY})
 ROOT_AUDIT_OPTIONAL_FILES = ("short.mp4", "headline.txt") + tuple(
     name for item in HOSTED_SHORTS for name in (item[1], item[2])
-)
+) + CARTOON_IMAGE_FILES
 ROOT_AUDIT_HASH_KEYS = frozenset({
     "script_sha256", "sources_sha256", "neon_run_sha256", "episode_sha256", "short_sha256",
 })
@@ -1228,6 +1235,40 @@ def validate_optional_audit_short_url(edition):
             raise Hold(err)
 
 
+def validate_optional_cartoon(edition):
+    """Optional editorial cartoon metadata on a daily audit edition."""
+    if "cartoon" not in edition:
+        return None
+    cartoon = edition["cartoon"]
+    if type(cartoon) is not dict:
+        raise Hold("unknown schema: cartoon")
+    require_keys(cartoon, CARTOON_REQUIRED_KEYS, "cartoon", optional=CARTOON_OPTIONAL_KEYS)
+    filename = cartoon["file"]
+    if filename not in CARTOON_IMAGE_FILES:
+        raise Hold("cartoon file must be cartoon.jpg or cartoon.png")
+    if "caption" in cartoon:
+        caption = cartoon["caption"]
+        if (
+            type(caption) is not str
+            or caption != caption.strip()
+            or not caption
+            or any(ch in caption for ch in "\r\n")
+            or len(caption) > CARTOON_CAPTION_MAX_CHARS
+        ):
+            raise Hold("cartoon caption is invalid")
+    if "x_url" in cartoon:
+        value = cartoon["x_url"]
+        if value is None:
+            raise Hold(CARTOON_URL_ERROR)
+        try:
+            normalized = normalize_signalnoisepub_status_url(value, CARTOON_URL_ERROR)
+        except Hold:
+            raise Hold(CARTOON_URL_ERROR)
+        if value != normalized:
+            raise Hold(CARTOON_URL_ERROR)
+    return cartoon
+
+
 def render_audit_short_link(edition, shorts=None):
     """Same-style link line on the audit page, or empty when audit_short_url is unset.
 
@@ -1887,6 +1928,7 @@ def validate_audit_edition(edition, iso_date, variant):
     require_keys(edition, AUDIT_EDITION_KEYS, "edition.json", optional=AUDIT_EDITION_OPTIONAL)
     apply_headline(edition)
     validate_optional_audit_short_url(edition)
+    validate_optional_cartoon(edition)
     if type(edition["schema_version"]) is not int or edition["schema_version"] != SCHEMA_VERSION:
         raise Hold("unknown edition schema")
     if edition["mode"] != "audit" or edition["variant"] != variant:
@@ -2124,7 +2166,7 @@ def check_audit_hashes(edition, raw):
             raise Hold(f"{key} does not match the frozen bytes")
 
 
-def assert_audit_edition_page(html_text, edition, prompt, *, shorts=None):
+def assert_audit_edition_page(html_text, edition, prompt, *, shorts=None, cartoon=None):
     title = edition["title"]
     h1 = f"<h1>{html.escape(title, quote=True)}</h1>"
     if h1 not in html_text:
@@ -2178,6 +2220,7 @@ def assert_audit_edition_page(html_text, edition, prompt, *, shorts=None):
     if count_ai_labels(html_text) != 1:
         raise Hold("hard stop: label: AI-generated label must appear exactly once")
     assert_disclaimer_above_script(html_text)
+    assert_cartoon_block(html_text, cartoon, has_shorts=bool(shorts))
     if html_text.index('<a href="audit/">Audit</a>') > html_text.index(disclaimer):
         raise Hold("audit link must sit with the top links, above the disclaimer")
     if html.escape(prompt, quote=True) not in html_text:
@@ -2206,6 +2249,18 @@ SHORTS_STYLE = (
     "</style>\n"
 )
 
+CARTOON_STYLE = (
+    "<style>"
+    ".ds-cartoon{margin:1.6rem 0 1.8rem}"
+    ".ds-cartoon figure{margin:0}"
+    ".ds-cartoon img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}"
+    ".ds-cartoon figcaption{font-family:var(--sans);font-size:0.85rem;color:var(--muted);"
+    "margin-top:0.55rem;text-align:center}"
+    ".ds-cartoon figcaption a{color:var(--ink-soft);text-decoration-color:var(--line)}"
+    ".ds-cartoon figcaption a:hover{text-decoration-color:var(--sun)}"
+    "</style>\n"
+)
+
 
 def _jpeg_problem(path):
     try:
@@ -2214,6 +2269,95 @@ def _jpeg_problem(path):
     except OSError:
         return "missing poster"
     return None if header == b"\xff\xd8\xff" else "broken poster"
+
+
+def _cartoon_image_problem(path, filename):
+    try:
+        with open(path, "rb") as handle:
+            header = handle.read(8)
+    except OSError:
+        return "missing cartoon image"
+    if filename.endswith(".jpg"):
+        return None if header.startswith(b"\xff\xd8\xff") else "broken cartoon image"
+    if filename.endswith(".png"):
+        return None if header == b"\x89PNG\r\n\x1a\n" else "broken cartoon image"
+    return "unsupported cartoon image"
+
+
+def load_hosted_cartoon(directory, iso_date, edition, files, raw):
+    """Site-hosted editorial cartoon, hashed in edition.json. None when absent."""
+    present = [name for name in CARTOON_IMAGE_FILES if name in files]
+    if len(present) > 1:
+        raise Hold("multiple cartoon images in edition")
+    cartoon_meta = edition.get("cartoon")
+    hashes = edition["hashes"]
+    if not present:
+        if hashes.get(CARTOON_HASH_KEY) is not None:
+            raise Hold(f"{CARTOON_HASH_KEY} is set without a cartoon image")
+        if cartoon_meta is not None:
+            raise Hold("cartoon metadata is set without a cartoon image")
+        return None
+    filename = present[0]
+    if cartoon_meta is None:
+        raise Hold(f"{filename} is present without cartoon metadata")
+    if cartoon_meta["file"] != filename:
+        raise Hold("cartoon file does not match edition metadata")
+    if hashes.get(CARTOON_HASH_KEY) != sha256_bytes(raw[filename]):
+        raise Hold(f"{CARTOON_HASH_KEY} does not match the frozen bytes")
+    problem = _cartoon_image_problem(os.path.join(directory, filename), filename)
+    if problem:
+        raise Hold(f"{filename}: {problem}")
+    return {
+        "src": variant_asset_url(iso_date, None, filename),
+        "file": filename,
+        "caption": cartoon_meta.get("caption"),
+        "x_url": cartoon_meta.get("x_url"),
+    }
+
+
+def render_cartoon_block(cartoon):
+    """Editorial cartoon embedded on the edition page, or empty when absent."""
+    if not cartoon:
+        return ""
+    caption = cartoon.get("caption")
+    x_url = cartoon.get("x_url")
+    alt = caption or "Daily State of AI editorial cartoon"
+    parts = [html.escape(caption, quote=True) if caption else "Editorial cartoon"]
+    if x_url:
+        parts.append(f'<a href="{html.escape(x_url, quote=True)}">View on X</a>')
+    return (
+        CARTOON_STYLE
+        + '<section class="ds-cartoon">\n'
+        + '<p class="kicker">Cartoon</p>\n'
+        + "<figure>\n"
+        + f'<img src="{html.escape(cartoon["src"], quote=True)}" '
+        + f'alt="{html.escape(alt, quote=True)}" loading="lazy">\n'
+        + f'<figcaption>{" · ".join(parts)}</figcaption>\n'
+        + "</figure>\n"
+        + "</section>\n"
+    )
+
+
+def assert_cartoon_block(html_text, cartoon, *, has_shorts):
+    """Verify editorial cartoon placement and markup when present."""
+    if not cartoon:
+        if "ds-cartoon" in html_text:
+            raise Hold("unexpected cartoon section on edition page")
+        return
+    section = '<section class="ds-cartoon">'
+    if html_text.count(section) != 1:
+        raise Hold("edition page is missing the cartoon section")
+    src = f'src="{html.escape(cartoon["src"], quote=True)}"'
+    if html_text.count(src) != 1:
+        raise Hold("edition page is missing the cartoon image")
+    if cartoon.get("x_url"):
+        link = f'<a href="{html.escape(cartoon["x_url"], quote=True)}">View on X</a>'
+        if html_text.count(link) != 1:
+            raise Hold("edition page is missing the cartoon X link")
+    disclaimer = f'<p class="disclaimer">{AI_LABEL_EXACT}</p>'
+    target = 'id="report"' if has_shorts else '<div class="script">'
+    if not html_text.index(disclaimer) < html_text.index(section) < html_text.index(target):
+        raise Hold("cartoon must sit between the disclaimer and the written report")
 
 
 def load_hosted_shorts(directory, iso_date, edition, files, raw, spotify):
@@ -2360,7 +2504,7 @@ def assert_shorts_first(html_text, edition, shorts):
 
 
 def render_audit_edition_html(edition, paragraphs, sources, prompt, variant, *, shorts=None,
-                              floor_edited=False):
+                              cartoon=None, floor_edited=False):
     body = "\n".join(
         f"<p>{html.escape(paragraph, quote=True)}</p>"
         for paragraph in body_paragraphs(paragraphs)
@@ -2401,6 +2545,7 @@ def render_audit_edition_html(edition, paragraphs, sources, prompt, variant, *, 
             f"{render_shorts_block(edition, shorts)}"
             f"{render_shorts_links(edition, shorts, '')}"
             f'<p class="disclaimer">{AI_LABEL_EXACT}</p>\n'
+            f"{render_cartoon_block(cartoon)}"
             "<section id=\"report\" class=\"ds-report\">\n"
             "<p class=\"kicker\">Written report</p>\n"
             f"<p class=\"intro\">{note}</p>\n"
@@ -2450,6 +2595,7 @@ def render_audit_edition_html(edition, paragraphs, sources, prompt, variant, *, 
         f"{primary}"
         f"{audit_nav}"
         f"{disclaimer}\n"
+        f"{render_cartoon_block(cartoon)}"
         "<div class=\"script\">\n"
         f"{body}\n"
         "</div>\n"
@@ -2825,6 +2971,7 @@ def validate_root_audit_edition(edition, iso_date, has_short):
         require_keys(edition, AUDIT_EDITION_KEYS, "edition.json", optional=AUDIT_EDITION_OPTIONAL)
     apply_headline(edition)
     validate_optional_audit_short_url(edition)
+    validate_optional_cartoon(edition)
     if type(edition["schema_version"]) is not int or edition["schema_version"] != SCHEMA_VERSION:
         raise Hold("unknown edition schema")
     if edition["mode"] != "audit" or edition["variant"] is not None:
@@ -2856,7 +3003,7 @@ def validate_root_audit_edition(edition, iso_date, has_short):
     if edition["audit"] != ROOT_AUDIT_RECEIPT:
         raise Hold("audit edition must not be recorded as a gate")
     hashes = edition["hashes"]
-    require_keys(hashes, ROOT_AUDIT_HASH_KEYS, "hashes", optional=HOSTED_SHORT_HASH_KEYS)
+    require_keys(hashes, ROOT_AUDIT_HASH_KEYS, "hashes", optional=ROOT_AUDIT_OPTIONAL_HASH_KEYS)
     for key in ROOT_AUDIT_HASH_KEYS:
         value = hashes[key]
         if key == "short_sha256" and not has_short:
@@ -2930,12 +3077,13 @@ def _load_root_audit_edition(directory, iso_date, *, link_opener=None):
         if problem:
             raise Hold(f"hard stop: video: {problem}")
     shorts = load_hosted_shorts(directory, iso_date, edition, files, raw, spotify)
+    cartoon = load_hosted_cartoon(directory, iso_date, edition, files, raw)
     prompt = run["prompts"]["episode"]
     floor_edited = str(run.get("edits_after_generation") or "").startswith(ETHICAL_FLOOR_EDIT_PREFIX)
     html_text = render_audit_edition_html(edition, paragraphs, sources, prompt, None, shorts=shorts,
-                                          floor_edited=floor_edited)
+                                          cartoon=cartoon, floor_edited=floor_edited)
     sources_html = render_sources_page_html(iso_date, sources, None, edition)
-    assert_audit_edition_page(html_text, edition, prompt, shorts=shorts)
+    assert_audit_edition_page(html_text, edition, prompt, shorts=shorts, cartoon=cartoon)
     assert_sources_page(sources_html, iso_date, sources, None, edition)
     counts = None
     if dirs == ["audit"]:
@@ -2967,6 +3115,7 @@ def _load_root_audit_edition(directory, iso_date, *, link_opener=None):
         "audit_mode": True,
         "root_audit": True,
         "shorts": shorts,
+        "cartoon": cartoon,
         "html": html_text,
         "notes_html": None,
         "audit_html": audit_html,
