@@ -43,7 +43,13 @@
     "episode_sha256": null,
     "short_sha256": null,
     "daily_short_sha256": "0d691eea08686ee882de1a409f66e31d1542880f124776f0e72c7a054e046dd4",
-    "audit_short_sha256": "813aa9f4e322c751de163ada42808c9576f3bf0c62f394a4dc55803f3701378a"
+    "audit_short_sha256": "813aa9f4e322c751de163ada42808c9576f3bf0c62f394a4dc55803f3701378a",
+    "cartoon_sha256": "63df4363c806dca4ce2ccc55a87c72b0f5ef154657f162af8d6059c9033337ed"
   },
-  "headline": "Open Models Split Between Single GPUs and Cloud Giants"
+  "headline": "Open Models Split Between Single GPUs and Cloud Giants",
+  "cartoon": {
+    "file": "cartoon.jpg",
+    "caption": "Free to download. Bring your own data center.",
+    "x_url": "https://x.com/signalnoisepub/status/2128321198442647788"
+  }
 }

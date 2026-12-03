@@ -6,6 +6,9 @@
     python3 tools/neon_edition.py attach-audit --date D --audit-out DIR [--kit DIR]
     python3 tools/neon_edition.py set-short-url --date D --url URL [--mp4 PATH]
     python3 tools/neon_edition.py set-audit-short-url --date D [--url URL] [--mp4 PATH]
+    python3 tools/neon_edition.py set-cartoon-short --date D [--url URL] [--mp4 PATH]
+    python3 tools/neon_edition.py set-cartoon --date D --image PATH [--url URL] [--caption TEXT]
+    python3 tools/neon_edition.py set-cartoon --meta PATH
     python3 tools/neon_edition.py set-headline --date D --headline TEXT [--variant neon]
 
 build copies the frozen Neon run (script.txt, sources.json and run.json from
@@ -379,6 +382,43 @@ def normalize_short_x_url(url):
 
 # Keep each committed short well under GitHub's 100 MB file limit (no LFS).
 MAX_SHORT_BYTES = 50 * 1024 * 1024
+MAX_CARTOON_BYTES = 10 * 1024 * 1024
+
+
+def stage_hosted_cartoon(dest, image_path, edition):
+    """Copy a published editorial cartoon into the edition as cartoon.jpg or cartoon.png.
+
+    Records its sha256 in edition.json hashes. Returns the paths created, for rollback.
+    """
+    if not os.path.isfile(image_path):
+        raise daily_state.Hold("cartoon image is missing")
+    size = os.path.getsize(image_path)
+    if size <= 0:
+        raise daily_state.Hold("cartoon image is empty")
+    if size > MAX_CARTOON_BYTES:
+        raise daily_state.Hold(f"cartoon image is {size} bytes, over {MAX_CARTOON_BYTES}")
+    with open(image_path, "rb") as handle:
+        header = handle.read(8)
+    if header.startswith(b"\xff\xd8\xff"):
+        filename = "cartoon.jpg"
+    elif header == b"\x89PNG\r\n\x1a\n":
+        filename = "cartoon.png"
+    else:
+        raise daily_state.Hold("cartoon image must be a valid JPEG or PNG")
+    for other in daily_state.CARTOON_IMAGE_FILES:
+        if other != filename and os.path.exists(os.path.join(dest, other)):
+            raise daily_state.Hold(f"{other} is already published for this edition")
+    digest = sha256_file(image_path)
+    target = os.path.join(dest, filename)
+    created = []
+    if os.path.exists(target):
+        if sha256_file(target) != digest:
+            raise daily_state.Hold(f"{filename} is already published with different bytes")
+    else:
+        shutil.copyfile(image_path, target)
+        created.append(target)
+    edition["hashes"][daily_state.CARTOON_HASH_KEY] = digest
+    return filename, created
 
 
 def stage_hosted_short(dest, kind, mp4_path, edition):
@@ -777,6 +817,109 @@ def set_cartoon_short(args):
     return 0
 
 
+def set_cartoon(args):
+    date = getattr(args, "date", None)
+    image_arg = getattr(args, "image", None)
+    url_arg = getattr(args, "url", None)
+    caption_arg = getattr(args, "caption", None)
+    meta_arg = getattr(args, "meta", None)
+    if meta_arg:
+        try:
+            with open(meta_arg, encoding="utf-8") as handle:
+                meta = json.load(handle)
+        except (OSError, ValueError):
+            return fail("cartoon metadata file is missing or unreadable")
+        if type(meta) is not dict:
+            return fail("cartoon metadata must be a json object")
+        date = date or meta.get("date")
+        if not image_arg and meta.get("image_path"):
+            raw_img = str(meta["image_path"])
+            image_arg = raw_img if os.path.isabs(raw_img) else os.path.join(os.path.dirname(os.path.abspath(meta_arg)), raw_img)
+        if url_arg is None and meta.get("x_url"):
+            url_arg = meta.get("x_url")
+        if caption_arg is None and meta.get("caption"):
+            caption_arg = meta.get("caption")
+    if not date or not daily_state.is_real_date(date):
+        return fail("date is invalid")
+    if not image_arg:
+        return fail("set-cartoon requires --image or --meta")
+    url = None
+    if url_arg:
+        try:
+            url = daily_state.normalize_signalnoisepub_status_url(url_arg, daily_state.CARTOON_URL_ERROR)
+        except daily_state.Hold as exc:
+            return fail(str(exc))
+    caption = None
+    if caption_arg is not None:
+        stripped = str(caption_arg).strip()
+        if stripped:
+            caption = stripped
+    dest = os.path.join(daily_state.content_root(REPO), date)
+    if not daily_state.directory_declares_root_audit(dest):
+        return fail("no daily audit edition for this date")
+    edition_path = os.path.join(dest, "edition.json")
+    try:
+        raw = daily_state.read_stable(edition_path)
+        edition = json.loads(raw.decode("utf-8"))
+    except (OSError, ValueError, UnicodeDecodeError, daily_state.Hold):
+        return fail("edition.json is missing or unreadable")
+    edition_rel = f"daily-state/{date}/index.html"
+    edition_page_path = os.path.join(REPO, edition_rel)
+    previous = raw
+    created = []
+    try:
+        filename, created = stage_hosted_cartoon(dest, image_arg, edition)
+    except (OSError, daily_state.Hold) as exc:
+        _remove_created(created)
+        return fail(str(exc))
+    cartoon_obj = {"file": filename}
+    if caption:
+        cartoon_obj["caption"] = caption
+    if url:
+        cartoon_obj["x_url"] = url
+    edition["cartoon"] = cartoon_obj
+    text = json.dumps(edition, indent=2, ensure_ascii=False) + "\n"
+    already = text.encode("utf-8") == previous and not created
+
+    def rollback():
+        _remove_created(created)
+        if not already:
+            daily_state._write_text_atomic(edition_path, previous.decode("utf-8"))
+
+    if not already:
+        daily_state._write_text_atomic(edition_path, text)
+    try:
+        loaded = daily_state.load_edition(REPO, date)
+    except daily_state.Hold as exc:
+        rollback()
+        return fail(str(exc))
+    edition_html = loaded["html"]
+    if f'src="/content/daily-state/{date}/{filename}"' not in edition_html:
+        rollback()
+        return fail("edition page is missing the hosted cartoon")
+    if url and f'href="{url}"' not in edition_html:
+        rollback()
+        return fail("edition page is missing the cartoon X link")
+
+    current_edition = None
+    if os.path.isfile(edition_page_path) and not os.path.islink(edition_page_path):
+        with open(edition_page_path, encoding="utf-8") as handle:
+            current_edition = handle.read()
+    if already and current_edition == edition_html:
+        payload = {"noop": True, "date": date, "cartoon": cartoon_obj}
+        print(json.dumps(payload))
+        return 0
+    wrote = [os.path.relpath(path, REPO) for path in created]
+    if not already:
+        wrote.append(os.path.relpath(edition_path, REPO))
+    if current_edition != edition_html:
+        os.makedirs(os.path.dirname(edition_page_path), exist_ok=True)
+        daily_state._write_text_atomic(edition_page_path, edition_html)
+        wrote.append(edition_rel)
+    print(json.dumps({"date": date, "cartoon": cartoon_obj, "wrote": wrote}))
+    return 0
+
+
 
 def set_headline(args):
     date = args.date
@@ -858,6 +1001,13 @@ def main(argv=None):
     c_short.add_argument("--date", required=True)
     c_short.add_argument("--url", default=None)
     c_short.add_argument("--mp4", default=None)
+    cartoon = sub.add_parser("set-cartoon")
+    cartoon.add_argument("--date", default=None)
+    cartoon.add_argument("--image", default=None)
+    cartoon.add_argument("--url", default=None)
+    cartoon.add_argument("--caption", default=None)
+    cartoon.add_argument("--meta", default=None,
+                         help="cartoon-published.json path (fills date, image, url, caption)")
     h = sub.add_parser("set-headline")
     h.add_argument("--date", required=True)
     h.add_argument("--headline", required=True)
@@ -873,6 +1023,8 @@ def main(argv=None):
         return set_audit_short_url(args)
     if args.cmd == "set-cartoon-short":
         return set_cartoon_short(args)
+    if args.cmd == "set-cartoon":
+        return set_cartoon(args)
     return set_headline(args)
 
 
