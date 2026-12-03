@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-03",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-03/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "78aCTZkXn7saFeN6UjCRWE",
+  "episode_url": "https://open.spotify.com/episode/78aCTZkXn7saFeN6UjCRWE",
+  "verified_at": "2026-12-03T14:25Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-03T14:25Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-03",
+      "canonical_url": "https://open.spotify.com/episode/78aCTZkXn7saFeN6UjCRWE",
+      "id": "78aCTZkXn7saFeN6UjCRWE"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "78aCTZkXn7saFeN6UjCRWE",
+          "title": "Closed AI Encryption Warnings Trigger Automated Stack Audits | Daily State of AI - 2026-12-03",
+          "uri": "spotify:episode:78aCTZkXn7saFeN6UjCRWE"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-03/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "c9d0a399b73c8ab37705be69d59aad1d2bbd0d69f4909ecc74d0b4f9710c418b",
+    "sources_sha256": "5a490db59ced237e37838dac7ef2a79c86e6b27ec92e5145ee5d15ffa656dbb0",
+    "neon_run_sha256": "4ac3e4aa42cb507e3879453bb0797bf7e6ade39b4bb336686aa6c90d09bb081d",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Closed AI Encryption Warnings Trigger Automated Stack Audits"
+}

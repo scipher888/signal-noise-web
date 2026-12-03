@@ -1,0 +1,10 @@
+@Voxyz_ai: Holy shit. 8 companies that never agree on anything just told the whole internet to change its encryption.
+
+𝗬𝗼𝘂𝗿 𝗰𝗼𝗱𝗲𝗯𝗮𝘀𝗲 𝗶𝘀 𝗽𝗮𝗿𝘁 𝗼𝗳 𝘁𝗵𝗲 𝗶𝗻𝘁𝗲𝗿𝗻𝗲𝘁. Paste this into Claude Code:
+
+"Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: code, config, dependencies, key and cert files. Give each one a row: file:line, what it protects, post-quantum replacement (ML-KEM or ML-DSA), and 'swap now' or 'wait for library'. Put long-lived secrets first, since anything recorded today can be decrypted later. Flag SHA-1 and MD5 separately as old cleanup, and AES-128 as a move to AES-256. Last, list what lives outside the repo: CDN TLS, KMS, auth provider."
+
+AFFILIATION NOTE (scan): Independent developer; not affiliated with the signatory companies.
+
+REPLIES:
+

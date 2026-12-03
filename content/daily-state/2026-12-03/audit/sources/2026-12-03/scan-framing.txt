@@ -1,0 +1,9 @@
+STORY: Tech giants and U.S. cyber agencies urge accelerated shift to post-quantum cryptography
+verification_status: primary_verified
+framing (Anthropic): Official company joint statement published identically by Anthropic and OpenAI on behalf of eight technology companies.
+framing (OpenAI): Official company joint statement matching Anthropic's publication.
+framing (CISA / NSA / ONCD): Official U.S. government joint press release from ONCD, NSA, and CISA; notes undisclosed company-reported discoveries alongside an explicit assessment of no immediate widespread threat.
+
+STORY: Developers deploy coding agents and open-source probers to audit stacks for post-quantum gaps
+verification_status: author_reported
+framing (GitHub (0xburn)): Author-reported open-source repository (MIT license) and anonymized real-world stack audit case study.

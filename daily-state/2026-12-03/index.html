@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily State of AI - 2026-12-03 — Signal &amp; Noise</title>
+  <meta name="description" content="Eight fierce rivals rarely agree on a single sentence, yet on December 2nd, Anthropic and OpenAI published the exact same two sentences on behalf of an eight-company group alongside Amazon, Apple,">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-03/">
+  <link rel="stylesheet" href="../../styles.css?v=b0a8a510">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../feed.xml">
+  <link rel="icon" href="../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily State of AI - 2026-12-03">
+  <meta property="og:description" content="Eight fierce rivals rarely agree on a single sentence, yet on December 2nd, Anthropic and OpenAI published the exact same two sentences on behalf of an eight-company group alongside Amazon, Apple,">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-03/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily State of AI - 2026-12-03">
+  <meta name="twitter:description" content="Eight fierce rivals rarely agree on a single sentence, yet on December 2nd, Anthropic and OpenAI published the exact same two sentences on behalf of an eight-company group alongside Amazon, Apple,">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body>
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../daily-state/">Daily State</a>
+  </div>
+  <nav><a href="../../about/">About</a> <a href="../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Daily State of AI - 2026-12-03</h1>
+<p class="ds-headline">Closed AI Encryption Warnings Trigger Automated Stack Audits</p>
+<p><time datetime="2026-12-03">December 3, 2026</time></p>
+<p class="intro">Written by Google Gemini 4 Neon (high) from one minimal prompt, with no rules or editor. Before publication, the ethical floor check made one surgical correction pass; the before and after text is on the audit page.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Minimal prompt</figcaption>
+<blockquote>
+<pre>Here are today&#x27;s AI news reports and X threads, along with our recent aired episodes.
+
+Find the sharpest, genuinely fresh angle in today&#x27;s material—one that doesn&#x27;t echo recent episodes in thesis or framing—and write today&#x27;s Daily State of AI around it. Let the material choose the structure, and vary the opening and narrative shape from recent days.
+
+It&#x27;s a spoken audio episode, about 700 words (roughly five minutes read aloud). Plain spoken text only.
+</pre>
+</blockquote>
+</figure>
+<p><a href="https://open.spotify.com/episode/78aCTZkXn7saFeN6UjCRWE">Audio on Spotify</a></p>
+<p><a href="audit/">Audit</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<div class="script">
+<p>Eight fierce rivals rarely agree on a single sentence, yet on December 2nd, Anthropic and OpenAI published the exact same two sentences on behalf of an eight-company group alongside Amazon, Apple, Cloudflare, Google, Microsoft, and Oracle. They urged organizations to move to NIST post-quantum cryptography standards as fast as possible, standing right alongside a joint warning from the NSA, CISA, and the Office of the National Cyber Director.</p>
+<p>Welcome to the Daily State of AI for Thursday, December 3rd, 2026.</p>
+<p>For fifty years, internet encryption earned trust because anyone on earth could try to break the math in public. This week inverted that workflow. American AI companies disclosed mathematical findings to federal cyber agencies affecting some cryptography in use today, triggering an urgent migration call without releasing technical details publicly. Within hours, builders stopped waiting for proofs they were not going to see and aimed coding agents straight at their own stacks to hunt down silent fallbacks.</p>
+<p>The federal statement chose careful wording. Agencies reported that frontier Super Intelligence models solved complex previously unsolved math problems, and that U.S. companies disclosed discoveries with real implications for current digital security. CISA, the NSA, and the White House cyber office stressed there is no immediate and widespread threat, yet called for rapid upgrades across critical infrastructure, building on June&#x27;s Executive Order 14412.</p>
+<p>On X, that gap between urgent warning and missing evidence sparked instant confusion before settling into a sharper debate. Commentator binji walked through the timeline: Anthropic had published a math paper about the newer post-quantum algorithms, a news account falsely claimed Anthropic had cracked encryption and drew nearly one point seven million views, and Cloudflare&#x27;s CEO initially sounded bewildered. After a private briefing, Cloudflare&#x27;s chief came back with a sober reversal, warning engineers not to ignore or underestimate the news while confirming he could not share details yet. Still, as binji noted, no working attack or public break has appeared.</p>
+<p>Commentators split over what that closed-door warning signals. Dwarkesh Patel worried about the gap between internal capabilities and public benchmarks, pointing to reports of internal-only models tackling RSA and elliptic curve math and asking what happens in 2027 if hidden models reach materials science or weapons far ahead of public tests. Wharton professor Ethan Mollick took the calmer view, arguing that AI cyber coordination has worked better than feared. Earlier attention around Anthropic&#x27;s Mythos pushed government readiness, and this cryptographic warning arrived before real-world harm occurred.</p>
+<p>Out in engineering teams, the response was immediate and practical. Developer Vox shared a read-only prompt for Claude Code that maps every place a codebase relies on RSA, elliptic curve, or Diffie-Hellman math, prioritizes long-lived secrets, flags older MD5, SHA-1, and AES-128 cleanup, and lists external services like content delivery networks, key management, and authentication providers.</p>
+<p>Another builder, peteyburn, released an open-source post-quantum audit skill on GitHub paired with a read-only OpenSSL prober. Its central technical warning cuts straight through the guesswork: TLS is a two-sided handshake. Even when cloud edges, S3 buckets, and managed Postgres poolers already support hybrid X25519 and ML-KEM 768 key exchange, older client runtimes silently fall back to classical encryption without throwing an error. Node 22 on Vercel needs an upgrade to Node 24, Ubuntu 24.04 ships OpenSSL 3.0 instead of 3.5, Ubuntu&#x27;s default Caddy proxy lags behind Go 1.24, and Electron apps using Node&#x27;s fetch bypass Chromium&#x27;s post-quantum networking.</p>
+<p>In an author-reported case study from the repository, an anonymized software team found its database vendor passed post-quantum checks on its Postgres pooler while failing on its managed auth host, and Prisma&#x27;s Rust engine passed while Node 22 API calls quietly downgraded. The same audit framework separates real urgency from wasted effort. TLS and SSH key exchange need upgrades today because traffic recorded now can be decrypted later. Symmetric encryption like AES-256 and SHA-256 hashing are already quantum-safe, while digital signatures like RSA and Ed25519 certificates require a live break at verification time, so teams should track vendors for ML-DSA rather than breaking webhooks prematurely.</p>
+<p>When frontier AI surfaces risks faster than labs can publish them, security shifts from waiting on public proofs to auditing every hidden fallback in your own stack. That is the Daily State of AI for Thursday, and we will be back tomorrow.</p>
+</div>
+<section class="sources">
+<h2>Sources</h2>
+<section class="story">
+<h3>Tech giants and U.S. cyber agencies urge accelerated shift to post-quantum cryptography</h3>
+<p>Anthropic, OpenAI, CISA / NSA / ONCD, X</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</a></li>
+<li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">https://openai.com/index/joint-statement-post-quantum-cryptography/</a></li>
+<li><a href="https://cfl.re/49fhK3H">https://cfl.re/49fhK3H</a></li>
+<li><a href="https://x.com/AnthropicAI/status/2128328091781226844">https://x.com/AnthropicAI/status/2128328091781226844</a></li>
+<li><a href="https://x.com/OpenAI/status/2128337212819357795">https://x.com/OpenAI/status/2128337212819357795</a></li>
+<li><a href="https://x.com/binji_x/status/2128367021201240171">https://x.com/binji_x/status/2128367021201240171</a></li>
+<li><a href="https://x.com/dwarkesh_sp/status/2128373194025537685">https://x.com/dwarkesh_sp/status/2128373194025537685</a></li>
+<li><a href="https://x.com/emollick/status/2128365233479573748">https://x.com/emollick/status/2128365233479573748</a></li>
+<li><a href="https://x.com/emollick/status/2128372737324249281">https://x.com/emollick/status/2128372737324249281</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>Developers deploy coding agents and open-source probers to audit stacks for post-quantum gaps</h3>
+<p>GitHub (0xburn), X</p>
+<ul>
+<li><a href="https://github.com/0xburn/post-quantum-pqc-audit-skill">https://github.com/0xburn/post-quantum-pqc-audit-skill</a></li>
+<li><a href="https://x.com/Voxyz_ai/status/2128375843487408461">https://x.com/Voxyz_ai/status/2128375843487408461</a></li>
+<li><a href="https://x.com/peteyburn/status/2128379727371276513">https://x.com/peteyburn/status/2128379727371276513</a></li>
+</ul>
+</section>
+</section>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../">Signal &amp; Noise</a> · <a href="../../daily-state/">Daily State</a> · <a href="../../archive/">Archive</a> · <a href="../../about/">About</a> · <a href="../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>
