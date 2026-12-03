@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-03",
+ "status": "ok",
+ "pipeline": "neon",
+ "model": "antigravity/gemini-4-neon",
+ "reasoning_effort": "high",
+ "system_prompt": null,
+ "editor": null,
+ "qa": null,
+ "edits_after_generation": "ethical floor fix: 2 surgical edit(s) before TTS for 3 floor violation(s); before/after text in audit/audit.json ethical_floor",
+ "fallback": "none (fail closed)",
+ "prompts": {
+  "episode": "Here are today's AI news reports and X threads, along with our recent aired episodes.\n\nFind the sharpest, genuinely fresh angle in today's material—one that doesn't echo recent episodes in thesis or framing—and write today's Daily State of AI around it. Let the material choose the structure, and vary the opening and narrative shape from recent days.\n\nIt's a spoken audio episode, about 700 words (roughly five minutes read aloud). Plain spoken text only.\n",
+  "critique": "Review this draft against the sources, recent episodes, and the goal. List the most important problems—including any thematic or structural echo of recent days—and say what to change.",
+  "revise": "Revise using the critique. Reply with only the revised episode."
+ },
+ "model_attempts": [
+  {
+   "stage": "episode",
+   "model": "antigravity/gemini-4-neon",
+   "reasoning_effort": "high",
+   "outcome": "ok",
+   "cost_usd": 0.0
+  }
+ ],
+ "words": 708,
+ "duration_seconds": 300.83,
+ "bundle_sha256": "f8dd9046f9e4f0f5df69933b44a1beb12a057ac477ad765b17a3fdc7a3d4e172",
+ "script_sha256": "c9d0a399b73c8ab37705be69d59aad1d2bbd0d69f4909ecc74d0b4f9710c418b",
+ "ethical_floor": {
+  "version": 1,
+  "checked": true,
+  "triggered": true,
+  "status": "fixed",
+  "error": null,
+  "audit_runs": 2,
+  "fail_rows_reviewed": 13,
+  "audit_counts": {
+   "initial": {
+    "episode": {
+     "PASS": 72,
+     "FAIL": 9,
+     "NEEDS-HUMAN": 38,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 19,
+     "FAIL": 4,
+     "NEEDS-HUMAN": 0,
+     "ERROR": 0
+    }
+   },
+   "final": {
+    "episode": {
+     "PASS": 81,
+     "FAIL": 3,
+     "NEEDS-HUMAN": 29,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 21,
+     "FAIL": 2,
+     "NEEDS-HUMAN": 0,
+     "ERROR": 0
+    }
+   }
+  },
+  "pre_fix": {
+   "script_sha256": "ada1e44d9d498634f91e94f12fb81054baa93802ebdd3f520daf9807e3184f03",
+   "takeaways_sha256": "6d6339445a2e88a2df9d6f945f0026a7de14f286b3c636cb22c51b3d0f26885c",
+   "audit_sha256": "16283de9f343254d1edb9582a9be12f49ffe6dd452f023f2a590d2c6ea124e21",
+   "files": "audit/pre_floor/"
+  },
+  "post_fix": {
+   "script_sha256": "c9d0a399b73c8ab37705be69d59aad1d2bbd0d69f4909ecc74d0b4f9710c418b",
+   "takeaways_sha256": "244e588636cc9d89d099c13521884560ea84801c2b2539d919e2c7f6e8d96176"
+  },
+  "cost_usd": 0.437774,
+  "seconds": 0.0,
+  "violations": [
+   {
+    "id": "e05-eight-publishers",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle published the exact same two sentences at once"
+   },
+   {
+    "id": "oe1-company-publication-scope",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle published the exact same two sentences at once"
+   },
+   {
+    "id": "e21-withheld-details",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "holding back technical details until organizations can swap their locks"
+   }
+  ],
+  "edits": 2
+ },
+ "script_sha256_before_ethical_floor": "ada1e44d9d498634f91e94f12fb81054baa93802ebdd3f520daf9807e3184f03",
+ "material": {
+  "source": "box_material",
+  "sha256": "05adbc34f55809a03e7704f452aeb855ba8f3a1eaaf0f612b618d312d7054a67",
+  "chars": 28330
+ },
+ "audit": {
+  "gate": false,
+  "status": "ran before TTS (ethical floor check)"
+ }
+}

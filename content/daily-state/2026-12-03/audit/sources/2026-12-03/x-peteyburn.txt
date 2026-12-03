@@ -1,0 +1,10 @@
+@peteyburn: I published a repo to audit your entire stack for post-quantum cryptography (PQC) gaps
+
+https://t.co/dUeiSRJaTN
+
+Point your agent at it and it'll test all your server and client handshakes for X25519MLKEM768 + auth gaps, outdated client versions, &amp; vendor dependency risks etc https://t.co/3aEnZItBKM https://t.co/kARvagzRV9
+
+AFFILIATION NOTE (scan): Repository author (@peteyburn / 0xburn); author-reported tool and anonymized case study.
+
+REPLIES:
+

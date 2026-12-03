@@ -1,0 +1,10 @@
+@OpenAI: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:
+
+We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+
+https://t.co/1bZidCEe4Z
+
+AFFILIATION NOTE (scan): Official OpenAI account; signatory to the joint statement.
+
+REPLIES:
+

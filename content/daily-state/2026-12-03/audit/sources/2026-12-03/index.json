@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-03",
+ "bundle_sha256": "f8dd9046f9e4f0f5df69933b44a1beb12a057ac477ad765b17a3fdc7a3d4e172",
+ "sources": {
+  "primary-pqc-joint-warning-and-cisa": {
+   "file": "primary-pqc-joint-warning-and-cisa.txt",
+   "url": "https://cfl.re/49fhK3H",
+   "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+   "kind": "primary",
+   "sha256": "b3633a417d096099cc90c6ac4d98a9898f9e254e4814a62ff394f91c5b6e4fd8"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "27baa0d47cc068a23cdaee5ae2f7fababb0d07bf9b632b8a58e76b197d25eb37"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2128337212819357795",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "0159d5f050667f28c7fcdee2dc12b9923b91aba8a923c35020d9c97bfda5f235"
+  },
+  "x-binji_x": {
+   "file": "x-binji_x.txt",
+   "url": "https://x.com/binji_x/status/2128367021201240171",
+   "title": "X post by @binji_x (binji)",
+   "kind": "x_post",
+   "sha256": "233f7d7be4d97e00651e834e8491b944fab4067c242338a06adeeec8c6fa9fa3"
+  },
+  "x-dwarkesh_sp": {
+   "file": "x-dwarkesh_sp.txt",
+   "url": "https://x.com/dwarkesh_sp/status/2128373194025537685",
+   "title": "X post by @dwarkesh_sp (Dwarkesh Patel)",
+   "kind": "x_post",
+   "sha256": "bf00f245c714fe249d9b4cfbce7b9e0e7a1178340834f2f74a440f9e5acddd5a"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2128372737324249281",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "16a3857050ca3bb05ec1abf6c33876723177410bc84794a42c9ac073cbbbb001"
+  },
+  "primary-pqc-agentic-stack-audits": {
+   "file": "primary-pqc-agentic-stack-audits.txt",
+   "url": "https://github.com/0xburn/post-quantum-pqc-audit-skill",
+   "title": "post-quantum-pqc-audit-skill",
+   "kind": "primary",
+   "sha256": "c3962c7836e8d384f618df587c061962b6c1ba38a5bcecf3babeb7aefc4dc86b"
+  },
+  "x-voxyz_ai": {
+   "file": "x-voxyz_ai.txt",
+   "url": "https://x.com/Voxyz_ai/status/2128375843487408461",
+   "title": "X post by @Voxyz_ai (Vox)",
+   "kind": "x_post",
+   "sha256": "b4582a035e4b3ef1fe003c97db1cff675df44243c5935a7406dfcb12d8c3e9a1"
+  },
+  "x-peteyburn": {
+   "file": "x-peteyburn.txt",
+   "url": "https://x.com/peteyburn/status/2128379727371276513",
+   "title": "X post by @peteyburn (petey)",
+   "kind": "x_post",
+   "sha256": "eaee3def66b497ca024545383d916b8f417df16364661232cfb6faf5100dfa7f"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-03/audit/sources/2026-12-03/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "5645b1ee2c599da60d77cdee49fa1d4342657d1307d4520e126d1a1eb1ac7b3b"
+  }
+ }
+}
