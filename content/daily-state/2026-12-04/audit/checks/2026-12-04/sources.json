@@ -1,0 +1,7 @@
+{
+ "mistral": "primary-mistral-crash-dynamics",
+ "mistralai": "x-mistralai",
+ "medgemma": "primary-medgemma-2-clinical-workflows",
+ "googledeepmind": "x-googledeepmind",
+ "framing": "scan-framing"
+}

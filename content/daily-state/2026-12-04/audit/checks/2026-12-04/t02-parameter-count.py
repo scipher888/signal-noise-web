@@ -1,0 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 't02-parameter-count', 'artifact': 'takeaways', 'type': 'number', 'story': 'Crashtral', 'quote': '1.5-billion-parameter'}
+
+
+def check(ctx):
+    return ctx.require('mistral', r'Its largest version, at 1\.5 billion parameters')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

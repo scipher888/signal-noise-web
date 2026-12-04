@@ -1,0 +1,52 @@
+@MistralAI: Mistral Crash Dynamics (Crashtral), in an existing engineering workflow. 👇
+
+The original design had a flaw in the front frame. So we asked Vibe: "Crash-test my custom pickup prototype."
+
+It ran the crash and answered with links that open it in 3D. We isolated the front rails and set probes to read the stress.
+
+Vibe identified the flaw and proposed reinforcements.
+
+AFFILIATION NOTE (scan): Official Mistral AI account; company-reported workflow demonstration.
+
+REPLIES:
+@MistralAI (253 likes): Mistral Crash Dynamics (Crashtral), in an existing engineering workflow. 👇
+
+The original design had a flaw in the front frame. So we asked Vibe: "Crash-test my custom pickup prototype."
+
+It ran the crash and answered with links that open it in 3D. We isolated the front rails and set probes to read the stress.
+
+Vibe identified the flaw and proposed reinforcements.
+@victorsikor (2 likes): @MistralAI i was testing a project like this myself, so i know how hard it is to connect everything. respect
+@thomasboomcom (1 likes): @MistralAI Europe is back!
+@itsfinidi (0 likes): @MistralAI trained on 40,000 crashes across eight vehicles. was one of them a pickup? curious how far the prediction drifts on a frame it never saw before you go back to the full FEA run.
+@ReignSwords (0 likes): The demo shows Vibe finding the flaw and proposing reinforcement — the loop speed is the real story. The missing piece is validation: how close was its predicted deformation to a physical crash test, or to a traditional solver on the same geometry? Until that number is public, this reads as a fast preview, not a replacement for CAE.
+@swordBluesy (0 likes): @MistralAI Nice example: running crash simulation inside the existing engineering workflow beats a separate demo tool.
+@junoaidaily (0 likes): @MistralAI The part I like: it answers with links that open the crash in 3D, not just a number. Engineers trust what they can inspect. Curious how close it stays to a full FEA run on weird edge cases.
+@pwndstar (0 likes): @MistralAI The step I'd want to see next is validation. If Crashtral is a learned surrogate, did the fixed front rails get checked against a full FE solver run? Fast loops are great for iterating, but sign-off still needs the physics run.
+@Eve035668115210 (0 likes): @MistralAI For this pickup, did Crashtral and the reference solver agree on how much the reinforcement changed cabin intrusion? I'd compare the before-and-after difference at the same impact speed in both tools.
+@rishabhxAi (0 likes): @MistralAI the bit that sells it for me is the probes on the front rails — not just "it crashed", you get stress readings you can actually argue with. and it didn't stop at finding the flaw, it proposed reinforcements too
+@sysart_co (0 likes): @MistralAI Engineering workflows are a good test for European industry: crash models and CAD files are core IP, so where the agent runs matters as much as what it finds. Can teams run this inside their own environment?
+@Forhanix (0 likes): @MistralAI great, but i still prefer my local quants for the heavy lifting.
+@alphaw0ng (0 likes): @MistralAI Catch from the paper (Table 17): on an unseen pickup (Pickup 3), zero-shot trajectory L2 error is 106.2 mm. Fine-tuning on 100 FEA sims drops it to 16.9 mm, and this first release only covers full-frontal rigid-barrier impacts.
+@Franz_huemer (0 likes): @MistralAI Catching a front-rail flaw before anyone welds a prototype is where this pays off. EU type approval and Euro NCAP still need real crashes, but fewer redesign loops after them would be huge.
+@flawpilot (0 likes): @MistralAI Hello @MistralAI 
+
+We scanned your website using FlawPilot and identified critical security &amp; infrastructure issues that need your attention.    
+
+Take a look at the findings and recommended fixes in your full security &amp; infrastructure report: https://t.co/GMZ2vJTeK3
+@BasMondragon (0 likes): @MistralAI nobody's signing off a frame change on this without rerunning it in ls-dyna first
+@vladsvitanko (0 likes): @MistralAI wait the prompt was just one sentence
+@20ltu (0 likes): @MistralAI It found the frame flaw and proposed reinforcements. This is the kind of AI demo I want more of.
+@WayLimX (0 likes): @MistralAI The interesting part isn't hours-to-seconds, it's that the agent hands back a 3D result engineers can probe themselves. Enterprise adoption usually hinges on that: can the AI's answer be checked inside tools the team already trusts, not just read as text.
+@ShinkaIoT (0 likes): @MistralAI Agents running the sim and finding the flaw themselves is what actually changes engineering timelines.
+@LiuweijiaVip (0 likes): @MistralAI Crash-testing a pickup with Vibe is not where I expected this to go.
+@leovancex (0 likes): @MistralAI Can Vibe work straight from the existing CAD files, or does the frame need to be meshed before it can run the crash?
+@thebotbites (0 likes): @MistralAI Impressive workflow — fixing a front-frame flaw in the design loop, not after a physical test. The deciding question is validation: how closely does it match real crash-test data, and does it generalize to unseen crash modes like small overlap or pole impacts?
+@DushyantKiri (0 likes): @MistralAI The useful part is that it found the flaw and proposed a fix inside a real workflow. How do you let the engineer check the sim setup, mesh and boundary conditions, before trusting the answer?
+@snappercayt (0 likes): @MistralAI @Mahindra_Auto you guys looking at this?
+@MRRydon (0 likes): @MistralAI Does Vibe run the crash sim itself or hand it to a solver
+@sgegaed (0 likes): @MistralAI A crash prediction in seconds is great for ruling designs out early. What I'd want to see is how it does on frames far from its training data, because a confident wrong answer on a novel design costs more than a slow simulation.
+@Karthikvarmamkv (0 likes): @MistralAI you set the probes, Vibe ran the crash and proposed reinforcements. does it rerun the test on its own fix before handing it back?
+@emminhanh (0 likes): @MistralAI wait did crashtral catch the stress failure before any physical prototype?
+@Marlon1B2t (0 likes): @MistralAI @MistralAI's use of AI-accelerated FEA crash dynamics is a major advance, especially if isolating the front rails allows for direct analysis of stress tensors and energy absorption in 3D.
+@jeffbruchado (0 likes): @MistralAI does the reinforced design go back through the same crash run so you can diff the stress at those probes before and after?

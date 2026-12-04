@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-04",
+ "bundle_sha256": "d1f180b97719c96f9237f0961b092b298e9f529f12935cb1a60e82f19b8add68",
+ "sources": {
+  "primary-mistral-crash-dynamics": {
+   "file": "primary-mistral-crash-dynamics.txt",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "title": "Introducing Mistral Crash Dynamics",
+   "kind": "primary",
+   "sha256": "cfac9dae3259b246faa5e721cdf41f4e28b1eae672d95da4beabd53d1f03468e"
+  },
+  "x-mistralai": {
+   "file": "x-mistralai.txt",
+   "url": "https://x.com/MistralAI/status/2128797376907206781",
+   "title": "X post by @MistralAI (Mistral)",
+   "kind": "x_post",
+   "sha256": "cbb34d40260b00cc72258953496767dc0683dbba8f7ebf91fb049713c4ff2803"
+  },
+  "primary-medgemma-2-clinical-workflows": {
+   "file": "primary-medgemma-2-clinical-workflows.txt",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "kind": "primary",
+   "sha256": "ecc114f60f23d296392bce8288a09e9da605fec90cbe45b6af6da24cae266504"
+  },
+  "x-googledeepmind": {
+   "file": "x-googledeepmind.txt",
+   "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+   "title": "X post by @GoogleDeepMind (Google DeepMind)",
+   "kind": "x_post",
+   "sha256": "916c8b5ba8df1948070cca01ce96042eb56a2429678a6ff3352d5daa9bcf0658"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-04/audit/sources/2026-12-04/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "f95e9af012eb9df8b5f5905dda512aeefb6c81e4d1ef0d60b02022e4af8fff7b"
+  }
+ }
+}

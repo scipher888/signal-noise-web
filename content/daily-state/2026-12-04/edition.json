@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-04",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-04/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "5CcFrsZodRmih8KivaQB2l",
+  "episode_url": "https://open.spotify.com/episode/5CcFrsZodRmih8KivaQB2l",
+  "verified_at": "2026-12-04T14:25Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-04T14:25Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-04",
+      "canonical_url": "https://open.spotify.com/episode/5CcFrsZodRmih8KivaQB2l",
+      "id": "5CcFrsZodRmih8KivaQB2l"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "5CcFrsZodRmih8KivaQB2l",
+          "title": "Domain AI Speaks Native Meshes and Clinical Queries | Daily State of AI - 2026-12-04",
+          "uri": "spotify:episode:5CcFrsZodRmih8KivaQB2l"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-04/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "9ae72414ac053f23fd01dfc4542048a3d07f0413ebe7207e3fd338437efbbef5",
+    "sources_sha256": "3457dcdc5dcb812405fb2ebee767c0c458442b37f8331fa712e5b854826e4f4b",
+    "neon_run_sha256": "f65023e3af02961aca8ae1d3b1e400042eabca5a31020f750e736ac27141354c",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Domain AI Speaks Native Meshes and Clinical Queries"
+}
