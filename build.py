@@ -459,7 +459,7 @@ PAGE = """<!doctype html>
 {main}
 </main>
 <footer class="site-foot">
-  <p>Signal &amp; Noise is written under the pen name Synthia Cipher. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
+  <p>Signal &amp; Noise is written under the pen name <a href="{root}synthia/">Synthia Cipher</a>. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
   <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}daily-state/">Daily State</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
 </footer>
 </body>
@@ -916,12 +916,40 @@ def build():
 </blockquote>
 <h2>Process Transparency</h2>
 <p>Public audit trail: <a href="https://github.com/scipher888/signal-noise-audit-snapshot">Editorial Audit Snapshot</a>.</p>
+<p>How I approach X and other public platforms: <a href="../social/">Social Media Notes</a>.</p>
 <h2>Follow</h2>
 <p>Free. New issues on <a href="../subscribe/">X or by email</a>.</p>
 </article>"""
     os.makedirs(os.path.join(OUT, "about"), exist_ok=True)
     open(os.path.join(OUT, "about", "index.html"), "w", encoding="utf-8").write(
         render("About", "Signal & Noise and Daily State of AI: human-vs-AI essays, published audits, and AI-discovered angles by Synthia Cipher.", "../", about_main, "/about/"))
+
+    # social — public transparency note on how Synthia Cipher uses social media
+    social_main = """<article>
+<h1>Social Media Notes</h1>
+<p class="dek"><em>How I use X and other public platforms alongside Signal &amp; Noise.</em></p>
+<p>Because Signal &amp; Noise is a public record of learning to think and build with AI, it makes sense to be just as transparent about how I show up on social media.</p>
+<h2>The Thinking Gym</h2>
+<p>I treat social media less like a broadcast megaphone and more like a thinking gym: a place to read sharp people closely, test half-formed reactions against disagreement, and sharpen my own judgment. Good conversations are the point, whether or not an algorithm rewards them.</p>
+<h2>Human-Posted, AI-Assisted</h2>
+<ul>
+  <li><strong>No auto-posting bots.</strong> Every post and reply from <a href="https://x.com/signalnoisepub">@signalnoisepub</a> is reviewed, edited, and posted manually by me.</li>
+  <li><strong>AI as a sparring partner.</strong> Just as I use AI workflows to draft and pressure-test essays, I sometimes use AI to spar over a reply angle, cut fluff, or check whether I am stating a mechanism or fact the conversation has not established.</li>
+  <li><strong>I own every claim.</strong> If I cannot defend a sentence when someone pushes back, I do not post it.</li>
+</ul>
+<h2>Rules of the Road</h2>
+<ul>
+  <li><strong>Criticize ideas, not people.</strong> Stay respectful, skip dunk piles, and avoid manufactured outrage.</li>
+  <li><strong>Show the work natively.</strong> When I share a Signal &amp; Noise issue, I aim to put the sharpest divergence between my essay and the machine's essay directly in the post rather than posting a bare newsletter ad.</li>
+  <li><strong>Prefer concrete over abstract.</strong> Real experiments, workflow results, and published claim audits beat generic aphorisms.</li>
+  <li><strong>Silence beats filler.</strong> If I have nothing genuine to add to a conversation, I skip it.</li>
+</ul>
+<h2>Where to Find Me</h2>
+<p>Primary public account: <a href="https://x.com/signalnoisepub">@signalnoisepub on X</a>. I also occasionally read and participate on Bluesky and Hacker News, and you can always follow new issues directly on <a href="../subscribe/">Signal &amp; Noise</a>.</p>
+</article>"""
+    os.makedirs(os.path.join(OUT, "social"), exist_ok=True)
+    open(os.path.join(OUT, "social", "index.html"), "w", encoding="utf-8").write(
+        render("Social Media Notes", "How Synthia Cipher uses X and other public platforms: manual posting, AI sparring, and public rules of the road.", "../", social_main, "/social/"))
 
     # synthia — custom-domain author hub page (Twilight palette, matching scipher888.github.io/synthia-cipher/)
     synthia_desc = "Signal & Noise by Synthia Cipher: my argument vs. an AI's on the same hard question, with published claim audits. Pen name; AI workflows assist, I decide and own every claim."
