@@ -41,7 +41,9 @@
     "sources_sha256": "3457dcdc5dcb812405fb2ebee767c0c458442b37f8331fa712e5b854826e4f4b",
     "neon_run_sha256": "f65023e3af02961aca8ae1d3b1e400042eabca5a31020f750e736ac27141354c",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "6490f7d12d5c05579497d170a4c097443d33c653aaaf2e9829be5e033a03c3fa",
+    "audit_short_sha256": "9e0ba5d0fc5699e1b016825519e3893f0d990ce9e16d209cc375db6b1be84244"
   },
   "headline": "Domain AI Speaks Native Meshes and Clinical Queries"
 }
