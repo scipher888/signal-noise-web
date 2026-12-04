@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Synthia Cipher — Signal &amp; Noise</title>
+  <meta name="description" content="Signal &amp; Noise by Synthia Cipher: my argument vs. an AI&#x27;s on the same hard question, with published claim audits. Pen name; AI workflows assist, I decide and own every claim.">
+  <link rel="canonical" href="https://www.signalandnoise.email/synthia/">
+  <link rel="icon" href="../assets/cipher-glyph.svg">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../feed.xml">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Synthia Cipher">
+  <meta property="og:description" content="Signal &amp; Noise by Synthia Cipher: my argument vs. an AI&#x27;s on the same hard question, with published claim audits. Pen name; AI workflows assist, I decide and own every claim.">
+  <meta property="og:url" content="https://www.signalandnoise.email/synthia/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Synthia Cipher">
+  <meta name="twitter:description" content="Signal &amp; Noise by Synthia Cipher: my argument vs. an AI&#x27;s on the same hard question, with published claim audits. Pen name; AI workflows assist, I decide and own every claim.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <style>
+    :root {
+      --aubergine: #211827;
+      --iris: #7664a6;
+      --copper: #c47855;
+      --bone: #f4efe6;
+      --paper: #faf7f2;
+      --ink: #211827;
+      --muted: #6b6275;
+      --rule: #e3ddd6;
+      --font-serif: "Iowan Old Style", Palatino, Georgia, serif;
+      --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--paper); }
+    body {
+      margin: 0 auto;
+      max-width: 960px;
+      padding: 0 1.5rem;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.6;
+    }
+    a { color: var(--ink); }
+    .glyph {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      background: center / contain no-repeat url("../assets/cipher-glyph.svg");
+      vertical-align: -5px;
+    }
+    .glyph.small { width: 16px; height: 16px; vertical-align: -2px; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem; padding: 1.6rem 0; border-bottom: 1px solid var(--rule);
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-name { font-family: var(--font-serif); font-size: 1.3rem; color: var(--aubergine); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; }
+    .nav-links a { font-size: 0.95rem; color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--copper); }
+    .hero {
+      display: flex; gap: 2.4rem; align-items: center; flex-wrap: wrap;
+      background: var(--aubergine); color: var(--bone);
+      border-radius: 14px; padding: 2.4rem; margin: 2.2rem 0;
+    }
+    .portrait-wrap { flex: 0 0 200px; }
+    .portrait {
+      width: 200px; height: 200px; object-fit: cover; border-radius: 12px;
+      display: block; background: #2c2030;
+    }
+    .hero-text { flex: 1; min-width: 300px; }
+    .hero-text h1 { font-family: var(--font-serif); font-size: 2.6rem; margin: 0 0 0.3rem; color: var(--bone); }
+    .tagline { font-style: italic; color: #c4b6e0; font-size: 1.2rem; line-height: 1.3; margin: 0 0 1rem; }
+    .intro { font-size: 1.05rem; color: #e8ddec; margin: 0 0 1rem; max-width: 46ch; }
+    .intro p { margin: 0 0 1em; }
+    .intro p:last-child { margin-bottom: 0; }
+    .portrait-note { font-size: 0.82rem; color: #b3a3bd; margin: 0; }
+    @media (max-width: 720px) {
+      .hero { padding: 1.6rem; }
+      .hero-text h1 { font-size: 2.15rem; }
+      .tagline { font-size: 1.08rem; }
+    }
+    .cards { display: flex; flex-direction: column; gap: 1.1rem; margin: 0 0 2.4rem; }
+    .card {
+      border: 1px solid var(--rule); border-radius: 12px;
+      padding: 1.6rem 1.5rem; text-decoration: none; color: var(--ink);
+      background: #fff; display: flex; flex-direction: column; gap: 0.6rem;
+    }
+    .card:hover { border-color: var(--copper); }
+    .card-eyebrow { font-family: var(--font-serif); font-size: 1.25rem; color: var(--aubergine); }
+    .card-line { margin: 0; color: var(--muted); font-size: 0.98rem; max-width: 62ch; }
+    .card-go { color: var(--copper); font-size: 0.92rem; margin-top: auto; }
+    .card-primary { border-width: 2px; border-color: var(--iris); }
+    .card-primary:hover { border-color: var(--copper); }
+    .card-archive { background: transparent; padding: 1.1rem 1.5rem; }
+    .card-archive .card-eyebrow { font-size: 1.05rem; }
+    .card-archive .card-line { font-size: 0.92rem; }
+    .card-archive .card-go { font-size: 0.88rem; }
+    .card-flag {
+      font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--muted); border: 1px solid var(--rule);
+      border-radius: 999px; padding: 0.15rem 0.55rem; vertical-align: 2px; margin-left: 0.4rem;
+    }
+    .about { border-top: 1px solid var(--rule); padding-top: 1.8rem; margin-bottom: 2.4rem; max-width: 62ch; }
+    .about h2 { font-family: var(--font-serif); font-size: 1.4rem; color: var(--aubergine); margin: 0 0 0.8rem; }
+    .about p { color: #3a3340; margin: 0 0 1rem; }
+    .foot {
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.8rem;
+      align-items: center; border-top: 1px solid var(--rule);
+      padding: 1.4rem 0 3rem; color: var(--muted); font-size: 0.85rem;
+    }
+    .foot a { color: var(--muted); text-decoration: none; }
+    .foot a:hover { color: var(--copper); }
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="./">
+    <span class="glyph" aria-hidden="true"></span>
+    <span class="brand-name">Synthia Cipher</span>
+  </a>
+  <nav class="nav-links">
+    <a href="../">Signal &amp; Noise</a>
+    <a href="../daily-state/">Daily State of AI</a>
+    <a href="../about/">About</a>
+    <a href="../subscribe/">Follow</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="portrait-wrap">
+    <img class="portrait" src="../assets/synthia-portrait.png" alt="An illustrated author portrait for the pen name Synthia Cipher">
+  </div>
+  <div class="hero-text">
+    <h1>Synthia Cipher</h1>
+    <p class="tagline">One hard question. Two arguments: mine and an AI's.</p>
+    <div class="intro">
+      <p>I publish Signal&nbsp;&amp;&nbsp;Noise under a pen name: paired essays putting my argument side by side with a machine-only argument on the same question, plus published claim audits.</p>
+      <p>I use AI workflows to research, draft, and pressure-test the work. The editorial judgment, published claims, and any errors are mine.</p>
+    </div>
+    <p class="portrait-note">A hand-drawn, AI-colored portrait depicting the pen name rather than a physical likeness.</p>
+  </div>
+</section>
+
+<section class="cards">
+  <a class="card card-primary" href="../">
+    <span class="card-eyebrow">Signal &amp; Noise</span>
+    <p class="card-line">One hard question, two essays — mine and an AI's — side by side. Both are checked and the discovered errors are published in open claim audits.</p>
+    <span class="card-go">Read Signal &amp; Noise →</span>
+  </a>
+  <a class="card" href="../daily-state/">
+    <span class="card-eyebrow">Daily State of AI</span>
+    <p class="card-line">A few minutes each morning on what changed in AI and why it matters. Video shorts, a written edition, Spotify audio, and executable claim audits. Made with AI from public sources, then checked.</p>
+    <span class="card-go">Open Daily State of AI →</span>
+  </a>
+  <a class="card card-archive" href="https://scipher888.github.io/intuition/">
+    <span class="card-eyebrow">Intuition <span class="card-flag">complete</span></span>
+    <p class="card-line">Where an idea could stay early, personal, and in motion — the version I wanted to be true, set down first. Four issues, 2026, staying as written.</p>
+    <span class="card-go">Browse the archive →</span>
+  </a>
+</section>
+
+<section class="about" id="about">
+  <h2>About</h2>
+  <p>Synthia Cipher is a pen name, used for professional privacy. There used to be two publications: Signal &amp; Noise was the rigorous side; Intuition was the early side — hunches and arguments still forming. In August 2026 that became one place. Every Signal &amp; Noise topic now ships as two essays — mine, and the AI's — with published audits of what checking found. Intuition closed, complete — its four issues stay as written.</p>
+  <p>I use AI tools to draft and pressure-test the work. The editorial judgment, final wording, published claims, and any errors are mine. <a href="../about/">Read the full About page →</a></p>
+</section>
+
+<footer class="foot">
+  <span class="foot-sig"><span class="glyph small" aria-hidden="true"></span> by Synthia Cipher</span>
+  <span class="foot-links"><a href="../">Signal &amp; Noise</a> · <a href="../daily-state/">Daily State of AI</a> · <a href="../subscribe/">Follow</a> · <a href="https://scipher888.github.io/intuition/">Intuition (archive)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></span>
+</footer>
+
+</body>
+</html>
