@@ -1,0 +1,8 @@
+STORY: Mistral previews Crashtral, a physics foundation model for full-vehicle crash simulation
+verification_status: company_reported
+framing (Mistral AI): Official Mistral AI blog post and technical summary; pre-release preview with Stellantis and TCS evaluations underway, not independent replication.
+
+STORY: MedGemma 2 adds native EHR queries, clinical score coding, and guideline citations
+verification_status: company_reported
+framing (Google): Official Google announcement detailing release scope, offline deployment sizes, and existing partner deployments.
+framing (Google Research): Official Google Research technical companion post reporting company-run clinical tool-use benchmarks and explicit non-clinical-diagnostic disclaimers.

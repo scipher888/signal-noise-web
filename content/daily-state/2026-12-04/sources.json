@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "urls": [
+    "https://mistral.ai/news/mistral-crash-dynamics/",
+    "https://x.com/MistralAI/status/2128490064321679480",
+    "https://x.com/MistralAI/status/2128797376907206781",
+    "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "https://x.com/GoogleDeepMind/status/2128536778009108496"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Mistral previews Crashtral, a physics foundation model for full-vehicle crash simulation",
+      "outlets": [
+        "Mistral AI",
+        "X"
+      ],
+      "urls": [
+        "https://mistral.ai/news/mistral-crash-dynamics/",
+        "https://x.com/MistralAI/status/2128490064321679480",
+        "https://x.com/MistralAI/status/2128797376907206781"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "MedGemma 2 adds native EHR queries, clinical score coding, and guideline citations",
+      "outlets": [
+        "Google",
+        "Google Research",
+        "X"
+      ],
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "https://x.com/GoogleDeepMind/status/2128536778009108496"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}
