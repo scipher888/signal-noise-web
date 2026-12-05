@@ -1,0 +1,40 @@
+@adnenabdessaied: Introducing FLUNG 8B – our first step at @bfl_ai into language modeling. It is a continuous language flow model trained from scratch on ~1T open-source tokens.
+
+Blog  💻 : https://t.co/hULMMwpgEP
+Paper  📜 : https://t.co/CsdVjVEs9r
+Weights 🤗 : https://t.co/2R1OABIzSk https://t.co/HB5PavtloL
+
+AFFILIATION NOTE (scan): Black Forest Labs author; company-reported research release.
+
+REPLIES:
+@adnenabdessaied (521 likes): Introducing FLUNG 8B – our first step at @bfl_ai into language modeling. It is a continuous language flow model trained from scratch on ~1T open-source tokens.
+
+Blog  💻 : https://t.co/hULMMwpgEP
+Paper  📜 : https://t.co/CsdVjVEs9r
+Weights 🤗 : https://t.co/2R1OABIzSk https://t.co/HB5PavtloL
+@chandavidlee (21 likes): @adnenabdessaied @bfl_ai Nice work! Our paper also uses blockwise variational flow matching at up to 8B, though we initialze from a pretrained AR lm. Did you try comparing?
+
+https://t.co/ZYxf8iQFfD
+@adnenabdessaied (16 likes): Flow objectives work well for images, audio, and video, but they’re not naturally suited to discrete text. Variational flow matching addresses this mismatch with a cross-entropy objective—but scaling it to language takes more than simply swapping the loss.
+@adnenabdessaied (11 likes): We developed an end-to-end training recipe built around the noise threshold at which a corrupted embedding begins to reveal its underlying token.
+@JohnJenocide (7 likes): @adnenabdessaied @bfl_ai Releasing everything but Flux 3 Video Dev weights I see. https://t.co/pk6oR8GOWu
+@adnenabdessaied (7 likes): • Denoises 128-token blocks at 2 tok/fwd over 64 steps, or up to 6.5 tok/fwd over 32 steps with early stopping—and remains robust under more aggressive parallel decoding
+@adnenabdessaied (7 likes): Using this recipe, we trained FLUNG 8B from scratch on roughly 1T open-source tokens, which
+
+• Matches similarly sized open-source discrete diffusion models on math, code, and instruction following
+@adnenabdessaied (6 likes): • Uses up to 13× fewer forward passes than its teacher through flow-map distillation
+• Supports RL post-training like autoregressive and discrete language diffusion
+@andreamiele_ (2 likes): @adnenabdessaied @bfl_ai Congrats on the release! Super cool to see European labs working on diffusion and flow models at scale, even more when pretraining from scratch 👀 ! Will give it a try !
+@Forhanix (1 likes): @adnenabdessaied @bfl_ai continuous flow is wild but i need the gguf before i care
+@JulienBlanchon (1 likes): @adnenabdessaied @bfl_ai I guess next steps for you is multimodel !
+@superstar_rweb3 (0 likes): @adnenabdessaied @bfl_ai The decodability boundary is a useful design lever. Does four-step early stopping ever commit a block that is stable but wrong? A confidence-based rollback could preserve the parallelism gains without making an early mistake irreversible.
+@DavisNc9527 (0 likes): @adnenabdessaied @bfl_ai Weights dropped but no demo link, so is this run-it-yourself only for now?
+@Zefan_Cai (0 likes): @adnenabdessaied @bfl_ai a continuous flow model at 8b??
+@etallegedly (0 likes): @adnenabdessaied @bfl_ai Cool work
+@ethan_aicrit (0 likes): @adnenabdessaied @bfl_ai Every paper challenging token-by-token generation, I'm reading. Replacing squared error with cross-entropy for discrete data is a clean fix for the core VFM problem.
+@Iammdshohag (0 likes): @adnenabdessaied @bfl_ai Interesting to see a flow model for text. These models can generate many tokens in parallel, so the questions are quality at 8B and whether the speed advantage holds on long outputs. Open weights mean others can test that.
+@LucaAmb (0 likes): @adnenabdessaied @bfl_ai Amazing work!
+@DavisNc9527 (0 likes): @adnenabdessaied @bfl_ai An 8B flow model sounds fun to try, though I'd want to know what VRAM it eats at 4-bit before pulling it down.
+@WilliamLamkin (0 likes): @adnenabdessaied @bfl_ai very cool!
+@giladturok (0 likes): @adnenabdessaied @bfl_ai very cool!
+@TheNoise2Signal (0 likes): @adnenabdessaied @bfl_ai New directions!

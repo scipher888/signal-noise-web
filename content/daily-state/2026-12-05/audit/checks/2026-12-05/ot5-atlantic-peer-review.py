@@ -1,0 +1,16 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 'ot5-atlantic-peer-review', 'artifact': 'takeaways', 'type': 'objection', 'story': 'Atlantic-CC dataset', 'quote': None}
+
+
+def check(ctx):
+    q = ctx.find('framing', r'157M, 1B, and 2\.9B pretraining runs; not independently peer-reviewed or replicated')
+    p = r'\b(?:Atlantic-CC|Stanford-led|curation cascade)\b[\s\S]{0,180}\b(?:not (?:yet |independently )?peer[- ]reviewed|awaits peer review|unreviewed)\b|\b(?:not (?:yet |independently )?peer[- ]reviewed|awaits peer review|unreviewed)\b[\s\S]{0,180}\b(?:Atlantic-CC|Stanford-led|curation cascade)\b'
+    return ctx.ok('framing', q) if ctx.art_has(p) else ctx.fail('framing', q, 'Say explicitly that Atlantic-CC has not been peer reviewed.')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

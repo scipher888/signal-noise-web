@@ -1,0 +1,63 @@
+@michaelryan207: I’m thrilled to announce Atlantic-CC 🌊, a huge new open 17.1T-token pretraining dataset!
+
+Model developers already spend massive amounts of compute on pretraining, but web data curation usually relies on cheap rules. What if we invest more compute in curation using powerful models?
+
+The result: much more data, at much higher quality! 🔥
+
+See how we did it! 🧵 (1/9)
+
+AFFILIATION NOTE (scan): Lead paper author (Stanford NLP / Marin community); author-reported dataset release.
+
+REPLIES:
+@Thom_Wolf (7 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Beautiful
+@joabaum (3 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang congrats on the release @michaelryan207 🔥🚀
+@matthew_d_white (2 likes): @michaelryan207 Great contribution to the open commons!
+@Khai_Loong_Aw (2 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang very useful! 🫡  thank u for the training corpus
+@michaelryan207 (2 likes): @JonnyMReck @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Yes, the Common Crawl Foundation is handling data hosting and any removal requests, etc., the same way they do for their regular crawls!
+@LaudeInstitute (2 likes): @michaelryan207 @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang @schmidtsciences @DARPA @StanfordHAI Congratulations on the launch! 🚀
+@michaelryan207 (2 likes): @BenShi34 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang What does your 2023 user model think of this? :)
+@vash_tiwari (2 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang this is sick! congrats :))
+@Krrishagar (2 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang This is crazy and will empower so many people :)
+@hux_dendrite (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Amazing work! There are so many valuable insights from this data curation pipeline that many people can apply
+@jeremyphoward (1 likes): @michaelryan207 @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang @schmidtsciences @DARPA @StanfordHAI @LaudeInstitute Very cool stuff Michael. And happy to see ModernBERT was useful to you :D
+@krishna2 (1 likes): @michaelryan207 @pywirrarika @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang This is absolutely amazing!! Well done well done well done!!!
+@Zichun_Yu (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Congrats! Indeed a much modern pipeline to cook the pretraining data 🧑‍🍳
+@JianguoZhang3 (1 likes): @michaelryan207 @udmrzn @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Great work! 🎉
+@michaelryan207 (1 likes): @Thom_Wolf @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Thanks Thom! 🤗
+@BlazStojanovic (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang huge contribution, always nice to see more transparency on the data side of things
+@DavisNc9527 (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang that's great, i'll try it later
+@iamgrigorev (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Great work
+@schemaevolves (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Nice to see people interested in the data instead building a new larger model
+@illgtubeerbaron (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang This is unbelievably good. I'm going to go wild with this.
+@HKydlicek (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang This looks great! Congrats
+@victorawosiji (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang this is huge! congratulation @michaelryan207
+@jackyk02 (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Amazing work 🔥
+@Richard__Zhou (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Amazing work!!! super helpful
+@BenedictSlaney (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Legends
+@mayank_k91 (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang This is solid work! Thanks for making this easily accessible
+@AiDeeply (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Smart! Very good to invest at different stages of the pipeline. Maybe also use to reduce bias.
+@michaelryan207 (1 likes): @joabaum @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Thanks Joe!!
+@DotIN13 (1 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Crazy cool!! very inspiring
+@michaelryan207 (1 likes): @Krrishagar @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Thanks Krrish!
+@neuralSWE (0 likes): @michaelryan207 @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang @schmidtsciences @DARPA @StanfordHAI @LaudeInstitute Great work team 👏
+@XChairmanMao (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Putting a 17 trillion token set out in the open is a huge help for anyone training models
+@aq_aqila (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Data curation is becoming a major part of model development. It will be useful to see detailed evaluations of quality, coverage, and contamination alongside the dataset scale.
+@ssan_yam (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang And what quantization regime for pretraining would you recommend with this? BF16 all the way or something else?
+@santoinjesque (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang You guys are goated
+@Chriscoveries (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang wow this is cool! wow!
+@justinwangx (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang great work!
+@michaelryan207 (0 likes): @jackyk02 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Thanks Jacky!
+@michaelryan207 (0 likes): @DavisNc9527 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang It's raw text (17.1T is based on the Llama 3 tokenizer), and the full dataset is 23 terabytes, but you can stream it!
+
+https://t.co/SwhXxehDbY
+@michaelryan207 (0 likes): It's a good question, and I certainly won't deny that the 120B model is imperfect.  We analyze errors in Section 6.4 of the paper.  Although some instruction-following errors propagate (e.g., filtering content just because the model deems it harmful without this being described in the spec), we do avoid one of the most serious LLM data errors: hallucinations.  This comes from distilling into a custom Resiliparse for extraction (GC Cascade) rather than using an LLM in production.
+@michaelryan207 (0 likes): @mayank_k91 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Thanks!  Hope you find it useful!!
+@michaelryan207 (0 likes): @LaudeInstitute @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang @schmidtsciences @DARPA @StanfordHAI Thank you! 🚀
+@JonnyMReck (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Nice that every record keeps its source URL and crawl ID. Since it reaches back through older crawls, does it drop pages publishers later had removed from Common Crawl, like the New York Times did in 2023?
+@dem_z (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Won’t the variety still be upper bounded by that 120B model, and the errors propagated throughout your entire dataset?
+@Acehan_ (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Amazing work for the benefit of humanity! (unlike those others who claim to do so)
+@michaelryan207 (0 likes): @DotIN13 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Thank you!
+@michaelryan207 (0 likes): @vash_tiwari @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Thank you Vashisth!!
+@michaelryan207 (0 likes): @worldnarrator @Diyi_Yang @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @percyliang Thanks Aditri!!!
+@DavisNc9527 (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang Before I plan anything, is this tokenized shards or raw text, and what's the total download size?
+@bebraSOL (0 likes): @michaelryan207 @stanfordnlp @WilliamBarrHeld @kothasuhas @YejinChoinka @Diyi_Yang @percyliang congrats on atlantic cc, that’s an absurd amount of tokens

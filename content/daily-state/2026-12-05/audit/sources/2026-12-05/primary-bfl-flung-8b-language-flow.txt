@@ -1,0 +1,188 @@
+FLUNG: Towards Training Your Language Flow Model from Scratch | Black Forest Labs
+ResearchResearch
+EnterpriseEnterprise
+DevDev
+PricingPricing
+ResourcesResources
+Contact Sales
+Research
+Language
+Table of Contents
+Towards Training Your Language Flow Model from Scratch
+December 3, 2026
+Flow models are typically trained with a squared error objective that quietly assumes a Gaussian observation model on the data. While that suits images, audio and video well, it is fundamentally misspecified when the underlying distribution is discrete or otherwise departs from Gaussianity. Variational flow matching (VFM) replaces the Gaussian observation model with a categorical one and trains flow models with a cross-entropy objective instead. Despite its theoretical promise, leveraging VFM for natural language modeling remains far from straightforward.
+In this work, we give a scalable recipe for training language flow models from scratch, shaped around the noise threshold where a corrupted embedding starts revealing its token. With this recipe, we train an 8B language flow model that we call FLUNG (FLUx + laNGuage) on roughly 1T tokens of open-source data. FLUNG matches open-source discrete diffusion models of similar size across math, code, instruction following, and general chat while holding up under parallel decoding.
+Read the paperDownload the weights
+Figure 1: Quality against speed. Score against tokens per forward pass (tok/fwd) for FLUNG 8B (🌲) at 64 and 32 steps per block, with and without early stopping (ES), against open-source discrete diffusion baselines and autoregressive references (dashed: OLMo 3 7B).InteractiveDataLaTeX
+Performance Highlights
+Language models usually buy speed with quality. While autoregressive models emit one token per forward pass, discrete diffusion can emit several at once. However, in a matched 1B comparison, they lose quality faster than a flow model as more tokens are decoded per step (Figure 7).
+FLUNG denoises blocks of 128 tokens and generates 2 tok/fwd at 64 steps per block and up to 6.5 tok/fwd at 32 steps with early stopping. Against the teacher model, it cuts the number of forward passes by up to 13×.
+As seen in Table 1, among open-source discrete diffusion models, FLUNG 8B matches or exceeds prior baselines across math, code, and instruction following. In particular, compared to iLLaDA 8B1, our model trails on MATH but matches or leads on GSM8K and coding benchmarks. On the open-ended chat benchmark MT-Bench under the same judge, FLUNG 8B performs on par with LLaDA2 and Dream3 and lags behind LLaDA 1.54 and iLLaDA 8B. Notably, most baselines generate one token per forward pass, whereas FLUNG 8B generates about two at 64 steps per block and about four at 32 steps while preserving most of the quality. Stopping a block early once its readout has stabilized raises this to 4.8 and 6.5 tokens per forward pass.
+Compared to the concurrent Sigma 8B5, our model tolerates more aggressive parallel decoding. Sigma’s performance degrades sharply from two to 3.6 tokens per forward pass. At two tokens per forward pass, Sigma outperforms FLUNG 8B on math and code, largely because it is warm-started from a strong autoregressive model and keeps an auxiliary autoregressive loss. In contrast, FLUNG 8B is pre-trained without autoregressive initialization or an auxiliary autoregressive loss. Finally, compared to autoregressive baselines trained on much larger budgets such as OLMo 3 7B6, our model still trails behind on most benchmarks by a clear gap.
+1Nie et al. 2026, Improved Large Language Diffusion Models. ↩
+2Nie et al. 2025, Large language diffusion models. ↩
+3Ye et al. 2025, Dream 7b: Diffusion large language models. ↩
+4Zhu et al. 2026, LLaDA 1.5: Variance-Reduced Preference Optimization for Large Language Diffusion Models. ↩
+5Yang et al. 2026, Large Language Continuous Diffusion Models. ↩
+6Olmo et al. 2025, Olmo 3. ↩
+7Grattafiori et al. 2024, The Llama 3 Herd of Models. ↩
+8Zhao et al. 2025, d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning. ↩
+9Liu et al. 2026, Efficient and Stable Reinforcement Learning for Diffusion Language Models. ↩
+10Li et al. 2026, ReFusion: A Diffusion Large Language Model with Parallel Autoregressive Decoding. ↩
+ModelTok.tok/fwdGSM8KMATHHumanEvalHumanEval+MBPPMBPP+IFEvalMT-BenchAutoregressiveLLaMA3 8B715T167.5*29.657.9*54.9*55.0*60.8*49.77.02*OLMo 3 7B66.1T192.6*87.383.5*80.5*68.6*60.285.68.14*Discrete diffusionLLaDA 8B22.3T179.1*31.940.9*36.0*41.0*50.5*62.25.81*LLaDA 1.5 8B42.3T179.9*42.641.5*37.8*40.8*49.5*66.26.01*iLLaDA 8B-thinking112T189.056.765.954.3*58.041.0*55.3*6.69*Dream 7B318.6T181.039.258.5*53.0*57.2*60.3*62.55.84*d1-LLaDA 8B82.3T282.140.2†37.8–44.7–––STP 8B92.3T281.036.2†––––––ReFusion 7B1018T–80.246.468.9–61.6–––FlowSigma 8B (8 / 4 steps)5≫2.3T2/3.689.2/68.1*68.8/32.3*75.0/63.4*72.4/61.0*58.9/49.9*63.3/56.3*45.2/33.1*4.69/2.30*FLUNG 8B (64 steps) / +ES1T2/4.888.9/87.951.0/50.571.7/70.767.1/65.757.7/56.562.7/60.876.3/76.05.78/5.68FLUNG 8B (32 steps) / +ES1T4/6.589.1/88.550.3/49.770.5/70.365.9/65.756.8/56.162.5/61.976.1/75.65.64/5.71Table 1: Post-trained models on zero-shot open-ended generative benchmarks (HE = HumanEval). Early stopping (ES) stops denoising a block once its readout argmax has not changed for n = 4 consecutive steps. FLUNG scores are means over three sampling seeds. †MATH-500. *Evaluated by the authors. MT-Bench is judged by GPT-4.1 since GPT-4 has been retired. Tok.: estimated token budget seen during all training stages. Autoregressive models (gray) are not ranked.DataLaTeX
+Denoising Sneak Peek
+FLUNG writes a response one 128-token block at a time. Every position of the block starts as Gaussian noise and is denoised jointly. It keeps refining its prediction at each step until the block is committed. Then, the next block starts from the prompt plus everything committed so far. FLUNG also supports early stopping where it commits the block being denoised if its argmax has not changed for nnn consecutive steps.
+The player below replays real traces from FLUNG 8B for six prompts, one tab each. Every frame is one denoising step: the live block shows the current argmax at each position, highlighted where it just changed, and the strip above it shows all 128 positions of the block. Short answers settle in a single block; the quartic solution takes four, and the multi-turn coding conversation is written turn by turn.
+Figure 2: FLUNG 8B denoising at 64 steps per block with early stopping (n = 4), seed 0; highlighted tokens changed at that step. The samples are not cherry-picked: all six are also correct at seed 1.DataLaTeX
+From Image Flows to Language Flows
+FLUNG training step: tokens are embedded, noised in embedding space at level t, denoised by a bidirectional diffusion transformer conditioned on t, and decoded to a categorical per position trained with cross-entropy.Flow of informationTOKENSOUTPUTSLOSSTheEMBEDDING+=OUTPUT HEADblackEMBEDDING+=OUTPUT HEADforestEMBEDDING+=OUTPUT HEADisEMBEDDING+=OUTPUT HEADawesomeEMBEDDING+=OUTPUT HEAD.EMBEDDING+=OUTPUT HEADe(w)ε ∼ N(0, I)xt = (1 − t) e(w) + t εt = 0.62tADALN-ZEROEVERY BLOCKDiffusion TransformerBIDIRECTIONAL · ALL POSITIONS IN ONE FORWARD PASSL = − Σd log pθ(wd | xt)Figure 3: Architecture overview. One training step: token embeddings, normalized to a fixed scale c, are noised to xt = (1 − t) e(w) + t ε; a bidirectional DiT conditioned on t denoises all positions, and the output head is trained with cross-entropy. How c and the distribution over t are chosen is the subject of the Findings below.DataLaTeX
+Continuous diffusion for text dates back to Diffusion-LM11, CDCD12 and Plaid13. LangFlow14 later learned a Gumbel noise schedule and used self-conditioning15, and RePlaid16 found that continuous diffusion can scale on par with discrete diffusion. A continuous state also makes these models distillable into flow maps17181920, which skip ahead along the sampling trajectory and so promise larger speed-ups.
+Very recently and concurrently with our work, Sigma5 scaled continuous diffusion over learned token embeddings to 8B parameters. However, they warm-started from a pre-trained autoregressive model and trained with an auxiliary autoregressive loss. Moreover, their diffusion loss was a mean-squared error that is prone to collapsing the token embeddings14. Indeed, they observed a collapse to a few effective dimensions and countered it with a uniformity regularizer adding complexity to training. In contrast, FLUNG has a simpler objective and is trained from scratch with a cross-entropy loss at every noise level, which is the natural choice for categorical data. Apart from this effort, prior models trained from scratch remained small21, and larger ones such as TESS 222 were adapted from autoregressive models.
+FLUNG embeds each token and treats the stacked embeddings as a continuous state. Training is similar to prior continuous language diffusion work 1418 and the noisy state follows the linear (rectified-flow) path between clean embeddings and Gaussian noise2324:
+xt=(1−t) x0+t ε,x_t = (1 - t)\,x_0 + t\,\varepsilon,xt​=(1−t)x0​+tε,ε∼N(0,I)\varepsilon \sim \mathcal{N}(0, I)ε∼N(0,I)
+A bidirectional transformer reads the noisy state and the noise level and predicts a categorical distribution over the vocabulary at every position, trained with cross-entropy against the clean tokens25. The expected embedding under that distribution defines the velocity that transports noise to data. Sampling integrates from pure noise at t = 1 to t = 0 and decodes each position by the argmax of its readout at the last step.
+Text is generated semi-autoregressively in blocks of 128 tokens. Within a block, all positions are denoised jointly, so the number of network forward passes per block sets the cost.
+11Li et al. 2022, Diffusion-LM Improves Controllable Text Generation. ↩
+12Dieleman et al. 2022, Continuous diffusion for categorical data. ↩
+13Gulrajani and Hashimoto 2023, Likelihood-Based Diffusion Language Models. ↩
+14Chen et al. 2026, LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling. ↩
+15Chen et al. 2023, Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning. ↩
+16Yang et al. 2026, Continuous Diffusion Scales Competitively with Discrete Diffusion for Language. ↩
+17Roos et al. 2026, Categorical flow maps. ↩
+18Potaptchik et al. 2026, Discrete flow maps. ↩
+19Lee et al. 2026, Flow map language models: One-step language modeling via continuous denoising. ↩
+20Yoo et al. 2026, Self-conditioned Flow Map Language Models via Fixed-point Flows. ↩
+5Yang et al. 2026, Large Language Continuous Diffusion Models. ↩
+21Davis et al. 2026, Scaling Categorical Flow Maps. ↩
+22Tae et al. 2025, TESS 2: A Large-Scale Generalist Diffusion Language Model. ↩
+23Liu et al. 2023, Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow. ↩
+24Lipman et al. 2023, Flow Matching for Generative Modeling. ↩
+25Eijkelboom et al. 2024, Variational flow matching for graph generation. ↩
+Findings
+The image recipe fails for language
+Figure 4: The failure case. (a) With free embeddings the squared norm grows about 8×; normalized embeddings stay fixed. (b) At t = 0.9, token recovery climbs to 0.71 while the CE collapses. (c) During sampling, the argmax changes only above t = 0.85.InteractiveDataLaTeX
+Our starting point was the image-diffusion setup26 where the flow time comes from a logit-normal distribution, and the learned embedding table is left unconstrained, as is usual in language models. Without a constraint, the squared norm of the embedding rows grows 8×, in line with CDCD's12 finding that free embeddings grow until denoising is trivial. Thus, token recovery, the share of noised positions whose readout argmax is the clean token, reaches about 0.71 at t = 0.9, where the input is almost pure noise. At the same time, the cross-entropy there drops from 7.6 to 0.6, leaving the categorical task little gradient over most of the noise range. In sampling, the same effect appears in early commitment as the share of positions whose argmax flips from one Euler step to the next peaks near t = 1 and is close to zero below t = 0.85.
+26Esser et al. 2024, Scaling rectified flow transformers for high-resolution image synthesis. ↩
+12Dieleman et al. 2022, Continuous diffusion for categorical data. ↩
+The embedding scale sets how hard denoising is
+Normalizing embeddings is standard in continuous language models since it is an easy fix for the embedding norm explosion.
+Unlike prior work, FLUNG keeps a learned embedding table but rescales every row to a fixed norm c:
+e(v)=c e~(v)∥e~(v)∥2e(v) = c\,\frac{\tilde{e}(v)}{\lVert \tilde{e}(v) \rVert_2}e(v)=c∥e~(v)∥2​e~(v)​
+Prior work normalizes to the typical norm of a Gaussian sample, c = de\sqrt{d_e}de​​ (CDCD12, LangFlow14). RePlaid16 uses unit-norm rows with a learned noise schedule, and spherical approaches2728 replace the Gaussian noise with noise on the unit sphere. FLUNG keeps Gaussian noise and treats c as a free constant. Proposition 1 of the paper gives the decodability boundary t* as
+t⋆=11+r⋆/c,t^\star = \frac{1}{1 + r^\star / c},t⋆=1+r⋆/c1​,r⋆=2ln⁡∣V∣(1−2ln⁡∣V∣de)−1/2r^\star = \sqrt{2 \ln |\mathcal{V}|}\left(1 - \frac{2 \ln |\mathcal{V}|}{d_e}\right)^{-1/2}r⋆=2ln∣V∣​(1−de​2ln∣V∣​)−1/2
+Below t* the noisy input is trivially decodable, and above it, the model has to rely on the language prior. The embedding dimension ded_ede​ barely moves t*, so one scale works across model sizes. For this setup (|V| = 151,936, de = 768), c = de\sqrt{d_e}de​​ puts the boundary at t* ≈ 0.85, whereas c = 1.2 puts it at t* ≈ 0.19. In Figure 5b, we verifies this by decoding noisy embeddings to their nearest vertex for both scales, recovery collapses within a narrow band around t*, both for random unit rows and for the learned embeddings. Thus, c = de\sqrt{d_e}de​​ confines informative training signal to the narrow band [t*, 1].
+12Dieleman et al. 2022, Continuous diffusion for categorical data. ↩
+14Chen et al. 2026, LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling. ↩
+16Yang et al. 2026, Continuous Diffusion Scales Competitively with Discrete Diffusion for Language. ↩
+27Chemseddine et al. 2026, Spherical Flows for Sampling Categorical Data. ↩
+28Deschenaux and Gulcehre 2026, Language Modeling with Hyperspherical Flows. ↩
+Figure 5: Decodability boundary. (a) Log-SNR of the forward path for embedding scale c against the threshold λ*, which does not depend on c; the shaded region is trivially decodable. (b) Nearest-vertex token recovery against t for learned and random unit embeddings.InteractiveDataLaTeX
+Training should focus where tokens become decodable
+The hard part of the task, where the readout has to combine partial evidence with the language prior, sits at and just above t*. FLUNG therefore samples t from a logit-normal body centered there plus two thin uniform tails (s = 0.40, αhi = αlo = 0.05, thi = 0.55, tlo = 0.2) and moves the body with t* when c changes (Figure 6a). Under this schedule at c = 1.2, recovery at t = 0.9 holds at about 0.04 throughout training, rather than rising to 0.71 as in Figure 4b. A learned schedule in the style of LangFlow14, implemented in the same model, scores below the fixed schedule at c = de\sqrt{d_e}de​​, and both are well behind c = 1.2, the best scale in the ablation.
+FLUNG also uses Self-Flow29 with its default settings. With probability 0.25, a position is noised at a second level (the dual timestep). A cosine loss, weighted 0.8, pulls the student's features after 30% of the blocks toward an EMA teacher's features after 70% of the blocks, and the teacher only sees the cleaner input.
+14Chen et al. 2026, LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling. ↩
+29Chefer et al. 2026, Self-Supervised Flow Matching for Scalable Multi-Modal Synthesis. ↩
+Figure 6: Recipe ablations at 360M, three sampling seeds per value. (a) Training noise-level densities p(t) across scales against image-diffusion logit-normal(0, 1) and the learned schedule. (b) MAUVE ↑ as a function of the embedding scale c. (c) MAUVE ↑, fixed versus learned noise schedule. (d) MAUVE ↑ and gen-PPL ↓ when adding self-flow, at c = 1.2.InteractiveDataLaTeX
+Flows hold up better under parallel decoding
+Trained under identical conditions at 1B, the flow model gives up much less quality than masked or uniform-noise discrete diffusion as decoding gets more parallel.
+The comparison uses four 1B models: an autoregressive Llama-3-style baseline (AR), masked diffusion with LLaDA's objective2 (MDM), the same model with uniform-noise corruption (UDM), and a VFM trained with the FLUNG recipe. All four use the same transformer (24 blocks, width 1,536, 24 heads) and were trained on the same data. The diffusion models generate blocks of 128 tokens where MDM and UDM decode with confidence thresholding30 at τ = 0.9 and the VFM uses a stochastic mean velocity sampler.
+In parallel decoding, the main reason to use diffusion language models, FLUNG loses far less than either discrete model, leading on five of seven tasks at four tokens per step and on all seven at eight.
+2Nie et al. 2025, Large language diffusion models. ↩
+30Wu et al. 2026, Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding. ↩
+Figure 7: Parallel decoding with matched training at 1B shows that FLUNG is more robust to parallel decoding than discrete diffusion models and better holds its generative quality at lower step budgets. Dashed: AR.InteractiveDataLaTeX
+Scaling to 8B from Scratch
+FLUNG 8B is trained from the ground up on open-source data only, with no pre-trained embeddings, language encoders or autoregressive models for initialization. The only external component we used was the Qwen3 tokenizer31.
+To handle prompts, answers of any length and stopping, FLUNG generates semi-autoregressively, as in block diffusion32. Each training document appears twice, once clean and once noised, under block-causal attention. Specifically, we make the first block hold a random number of tokens r ∼ U{1, …, C} so prompts of every length during sampling end exactly on a block boundary seen during training.
+31Yang et al. 2025, Qwen3 Technical Report. ↩
+32Arriola et al. 2025, Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models. ↩
+SettingPre-trainingMid-trainingSFTModel34 × 3584, 56 heads, 8B excl. embedding and headBlock size C3232128Positions per sequence409610,24016,384Training budget0.82T tokens200B tokens4.7B supervised tokensLearning rate3×10⁻⁴, warmup–stable–decay1.5×10⁻⁴ → 0, linear2×10⁻⁵, warmup–stable–decayEMA decay0.99990.99990.999Self-conditioning p0.50.50.5Self-flowonoffoffTable 2: Training settings per stage. Positions per sequence count both the clean and the noisy copy under semi-AR packing.DataLaTeX
+Pre-training runs 500k steps with 32-token blocks on about 0.82T tokens, at up to 2048 tokens per sequence. Mid-training raises the sequence length to 5120 and adds 200B tokens for about 1T tokens in total.
+SFT & Distillation
+SFT starts from the mid-trained checkpoint and uses 4.7B tokens of chat data spanning code, math, science and general instruction following. Blocks grow to C = 128 tokens from here on.
+The SFT teacher spends 256 forward passes per 128-token block since it relies on self-conditioning guidance at ω = 1.5. Guidance distillation first trains a student to produce the guided prediction in one pass, which halves the cost per step. On all four math and code benchmarks it is within seed noise of the teacher. Flow-map distillation1718 then trains a second student from the guidance-distilled one. It caches the teacher's 128-step trajectory and learns to jump from a grid node ti straight to a later node tj, conditioned on the target time and trained with a KL divergence to the teacher's prediction at its last step into tj:
+LFM=Ei<j[∑lKL(pˉj−1 l ∥ pθ,i→jl)],\mathcal{L}_{\mathrm{FM}} = \mathbb{E}_{i<j}\Big[\sum_{l} \mathrm{KL}\big(\bar{p}^{\,l}_{j-1} \,\big\|\, p^{l}_{\theta,i\to j}\big)\Big],LFM​=Ei<j​[l∑​KL(pˉ​j−1l​​pθ,i→jl​)],pθ,i→jl=pθl(⋅∣xti; ti→tj),pˉj−1 l=pθˉl(⋅∣xtj−1,tj−1)p^{l}_{\theta,i\to j} = p^{l}_{\theta}\big(\cdot \mid x_{t_i};\, t_i \to t_j\big),\quad \bar{p}^{\,l}_{j-1} = p^{l}_{\bar\theta}\big(\cdot \mid x_{t_{j-1}}, t_{j-1}\big)pθ,i→jl​=pθl​(⋅∣xti​​;ti​→tj​),pˉ​j−1l​=pθˉl​(⋅∣xtj−1​​,tj−1​)
+At 64 steps the distilled model retains most of the teacher's quality, and fewer steps trade quality for speed.
+17Roos et al. 2026, Categorical flow maps. ↩
+18Potaptchik et al. 2026, Discrete flow maps. ↩
+Figure 8: Distillation of the SFT model. Each bar is the mean of three sampling seeds; tok/fwd counts generated tokens per forward pass. Shot counts in brackets.InteractiveDataLaTeX
+Post-Training
+FLUNG post-trains the distilled model with reinforcement learning in two stages, using its cross-entropy energy in place of the intractable log-likelihood that DPO and GRPO rely on.
+The energy. A flow model has no tractable log-likelihood. Therefore, we use its energy, i.e., its loss evaluated on a given answer, as a proxy. To compute the energy for a given answer y, we first split it into its B blocks of C = 128 tokens, noise each block's embeddings to a level drawn from the sampling grid. The energy is the average cross-entropy of its readout:
+Eθ(y)=−1BC∑b=1B∑l=1Clog⁡pθ,skbl(ybl∣xb),xb=(1−skb) e(yb)+skb εb\begin{aligned}E_\theta(y) &= -\frac{1}{BC}\sum_{b=1}^{B}\sum_{l=1}^{C} \log p^{l}_{\theta,s_{k_b}}\big(y_b^{l} \mid x_b\big),\\ x_b &= (1 - s_{k_b})\,e(y_b) + s_{k_b}\,\varepsilon_b\end{aligned}Eθ​(y)xb​​=−BC1​b=1∑B​l=1∑C​logpθ,skb​​l​(ybl​∣xb​),=(1−skb​​)e(yb​)+skb​​εb​​
+All blocks are scored in one parallel forward pass, each conditioned on the prompt and its clean preceding blocks. A low energy means the model reconstructs y easily from noise, so −Eθ(y) stands in for log πθ(y), following the one-step estimate of d18 and the loss difference of Diffusion-DPO33.
+Stage 1, DPO. For each prompt, a chosen and a rejected answer are mined from the model's own samples and graded by unit tests, a reference answer or an LLM judge. Like Diffusion-DPO33, which swaps the policy-reference log-likelihood ratio for a difference of training losses, FLUNG uses its energy E instead and adds an anchor on the chosen answer:
+LDPO=−log⁡σ(β [δθ(yw)−δθ(yl)])+λ Eθ(yw),\mathcal{L}_{\mathrm{DPO}} = -\log\sigma\big(\beta\,[\delta_\theta(y_w) - \delta_\theta(y_l)]\big) + \lambda\,E_\theta(y_w),LDPO​=−logσ(β[δθ​(yw​)−δθ​(yl​)])+λEθ​(yw​),δθ(y)=Eref(y)−Eθ(y)\delta_\theta(y) = E_{\mathrm{ref}}(y) - E_\theta(y)δθ​(y)=Eref​(y)−Eθ​(y)
+Without the anchor, DPO was unstable and suffered from likelihood displacement34. The offline stage lifts the seven-benchmark code and math mean from 41.4 to 50.8 and also improves instruction following and chat.
+Stage 2, GRPO. Offline pairs stop reflecting the policy's answers as it drifts from the reference. Thus, reaching the best performance with DPO alone would need repeated rounds of resampling. Instead, an online stage samples a group of rollouts per prompt after each gradient step and scores them with unit tests, reference answers, constraint checkers or an LLM judge. As in the offline stage, the energy replaces the log-likelihood, log πθ(y) ≈ −Eθ(y), and the KL penalty is the k3 estimator applied to the energy drift from the reference:
+LGRPO=1N∑i=1N[Ai Eθ(yi)+η k(−δθ(yi))],\mathcal{L}_{\mathrm{GRPO}} = \frac{1}{N}\sum_{i=1}^{N}\Big[A_i\,E_\theta(y_i) + \eta\,k\big(-\delta_\theta(y_i)\big)\Big],LGRPO​=N1​i=1∑N​[Ai​Eθ​(yi​)+ηk(−δθ​(yi​))],k(d)=ed−d−1k(d) = e^{d} - d - 1k(d)=ed−d−1
+Here Ai is the advantage of rollout i, and k(d) = exp(d) − d − 1 with weight η penalizes energy drift from the reference. This proved more stable and simpler to tune than Flow-GRPO35, which relies on per-step likelihoods of an SDE sampler. Online RL improves on the offline stage on every metric: the code and math mean reaches 56.8, IFEval goes from 68.6 to 77.1, and both chat scores rise. Factuality gains most, because the model learns to abstain instead of guessing: wrong SimpleQA answers fall from 97% to 34%, fabricated answers about fictitious entities from 100% to 10%, and almost every false premise is corrected.
+8Zhao et al. 2025, d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning. ↩
+33Wallace et al. 2024, Diffusion Model Alignment Using Direct Preference Optimization. ↩
+34Razin et al. 2025, Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization. ↩
+35Liu et al. 2025, Flow-GRPO: Training Flow Matching Models via Online RL. ↩
+Figure 9: Post-training stages. How each RL stage changes the distilled model. Code/math mean: seven benchmarks, four sampling seeds. All scores are from internal evaluation at 32 steps per block and may differ slightly from Table 1.InteractiveDataLaTeX
+Outlook
+In this work, we lay out an end-to-end recipe for training language flow models from scratch and use it to train FLUNG 8B on roughly 1T tokens. Across the full lifecycle, from pre-training design and noise schedules to flow-map distillation, sampling behavior, and RL post-training, we show that a language flow model can match open-source discrete diffusion models across a broad set of benchmarks while holding up under more aggressive parallel decoding. Closing the remaining gap to strong autoregressive models will take further work, but our results are genuinely encouraging: continuous diffusion is already flexible and versatile enough to support the full modern post-training stack while keeping the benefits of parallel decoding and continuous refinement. We believe this paradigm has much more room to grow, and we are particularly excited about what it can unlock for unified multimodal models that can understand, plan, and generate.
+References
+Shen Nie, Qiyang Min, Shaoxuan Xu, et al. Improved Large Language Diffusion Models. arXiv preprint arXiv:2606.25331, 2026.
+Shen Nie, Fengqi Zhu, Zebin You, et al. Large language diffusion models. NeurIPS, 2025.
+Jiacheng Ye, Zhihui Xie, Lin Zheng, et al. Dream 7b: Diffusion large language models. arXiv preprint arXiv:2508.15487, 2025.
+Fengqi Zhu, Rongzhen Wang, Shen Nie, et al. LLaDA 1.5: Variance-Reduced Preference Optimization for Large Language Diffusion Models. ACL, 2026.
+Zhihan Yang, Wei Guo, Jean-Marie Lemercier, et al. Large Language Continuous Diffusion Models. arXiv preprint arXiv:2610.02665, 2026.
+Team Olmo, Allyson Ettinger, Amanda Bertsch, et al. Olmo 3. arXiv preprint arXiv:2512.13961, 2025.
+Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, et al. The Llama 3 Herd of Models. arXiv preprint arXiv:2407.21783, 2024.
+Siyan Zhao, Devaansh Gupta, Qinqing Zheng, et al. d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning. NeurIPS, 2025.
+Jiawei Liu, Xiting Wang, Yuanyuan Zhong, et al. Efficient and Stable Reinforcement Learning for Diffusion Language Models. arXiv preprint arXiv:2602.08905, 2026.
+Jia-Nan Li, Jian Guan, Wei Wu, et al. ReFusion: A Diffusion Large Language Model with Parallel Autoregressive Decoding. ICLR, 2026.
+Xiang Lisa Li, John Thickstun, Ishaan Gulrajani, et al. Diffusion-LM Improves Controllable Text Generation. NeurIPS, 2022.
+Sander Dieleman, Laurent Sartran, Arman Roshannai, et al. Continuous diffusion for categorical data. arXiv preprint arXiv:2211.15089, 2022.
+Ishaan Gulrajani, Tatsunori B. Hashimoto. Likelihood-Based Diffusion Language Models. NeurIPS, 2023.
+Yuxin Chen, Chumeng Liang, Hangke Sui, et al. LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling. NeurIPS, 2026.
+Ting Chen, Ruixiang Zhang, Geoffrey Hinton. Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning. ICLR, 2023.
+Zhihan Yang, Wei Guo, Shuibai Zhang, et al. Continuous Diffusion Scales Competitively with Discrete Diffusion for Language. NeurIPS, 2026.
+Daan Roos, Oscar Davis, Floor Eijkelboom, et al. Categorical flow maps. ICML, 2026.
+Peter Potaptchik, Jason Yim, Adhi Saravanan, et al. Discrete flow maps. arXiv preprint arXiv:2604.09784, 2026.
+Chanhyuk Lee, Jaehoon Yoo, Manan Agarwal, et al. Flow map language models: One-step language modeling via continuous denoising. NeurIPS, 2026.
+Jaehoon Yoo, Wonjung Kim, Floor Eijkelboom, et al. Self-conditioned Flow Map Language Models via Fixed-point Flows. arXiv preprint arXiv:2607.00714, 2026.
+Oscar Davis, Anastasiia Filippova, Pierre Ablin, et al. Scaling Categorical Flow Maps. arXiv preprint arXiv:2605.07820, 2026.
+Jaesung Tae, Hamish Ivison, Sachin Kumar, et al. TESS 2: A Large-Scale Generalist Diffusion Language Model. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 2025.
+Xingchao Liu, Chengyue Gong, Qiang Liu. Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow. ICLR, 2023.
+Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, et al. Flow Matching for Generative Modeling. ICLR, 2023.
+Floor Eijkelboom, Grigory Bartosh, Christian A Naesseth, et al. Variational flow matching for graph generation. NeurIPS, 2024.
+Patrick Esser, Sumith Kulal, Andreas Blattmann, et al. Scaling rectified flow transformers for high-resolution image synthesis. ICML, 2024.
+Jannis Chemseddine, Gregor Kornhardt, Gabriele Steidl. Spherical Flows for Sampling Categorical Data. NeurIPS, 2026.
+Justin Deschenaux, Caglar Gulcehre. Language Modeling with Hyperspherical Flows. TMLR, 2026.
+Hila Chefer, Patrick Esser, Dominik Lorenz, et al. Self-Supervised Flow Matching for Scalable Multi-Modal Synthesis. ICML, 2026.
+Chengyue Wu, Hao Zhang, Shuchen Xue, et al. Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding. ICLR, 2026.
+An Yang, Anfeng Li, Baosong Yang, et al. Qwen3 Technical Report. arXiv preprint arXiv:2505.09388, 2025.
+Marianne Arriola, Aaron Gokaslan, Justin T. Chiu, et al. Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models. ICLR, 2025.
+Bram Wallace, Meihua Dang, Rafael Rafailov, et al. Diffusion Model Alignment Using Direct Preference Optimization. CVPR, 2024.
+Noam Razin, Sadhika Malladi, Adithya Bhaskar, et al. Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization. ICLR, 2025.
+Jie Liu, Gongye Liu, Jiajun Liang, et al. Flow-GRPO: Training Flow Matching Models via Online RL. NeurIPS, 2025.
+Citation
+Paper: arXiv:2612.06003.
+@article{abdessaied2026flung,
+title = {Towards Training Your Language Flow Model from Scratch},
+author = {Adnen Abdessaied and Ravichandra Addanki and Axel Sauer and Dustin Podell and Robin Rombach},
+journal = {arXiv preprint arXiv:2612.06003},
+year = {2026}
+}
+Copy
+Models
+FLUX 3 MaxFLUX 3 VideoFLUX 3 ImageFLUX 3 Image KleinFLUX 3 ActionFLUX Tools
+API
+DocumentationDashboardStatus
+Customize our models
+Customize frontier modelsOpen weights licensingHugging FaceGitHub
+Resources
+DocumentationHelp deskBlogCreator programBrandGitHub
+Company
+About usCareersTrust and securityContact us ISO 27001:2022
+SOC 2 Type II
+Enterprise
+Learn MoreContact Sales
+Legal
+ImprintTerms of ServiceUsage PolicyPrivacy PolicyIntellectual Property Policy
+Developer Terms of ServiceFLUX API Service TermsSelf-Hosted Terms of ServiceNon-Commercial License TermsResponsible AI Development Policy
+All rights reserved.
+©2026 BLACK FOREST LABS.

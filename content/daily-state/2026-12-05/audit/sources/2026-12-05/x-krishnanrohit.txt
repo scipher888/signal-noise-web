@@ -1,0 +1,12 @@
+@krishnanrohit: I appreciate Sam providing this insight, it's quite crucial to analyzing their future prospects as a public company. But I find the first part and the second part of this tweet to be incongruous. 
+
+If you have shipped such powerful models and nothing bad has happened, then why would you need to cover even smaller models? I don't get this.
+
+Also I still have not seen a satisfactory answer to what precisely holding them back and testing them would mean. I have read the model cards, and the various reports from metr etc, and none of them seem nearly specific enough about whether they indicate you should release a model or not.
+
+If the regulation does not tell you what passing means, then this is ripe for all manner of regulatory capture, whether wilfully or not that's the end result. I am quite concerned about this.
+
+AFFILIATION NOTE (scan): Independent writer/analyst (@krishnanrohit); critical external commentary.
+
+REPLIES:
+

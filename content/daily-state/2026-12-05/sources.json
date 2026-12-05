@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-05",
+  "urls": [
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://x.com/AnthropicAI/status/2128932614069444731",
+    "https://x.com/Sam_McCandlish/status/2128885908955160845",
+    "https://x.com/ramez/status/2129083753737916721",
+    "https://x.com/jeremyphoward/status/2129159783680983258",
+    "https://x.com/ramez/status/2129043883241968069",
+    "https://x.com/ramez/status/2128969599442096316",
+    "https://x.com/krishnanrohit/status/2128914966833135634",
+    "https://x.com/krishnanrohit/status/2128901221234933787",
+    "https://arxiv.org/abs/2612.02061",
+    "https://github.com/marin-community/atlantic-cc",
+    "https://x.com/michaelryan207/status/2128902066462740623",
+    "https://x.com/jeremyphoward/status/2129164741318955441",
+    "https://arxiv.org/abs/2612.06003",
+    "https://bfl.ai/research/flung",
+    "https://x.com/adnenabdessaied/status/2128888838395461903"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic publishes pretraining loss, ECI trends, and sub-1e26 FLOP compute disclosures",
+      "outlets": [
+        "Anthropic",
+        "X"
+      ],
+      "urls": [
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "https://x.com/AnthropicAI/status/2128932614069444731",
+        "https://x.com/Sam_McCandlish/status/2128885908955160845",
+        "https://x.com/ramez/status/2129083753737916721",
+        "https://x.com/jeremyphoward/status/2129159783680983258",
+        "https://x.com/ramez/status/2129043883241968069",
+        "https://x.com/ramez/status/2128969599442096316",
+        "https://x.com/krishnanrohit/status/2128914966833135634",
+        "https://x.com/krishnanrohit/status/2128901221234933787"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Stanford-led researchers release Atlantic-CC, a 17.1T-token model-curated Common Crawl dataset",
+      "outlets": [
+        "arXiv",
+        "GitHub (marin-community)",
+        "X"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.02061",
+        "https://github.com/marin-community/atlantic-cc",
+        "https://x.com/michaelryan207/status/2128902066462740623",
+        "https://x.com/jeremyphoward/status/2129164741318955441"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 3,
+      "title": "Black Forest Labs releases FLUNG 8B, a continuous language flow model trained from scratch on ~1T tokens",
+      "outlets": [
+        "arXiv",
+        "Black Forest Labs",
+        "X"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.06003",
+        "https://bfl.ai/research/flung",
+        "https://x.com/adnenabdessaied/status/2128888838395461903"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

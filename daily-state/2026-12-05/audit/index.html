@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-05 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-05. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-05/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=b0a8a510">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-05">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-05. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-05/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-05">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-05. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body>
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../daily-state/">Daily State</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-05</h1>
+<p><time datetime="2026-12-05">December 5, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 39 PASS / 13 FAIL / 28 NEEDS-HUMAN
+Takeaways 18 PASS / 6 FAIL / 3 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 1 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>0acc3b6c71091d527d66eb478031216ad459b814fc74dc193d4eb20ca30a0fa4</code></p>
+<p>First audit: episode 34 PASS / 10 FAIL; takeaways 17 PASS / 5 FAIL<br>Refreshed audit: episode 39 PASS / 13 FAIL; takeaways 18 PASS / 6 FAIL</p>
+<details open>
+<summary>Fabricated event · Anthropic just published its pretraining loss curves and compute budgets</summary>
+<p>Anthropic published its pretraining loss curves and disclosed an aggregate compute threshold, but it did not publish its compute budgets.</p>
+<p>Source quote: To provide one datapoint, most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run).</p>
+<p>Audit row: e04-curves-and-budgets (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>Anthropic just published its pretraining loss curves and compute budgets</del><br>after: <ins>Anthropic just published its pretraining loss curves and an aggregate compute disclosure</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · Simultaneously, Anthropic co-founder Sam McCandlish disclosed</summary>
+<p>Claim: Simultaneously, Anthropic co-founder Sam McCandlish disclosed</p>
+<p>Result: FAIL</p>
+<p>Source quote: As Sam McCandlish noted earlier, training compute for our models has typically been over-estimated in public discussions.</p>
+<p>Kaplan describes the disclosure as earlier, not simultaneous.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e09-simultaneous-disclosure.py">checks/2026-12-05/e09-simultaneous-disclosure.py</a></p>
+</details>
+<details open>
+<summary>FAIL · most frontier-pushing Claude models released this year trained on less than ten to the twenty-sixth floating point operations, and often much less</summary>
+<p>Claim: most frontier-pushing Claude models released this year trained on less than ten to the twenty-sixth floating point operations, and often much less</p>
+<p>Result: FAIL</p>
+<p>Source quote: Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run).</p>
+<p>Most applies to all Claude releases, not to the frontier-pushing subset; the source does not give the subset proportion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e10-compute-population.py">checks/2026-12-05/e10-compute-population.py</a></p>
+</details>
+<details open>
+<summary>FAIL · stronger models also show higher evaluation awareness and degraded chain-of-thought legibility</summary>
+<p>Claim: stronger models also show higher evaluation awareness and degraded chain-of-thought legibility</p>
+<p>Result: FAIL</p>
+<p>Source quote: Among the four models in Figure 4, legibility shows no trend with size.</p>
+<p>The audit does not show decreasing legibility with increasing size; the reported degradation compares the group with earlier models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e19-awareness-legibility.py">checks/2026-12-05/e19-awareness-legibility.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Independent commentator Ramez Naam also noted a similar downward bend in pretraining loss across OpenAI, Anthropic, and frontier open-weight models alike</summary>
+<p>Claim: Independent commentator Ramez Naam also noted a similar downward bend in pretraining loss across OpenAI, Anthropic, and frontier open-weight models alike</p>
+<p>Result: FAIL</p>
+<p>Source quote: Points out why pre-training loss is _not_ a good overall capability metric, and you&#x27;re better off looking at a more general capability metric like ECI, along with alignment and evasion metrics.</p>
+<p>The cited post discusses loss as a proxy, but does not make the attributed three-way trend comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e20-naam-attribution.py">checks/2026-12-05/e20-naam-attribution.py</a></p>
+</details>
+<details open>
+<summary>FAIL · thresholds starting at ten to the twenty-sixth operations miss efficient frontier systems</summary>
+<p>Claim: thresholds starting at ten to the twenty-sixth operations miss efficient frontier systems</p>
+<p>Result: FAIL</p>
+<p>Source quote: Re: regulation, rules that only start at 1e26 can miss really powerful models.</p>
+<p>The figure matches, but the unqualified miss drops the source’s can.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e24-threshold-modality.py">checks/2026-12-05/e24-threshold-modality.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Instead of cheap heuristic rules, a language model guided by a natural-language spec cleans pages and discards junk</summary>
+<p>Claim: Instead of cheap heuristic rules, a language model guided by a natural-language spec cleans pages and discards junk</p>
+<p>Result: FAIL</p>
+<p>Source quote: This comes from distilling into a custom Resiliparse for extraction (GC Cascade) rather than using an LLM in production.</p>
+<p>The spec-guided LLM guides curation, but the production dataset uses distilled extraction and classifiers, not direct LLM cleaning.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e37-llm-curation-role.py">checks/2026-12-05/e37-llm-curation-role.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Say explicitly that FLUNG has not been independently peer reviewed.</summary>
+<p>Claim: Say explicitly that FLUNG has not been independently peer reviewed.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Company-authored arXiv preprint accompanying the FLUNG 8B release; not independently peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe10-flung-peer-review.py">checks/2026-12-05/oe10-flung-peer-review.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Distinguish the matched 1B parallel-decoding ablation from the 8B benchmark results.</summary>
+<p>Claim: Distinguish the matched 1B parallel-decoding ablation from the 8B benchmark results.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Black Forest Labs): Official Black Forest Labs research post reporting matched 1B ablations and 8B benchmark tables; company-reported results with explicit acknowledgment of a remaining gap behind autoregressive baselines like OLMo 3 7B.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe11-flung-ablation-scale.py">checks/2026-12-05/oe11-flung-ablation-scale.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute the Atlantic-CC results to the authors or their preprint.</summary>
+<p>Claim: Attribute the Atlantic-CC results to the authors or their preprint.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe3-atlantic-author-reported.py">checks/2026-12-05/oe3-atlantic-author-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Say explicitly that Atlantic-CC has not been peer reviewed.</summary>
+<p>Claim: Say explicitly that Atlantic-CC has not been peer reviewed.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe5-atlantic-peer-review.py">checks/2026-12-05/oe5-atlantic-peer-review.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Do not imply that open reproduction code amounts to independent replication.</summary>
+<p>Claim: Do not imply that open reproduction code amounts to independent replication.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe6-atlantic-replication.py">checks/2026-12-05/oe6-atlantic-replication.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute the benchmark findings, not just the release, to Black Forest Labs.</summary>
+<p>Claim: Attribute the benchmark findings, not just the release, to Black Forest Labs.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Black Forest Labs): Official Black Forest Labs research post reporting matched 1B ablations and 8B benchmark tables; company-reported results with explicit acknowledgment of a remaining gap behind autoregressive baselines like OLMo 3 7B.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe8-flung-company-reported.py">checks/2026-12-05/oe8-flung-company-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify the FLUNG paper as a company-authored preprint.</summary>
+<p>Claim: Identify the FLUNG paper as a company-authored preprint.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Company-authored arXiv preprint accompanying the FLUNG 8B release; not independently peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe9-flung-preprint.py">checks/2026-12-05/oe9-flung-preprint.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a few years ago, you looked at two numbers: how many chips went into pretraining, and how low next-word prediction error dropped</summary>
+<p>Claim: a few years ago, you looked at two numbers: how many chips went into pretraining, and how low next-word prediction error dropped</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Note that loss is still a far better metric for model capabilities than total training compute.</p>
+<p>The source discusses compute and loss but does not establish historical reliance on exactly two measures or equate compute with chip count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e01-historical-yardsticks.py">checks/2026-12-05/e01-historical-yardsticks.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Today, both yardsticks are bending out of shape.</summary>
+<p>Claim: Today, both yardsticks are bending out of shape.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Note that loss is still a far better metric for model capabilities than total training compute.</p>
+<p>Editorial metaphor.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e02-bending-yardsticks.py">checks/2026-12-05/e02-bending-yardsticks.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the Daily State of AI for Saturday, December 5th, 2026</summary>
+<p>Claim: the Daily State of AI for Saturday, December 5th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Daily State of AI for Saturday, December 5(?:th)?, 2026/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e03-edition-date.py">checks/2026-12-05/e03-edition-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · sparking a debate over whether labs and regulators are watching the right dials</summary>
+<p>Claim: sparking a debate over whether labs and regulators are watching the right dials</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: I&#x27;m grateful to Jakub and to OpenAI for advancing the conversation on pacing the frontier.</p>
+<p>The sources show discussion, but do not establish that this disclosure sparked it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e05-debate-causation.py">checks/2026-12-05/e05-debate-causation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · proposed safety limits tied to loss</summary>
+<p>Claim: proposed safety limits tied to loss</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /adopt “common limits” based on loss and other measurements, and commit not to cross each limit until their ability to understand and monitor AI behavior has reached a particular milestone/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e07-loss-limits.py">checks/2026-12-05/e07-loss-limits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Responding to OpenAI Chief Scientist Jakub Pachocki, who shared OpenAI&#x27;s loss curve last month and proposed safety limits tied to loss, Anthropic Chief Science Officer Jared Kaplan released Anthropic&#x27;s own curves and internal capability index</summary>
+<p>Claim: Responding to OpenAI Chief Scientist Jakub Pachocki, who shared OpenAI&#x27;s loss curve last month and proposed safety limits tied to loss, Anthropic Chief Science Officer Jared Kaplan released Anthropic&#x27;s own curves and internal capability index</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /adopt “common limits” based on loss and other measurements/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e08-kaplan-response.py">checks/2026-12-05/e08-kaplan-response.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · capping loss invites gaming or pushes labs toward heavy reinforcement learning on smaller models</summary>
+<p>Claim: capping loss invites gaming or pushes labs toward heavy reinforcement learning on smaller models</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The natural result would be swarms of small, cheap models that have been optimized very hard with RL.</p>
+<p>This is a predicted incentive effect, not an observed outcome.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e15-loss-cap-incentives.py">checks/2026-12-05/e15-loss-cap-incentives.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a similar downward bend in pretraining loss across OpenAI, Anthropic, and frontier open-weight models alike</summary>
+<p>Claim: a similar downward bend in pretraining loss across OpenAI, Anthropic, and frontier open-weight models alike</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The two labs&#x27; pretraining loss curves have rather different shapes, but as can be seen below, the labs&#x27; best released models have stayed within about ten points of each other on the AECI.</p>
+<p>Different overall shapes do not rule out a shared local bend. The supplied comparison does not establish the open-weight trend.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e21-cross-lab-bend.py">checks/2026-12-05/e21-cross-lab-bend.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · complicating any lab-only pact</summary>
+<p>Claim: complicating any lab-only pact</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Jakub&#x27;s proposal includes shared norms for how to evaluate models and safety cases, transparency standards, and commitments not to cross certain limits (based on perplexity and other measurements) until our ability to understand and monitor AI behavior is above some level.</p>
+<p>Editorial inference about the effect on a pact.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e22-lab-pact.py">checks/2026-12-05/e22-lab-pact.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · if Anthropic shipped strong models below that bar without harm</summary>
+<p>Claim: if Anthropic shipped strong models below that bar without harm</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If you have shipped such powerful models and nothing bad has happened, then why would you need to cover even smaller models?</p>
+<p>The hypothetical is explicit; confirm which bar the artifact refers to. The post’s sentence does not identify it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e28-no-harm-hypothesis.py">checks/2026-12-05/e28-no-harm-hypothesis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · lowering the threshold without clear pass or fail release criteria risks regulatory capture</summary>
+<p>Claim: lowering the threshold without clear pass or fail release criteria risks regulatory capture</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If the regulation does not tell you what passing means, then this is ripe for all manner of regulatory capture, whether wilfully or not that&#x27;s the end result.</p>
+<p>Attributed policy concern; the risk itself is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e29-regulatory-capture.py">checks/2026-12-05/e29-regulatory-capture.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · He has a point.</summary>
+<p>Claim: He has a point.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If the regulation does not tell you what passing means, then this is ripe for all manner of regulatory capture, whether wilfully or not that&#x27;s the end result.</p>
+<p>Editorial agreement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e30-has-a-point.py">checks/2026-12-05/e30-has-a-point.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Sharing real efficiency data helps</summary>
+<p>Claim: Sharing real efficiency data helps</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We think this matters too much to keep to ourselves.</p>
+<p>Editorial assessment of the benefit of disclosure.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e31-sharing-helps.py">checks/2026-12-05/e31-sharing-helps.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · lowering thresholds without objective safety gates trades one vague proxy for another</summary>
+<p>Claim: lowering thresholds without objective safety gates trades one vague proxy for another</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: I have read the model cards, and the various reports from metr etc, and none of them seem nearly specific enough about whether they indicate you should release a model or not.</p>
+<p>Editorial judgment about policy proxies.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e32-vague-proxies.py">checks/2026-12-05/e32-vague-proxies.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · much value sits untapped in raw web text</summary>
+<p>Claim: much value sits untapped in raw web text</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The result: much more data, at much higher quality! 🔥</p>
+<p>Broad editorial extrapolation from the dataset release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e34-untapped-web-value.py">checks/2026-12-05/e34-untapped-web-value.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · thirteen point five times more usable tokens than DCLM</summary>
+<p>Claim: thirteen point five times more usable tokens than DCLM</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:13\.5\s*[×x]|13\.5 times)\s+(?:as many |more )?(?:usable )?tokens\s+(?:as|than)\s+DCLM\b/. The supplied repository text gives corpus size but not the DCLM ratio.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e38-dclm-multiplier.py">checks/2026-12-05/e38-dclm-multiplier.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · one point three times more than Nemotron-CC</summary>
+<p>Claim: one point three times more than Nemotron-CC</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:1\.3\s*[×x]|1\.3 times)\s+(?:as many |more )?(?:usable )?tokens\s+(?:as|than)\s+Nemotron-CC\b/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e39-nemotron-multiplier.py">checks/2026-12-05/e39-nemotron-multiplier.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · up to twelve point nine percent lower bits per byte on models up to two point nine billion parameters</summary>
+<p>Claim: up to twelve point nine percent lower bits per byte on models up to two point nine billion parameters</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /up to 12\.9% lower bits per byte.*(?:up to )?2\.9\s*B(?:illion)?(?:-parameter| parameters)/. The framing lists model sizes, but does not supply this BPB maximum.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e40-bpb-improvement-ceiling.py">checks/2026-12-05/e40-bpb-improvement-ceiling.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · they distilled that curator into a three-stage cascade ending in a sixty-eight million parameter ModernBERT model</summary>
+<p>Claim: they distilled that curator into a three-stage cascade ending in a sixty-eight million parameter ModernBERT model</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:68M[- ]parameter ModernBERT|ModernBERT[^\n]{0,30}68M parameters)/. The source names the final classifier but does not give its parameter count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e43-distilled-modernbert.py">checks/2026-12-05/e43-distilled-modernbert.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · sixty-eight million parameter ModernBERT model</summary>
+<p>Claim: sixty-eight million parameter ModernBERT model</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:68M[- ]parameter ModernBERT|ModernBERT[^\n]{0,30}68M parameters)/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e45-modernbert-size.py">checks/2026-12-05/e45-modernbert-size.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · It agrees with the full curator ninety-four point six percent of the time</summary>
+<p>Claim: It agrees with the full curator ninety-four point six percent of the time</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:94\.6% agreement with (?:the )?(?:LLM|full curator|GC-LLM)|agrees with (?:the )?(?:LLM|full curator|GC-LLM).*94\.6%)/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e46-curator-agreement.py">checks/2026-12-05/e46-curator-agreement.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · trims best observed bits per byte another five point three to nine point one percent on one billion and two point nine billion parameter runs</summary>
+<p>Claim: trims best observed bits per byte another five point three to nine point one percent on one billion and two point nine billion parameter runs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?=.*best observed bits per byte)(?=.*5\.3\s*%?\s*(?:[–-]|to)\s*9\.1\s*%)(?=.*\b1B\b)(?=.*\b2\.9B\b)(?=.*(?:further|additional|another|beyond))/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e47-cascade-additional-bpb.py">checks/2026-12-05/e47-cascade-additional-bpb.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · smarter curation clearly multiplies usable data on the same web crawl</summary>
+<p>Claim: smarter curation clearly multiplies usable data on the same web crawl</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The result: much more data, at much higher quality! 🔥</p>
+<p>The supplied post gives an author assessment but no same-crawl baseline, multiplier, or definition of usable.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e50-curation-multiplier-opinion.py">checks/2026-12-05/e50-curation-multiplier-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Black Forest Labs, known for Flux image models, debuted FLUNG 8B</summary>
+<p>Claim: Black Forest Labs, known for Flux image models, debuted FLUNG 8B</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: STORY: Black Forest Labs releases FLUNG 8B, a continuous language flow model trained from scratch on ~1T tokens</p>
+<p>The release is documented; known for is a reputation claim not established by the product listing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e51-bfl-release.py">checks/2026-12-05/e51-bfl-release.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · known for Flux image models</summary>
+<p>Claim: known for Flux image models</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The product listing shows the image-model association but does not establish reputation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e52-flux-reputation.py">checks/2026-12-05/e52-flux-reputation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · AI progress is shifting away from brute scale toward how every stage of training is orchestrated</summary>
+<p>Claim: AI progress is shifting away from brute scale toward how every stage of training is orchestrated</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This is because algorithmic progress has been swift, and has dominated the growth in model capabilities over the last few years.</p>
+<p>Editorial synthesis broader than the measurement in any one source.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e66-training-orchestration.py">checks/2026-12-05/e66-training-orchestration.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the Daily State of AI for Saturday</summary>
+<p>Claim: the Daily State of AI for Saturday</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Daily State of AI for Saturday\b/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e67-saturday-edition.py">checks/2026-12-05/e67-saturday-edition.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Forward-looking sign-off; no edition schedule is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e68-tomorrow-signoff.py">checks/2026-12-05/e68-tomorrow-signoff.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic just published its pretraining loss curves and an aggregate compute disclosure</summary>
+<p>Claim: Anthropic just published its pretraining loss curves and an aggregate compute disclosure</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic publishes pretraining loss, ECI trends, and sub-1e26 FLOP compute disclosures</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e04-disclosures.py">checks/2026-12-05/e04-disclosures.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI Chief Scientist Jakub Pachocki, who shared OpenAI&#x27;s loss curve last month</summary>
+<p>Claim: OpenAI Chief Scientist Jakub Pachocki, who shared OpenAI&#x27;s loss curve last month</p>
+<p>Result: PASS</p>
+<p>Source quote: Last month Jakub Pachocki, OpenAI&#x27;s Chief Scientist, published OpenAI&#x27;s pretraining loss trend over time, going back to GPT-3.5.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e06-pachocki-curve.py">checks/2026-12-05/e06-pachocki-curve.py</a></p>
+</details>
+<details>
+<summary>PASS · because algorithmic gains now outpace raw compute</summary>
+<p>Claim: because algorithmic gains now outpace raw compute</p>
+<p>Result: PASS</p>
+<p>Source quote: This is because algorithmic progress has been swift, and has dominated the growth in model capabilities over the last few years.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e11-algorithmic-gains.py">checks/2026-12-05/e11-algorithmic-gains.py</a></p>
+</details>
+<details>
+<summary>PASS · Kaplan argues that pretraining loss works well for forecasting, yet fails as a safety gate</summary>
+<p>Claim: Kaplan argues that pretraining loss works well for forecasting, yet fails as a safety gate</p>
+<p>Result: PASS</p>
+<p>Source quote: By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic. … Loss is an excellent research tool-for example, it can be used to forecast the strength of a model after its pretraining. … But AI can accelerate other areas of research too, and loss would be a poor gate on other risks, such as misalignment.</p>
+<p>Supported as a criticism of loss alone, not of using loss alongside other measures.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e12-forecast-versus-gate.py">checks/2026-12-05/e12-forecast-versus-gate.py</a></p>
+</details>
+<details>
+<summary>PASS · It misses reinforcement learning, which delivers major capability jumps without moving pretraining loss</summary>
+<p>Claim: It misses reinforcement learning, which delivers major capability jumps without moving pretraining loss</p>
+<p>Result: PASS</p>
+<p>Source quote: The most important of these is RL, now a crucial part of model training that can greatly increase what a model can do without changing its pretraining loss.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e13-rl-capability-jumps.py">checks/2026-12-05/e13-rl-capability-jumps.py</a></p>
+</details>
+<details>
+<summary>PASS · In Anthropic&#x27;s comparison, OpenAI&#x27;s GPT-4o, o1, and o3 sit at nearly identical pretraining loss while climbing steeply on Anthropic&#x27;s capability scale</summary>
+<p>Claim: In Anthropic&#x27;s comparison, OpenAI&#x27;s GPT-4o, o1, and o3 sit at nearly identical pretraining loss while climbing steeply on Anthropic&#x27;s capability scale</p>
+<p>Result: PASS</p>
+<p>Source quote: On OpenAI&#x27;s loss plot (reproduced in Figure 1, above), GPT-4o and o1 were presented as a single point, with a loss of about 0.904. o3&#x27;s loss was just slightly lower, at 0.902. … Yet the score on the AECI for these models rose from 127 for GPT-4o, to 142.5 for o1, and 149 for o3.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e14-gpt-loss-aeci.py">checks/2026-12-05/e14-gpt-loss-aeci.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s internal audits across four recent Claude models</summary>
+<p>Claim: Anthropic&#x27;s internal audits across four recent Claude models</p>
+<p>Result: PASS</p>
+<p>Source quote: Claude Haiku 5.5, Sonnet 5.5, Opus 5.5, and Fable 5.2 went through post-training around the same time, and their recipes were informed by the same state of our knowledge of our RL algorithms and data. … Their overall misalignment scores in our automated audits improve in that order.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e16-four-audited-models.py">checks/2026-12-05/e16-four-audited-models.py</a></p>
+</details>
+<details>
+<summary>PASS · larger pretrained bases scored better on alignment than smaller ones</summary>
+<p>Claim: larger pretrained bases scored better on alignment than smaller ones</p>
+<p>Result: PASS</p>
+<p>Source quote: Larger models score as better alignedLower is better … Their overall misalignment scores in our automated audits improve in that order.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e17-larger-base-alignment.py">checks/2026-12-05/e17-larger-base-alignment.py</a></p>
+</details>
+<details>
+<summary>PASS · Kaplan calls that evidence preliminary</summary>
+<p>Claim: Kaplan calls that evidence preliminary</p>
+<p>Result: PASS</p>
+<p>Source quote: By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic. … This can only be suggestive evidence, though: the runs were not identical, and Fable 5.2 scores highest on evaluation awareness. … All of the indications I&#x27;ve discussed here are thus preliminary and circumstantial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e18-preliminary-alignment.py">checks/2026-12-05/e18-preliminary-alignment.py</a></p>
+</details>
+<details>
+<summary>PASS · McCandlish argued that thresholds starting at ten to the twenty-sixth operations miss efficient frontier systems</summary>
+<p>Claim: McCandlish argued that thresholds starting at ten to the twenty-sixth operations miss efficient frontier systems</p>
+<p>Result: PASS</p>
+<p>Source quote: Re: regulation, rules that only start at 1e26 can miss really powerful models. … We can&#x27;t see other developers&#x27; numbers, but we think we train more efficiently than our peers, so a lower threshold would newly cover more of our models.</p>
+<p>McCandlish argues that such thresholds can miss powerful models, not that they invariably do.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e23-mccandlish-threshold.py">checks/2026-12-05/e23-mccandlish-threshold.py</a></p>
+</details>
+<details>
+<summary>PASS · backing a trigger at ten to the twenty-fifth for major developers</summary>
+<p>Claim: backing a trigger at ten to the twenty-fifth for major developers</p>
+<p>Result: PASS</p>
+<p>Source quote: This is partly why we called 1e26 a starting point when we endorsed SB 53, and since June we&#x27;ve proposed covering large developers&#x27; models from 1e25.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e25-lower-trigger.py">checks/2026-12-05/e25-lower-trigger.py</a></p>
+</details>
+<details>
+<summary>PASS · even though it would cover more of Claude</summary>
+<p>Claim: even though it would cover more of Claude</p>
+<p>Result: PASS</p>
+<p>Source quote: We can&#x27;t see other developers&#x27; numbers, but we think we train more efficiently than our peers, so a lower threshold would newly cover more of our models.</p>
+<p>This is the company’s estimate in the context of its own efficiency claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e26-more-claude-models.py">checks/2026-12-05/e26-more-claude-models.py</a></p>
+</details>
+<details>
+<summary>PASS · Analyst Rohit Krishnan pushed back on X</summary>
+<p>Claim: Analyst Rohit Krishnan pushed back on X</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent writer/analyst (@krishnanrohit); critical external commentary. … But I find the first part and the second part of this tweet to be incongruous.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e27-krishnan-pushback.py">checks/2026-12-05/e27-krishnan-pushback.py</a></p>
+</details>
+<details>
+<summary>PASS · a Stanford-led team released a preprint and open codebase</summary>
+<p>Claim: a Stanford-led team released a preprint and open codebase</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Stanford-led researchers release Atlantic-CC, a 17.1T-token model-curated Common Crawl dataset … framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated. … framing (GitHub (marin-community)): Author-published open-source reproduction repository (Apache-2.0 code, OpenMDW 1.1 classifier weights) documenting corpus scale and pipeline stages.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e33-stanford-release.py">checks/2026-12-05/e33-stanford-release.py</a></p>
+</details>
+<details>
+<summary>PASS · Their Atlantic-CC dataset packs seventeen point one trillion tokens curated from Common Crawl</summary>
+<p>Claim: Their Atlantic-CC dataset packs seventeen point one trillion tokens curated from Common Crawl</p>
+<p>Result: PASS</p>
+<p>Source quote: Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e35-dataset-size-and-origin.py">checks/2026-12-05/e35-dataset-size-and-origin.py</a></p>
+</details>
+<details>
+<summary>PASS · curated from Common Crawl</summary>
+<p>Claim: curated from Common Crawl</p>
+<p>Result: PASS</p>
+<p>Source quote: Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e36-common-crawl.py">checks/2026-12-05/e36-common-crawl.py</a></p>
+</details>
+<details>
+<summary>PASS · models up to two point nine billion parameters</summary>
+<p>Claim: models up to two point nine billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e41-evaluation-size.py">checks/2026-12-05/e41-evaluation-size.py</a></p>
+</details>
+<details>
+<summary>PASS · To scale across over eight million archive files</summary>
+<p>Claim: To scale across over eight million archive files</p>
+<p>Result: PASS</p>
+<p>Source quote: To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and ran it over 8.58M WARCs</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e42-archive-file-count.py">checks/2026-12-05/e42-archive-file-count.py</a></p>
+</details>
+<details>
+<summary>PASS · three-stage cascade</summary>
+<p>Claim: three-stage cascade</p>
+<p>Result: PASS</p>
+<p>Source quote: To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e44-cascade-stage-count.py">checks/2026-12-05/e44-cascade-stage-count.py</a></p>
+</details>
+<details>
+<summary>PASS · one billion and two point nine billion parameter runs</summary>
+<p>Claim: one billion and two point nine billion parameter runs</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e48-cascade-run-sizes.py">checks/2026-12-05/e48-cascade-run-sizes.py</a></p>
+</details>
+<details>
+<summary>PASS · Frontier-scale validation is still missing</summary>
+<p>Claim: Frontier-scale validation is still missing</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p>Limited to the validation documented in the scan.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e49-frontier-validation.py">checks/2026-12-05/e49-frontier-validation.py</a></p>
+</details>
+<details>
+<summary>PASS · a continuous language flow model trained from scratch on roughly one trillion open-source tokens</summary>
+<p>Claim: a continuous language flow model trained from scratch on roughly one trillion open-source tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: It is a continuous language flow model trained from scratch on ~1T open-source tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e53-continuous-from-scratch.py">checks/2026-12-05/e53-continuous-from-scratch.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly one trillion open-source tokens</summary>
+<p>Claim: roughly one trillion open-source tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: With this recipe, we train an 8B language flow model that we call FLUNG (FLUx + laNGuage) on roughly 1T tokens of open-source data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e54-token-budget.py">checks/2026-12-05/e54-token-budget.py</a></p>
+</details>
+<details>
+<summary>PASS · Instead of predicting one word at a time or initializing from an autoregressive model, FLUNG denoises blocks of one hundred twenty-eight tokens together</summary>
+<p>Claim: Instead of predicting one word at a time or initializing from an autoregressive model, FLUNG denoises blocks of one hundred twenty-eight tokens together</p>
+<p>Result: PASS</p>
+<p>Source quote: While autoregressive models emit one token per forward pass, discrete diffusion can emit several at once. … In contrast, FLUNG 8B is pre-trained without autoregressive initialization or an auxiliary autoregressive loss. … Text is generated semi-autoregressively in blocks of 128 tokens. … Within a block, all positions are denoised jointly, so the number of network forward passes per block sets the cost.</p>
+<p>The source compares tokens, not necessarily whole words, and describes generation, not every training stage.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e55-joint-denoising.py">checks/2026-12-05/e55-joint-denoising.py</a></p>
+</details>
+<details>
+<summary>PASS · blocks of one hundred twenty-eight tokens</summary>
+<p>Claim: blocks of one hundred twenty-eight tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: FLUNG denoises blocks of 128 tokens and generates 2 tok/fwd at 64 steps per block and up to 6.5 tok/fwd at 32 steps with early stopping.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e56-block-size.py">checks/2026-12-05/e56-block-size.py</a></p>
+</details>
+<details>
+<summary>PASS · using a normalized embedding scale so training focuses where tokens become decodable</summary>
+<p>Claim: using a normalized embedding scale so training focuses where tokens become decodable</p>
+<p>Result: PASS</p>
+<p>Source quote: Unlike prior work, FLUNG keeps a learned embedding table but rescales every row to a fixed norm c: … The hard part of the task, where the readout has to combine partial evidence with the language prior, sits at and just above t*. … FLUNG therefore samples t from a logit-normal body centered there plus two thin uniform tails (s = 0.40, αhi = αlo = 0.05, thi = 0.55, tlo = 0.2) and moves the body with t* when c changes (Figure 6a).</p>
+<p>Normalization fixes the scale; the noise schedule concentrates training near the boundary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e57-noise-threshold.py">checks/2026-12-05/e57-noise-threshold.py</a></p>
+</details>
+<details>
+<summary>PASS · At eight billion parameters</summary>
+<p>Claim: At eight billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: With this recipe, we train an 8B language flow model that we call FLUNG (FLUx + laNGuage) on roughly 1T tokens of open-source data.</p>
+<p>The architecture table gives 8B excluding embedding and head.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e58-flung-parameter-count.py">checks/2026-12-05/e58-flung-parameter-count.py</a></p>
+</details>
+<details>
+<summary>PASS · it matches open discrete diffusion models on math and code while holding up better during parallel generation</summary>
+<p>Claim: it matches open discrete diffusion models on math and code while holding up better during parallel generation</p>
+<p>Result: PASS</p>
+<p>Source quote: As seen in Table 1, among open-source discrete diffusion models, FLUNG 8B matches or exceeds prior baselines across math, code, and instruction following. … Compared to the concurrent Sigma 8B5, our model tolerates more aggressive parallel decoding. … Trained under identical conditions at 1B, the flow model gives up much less quality than masked or uniform-noise discrete diffusion as decoding gets more parallel.</p>
+<p>The matched comparison with discrete diffusion is at 1B; the cited 8B parallel comparison is with Sigma. Math results are not uniformly at parity.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e59-math-code-and-parallel.py">checks/2026-12-05/e59-math-code-and-parallel.py</a></p>
+</details>
+<details>
+<summary>PASS · emitting up to six point five tokens per forward pass with early stopping</summary>
+<p>Claim: emitting up to six point five tokens per forward pass with early stopping</p>
+<p>Result: PASS</p>
+<p>Source quote: FLUNG denoises blocks of 128 tokens and generates 2 tok/fwd at 64 steps per block and up to 6.5 tok/fwd at 32 steps with early stopping.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e60-tokens-per-pass.py">checks/2026-12-05/e60-tokens-per-pass.py</a></p>
+</details>
+<details>
+<summary>PASS · supporting both preference optimization and online reinforcement learning</summary>
+<p>Claim: supporting both preference optimization and online reinforcement learning</p>
+<p>Result: PASS</p>
+<p>Source quote: FLUNG post-trains the distilled model with reinforcement learning in two stages, using its cross-entropy energy in place of the intractable log-likelihood that DPO and GRPO rely on. … Instead, an online stage samples a group of rollouts per prompt after each gradient step and scores them with unit tests, reference answers, constraint checkers or an LLM judge. … Online RL improves on the offline stage on every metric: the code and math mean reaches 56.8, IFEval goes from 68.6 to 77.1, and both chat scores rise.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e61-post-training-methods.py">checks/2026-12-05/e61-post-training-methods.py</a></p>
+</details>
+<details>
+<summary>PASS · Black Forest Labs notes candidly that FLUNG still trails seven billion parameter autoregressive models like OLMo 3 trained on six times more data</summary>
+<p>Claim: Black Forest Labs notes candidly that FLUNG still trails seven billion parameter autoregressive models like OLMo 3 trained on six times more data</p>
+<p>Result: PASS</p>
+<p>Source quote: Finally, compared to autoregressive baselines trained on much larger budgets such as OLMo 3 7B6, our model still trails behind on most benchmarks by a clear gap. … ModelTok.tok/fwdGSM8KMATHHumanEvalHumanEval+MBPPMBPP+IFEvalMT-BenchAutoregressiveLLaMA3 8B715T167.5*29.657.9*54.9*55.0*60.8*49.77.02*OLMo 3 7B66.1T192.6*87.383.5*80.5*68.6*60.285.68.14*Discrete diffusionLLaDA 8B22.3T179.1*31.940.9*36.0*41.0*50.5*62.25.81*LLaDA 1.5 8B42.3T179.9*42.641.5*37.8*40.8*49.5*66.26.01*iLLaDA 8B-thinking112T189.056.765.954.3*58.041.0*55.3*6.69*Dream 7B318.6T181.039.258.5*53.0*57.2*60.3*62.55.84*d1-LLaDA 8B82.3T282.140.2†37.8-44.7---STP 8B92.3T281.036.2†------ReFusion 7B1018T-80.246.468.9-61.6---FlowSigma 8B (8 / 4 steps)5≫2.3T2/3.689.2/68.1*68.8/32.3*75.0/63.4*72.4/61.0*58.9/49.9*63.3/56.3*45.2/33.1*4.69/2.30*FLUNG 8B (64 steps) / +ES1T2/4.888.9/87.951.0/50.571.7/70.767.1/65.757.7/56.562.7/60.876.3/76.05.78/5.68FLUNG 8B (32 steps) / +ES1T4/6.589.1/88.550.3/49.770.5/70.365.9/65.756.8/56.162.5/61.976.1/75.65.64/5.71Table 1: Post-trained models on zero-shot open-ended generative benchmarks (HE = HumanEval).</p>
+<p>The comparison is about six times the estimated tokens seen during training, not necessarily six times as much unique data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e62-bfl-olmo-gap.py">checks/2026-12-05/e62-bfl-olmo-gap.py</a></p>
+</details>
+<details>
+<summary>PASS · FLUNG still trails seven billion parameter autoregressive models like OLMo 3 trained on six times more data</summary>
+<p>Claim: FLUNG still trails seven billion parameter autoregressive models like OLMo 3 trained on six times more data</p>
+<p>Result: PASS</p>
+<p>Source quote: Finally, compared to autoregressive baselines trained on much larger budgets such as OLMo 3 7B6, our model still trails behind on most benchmarks by a clear gap.</p>
+<p>Table 1 estimates 6.1T versus 1T tokens seen during training, about six times as many; the gap is on most benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e63-olmo-gap-and-budget.py">checks/2026-12-05/e63-olmo-gap-and-budget.py</a></p>
+</details>
+<details>
+<summary>PASS · seven billion parameter autoregressive models like OLMo 3</summary>
+<p>Claim: seven billion parameter autoregressive models like OLMo 3</p>
+<p>Result: PASS</p>
+<p>Source quote: Finally, compared to autoregressive baselines trained on much larger budgets such as OLMo 3 7B6, our model still trails behind on most benchmarks by a clear gap.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e64-olmo-size.py">checks/2026-12-05/e64-olmo-size.py</a></p>
+</details>
+<details>
+<summary>PASS · trained on six times more data</summary>
+<p>Claim: trained on six times more data</p>
+<p>Result: PASS</p>
+<p>Source quote: ModelTok.tok/fwdGSM8KMATHHumanEvalHumanEval+MBPPMBPP+IFEvalMT-BenchAutoregressiveLLaMA3 8B715T167.5*29.657.9*54.9*55.0*60.8*49.77.02*OLMo 3 7B66.1T192.6*87.383.5*80.5*68.6*60.285.68.14*Discrete diffusionLLaDA 8B22.3T179.1*31.940.9*36.0*41.0*50.5*62.25.81*LLaDA 1.5 8B42.3T179.9*42.641.5*37.8*40.8*49.5*66.26.01*iLLaDA 8B-thinking112T189.056.765.954.3*58.041.0*55.3*6.69*Dream 7B318.6T181.039.258.5*53.0*57.2*60.3*62.55.84*d1-LLaDA 8B82.3T282.140.2†37.8-44.7---STP 8B92.3T281.036.2†------ReFusion 7B1018T-80.246.468.9-61.6---FlowSigma 8B (8 / 4 steps)5≫2.3T2/3.689.2/68.1*68.8/32.3*75.0/63.4*72.4/61.0*58.9/49.9*63.3/56.3*45.2/33.1*4.69/2.30*FLUNG 8B (64 steps) / +ES1T2/4.888.9/87.951.0/50.571.7/70.767.1/65.757.7/56.562.7/60.876.3/76.05.78/5.68FLUNG 8B (32 steps) / +ES1T4/6.589.1/88.550.3/49.770.5/70.365.9/65.756.8/56.162.5/61.976.1/75.65.64/5.71Table 1: Post-trained models on zero-shot open-ended generative benchmarks (HE = HumanEval).</p>
+<p>6.1T versus 1T estimated tokens seen during training rounds to six times as many.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/e65-olmo-token-ratio.py">checks/2026-12-05/e65-olmo-token-ratio.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Official Anthropic research article by Chief Science Officer Jared Kaplan sharing company-reported pretraining loss curves, internal AECI capability values, and automated alignment audit scores; authors explicitly label alignment comparisons preliminary and circumstantial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe1-anthropic-company-reported.py">checks/2026-12-05/oe1-anthropic-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Black Forest Labs): Official Black Forest Labs research post reporting matched 1B ablations and 8B benchmark tables; company-reported results with explicit acknowledgment of a remaining gap behind autoregressive baselines like OLMo 3 7B.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe12-flung-autoregressive-gap.py">checks/2026-12-05/oe12-flung-autoregressive-gap.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Official Anthropic research article by Chief Science Officer Jared Kaplan sharing company-reported pretraining loss curves, internal AECI capability values, and automated alignment audit scores; authors explicitly label alignment comparisons preliminary and circumstantial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe2-anthropic-preliminary.py">checks/2026-12-05/oe2-anthropic-preliminary.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe4-atlantic-preprint.py">checks/2026-12-05/oe4-atlantic-preprint.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/oe7-atlantic-evaluation-scope.py">checks/2026-12-05/oe7-atlantic-evaluation-scope.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Attribute the dataset findings to the authors or their preprint.</summary>
+<p>Claim: Attribute the dataset findings to the authors or their preprint.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/ot3-atlantic-author-reported.py">checks/2026-12-05/ot3-atlantic-author-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Say explicitly that Atlantic-CC has not been peer reviewed.</summary>
+<p>Claim: Say explicitly that Atlantic-CC has not been peer reviewed.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/ot5-atlantic-peer-review.py">checks/2026-12-05/ot5-atlantic-peer-review.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Carry the absence of independent replication.</summary>
+<p>Claim: Carry the absence of independent replication.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/ot6-atlantic-replication.py">checks/2026-12-05/ot6-atlantic-replication.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Anthropic reported that most frontier Claude models this year used under 1e26 FLOPs</summary>
+<p>Claim: Anthropic reported that most frontier Claude models this year used under 1e26 FLOPs</p>
+<p>Result: FAIL</p>
+<p>Source quote: To provide one datapoint, most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run).</p>
+<p>Anthropic reported most releases overall, including some frontier-pushing models, not most of the frontier subset.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t01-anthropic-report.py">checks/2026-12-05/t01-anthropic-report.py</a></p>
+</details>
+<details open>
+<summary>FAIL · most frontier Claude models this year used under 1e26 FLOPs</summary>
+<p>Claim: most frontier Claude models this year used under 1e26 FLOPs</p>
+<p>Result: FAIL</p>
+<p>Source quote: To provide one datapoint, most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run).</p>
+<p>The threshold matches, but the denominator does not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t02-compute-cutoff-population.py">checks/2026-12-05/t02-compute-cutoff-population.py</a></p>
+</details>
+<details open>
+<summary>FAIL · most frontier Claude models this year</summary>
+<p>Claim: most frontier Claude models this year</p>
+<p>Result: FAIL</p>
+<p>Source quote: To provide one datapoint, most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run).</p>
+<p>Including frontier models does not establish most frontier models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t03-frontier-subset.py">checks/2026-12-05/t03-frontier-subset.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · trims best observed bits per byte by 5.3 to 9.1 percent beyond baselines</summary>
+<p>Claim: trims best observed bits per byte by 5.3 to 9.1 percent beyond baselines</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?=.*best observed bits per byte)(?=.*5\.3\s*%?\s*(?:[–-]|to)\s*9\.1\s*%)(?=.*baseline)(?=.*(?:lower|reduc|improv))/. The supplied source does not report this result or comparison baseline.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t15-bpb-versus-baselines.py">checks/2026-12-05/t15-bpb-versus-baselines.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · 5.3 to 9.1 percent</summary>
+<p>Claim: 5.3 to 9.1 percent</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?=.*(?:bits per byte|\bBPB\b))(?=.*\b5\.3\s*%?\s*(?:[–-]|to)\s*9\.1\s*%)/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t16-bpb-range.py">checks/2026-12-05/t16-bpb-range.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · best observed bits per byte</summary>
+<p>Claim: best observed bits per byte</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /best observed (?:bits per byte|BPB\b)/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t17-best-observed-qualifier.py">checks/2026-12-05/t17-best-observed-qualifier.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Official Anthropic research article by Chief Science Officer Jared Kaplan sharing company-reported pretraining loss curves, internal AECI capability values, and automated alignment audit scores; authors explicitly label alignment comparisons preliminary and circumstantial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/ot1-anthropic-company-reported.py">checks/2026-12-05/ot1-anthropic-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Official Anthropic research article by Chief Science Officer Jared Kaplan sharing company-reported pretraining loss curves, internal AECI capability values, and automated alignment audit scores; authors explicitly label alignment comparisons preliminary and circumstantial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/ot2-anthropic-preliminary.py">checks/2026-12-05/ot2-anthropic-preliminary.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/ot4-atlantic-preprint.py">checks/2026-12-05/ot4-atlantic-preprint.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/ot7-atlantic-evaluation-scope.py">checks/2026-12-05/ot7-atlantic-evaluation-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · argued pretraining loss misses reinforcement learning gains</summary>
+<p>Claim: argued pretraining loss misses reinforcement learning gains</p>
+<p>Result: PASS</p>
+<p>Source quote: By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic. … The arrival of large-scale RL brought large gains in capability, as measured on metrics like the Epoch Capabilities Index (ECI), but almost no change in loss.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t04-loss-rl-attribution.py">checks/2026-12-05/t04-loss-rl-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · pretraining loss misses reinforcement learning gains</summary>
+<p>Claim: pretraining loss misses reinforcement learning gains</p>
+<p>Result: PASS</p>
+<p>Source quote: The most important of these is RL, now a crucial part of model training that can greatly increase what a model can do without changing its pretraining loss.</p>
+<p>Despite its label, this is a testable statement about what pretraining loss measures.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t05-rl-gains.py">checks/2026-12-05/t05-rl-gains.py</a></p>
+</details>
+<details>
+<summary>PASS · it noted its own alignment audit linking larger base models to lower misalignment remains preliminary</summary>
+<p>Claim: it noted its own alignment audit linking larger base models to lower misalignment remains preliminary</p>
+<p>Result: PASS</p>
+<p>Source quote: Larger models score as better alignedLower is better … Overall misaligned behavior in our automated audit, from the relevant system cards (lower is better). … This can only be suggestive evidence, though: the runs were not identical, and Fable 5.2 scores highest on evaluation awareness.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t06-audit-preliminary-attribution.py">checks/2026-12-05/t06-audit-preliminary-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · its own alignment audit</summary>
+<p>Claim: its own alignment audit</p>
+<p>Result: PASS</p>
+<p>Source quote: Overall misaligned behavior in our automated audit, from the relevant system cards (lower is better).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t07-internal-audit.py">checks/2026-12-05/t07-internal-audit.py</a></p>
+</details>
+<details>
+<summary>PASS · linking larger base models to lower misalignment</summary>
+<p>Claim: linking larger base models to lower misalignment</p>
+<p>Result: PASS</p>
+<p>Source quote: Larger models score as better alignedLower is better … Overall misaligned behavior in our automated audit, from the relevant system cards (lower is better).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t08-base-size-association.py">checks/2026-12-05/t08-base-size-association.py</a></p>
+</details>
+<details>
+<summary>PASS · remains preliminary</summary>
+<p>Claim: remains preliminary</p>
+<p>Result: PASS</p>
+<p>Source quote: This can only be suggestive evidence, though: the runs were not identical, and Fable 5.2 scores highest on evaluation awareness. … All of the indications I&#x27;ve discussed here are thus preliminary and circumstantial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t09-preliminary-evidence.py">checks/2026-12-05/t09-preliminary-evidence.py</a></p>
+</details>
+<details>
+<summary>PASS · In a preprint</summary>
+<p>Claim: In a preprint</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t10-preprint-status.py">checks/2026-12-05/t10-preprint-status.py</a></p>
+</details>
+<details>
+<summary>PASS · evaluated only on models up to 2.9 billion parameters</summary>
+<p>Claim: evaluated only on models up to 2.9 billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p>Scope of the reported pretraining evaluations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t11-evaluation-limit.py">checks/2026-12-05/t11-evaluation-limit.py</a></p>
+</details>
+<details>
+<summary>PASS · up to 2.9 billion parameters</summary>
+<p>Claim: up to 2.9 billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t12-parameter-ceiling.py">checks/2026-12-05/t12-parameter-ceiling.py</a></p>
+</details>
+<details>
+<summary>PASS · Stanford-led researchers built the 17.1-trillion-token Atlantic-CC dataset using a distilled curation cascade</summary>
+<p>Claim: Stanford-led researchers built the 17.1-trillion-token Atlantic-CC dataset using a distilled curation cascade</p>
+<p>Result: PASS</p>
+<p>Source quote: To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and</p>
+<p>STORY: Stanford-led researchers release Atlantic-CC, a 17.1T-token model-curated Common Crawl dataset</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t13-dataset-builder-and-cascade.py">checks/2026-12-05/t13-dataset-builder-and-cascade.py</a></p>
+</details>
+<details>
+<summary>PASS · 17.1-trillion-token Atlantic-CC dataset</summary>
+<p>Claim: 17.1-trillion-token Atlantic-CC dataset</p>
+<p>Result: PASS</p>
+<p>Source quote: Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t14-dataset-size.py">checks/2026-12-05/t14-dataset-size.py</a></p>
+</details>
+<details>
+<summary>PASS · frontier-scale validation remains missing</summary>
+<p>Claim: frontier-scale validation remains missing</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.</p>
+<p>Limited to the validation documented in the scan.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/t18-frontier-validation.py">checks/2026-12-05/t18-frontier-validation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://www.anthropic.com/research/measuring-capabilities-pacing-frontier, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://www.anthropic.com/research/measuring-capabilities-pacing-frontier, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/tc01-citation.py">checks/2026-12-05/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://arxiv.org/abs/2612.02061, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://arxiv.org/abs/2612.02061, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-05/audit/checks/2026-12-05/tc02-citation.py">checks/2026-12-05/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../archive/">Archive</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>
