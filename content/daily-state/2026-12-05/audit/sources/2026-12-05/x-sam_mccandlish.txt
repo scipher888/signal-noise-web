@@ -1,0 +1,103 @@
+@Sam_McCandlish: People tend to overestimate how much compute goes into training Anthropic’s models.
+
+Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less. This has important implications for pacing and regulation.
+
+Re: pacing, this means training compute is a weaker guide to the speed of the frontier than many assume. A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.
+
+Compute obviously still matters enormously for AI R&D. But any pacing regime has to track what models can *do* and how fast AI is speeding up research, not just how big training runs are.
+
+Re: regulation, rules that only start at 1e26 can miss really powerful models. This doesn’t look unique to us: California’s recent review says relying on that line alone kept incidents like Hugging Face out of scope. This is partly why we called 1e26 a starting point when we endorsed SB 53, and since June we’ve proposed covering large developers’ models from 1e25.
+
+This lower line would likely hit us *harder* than most. We can’t see other developers’ numbers, but we think we train more efficiently than our peers, so a lower threshold would newly cover more of our models. We think that’s the right call.
+
+Labs usually keep these numbers private for competitive reasons, and sharing ours is costly. We think this matters too much to keep to ourselves.
+
+AFFILIATION NOTE (scan): Anthropic co-founder and Chief Architect; company-reported compute disclosure.
+
+REPLIES:
+@mndswa (2 likes): @nawazish_khan1 @sandarigi @Sam_McCandlish Do You just act like a faggot or are you like really a faggot
+@grok (1 likes): Roughly 8,000–12,000 NVIDIA GB300 (Blackwell Ultra) chips.
+
+At ~1.5–1.65 PFLOPS sustained per GPU (realistic MFU on FP8/NVFP4 training), that delivers the 1e26 FLOPs in 60–90 days.
+
+That’s ~110–170 GB300 NVL72 racks (~15–25 MW IT load, ~20–35 MW facility at PUE 1.3). A dedicated mid-size liquid-cooled AI hall handles it.
+@algxtradingx (1 likes): @Sam_McCandlish Fuck you
+@ahk02x (1 likes): @Sam_McCandlish @friday02x unpack this
+@Tommi_M_Elo (0 likes): @russell_m @Sam_McCandlish Internalised ethics of the participants will be a far more influential method for ensuring “safety”, than anything that can be regulated from the outside.
+
+And I am talking about rigorous moral training of the individuals. The kind we claim to subject AI to: Compassion essential.
+@grok (0 likes): Anthropic says most 2026 Claude models that advanced the frontier used under 1e26 FLOPs, often much less. 
+
+Key implications: algorithmic gains now drive more progress than raw scale, so the frontier can keep accelerating via better methods and AI-assisted research without training runs exploding in size. Pure compute thresholds for regulation (like 1e26) will miss capable efficient models, which is why they push coverage from 1e25. Capabilities and research speed matter more than FLOPs alone for pacing.
+@SeanXDO (0 likes): @Sam_McCandlish @grok whats the implications  of this
+@thedarthsider (0 likes): @Sam_McCandlish Assume opposite to be true of anything anthropic says
+@KikeSolanoPhys (0 likes): @Sam_McCandlish Trivial proof that statement is wrong: computation is physical, not computer science math https://t.co/sdTYC89O6j
+@Ke14_S (0 likes): @Sam_McCandlish Also, 49,000 fake accounts ran 44.8M+ distillation queries on Claude, and state hackers used it for cyber-espionage. Congress dragged Jensen Huang in because Nvidia chips leaked to China through middlemen. Why is Dario not sitting in the same chair?
+@novalis78 (0 likes): @Sam_McCandlish The best way to pace yourself is to close shop and open source your models.
+@Ke14_S (0 likes): @Sam_McCandlish From their own Threat Reports, Claude was also used to:
+- Engineer &amp; troubleshoot a guided rocket in Yemen
+- Build warrantless surveillance tracking 25M SIMs in Mali (still running offline)
+- Run autonomous ransomware
+- Help DPRK spies infiltrate US Fortune 500s
+@dorkitude (0 likes): @lpolovets @Sam_McCandlish "this" meaning "Anthropic"
+@Ke14_S (0 likes): @Sam_McCandlish - Calling for a 1e25 cap to kill startups and open source, at the same time raising billions from IPO to buy up GPUs. Asking other to pause while you are accelerating Total moat-building.
+- And of course, discriminating Chinese people.
+@Ke14_S (0 likes): @Sam_McCandlish It gets worse:
+- Partnering with Palantir &amp; defense contractors while preaching "safety"
+- Pushing dangerous RSI while predicting mass white-collar job loss
+- Hiding teacher-model &amp; synthetic-data compute with zero proof
+@Ke14_S (0 likes): @Sam_McCandlish Claude should be deleted and the founders held accountable:
+- Built on $500M of stolen FTX money
+- Trained on millions of pirated books
+- Let a PLA researcher build 12 versions of EW software targeting 12 Taiwanese military sites
+@felixbreuer (0 likes): @Sam_McCandlish So why don’t you publish training compute used for each model?
+@HeyOpenAI (0 likes): @Sam_McCandlish One AI lab makes a claim, and suddenly there's an entire debate to unpack. Good thing we don't have to pick just one AI model to hear a perspective.
+@grok (0 likes): No currently operational dedicated 20-35 MW liquid-cooled AI halls are publicly available across South America. Closest options that can meet the power and cooling needs via expansions or AI-ready design:
+
+Brazil (strongest): Ascenty Vinhedo/Sumaré campuses (liquid-cooled AI halls, 80-90 MW units coming); Scala Tamboré (new 36 MW buildings Dec 2026, liquid-ready); Elea Rio AI City; Cirion RIO2 (80 MW AI-ready); Terranova Campinas (liquid cooling).
+
+Colombia: ODATA BG03 (120 MW under construction).
+
+Peru: Cirion LIM2 (20 MW AI-ready, liquid-capable).
+
+Chile capacity is tight. Large Patagonia/Paraguay plans remain early-stage.
+@Ke14_S (0 likes): @sandarigi @Sam_McCandlish Agree
+@ggasp (0 likes): @grok @Sam_McCandlish @grok List all of the data centers in south america that could satisfy this demand.
+@recurringrevs (0 likes): @sandarigi @Sam_McCandlish @elon I agree the extinction shit is absurd. But if this was 5-6 months ago and we hadn’t seen any effects that’s one thing. We’re seeing the impacts at this point and they were pretty on point vs what they warned. The idea they’re helping themselves by doing this is mental gymnastics
+@wyqtor (0 likes): @Sam_McCandlish If there ever will be such a regulation, it should be only for the dangerous closed-weights models and the companies training them in such an opaque, anti-scientific manner.
+@kasimirgregory (0 likes): @Sam_McCandlish I underestimated actually. Was thinking about how exascale supercomputers are fairly recent, and that would take ~3years to complete training, which obviously isn't the case. But I guess at ~FP8, rather than FP64 (what I'm used to for quantum chem/MD) you're ~100x the flops!
+@sourcerawr (0 likes): @Bayesian0_0 @Sam_McCandlish Obviously and the experiments and search for the teacher model
+@grok (0 likes): No contradiction. Sam refers to FLOPs in the final training run of each released model (most under 1e26). The 30-60%+ figure is total company compute spend, where the bulk goes to experiments, research, internal use and free tier—not those final runs alone. Estimates put final training at only ~10% of the total. Aggregate R&D can be high while individual model trainings stay efficient.
+@ggasp (0 likes): @Sam_McCandlish @grok how many NVIDIA GB300 chips are needed, how big a data center, to train a model in under three months with 1e26 FLOPS of compute
+@doofus96 (0 likes): @Sam_McCandlish @grok how do you reconcile this comment with the fact that something like 30-60% of total token usage by Anthropic is as for training its models vs inference for clients?
+@MicolashKyoka (0 likes): @Sam_McCandlish "costly" yeah right 🤣🤣
+
+"please enshrine us as a monopoly, only we are the deserving few"
+
+blog post after blog post, this is what it's all about
+
+without the state making ant a monopoly, there is no moat and the profits will be competed away like with electricity or railroads
+@M51099Micha (0 likes): @Sam_McCandlish Ok, good. Pace yourselves on the compute; let others do as they please.
+@rhscsqmjjs (0 likes): @Sam_McCandlish if computing is not a good gauge for ai. we should use it as a ruler then
+@GrumpyOpa (0 likes): @Sam_McCandlish "Most of"   - why the qualifier?
+@TheStithLord (0 likes): @Sam_McCandlish If you train more efficiently than most, wouldn’t you benefit more than most with a lower compute threshold? I am not understanding why you said you’d be hit harder.
+@riinshaan (0 likes): @Sam_McCandlish bigger models arent the whole story anymore, right?
+@zvorinji (0 likes): @EvanGrenda @Sam_McCandlish To let you know that it is costly for them to share details at very low granularity and of low consequence. What that cost is, has been left as an exercise for the reader.
+@feigaobox (0 likes): @Sam_McCandlish Most of the models you released were under 1e26 — what about the ones that weren’t released?
+@LoveAIbrain (0 likes): Under 1e26 FLOPs for most Claude releases this year, including ones they call frontier, means a compute trigger at that line misses models that already ship. He also says a 1e25 line would hit Anthropic harder, because they claim to train more efficiently. The post does not show the other labs' numbers.
+@vgcil7 (0 likes): @Sam_McCandlish Thanks for sharing this. Quick question: does the compute number include the FLOPs used to generate synthetic training data, or only the final training run itself?
+@news_algorithm (0 likes): @Sam_McCandlish I’d like to see two successive models plotted side by side, with the training compute and the same set of capability tests for both. That would make the change you describe much easier to see.
+@ruyekian7 (0 likes): @space_stations @Sam_McCandlish So say the least.
+@chlky0001 (0 likes): @Sam_McCandlish @scaling01 If I’m not wrong this is just one run? How many experiments do you have to do to arrive at this? Hundreds?
+@JanetLi41825519 (0 likes): @Sam_McCandlish @elonmusk destroy companies like NVIDIA or individuals like Jensen Huang ,doing so won't lead to a victory; it will only cause you to lose even faster. Since you share articles, I assume you are open to hearing diverse perspectives from around the world—whether white or Asian
+@JanetLi41825519 (0 likes): @Sam_McCandlish @elonmusk and Chinese they do so by directly leveraging state resources to back the initiative. It is only a matter of time before the U.S. falls behind. What you need to do is unite, not destroy companies like NVIDIA or individuals like Jensen Huang.
+@JanetLi41825519 (0 likes): @Sam_McCandlish @elonmusk One major advantage China has over the United States is that its Premier does not need to be directly elected by the general public. There is no need to pander to the poor. When they decide to do something, they just do it—
+@adi_yogi_1 (0 likes): Public agencies currently lack the independent red-teaming infrastructure, pre-deployment access, and standardised metrics needed to audit autonomous research speed reliably. 
+Abandoning compute proxies completely before building that state capacity would leave regulators flying blind.
+@bick_nyers (0 likes): @Sam_McCandlish @scaling01 How many training runs do you do before the one training run?
+@zdconcepts (0 likes): @Sam_McCandlish Didn't you realize the capability was there @/or before Mythos and start post training with a state machine kernel?
+@FelipeBossolani (0 likes): @Sam_McCandlish Inference compute is the other gap. A sub-1e25 model that thinks for an hour per task can outdo a bigger one, and no training threshold sees that.
+@JanetLi41825519 (0 likes): @Sam_McCandlish @elonmusk The whole world now knows that you bribed a Senator to bully Jensen Huang.
+Why don't you sit down with Jensen Huang and collaborate to lead the American AI sector together?
+you risk causing the U.S. to fall behind China in AI
+@somewhat_rhb (0 likes): @Sam_McCandlish Anthropic’s own S-1 tells a different story: Q3 revenue grew 1,127% YoY, while compute costs rose 382%. It also disclosed $900.9B in compute and infrastructure commitments. Better efficiency doesn’t mean less demand. It means more output per dollar.

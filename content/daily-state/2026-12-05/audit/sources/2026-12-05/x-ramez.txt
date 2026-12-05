@@ -1,0 +1,12 @@
+@ramez: This is an excellent post from Jared Kaplan at Anthropic for two separate reasons:
+
+1. Exposes an interesting set of new internal data, which I appreciate and which we deeply need. In particular AECI's of their most recent internal models are interesting.
+
+2. Points out why pre-training loss is _not_ a good overall capability metric, and you're better off looking at a more general capability metric like ECI, along with alignment and evasion metrics. 
+
+Glad to see Anthropic releasing more of this data.
+
+AFFILIATION NOTE (scan): Independent commentator (@ramez); external commentary.
+
+REPLIES:
+

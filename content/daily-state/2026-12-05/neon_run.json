@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-05",
+ "status": "ok",
+ "pipeline": "neon",
+ "model": "antigravity/gemini-4-neon",
+ "reasoning_effort": "high",
+ "system_prompt": null,
+ "editor": null,
+ "qa": null,
+ "edits_after_generation": "ethical floor fix: 1 surgical edit(s) before TTS for 1 floor violation(s); before/after text in audit/audit.json ethical_floor",
+ "fallback": "none (fail closed)",
+ "prompts": {
+  "episode": "Here are today's AI news reports and X threads, along with our recent aired episodes.\n\nRead today's sources and tell me where the center of gravity is, what the real arguments are, and where you land when you genuinely have a view. If a non-obvious or cross-disciplinary insight naturally jumps out, follow it—otherwise leave it alone. Clarity and honest judgment beat cleverness.\n\nWrite it as today's Daily State of AI spoken audio episode, about 700 words (roughly five minutes read aloud), without echoing recent episodes. Plain spoken text only.\n",
+  "critique": "Review this draft against the sources, recent episodes, and the goal. List the most important problems—including any thematic or structural echo of recent days—and say what to change.",
+  "revise": "Revise using the critique. Reply with only the revised episode."
+ },
+ "model_attempts": [
+  {
+   "stage": "episode",
+   "model": "antigravity/gemini-4-neon",
+   "reasoning_effort": "high",
+   "outcome": "ok",
+   "cost_usd": 0.0
+  }
+ ],
+ "words": 703,
+ "duration_seconds": 281.63,
+ "bundle_sha256": "f5f353e42c543d0426a5b8be976ac032d364218e5a562d7ba13a75bd5a311095",
+ "script_sha256": "d0dc4bfae747c505f7d81a4d455c5eb1197c031dddfbd04b0abc8b6263f28326",
+ "ethical_floor": {
+  "version": 1,
+  "checked": true,
+  "triggered": true,
+  "status": "fixed",
+  "error": null,
+  "audit_runs": 2,
+  "fail_rows_reviewed": 15,
+  "audit_counts": {
+   "initial": {
+    "episode": {
+     "PASS": 34,
+     "FAIL": 10,
+     "NEEDS-HUMAN": 30,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 17,
+     "FAIL": 5,
+     "NEEDS-HUMAN": 5,
+     "ERROR": 0
+    }
+   },
+   "final": {
+    "episode": {
+     "PASS": 39,
+     "FAIL": 13,
+     "NEEDS-HUMAN": 28,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 18,
+     "FAIL": 6,
+     "NEEDS-HUMAN": 3,
+     "ERROR": 0
+    }
+   }
+  },
+  "pre_fix": {
+   "script_sha256": "0acc3b6c71091d527d66eb478031216ad459b814fc74dc193d4eb20ca30a0fa4",
+   "takeaways_sha256": "f910dba0d968aacd3ecdd39ce9df08d39e641e4d28b45cda51ec1cbb2f66b99c",
+   "audit_sha256": "e401851882f0670dddda21023a5cf056944f89db5acc29eeaf0402442cea7564",
+   "files": "audit/pre_floor/"
+  },
+  "post_fix": {
+   "script_sha256": "d0dc4bfae747c505f7d81a4d455c5eb1197c031dddfbd04b0abc8b6263f28326",
+   "takeaways_sha256": "5f2d62ae8f961f89a583ade23b1b7f609f7f22def1d3f4cfa8bd508eb8e4c4d4"
+  },
+  "cost_usd": 0.610491,
+  "seconds": 0.0,
+  "violations": [
+   {
+    "id": "e04-curves-and-budgets",
+    "category": "fabricated_event",
+    "artifact": "episode",
+    "quote": "Anthropic just published its pretraining loss curves and compute budgets"
+   }
+  ],
+  "edits": 1
+ },
+ "script_sha256_before_ethical_floor": "0acc3b6c71091d527d66eb478031216ad459b814fc74dc193d4eb20ca30a0fa4",
+ "material": {
+  "source": "box_material",
+  "sha256": "9010ae82878e67e7b3cdd96b7b1d5a0abebad0f4743bff7a6b08dd29d9b110f7",
+  "chars": 106078
+ },
+ "audit": {
+  "gate": false,
+  "status": "ran before TTS (ethical floor check)"
+ }
+}

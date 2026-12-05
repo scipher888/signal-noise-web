@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-05",
+ "bundle_sha256": "f5f353e42c543d0426a5b8be976ac032d364218e5a562d7ba13a75bd5a311095",
+ "sources": {
+  "primary-anthropic-measuring-capabilities-pacing-": {
+   "file": "primary-anthropic-measuring-capabilities-pacing-.txt",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "kind": "primary",
+   "sha256": "4008f2c2fc16ac6faab8ca57920bf658a9bb99ad25ae36cf623b2cd06f213ce6"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "ee206f55b28d63ab568f5815f5c46e72e4417fa92f571045e04ef11508829510"
+  },
+  "x-sam_mccandlish": {
+   "file": "x-sam_mccandlish.txt",
+   "url": "https://x.com/Sam_McCandlish/status/2128885908955160845",
+   "title": "X post by @Sam_McCandlish (Sam McCandlish)",
+   "kind": "x_post",
+   "sha256": "c3bd7dfa6fe85ec16a483044f3d12a21b1282e0c66e78f86bbad5694ea34a13a"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2128969599442096316",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "3b4b4ff5cce5ca3f147aed7d75a68e0c46ace389183fa3c02c57984cbbaa81d3"
+  },
+  "x-jeremyphoward": {
+   "file": "x-jeremyphoward.txt",
+   "url": "https://x.com/jeremyphoward/status/2129164741318955441",
+   "title": "X post by @jeremyphoward (Jeremy Howard)",
+   "kind": "x_post",
+   "sha256": "11979f33c7e145c2e9081de5f9d9fbb6de59a8ba2180a2f6eb523a82ff08e57f"
+  },
+  "x-krishnanrohit": {
+   "file": "x-krishnanrohit.txt",
+   "url": "https://x.com/krishnanrohit/status/2128901221234933787",
+   "title": "X post by @krishnanrohit (rohit)",
+   "kind": "x_post",
+   "sha256": "96c0927914dba33f1b737905e4e63410f241486ae7faccbf646c25de2ce475b0"
+  },
+  "primary-atlantic-cc-generative-curation": {
+   "file": "primary-atlantic-cc-generative-curation.txt",
+   "url": "https://github.com/marin-community/atlantic-cc",
+   "title": "marin-community/atlantic-cc",
+   "kind": "primary",
+   "sha256": "8ccc2716d6446d97143e969f57192c376fa6ab0445d7ba2b609e83d26f0766ce"
+  },
+  "x-michaelryan207": {
+   "file": "x-michaelryan207.txt",
+   "url": "https://x.com/michaelryan207/status/2128902066462740623",
+   "title": "X post by @michaelryan207 (Michael Ryan)",
+   "kind": "x_post",
+   "sha256": "db8454b783fc694394ad2cccae9babbcb9b10d3b960498ab8a85cd1148c2a076"
+  },
+  "primary-bfl-flung-8b-language-flow": {
+   "file": "primary-bfl-flung-8b-language-flow.txt",
+   "url": "https://bfl.ai/research/flung",
+   "title": "FLUNG: Towards Training Your Language Flow Model from Scratch",
+   "kind": "primary",
+   "sha256": "726886039cadd07b24ae1e7471c5d92008a2798960a83db7f257c1e731e01637"
+  },
+  "x-adnenabdessaied": {
+   "file": "x-adnenabdessaied.txt",
+   "url": "https://x.com/adnenabdessaied/status/2128888838395461903",
+   "title": "X post by @adnenabdessaied (Adnen Abdessaied)",
+   "kind": "x_post",
+   "sha256": "9c7bc7a08de933387c95c30522bd17ee24aa410c494d07cc28b33c9bdf485882"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-05/audit/sources/2026-12-05/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "c28a71a4411af21ac93db5960b1bbd245ad6383e795f6d250841d746dc58c822"
+  }
+ }
+}

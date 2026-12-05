@@ -1,0 +1,6 @@
+@jeremyphoward: Sweet new system from @stanfordnlp that uses our ModernBERT model (and a bunch more coolness!) to curate @CommonCrawl into a giant super-useful training dataset. :D https://t.co/Jxo71vfjZU
+
+AFFILIATION NOTE (scan): Co-creator of ModernBERT (used in the paper's classifier cascade); external commentary noting component link.
+
+REPLIES:
+

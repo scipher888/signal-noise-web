@@ -1,0 +1,13 @@
+STORY: Anthropic publishes pretraining loss, ECI trends, and sub-1e26 FLOP compute disclosures
+verification_status: company_reported
+framing (Anthropic): Official Anthropic research article by Chief Science Officer Jared Kaplan sharing company-reported pretraining loss curves, internal AECI capability values, and automated alignment audit scores; authors explicitly label alignment comparisons preliminary and circumstantial.
+
+STORY: Stanford-led researchers release Atlantic-CC, a 17.1T-token model-curated Common Crawl dataset
+verification_status: author_reported
+framing (arXiv): Author-reported arXiv preprint evaluating GC-LLM and GC-Cascade across 157M, 1B, and 2.9B pretraining runs; not independently peer-reviewed or replicated.
+framing (GitHub (marin-community)): Author-published open-source reproduction repository (Apache-2.0 code, OpenMDW 1.1 classifier weights) documenting corpus scale and pipeline stages.
+
+STORY: Black Forest Labs releases FLUNG 8B, a continuous language flow model trained from scratch on ~1T tokens
+verification_status: company_reported
+framing (arXiv): Company-authored arXiv preprint accompanying the FLUNG 8B release; not independently peer-reviewed.
+framing (Black Forest Labs): Official Black Forest Labs research post reporting matched 1B ablations and 8B benchmark tables; company-reported results with explicit acknowledgment of a remaining gap behind autoregressive baselines like OLMo 3 7B.

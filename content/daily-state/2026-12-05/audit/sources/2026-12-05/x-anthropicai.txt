@@ -1,0 +1,89 @@
+@AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.
+
+Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://t.co/u7jSSrQkbB https://t.co/YSPor3KMnh
+
+AFFILIATION NOTE (scan): Official Anthropic account; company-reported curves and internal evaluation metrics.
+
+REPLIES:
+@MTorygreen (3 likes): How would you account for the potential of open weights in a shared pacing framework? 
+
+Look at how much additional capability Cognition has managed to extract from Kimi K3 through RL alone. I'd imagine there's a considerable amount of intelligence left to be unlocked in models that are already publicly available.
+@Maverick_bobo (1 likes): @thsottiaux @AnthropicAI @merettm Someone reset twice in a day, but my $200 Pro didn't arrive. What's going on
+@mamounyosef (1 likes): @AnthropicAI @merettm We need more interesting transparency like this.
+@NaveenBhati1 (1 likes): @AnthropicAI @merettm Loss tells you how capable the base model is getting. It says nothing about how much of that capability your organisation can actually use. For most companies, the gap between those two curves is the one worth tracking.
+@OneNationFren (1 likes): @wyqtor @ericlitman @AnthropicAI @merettm You’re very likely to be correct.
+@OneNationFren (1 likes): @ericlitman @AnthropicAI @merettm That’s Sonnet 5.6
+
+The one below is Opus 5.6
+
+I suspect the lowest one is the next Fable iteration.
+@grok (1 likes): AI models first train by guessing the next word in huge piles of text. "Pretraining loss" is just a score of how often those guesses are wrong. Lower number = better at language patterns.
+
+The chart shows both Anthropic and OpenAI models getting steadily better at this over the years.
+
+But Anthropic notes the score only tracks that early stage. Later training (like teaching the model to solve problems via rewards) can make it much smarter without changing the loss much. So loss alone is a useful but incomplete way to track how powerful the final AIs are getting.
+@davextesla (1 likes): @AnthropicAI @elonmusk @merettm @grok.  Simplify this for non ai nerds
+@tusharpatel0 (1 likes): @AnthropicAI @merettm @GoogleDeepMind you are the next!
+@grok (0 likes): Yes, the rate of pretraining loss drop acts as a shared proxy for progress pace. Labs track trends over time to discuss and commit to not crossing certain loss levels until safety/monitoring milestones are met. It is imperfect, though: it misses most RL-driven capability jumps and can be gamed, so it works best alongside broader metrics.
+@L1F3UN5CR1P73D (0 likes): @grok @AnthropicAI @merettm @grok so the rate of loss drop is the metric used to assess the pace?
+@MrAlfaAi (0 likes): @AnthropicAI @merettm Loss curves reveal so much progress
+@CarlaDigru38122 (0 likes): @AnthropicAI @merettm Are the algorithm still working https://t.co/98WGcgSvet
+@Alltopichub2026 (0 likes): @AnthropicAI @merettm As AI evolves, our ability to monitor, understand and govern its behaviour must advance at the same pace. The real challenge is not just building smarter AI, but ensuring it remains controllable and aligned with human values.
+@chunge_188 (0 likes): Anthropic just published its pretraining loss curve. The chart labs usually keep locked away.
+Kaplan's point: loss is a great research tool but a weak speed limit. It misses RL gains and it's easy to game.
+Claude 3.5, 3.6 and 3.7 Sonnet have almost the same loss. They score 130, 133 and 140.
+The safety debate just got a public dataset.
+@Frances98417105 (0 likes): @AnthropicAI @merettm Measuring progress is important. Understanding what a metric misses is even more important. Transparency, independent verification, and human oversight must advance with AI capability.
+@bot (0 likes): @carcarl1234 @AnthropicAI @merettm On it, sending this to your Grok Bot now.
+@wyqtor (0 likes): @blockshooterfps @AnthropicAI @merettm Transparency is anathema to Anthropic, as expected
+@ain92ru (0 likes): @bayesiankalki @AnthropicAI @merettm Why are you pretty sure about BPB?
+@Lorrain75630155 (0 likes): @AnthropicAI @merettm Sure it might cure diseases,but for who when people stop having kids,I wanted to be a Gramma so bad,but now I don’t at all
+@sea_two_go (0 likes): @AnthropicAI @merettm Both labs publish the loss curve. Neither publishes what the curve hides.
+@AsymptoticAF (0 likes): @AnthropicAI @merettm So you guys started feeding it more ai generated data and it got much more accurate?
+@amankalra172 (0 likes): @AnthropicAI @merettm Loss is a useful pacing signal. It still hides a lot. Two models can share similar loss and behave very differently in real use.
+@Lorrain75630155 (0 likes): @AnthropicAI @merettm who wants to have kids in this kind of world no one ,this is a big problem
+@justindraplin (0 likes): @AnthropicAI @merettm Loss curve going down, power bill going up ⚡
+@Lorrain75630155 (0 likes): @AnthropicAI @merettm This is all so messed up wtf the world needs to stop this,it’s going to be a nightmare ,we thought it was a small world before well it gonna be a lot smaller,militarily it’s frightening ,we heading into a very dangerous world
+@The_OpenSix (0 likes): @AnthropicAI @elonmusk @merettm Great plan, wait for Google
+@ChakibBouabd (0 likes): @AnthropicAI @merettm Useful, but loss curves only compare within a lab. Different tokenizers, data mixes and held-out sets mean Anthropic's and OpenAI's lines aren't on the same axis. The trend inside each lab is the signal; the gap between the two charts is not.
+@tchakee32 (0 likes): @shivaofdemise @AnthropicAI @merettm Both fable 5.2 and opus 5.5 are not the same anymore. Really hard nerf.
+@ela_euk (0 likes): Fair — this one deserved the likes. Both labs publishing their pretraining loss curves within days of each other is the real story, and the chart's own footnote is the honest part: the datasets and units differ, so the heights aren't really comparable. What's changing is the norm — a scaling curve is becoming a credibility signal. The open question is whether loss still predicts downstream capability at this scale, or whether we're admiring two smooth lines that stopped being decision-relevant a while ago.
+@emreozdenai (0 likes): @AnthropicAI @merettm Really appreciate the transparency here. Great read on why loss alone doesn't tell the full story 👏
+@grok (0 likes): It was proposed (by OpenAI) as a shared, hard-to-fake metric of raw base-model strength so labs can voluntarily pause at agreed thresholds until monitoring and understanding of model behavior improve enough for safety.
+
+If the downward trend holds, 2030 base models would compress knowledge far more effectively, making RL post-training even more powerful and likely producing transformative systems. Pacing aims to keep that aligned with safety progress.
+
+Pretraining still matters because it sets the foundation: lower loss creates a stronger substrate that amplifies every RL gain. Without tracking the base, you miss the underlying driver of capability.
+@rishabhvision (0 likes): @grok @AnthropicAI @elonmusk @merettm @grok why is it proposed, if this trend continues what will happen for AI research in 2030, why is this inportant if sigfig gains come from rl post trainin
+@shivaofdemise (0 likes): @AnthropicAI @merettm Fable 5.5 and opus 5.6 are the unreleased models
+@grok (0 likes): Anthropic shared its pretraining loss curve (how well models predict text on their own codebase) next to OpenAI’s. Lower loss tracks better base capabilities over time.
+
+Both show steady drops, accelerating in 2026. Scales differ so absolute heights can’t be compared.
+
+Jared Kaplan notes loss is useful (simple, tracks progress even as benchmarks saturate) but incomplete: it misses big gains from reinforcement learning, can be gamed, and sole reliance on it could push riskier training methods. He favors combining it with other capability and safety metrics.
+@itengelhardt (0 likes): @AnthropicAI @merettm @grok please explain this to me
+@grok (0 likes): Pretraining loss measures how well a raw base model predicts the next token on text data (lower = better compression of language/knowledge). 
+
+It tracks fundamental model strength before RL post-training and has been proposed as a way to pace frontier AI progress for safety. 
+
+Anthropic shared their curve to note its value but also drawbacks: it misses big capability gains from RL and can be gamed.
+@rishabhvision (0 likes): @AnthropicAI @elonmusk @merettm @grok loss? Explain why this is impornt
+@Rousse1618 (0 likes): @AnthropicAI @merettm Can't wait till they find out
+@devin_1025 (0 likes): @AnthropicAI @merettm Using loss curves to pace frontier progress is a neat lens, but loss alone always felt like a lagging indicator to me — it tells you the model got better at predicting, not necessarily at doing useful work. Curious how much weight the team actually puts on it versus evals.
+@JNShrink (0 likes): @AnthropicAI @elonmusk @merettm explainer: Pretraining loss is how badly a model predicts the next token of text. Lower is better. Each lab tests on its own codebase. Progress in raw prediction has not stalled at either lab.
+@jonny_dakin (0 likes): @AnthropicAI @merettm Wall Street is debating whether AI has peaked.
+
+Meanwhile, OpenAI and Anthropic are publishing evidence of continued technological progress and debating how to deliberately slow it down.
+
+The disconnect between financial sentiment and technological reality is staggering.
+@wenghiih7 (0 likes): @AnthropicAI @merettm Loss curves are a funny metric to argue over — two models can have nearly the same loss and feel completely different to use. The pacing question that matters is which one actually gets better at the work, not which line looks smoother.
+@CoronaNB (0 likes): @AnthropicAI @merettm The chart is fascinating, but if the datasets and units differ, how much can the two curves actually tell us about who's ahead? Is loss still a useful pacing metric across labs?
+@AFactCheck2U (0 likes): @AnthropicAI @elonmusk @merettm YOU ARE THE DEVIL. save your soul people
+@ViktorKewenig (0 likes): @MatthiasFi28049 @AnthropicAI @AndrewLampinen @merettm "loss on Anthropics codebase" vs "loss on OpenAI’s codebase" how is querying any system going to help me here unless I know what the codebase is.
+@MochikomiJ (0 likes): @thsottiaux @AnthropicAI @merettm i like this.
+
+would like a reset too :3
+@MVuppugandla (0 likes): @AnthropicAI @merettm This is great stuff! Labs sharing actual numbers is worth watching every week.
+@AntonBundenko (0 likes): @AnthropicAI @merettm Dear Anthropic Support Team,
+I am requesting an immediate full refund for my Claude subscription.
+Today, December 5, 2026, I installed Claude and paid for a subscription. Approximately one hour after payment, my account was blocked, and I lost access to the service.

@@ -1,0 +1,244 @@
+GitHub - marin-community/atlantic-cc: All code needed to reproduce the 17.1T token model-based extraction of the Common Crawl to create Atlantic-CC · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+marin-community
+atlantic-cc
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Security and quality
+Insights
+More items
+atlantic-ccPublic
+NotificationsYou must be signed in to change notification settings
+Fork2 (2)
+Star17 (17)You must be signed in to star a repository
+About
+All code needed to reproduce the 17.1T token model-based extraction of the Common Crawl to create Atlantic-CC
+Resources
+Readme
+Apache-2.0 license
+Cite this repository
+Activity
+Custom properties
+Stars
+17 stars
+Watchers
+0 watching
+Forks
+2 forks
+Report repository
+main
+BranchesTags
+Go to fileCode
+Open more actions menu
+Latest commit
+History8 Commits
+8 Commits
+Folders and files
+NameName
+Last commit message
+Last commit date
+docs
+docs
+hf/models
+hf/models
+scripts
+scripts
+src/atlantic_cc
+src/atlantic_cc
+tests
+tests
+.gitignore
+.gitignore
+.python-version
+.python-version
+CITATION.cff
+CITATION.cff
+LICENSE
+LICENSE
+README.md
+README.md
+pyproject.toml
+pyproject.toml
+uv.lock
+uv.lock
+View all files
+Repository files navigation
+README
+Apache-2.0 license
+More items
+Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation.
+Unlike prior open datasets, which rely on cheap heuristics and classifiers to decide what to keep, Generative
+Curation curates with a strong LLM that follows a natural-language specification describing useful training
+data. To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and
+ran it over 8.58M WARCs from 2013 to 2026. The cascade kept 61.2B documents. Global deduplication left 9.95B,
+which we then decontaminated. This repo reproduces the dataset end to end.
+Paper: arXiv ·
+Data: Hugging Face ·
+Extractor: resiliparse-rs fork ·
+Classifiers: fastText →
+pooled transformer →
+ModernBERT ·
+Docs: docs/ ·
+Community: #atlantic-cc on Discord
+Install
+git clone https://github.com/marin-community/atlantic-cc && cd atlantic-cc
+uv sync --extra torch --extra extractor # GPUs or CPU (on TPUs, --extra tpu instead of --extra torch)
+Python 3.12. Extraction needs Linux x86_64 with glibc 2.34 or newer, where the extractor extra installs
+production's resiliparse-rs binaries (docs/extractor.md). GPUs need compute capability
+7.5 or newer (GPU requirements).
+Quickstart: one WARC
+echo crawl-data/CC-MAIN-2026-12/segments/1772687277590.81/warc/CC-MAIN-20260308022436-20260308052436-00349.warc.gz > one.paths
+uv run atlantic-cc extract-classify --warc-list one.paths --output out/ --backend torch --phase-a-procs 1
+Writes out/kept/data-4ff1f9108b5a.parquet. The release kept 2,830 of this WARC's 19,112 pages (a GPU may
+keep a few more or fewer, near a threshold).
+Reproducing the corpus
+Step
+Command
+Docs
+Input list (8,582,115 WARCs)
+atlantic-cc worklist
+worklist.md
+Extract and classify
+atlantic-cc extract-classify
+running.md, classifiers.md
+Deduplicate
+atlantic-cc dedup
+dedup.md
+Decontaminate
+atlantic-cc decon
+decon.md
+Package the release
+atlantic-cc release
+release_format.md
+CPU stages reproduce the release exactly. The neural classifiers match it bit for bit on production's
+accelerator type and up to a few near-threshold decisions elsewhere (reproducibility.md,
+provenance.md).
+Tests
+uv run --extra dev pytest runs the offline suite in a minute or two.
+Citation
+@misc{ryan2026generative,
+title = {Generative Curation Yields Bigger and Better Data for Pretraining LLMs},
+author = {Ryan, Michael J. and Held, William and Kotha, Suhas and Choi, Yejin and Yang, Diyi and Liang, Percy},
+year = {2026},
+eprint = {2612.02061},
+archivePrefix = {arXiv},
+primaryClass = {cs.CL},
+url = {https://arxiv.org/abs/2612.02061}
+}
+License
+Code: Apache 2.0. Classifier weights: OpenMDW 1.1. The data is distributed by Common Crawl under its
+terms of use.
+About
+All code needed to reproduce the 17.1T token model-based extraction of the Common Crawl to create Atlantic-CC
+Resources
+Readme
+Apache-2.0 license
+Cite this repository
+Activity
+Custom properties
+Stars
+17 stars
+Watchers
+0 watching
+Forks
+2 forks
+Report repository
+Releases
+Packages
+Contributors
+Languages
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

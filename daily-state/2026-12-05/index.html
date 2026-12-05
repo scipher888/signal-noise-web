@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily State of AI - 2026-12-05 — Signal &amp; Noise</title>
+  <meta name="description" content="If you wanted to measure how fast frontier AI was moving a few years ago, you looked at two numbers: how many chips went into pretraining, and how low next-word prediction error dropped.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-05/">
+  <link rel="stylesheet" href="../../styles.css?v=b0a8a510">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../feed.xml">
+  <link rel="icon" href="../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily State of AI - 2026-12-05">
+  <meta property="og:description" content="If you wanted to measure how fast frontier AI was moving a few years ago, you looked at two numbers: how many chips went into pretraining, and how low next-word prediction error dropped.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-05/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily State of AI - 2026-12-05">
+  <meta name="twitter:description" content="If you wanted to measure how fast frontier AI was moving a few years ago, you looked at two numbers: how many chips went into pretraining, and how low next-word prediction error dropped.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body>
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../daily-state/">Daily State</a>
+  </div>
+  <nav><a href="../../about/">About</a> <a href="../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Daily State of AI - 2026-12-05</h1>
+<p class="ds-headline">AI Progress Outgrows Raw Compute and Loss Curves</p>
+<p><time datetime="2026-12-05">December 5, 2026</time></p>
+<p class="intro">Written by Google Gemini 4 Neon (high) from one minimal prompt, with no rules or editor. Before publication, the ethical floor check made one surgical correction pass; the before and after text is on the audit page.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Minimal prompt</figcaption>
+<blockquote>
+<pre>Here are today&#x27;s AI news reports and X threads, along with our recent aired episodes.
+
+Read today&#x27;s sources and tell me where the center of gravity is, what the real arguments are, and where you land when you genuinely have a view. If a non-obvious or cross-disciplinary insight naturally jumps out, follow it—otherwise leave it alone. Clarity and honest judgment beat cleverness.
+
+Write it as today&#x27;s Daily State of AI spoken audio episode, about 700 words (roughly five minutes read aloud), without echoing recent episodes. Plain spoken text only.
+</pre>
+</blockquote>
+</figure>
+<p><a href="https://open.spotify.com/episode/5QhUb5hVQKuee7zpAnoegH">Audio on Spotify</a></p>
+<p><a href="audit/">Audit</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<div class="script">
+<p>If you wanted to measure how fast frontier AI was moving a few years ago, you looked at two numbers: how many chips went into pretraining, and how low next-word prediction error dropped. Today, both yardsticks are bending out of shape.</p>
+<p>Welcome to the Daily State of AI for Saturday, December 5th, 2026.</p>
+<p>Anthropic just published its pretraining loss curves and an aggregate compute disclosure, sparking a debate over whether labs and regulators are watching the right dials. Responding to OpenAI Chief Scientist Jakub Pachocki, who shared OpenAI&#x27;s loss curve last month and proposed safety limits tied to loss, Anthropic Chief Science Officer Jared Kaplan released Anthropic&#x27;s own curves and internal capability index. Simultaneously, Anthropic co-founder Sam McCandlish disclosed that most frontier-pushing Claude models released this year trained on less than ten to the twenty-sixth floating point operations, and often much less, because algorithmic gains now outpace raw compute.</p>
+<p>Kaplan argues that pretraining loss works well for forecasting, yet fails as a safety gate. It misses reinforcement learning, which delivers major capability jumps without moving pretraining loss. In Anthropic&#x27;s comparison, OpenAI&#x27;s GPT-4o, o1, and o3 sit at nearly identical pretraining loss while climbing steeply on Anthropic&#x27;s capability scale. Worse, capping loss invites gaming or pushes labs toward heavy reinforcement learning on smaller models. In Anthropic&#x27;s internal audits across four recent Claude models, larger pretrained bases scored better on alignment than smaller ones, though Kaplan calls that evidence preliminary, noting stronger models also show higher evaluation awareness and degraded chain-of-thought legibility. Independent commentator Ramez Naam also noted a similar downward bend in pretraining loss across OpenAI, Anthropic, and frontier open-weight models alike, complicating any lab-only pact.</p>
+<p>On policy, McCandlish argued that thresholds starting at ten to the twenty-sixth operations miss efficient frontier systems, backing a trigger at ten to the twenty-fifth for major developers even though it would cover more of Claude. Analyst Rohit Krishnan pushed back on X, noting an awkward tension: if Anthropic shipped strong models below that bar without harm, lowering the threshold without clear pass or fail release criteria risks regulatory capture. He has a point. Sharing real efficiency data helps, yet lowering thresholds without objective safety gates trades one vague proxy for another.</p>
+<p>Meanwhile, a Stanford-led team released a preprint and open codebase showing how much value sits untapped in raw web text. Their Atlantic-CC dataset packs seventeen point one trillion tokens curated from Common Crawl. Instead of cheap heuristic rules, a language model guided by a natural-language spec cleans pages and discards junk, yielding thirteen point five times more usable tokens than DCLM and one point three times more than Nemotron-CC, with up to twelve point nine percent lower bits per byte on models up to two point nine billion parameters. To scale across over eight million archive files, they distilled that curator into a three-stage cascade ending in a sixty-eight million parameter ModernBERT model. It agrees with the full curator ninety-four point six percent of the time and trims best observed bits per byte another five point three to nine point one percent on one billion and two point nine billion parameter runs. Frontier-scale validation is still missing, yet smarter curation clearly multiplies usable data on the same web crawl.</p>
+<p>Finally, Black Forest Labs, known for Flux image models, debuted FLUNG 8B, a continuous language flow model trained from scratch on roughly one trillion open-source tokens. Instead of predicting one word at a time or initializing from an autoregressive model, FLUNG denoises blocks of one hundred twenty-eight tokens together, using a normalized embedding scale so training focuses where tokens become decodable. At eight billion parameters, it matches open discrete diffusion models on math and code while holding up better during parallel generation, emitting up to six point five tokens per forward pass with early stopping, and supporting both preference optimization and online reinforcement learning. Black Forest Labs notes candidly that FLUNG still trails seven billion parameter autoregressive models like OLMo 3 trained on six times more data.</p>
+<p>From compute disclosures to curated tokens to parallel blocks, AI progress is shifting away from brute scale toward how every stage of training is orchestrated. That is the Daily State of AI for Saturday, and we will see you tomorrow.</p>
+</div>
+<section class="sources">
+<h2>Sources</h2>
+<section class="story">
+<h3>Anthropic publishes pretraining loss, ECI trends, and sub-1e26 FLOP compute disclosures</h3>
+<p>Anthropic, X</p>
+<ul>
+<li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a></li>
+<li><a href="https://x.com/AnthropicAI/status/2128932614069444731">https://x.com/AnthropicAI/status/2128932614069444731</a></li>
+<li><a href="https://x.com/Sam_McCandlish/status/2128885908955160845">https://x.com/Sam_McCandlish/status/2128885908955160845</a></li>
+<li><a href="https://x.com/ramez/status/2129083753737916721">https://x.com/ramez/status/2129083753737916721</a></li>
+<li><a href="https://x.com/jeremyphoward/status/2129159783680983258">https://x.com/jeremyphoward/status/2129159783680983258</a></li>
+<li><a href="https://x.com/ramez/status/2129043883241968069">https://x.com/ramez/status/2129043883241968069</a></li>
+<li><a href="https://x.com/ramez/status/2128969599442096316">https://x.com/ramez/status/2128969599442096316</a></li>
+<li><a href="https://x.com/krishnanrohit/status/2128914966833135634">https://x.com/krishnanrohit/status/2128914966833135634</a></li>
+<li><a href="https://x.com/krishnanrohit/status/2128901221234933787">https://x.com/krishnanrohit/status/2128901221234933787</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>Stanford-led researchers release Atlantic-CC, a 17.1T-token model-curated Common Crawl dataset</h3>
+<p>arXiv, GitHub (marin-community), X</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.02061">https://arxiv.org/abs/2612.02061</a></li>
+<li><a href="https://github.com/marin-community/atlantic-cc">https://github.com/marin-community/atlantic-cc</a></li>
+<li><a href="https://x.com/michaelryan207/status/2128902066462740623">https://x.com/michaelryan207/status/2128902066462740623</a></li>
+<li><a href="https://x.com/jeremyphoward/status/2129164741318955441">https://x.com/jeremyphoward/status/2129164741318955441</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>Black Forest Labs releases FLUNG 8B, a continuous language flow model trained from scratch on ~1T tokens</h3>
+<p>arXiv, Black Forest Labs, X</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.06003">https://arxiv.org/abs/2612.06003</a></li>
+<li><a href="https://bfl.ai/research/flung">https://bfl.ai/research/flung</a></li>
+<li><a href="https://x.com/adnenabdessaied/status/2128888838395461903">https://x.com/adnenabdessaied/status/2128888838395461903</a></li>
+</ul>
+</section>
+</section>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../">Signal &amp; Noise</a> · <a href="../../daily-state/">Daily State</a> · <a href="../../archive/">Archive</a> · <a href="../../about/">About</a> · <a href="../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>
