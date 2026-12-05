@@ -62,6 +62,7 @@ AUDIO = {
     37: "https://open.spotify.com/episode/678mAUkmd2Z3YoZOYcJuNh",
     38: "https://open.spotify.com/episode/5OFFH1zNdvsnvBcVFcC9MT",
     39: "https://open.spotify.com/episode/37FvQ8Ny2wnOAvlza3PJlT",
+    40: "https://open.spotify.com/episode/33Zu6rOlctJ5n7jwhRcTba",
 }
 
 # Machine-row audio companions (Spotify episode pages; issue -> URL). Distinct
@@ -81,6 +82,7 @@ MACHINE_AUDIO = {
     37: "https://open.spotify.com/episode/2zg6tctAs33svf2M8ktwmO",
     38: "https://open.spotify.com/episode/7dHpfFFhp5RkpHi1R9QKgX",
     39: "https://open.spotify.com/episode/0sh3lw5aSSXznofm7qMNz7",
+    40: "https://open.spotify.com/episode/5htAnY5hIDgQVdmTaQ42Xq",
 }
 
 # Video companions (slop core music videos; issue -> public URL). VIDEO is the
@@ -145,6 +147,7 @@ LOCAL_MACHINE = {
     37: "where-the-starship-catch-ranks-and-what-it-could-change",
     38: "what-intelligence-cant-tell-you-about-your-own-life",
     39: "the-tutor-who-never-sighs",
+    40: "the-only-witness",
 }
 
 # A separate page, written without AI (issue -> slug). Not a second issue and
@@ -162,6 +165,7 @@ UNAIDED = {
     37: "issue-037-source-material",
     38: "issue-038-source-material",
     39: "issue-039-source-material",
+    40: "issue-040-source-material",
 }
 UNAIDED_LEAF = "Written without AI"
 # Issue 37's source mixes the author's own words with Grok Heavy research, so
@@ -170,7 +174,7 @@ UNAIDED_LEAF = "Written without AI"
 # one private link removed), so it keeps Issue 37's "Source material" name.
 # Issue 39's source is all the author's editorial-run input, published verbatim,
 # so it keeps the same "Source material" name.
-UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material"}
+UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material", 40: "Source material"}
 
 # Snapshot audit records that 404. Omit the audit leaf the same way audio is
 # omitted when there is no episode. Issue 31's record is published.
@@ -233,6 +237,7 @@ MANIFEST = {
     "what-spacex-caught-in-those-mechanical-arms-is-bigger-than-a-rocket": (37, "drafts/issue-037-web-paste-2026-11-14.html", "2026-11-14", "day"),
     "the-smartest-people-in-the-room-are-the-easiest-to-fool": (38, "drafts/issue-038-web-paste-2026-11-21.html", "2026-11-21", "day"),
     "in-praise-of-the-ai-dilettante": (39, "drafts/issue-039-web-paste-2026-11-29.html", "2026-11-29", "day"),
+    "ai-gave-us-a-genie-we-needed-a-fairy-godmother": (40, "drafts/issue-040-web-paste-2026-12-05.html", "2026-12-05", "day"),
 }
 
 # Pages that belong to an issue but are not its archive row or feed item.
@@ -275,6 +280,10 @@ SIDE_PAGES = {
         39, "machine", "drafts/issue-039-machine-web-paste-2026-11-29.html", "2026-11-29", "day"),
     "issue-039-source-material": (
         39, "unaided", "drafts/issue-039-source-web-paste-2026-11-29.html", "2026-11-29", "day"),
+    "the-only-witness": (
+        40, "machine", "drafts/issue-040-machine-web-paste-2026-12-05.html", "2026-12-05", "day"),
+    "issue-040-source-material": (
+        40, "unaided", "drafts/issue-040-source-web-paste-2026-12-05.html", "2026-12-05", "day"),
 
 }
 
@@ -612,7 +621,7 @@ def companion_navs(issue, here="author"):
         ))
     # Issues 32 through 38: the unaided (or source) page keeps the map it already
     # published (no audio or video leaf, even after an episode or short exists).
-    show_audio = not (issue in (32, 33, 34, 35, 36, 37, 38, 39) and here == "unaided")
+    show_audio = not (issue in (32, 33, 34, 35, 36, 37, 38, 39, 40) and here == "unaided")
     if issue in VIDEO_SHORT and show_audio:
         author.append(companion_link(
             "Video short", VIDEO_SHORT[issue], VIDEO_SHORT_TITLE.get(issue)))
@@ -722,7 +731,43 @@ MACHINE_QUESTIONS = {
         f'(<a href="{AUDIT_BASE}/issue-039/source/metadata/isolation.json">isolation record</a>). '
         "Grok Bot recommended the Claude Fable 5.2 essay and the author approved it; it is unchanged.",
     ),
+    40: (
+        "When someone is iterating on a complex AI workflow, what is the biggest practical limitation of building with an AI assistant compared to an experienced human collaborator?",
+        "This question, in the author&rsquo;s own words, is the sole human input. "
+        "An isolated Gemini subagent (never shown the author&rsquo;s brain dump or drafts) chose a reflective magazine-craft format, "
+        f'ran four models in parallel (<a href="{AUDIT_BASE}/issue-040/development/#machine-question">Full prompt</a>; '
+        f'<a href="{AUDIT_BASE}/issue-040/source/metadata/isolation.json">isolation record</a>), '
+        "and selected Claude Fable 5.2 verbatim.",
+    ),
 }
+
+# Cross-picks shown below the essay body (never above it), recording taste divergence
+# between the human author and AI editor across the same candidate pool.
+CROSS_PICKS = {
+    40: {
+        "author": (
+            "The AI editorial partner would have picked Claude Fable 5.2&rsquo;s draft from the same four runs "
+            f'(<a href="{AUDIT_BASE}/issue-040/development/#author-fable">read it in the development record</a>).'
+        ),
+        "machine": (
+            "The human author would have picked Gemini 4 Neon&rsquo;s machine draft (<em>The Trap of Frictionless Repair</em>), "
+            "which independently converged on the genie problem without seeing the author&rsquo;s notes "
+            f'(<a href="{AUDIT_BASE}/issue-040/development/#machine-neon">read it in the development record</a>).'
+        ),
+    },
+}
+
+
+def cross_picks_line(issue, here):
+    if not issue or here not in ("author", "machine"):
+        return ""
+    note = CROSS_PICKS.get(issue, {}).get(here)
+    if not note:
+        return ""
+    return (
+        f'\n<p class="essay-sources cross-picks">'
+        f'<span class="essay-sources-label">Cross-pick</span> {note}</p>'
+    )
 
 
 def machine_question_html(issue):
@@ -764,9 +809,10 @@ def essay_page(slug, issue, title, dek_html, body, date, precision, here="author
             if not nav_top.startswith("\n"):
                 origin += "\n"
     sources_line = source_material_line(issue, here)
+    cross_line = cross_picks_line(issue, here)
     main = (f"<article>\n<p class=\"kicker\">{kicker} · {dateline}</p>\n"
             f"<h1>{html.escape(title)}</h1>\n{dek_html}{origin}{nav_top}\n"
-            f"{body}{sources_line}\n{companions_foot}\n</article>")
+            f"{body}{sources_line}{cross_line}\n{companions_foot}\n</article>")
     desc = re.sub(r"<[^>]+>", "", dek_html).strip()
     if not desc:
         plain = re.sub(r"<[^>]+>", "", body).strip()
