@@ -50,11 +50,85 @@
 <p class="tagline">Same subject. Two kinds of intelligence.</p>
 <p class="hero-intro">Essays exploring the interplay between AI, judgment, and human consequences. Each issue starts with one question and produces two essays: <strong>the human-authored essay</strong>, built with AI from my raw draft, and <strong>the machine-only essay</strong>, written and edited by AI with no human input. Both are checked by AI, with discovered errors published in the <a href="https://github.com/scipher888/signal-noise-audit-snapshot">audit</a>.</p>
 </section>
-<section class="latest">
+<style>
+.latest-clash .clash-q {
+  margin: 0.75rem 0 1.15rem; padding: 0.1rem 0 0.1rem 0.95rem;
+  border-left: 3px solid var(--sun);
+}
+.latest-clash .clash-q-label {
+  font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 600; color: var(--muted);
+  margin: 0 0 0.25rem;
+}
+.latest-clash .clash-q-text {
+  margin: 0; font-size: 1.03rem; line-height: 1.45; color: var(--ink);
+}
+.latest-clash .clash-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem;
+  margin: 0 0 1.15rem;
+}
+.latest-clash .clash-col {
+  border: 1px solid var(--line); border-radius: 9px;
+  background: var(--paper); padding: 0.95rem 1rem;
+  display: flex; flex-direction: column;
+}
+.latest-clash .clash-role {
+  font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 700; color: var(--muted);
+  margin: 0 0 0.35rem;
+}
+.latest-clash .clash-col h2 {
+  margin: 0 0 0.45rem; font-size: 1.12rem; line-height: 1.28;
+}
+.latest-clash .clash-col h2 a { color: var(--ink); text-decoration: none; }
+.latest-clash .clash-col h2 a:hover { text-decoration: underline; text-decoration-color: var(--sun); }
+.latest-clash .clash-col p.clash-dek {
+  margin: 0; font-size: 0.92rem; line-height: 1.48; color: var(--ink-soft);
+  font-style: italic;
+}
+.latest-clash .clash-actions {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1rem;
+  padding-top: 0.9rem; border-top: 1px solid var(--line);
+}
+.latest-clash .clash-cta {
+  display: inline-block; font-family: var(--sans); font-size: 0.86rem; font-weight: 600;
+  color: var(--paper-bright); background: var(--navy); padding: 0.44rem 1.05rem;
+  border-radius: 999px; text-decoration: none; border: 1px solid var(--navy);
+}
+.latest-clash .clash-cta:hover {
+  background: var(--ink-soft); color: var(--paper-bright); box-shadow: 0 0 0 3px var(--sun);
+}
+.latest-clash .clash-meta {
+  font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin: 0;
+}
+.latest-clash .clash-meta a { color: var(--ink-soft); text-decoration-color: var(--line); }
+.latest-clash .clash-meta a:hover { text-decoration-color: var(--sun); }
+@media (max-width: 600px) {
+  .latest-clash .clash-grid { grid-template-columns: 1fr; }
+}
+</style>
+<section class="latest latest-clash">
 <p class="kicker">Latest — Issue 40 · December 5, 2026</p>
-<h2><a href="p/ai-gave-us-a-genie-we-needed-a-fairy-godmother/">AI Gave Us a Genie. We Needed a Fairy Godmother.</a></h2>
-<p class="pair"><a href="p/ai-gave-us-a-genie-we-needed-a-fairy-godmother/">Human</a> · <a href="p/the-only-witness/">Machine</a></p>
-<p class="dek"><em>The models already know how our plans will fail. They just won't tell us unprompted, and they won't tell us when to stop.</em></p>
+<div class="clash-q">
+  <p class="clash-q-label">The Originating Question</p>
+  <p class="clash-q-text">&ldquo;When someone is iterating on a complex AI workflow, what is the biggest practical limitation of building with an AI assistant compared to an experienced human collaborator?&rdquo;</p>
+</div>
+<div class="clash-grid">
+  <div class="clash-col">
+    <p class="clash-role">Human-Authored</p>
+    <h2><a href="issues/40/#author">AI Gave Us a Genie. We Needed a Fairy Godmother.</a></h2>
+    <p class="clash-dek">The models already know how our plans will fail. They just won&#x27;t tell us unprompted, and they won&#x27;t tell us when to stop.</p>
+  </div>
+  <div class="clash-col">
+    <p class="clash-role">Machine-Only</p>
+    <h2><a href="issues/40/#machine">The Only Witness</a></h2>
+    <p class="clash-dek">An AI assistant can out-edit a veteran colleague and still know nothing about your project that didn&#x27;t come from you.</p>
+  </div>
+</div>
+<div class="clash-actions">
+  <a class="clash-cta" href="issues/40/">Open Issue 40 &rarr;</a>
+  <p class="clash-meta"><a href="issues/40/#raw-notes">Author&rsquo;s raw notes (no AI)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/issues/issue-040/development/">Development record &#x2197;</a> · <a href="https://open.spotify.com/episode/33Zu6rOlctJ5n7jwhRcTba">Audio</a></p>
+</div>
 </section>
 <section class="recent">
 <h2>Recent</h2>

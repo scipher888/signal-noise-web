@@ -497,7 +497,7 @@ def render(title, desc, root, main, path, ogtype="website"):
     home = root or "/"
     if path.startswith("/daily-state/"):
         sn_current, ds_current = "", ' aria-current="page"'
-    elif path == "/" or path.startswith("/p/") or path.startswith("/archive/"):
+    elif path == "/" or path.startswith("/p/") or path.startswith("/archive/") or path.startswith("/issues/"):
         sn_current, ds_current = ' aria-current="page"', ""
     else:
         sn_current, ds_current = "", ""
@@ -564,6 +564,24 @@ def source_material_line(issue, here="author"):
     if not issue or here == "unaided" or not is_source_material_issue(issue):
         return ""
     href = f"{BASE_URL}/p/{UNAIDED[issue]}/"
+    # Issues 37-39 keep the historical "Source material" label verified by tests;
+    # Issue 40+ uses "Author's raw notes (no AI)" and links the Issue Hub + EDR.
+    if issue >= 40:
+        extra = ""
+        if issue in ISSUE_HUBS:
+            extra += f' · <a href="{BASE_URL}/issues/{issue}/">Issue {issue} hub</a>'
+        extra += f' · <a href="{AUDIT_BASE}/issue-{issue:03d}/development/">Development record</a>'
+        link_html = f'<a href="{href}">Author&rsquo;s raw notes (no AI)</a>{extra}'
+    else:
+        link_html = f'<a href="{href}">Source material</a>'
+    cross_css = (
+        ".essay-sources.cross-picks{margin-top:1.15rem;padding:0.9rem 1.05rem;"
+        "background:var(--paper-bright);border:1px solid var(--line);border-left:3px solid var(--sun);"
+        "border-radius:8px;color:var(--ink-soft);line-height:1.55}"
+        ".essay-sources.cross-picks .essay-sources-label{display:block;margin:0 0 0.28rem;color:var(--ink);opacity:1}"
+        if issue in CROSS_PICKS
+        else ""
+    )
     # Styles live here, not in styles.css, so Daily State pages keep the same
     # stylesheet hash and stay byte-identical.
     return (
@@ -573,10 +591,11 @@ def source_material_line(issue, here="author"):
         "font-weight:600;opacity:0.85;margin-right:0.75rem}"
         ".essay-sources a{color:var(--ink-soft);text-decoration-color:var(--line)}"
         ".essay-sources a:hover{text-decoration-color:var(--sun)}"
+        f"{cross_css}"
         "article:has(> p.essay-sources) > nav.cnav:not(.top){margin-top:1.1rem}"
         "</style>"
         f'<p class="essay-sources"><span class="essay-sources-label">Sources</span> '
-        f'<a href="{href}">Source material</a></p>'
+        f'{link_html}</p>'
     )
 
 
@@ -734,7 +753,7 @@ MACHINE_QUESTIONS = {
     40: (
         "When someone is iterating on a complex AI workflow, what is the biggest practical limitation of building with an AI assistant compared to an experienced human collaborator?",
         "This question, in the author&rsquo;s own words, is the sole human input. "
-        "An isolated Gemini subagent (never shown the author&rsquo;s brain dump or drafts) chose a reflective magazine-craft format, "
+        "An isolated Gemini subagent (never shown the author&rsquo;s raw notes or drafts) chose a reflective magazine-craft format, "
         f'ran four models in parallel (<a href="{AUDIT_BASE}/issue-040/development/#machine-question">Full prompt</a>; '
         f'<a href="{AUDIT_BASE}/issue-040/source/metadata/isolation.json">isolation record</a>), '
         "and selected Claude Fable 5.2 verbatim.",
@@ -754,6 +773,29 @@ CROSS_PICKS = {
             "which independently converged on the genie problem without seeing the author&rsquo;s notes "
             f'(<a href="{AUDIT_BASE}/issue-040/development/#machine-neon">read it in the development record</a>).'
         ),
+    },
+}
+
+# Unified Issue Hub metadata (issue_no -> dict). Generates /issues/<N>/ and
+# upgrades the homepage Latest card into a Question + Clash card while keeping
+# every standalone /p/<slug>/ canonical URL intact.
+ISSUE_HUBS = {
+    40: {
+        "raw_notes_words": 584,
+        "raw_notes_excerpt": (
+            "AI gave us a genie. We wanted a fairly god mother. "
+            "A genie gives you whatever you ask for. A fairy god mother can also "
+            "advise you/give direction when you are asking for/building the wrong thing."
+        ),
+        "collision_html": (
+            "The machine&rsquo;s essay argues the bottleneck is that an assistant only "
+            "<em>knows your project</em> through you, inheriting your blind spots. "
+            "The author&rsquo;s essay argues the model already knows far more about how "
+            "workflows break than you told it, yet still only <em>acts</em> on what comes "
+            "through you."
+        ),
+        "author_audio_duration": "6:31",
+        "machine_audio_duration": "6:18",
     },
 }
 
@@ -843,10 +885,465 @@ def latest_essay_pair(latest):
     )
 
 
-def render_home_main(essays, teaser):
+def render_latest_card(latest, side_by_issue=None):
+    """Homepage Latest card. Upgrades issues in ISSUE_HUBS to a Question + Clash card."""
+    issue = latest["issue"]
+    hub = ISSUE_HUBS.get(issue)
+    sides = (side_by_issue or {}).get(issue, {})
+    machine = sides.get("machine")
+    q_spec = MACHINE_QUESTIONS.get(issue)
+    if not (hub and machine and q_spec):
+        pair = latest_essay_pair(latest)
+        return (
+            "<section class=\"latest\">\n"
+            f"<p class=\"kicker\">Latest — Issue {issue} · {display_date(latest['date'], latest['precision'])}</p>\n"
+            f"<h2><a href=\"p/{latest['slug']}/\">{html.escape(latest['title'])}</a></h2>\n"
+            f"{pair}{latest['dek_html']}\n"
+            "</section>"
+        )
+    question = q_spec[0] if isinstance(q_spec[0], str) else " ".join(q_spec[0])
+    edr_href = f"{AUDIT_BASE}/issue-{issue:03d}/development/"
+    audio_link = f' · <a href="{AUDIO[issue]}">Audio</a>' if issue in AUDIO else ""
+    return f"""<style>
+.latest-clash .clash-q {{
+  margin: 0.75rem 0 1.15rem; padding: 0.1rem 0 0.1rem 0.95rem;
+  border-left: 3px solid var(--sun);
+}}
+.latest-clash .clash-q-label {{
+  font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 600; color: var(--muted);
+  margin: 0 0 0.25rem;
+}}
+.latest-clash .clash-q-text {{
+  margin: 0; font-size: 1.03rem; line-height: 1.45; color: var(--ink);
+}}
+.latest-clash .clash-grid {{
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem;
+  margin: 0 0 1.15rem;
+}}
+.latest-clash .clash-col {{
+  border: 1px solid var(--line); border-radius: 9px;
+  background: var(--paper); padding: 0.95rem 1rem;
+  display: flex; flex-direction: column;
+}}
+.latest-clash .clash-role {{
+  font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 700; color: var(--muted);
+  margin: 0 0 0.35rem;
+}}
+.latest-clash .clash-col h2 {{
+  margin: 0 0 0.45rem; font-size: 1.12rem; line-height: 1.28;
+}}
+.latest-clash .clash-col h2 a {{ color: var(--ink); text-decoration: none; }}
+.latest-clash .clash-col h2 a:hover {{ text-decoration: underline; text-decoration-color: var(--sun); }}
+.latest-clash .clash-col p.clash-dek {{
+  margin: 0; font-size: 0.92rem; line-height: 1.48; color: var(--ink-soft);
+  font-style: italic;
+}}
+.latest-clash .clash-actions {{
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1rem;
+  padding-top: 0.9rem; border-top: 1px solid var(--line);
+}}
+.latest-clash .clash-cta {{
+  display: inline-block; font-family: var(--sans); font-size: 0.86rem; font-weight: 600;
+  color: var(--paper-bright); background: var(--navy); padding: 0.44rem 1.05rem;
+  border-radius: 999px; text-decoration: none; border: 1px solid var(--navy);
+}}
+.latest-clash .clash-cta:hover {{
+  background: var(--ink-soft); color: var(--paper-bright); box-shadow: 0 0 0 3px var(--sun);
+}}
+.latest-clash .clash-meta {{
+  font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin: 0;
+}}
+.latest-clash .clash-meta a {{ color: var(--ink-soft); text-decoration-color: var(--line); }}
+.latest-clash .clash-meta a:hover {{ text-decoration-color: var(--sun); }}
+@media (max-width: 600px) {{
+  .latest-clash .clash-grid {{ grid-template-columns: 1fr; }}
+}}
+</style>
+<section class="latest latest-clash">
+<p class="kicker">Latest — Issue {issue} · {display_date(latest['date'], latest['precision'])}</p>
+<div class="clash-q">
+  <p class="clash-q-label">The Originating Question</p>
+  <p class="clash-q-text">&ldquo;{html.escape(question)}&rdquo;</p>
+</div>
+<div class="clash-grid">
+  <div class="clash-col">
+    <p class="clash-role">Human-Authored</p>
+    <h2><a href="issues/{issue}/#author">{html.escape(latest['title'])}</a></h2>
+    <p class="clash-dek">{html.escape(latest['dek'])}</p>
+  </div>
+  <div class="clash-col">
+    <p class="clash-role">Machine-Only</p>
+    <h2><a href="issues/{issue}/#machine">{html.escape(machine['title'])}</a></h2>
+    <p class="clash-dek">{html.escape(machine['dek'])}</p>
+  </div>
+</div>
+<div class="clash-actions">
+  <a class="clash-cta" href="issues/{issue}/">Open Issue {issue} &rarr;</a>
+  <p class="clash-meta"><a href="issues/{issue}/#raw-notes">Author&rsquo;s raw notes (no AI)</a> · <a href="{edr_href}">Development record &#x2197;</a>{audio_link}</p>
+</div>
+</section>"""
+
+
+def render_issue_hub(issue, author_entry, machine_entry, raw_entry):
+    """Unified Issue Hub (/issues/<N>/): Originating Question, two-column clash,
+    compact Human Proof strip, tabbed verbatim reader, and promoted Cross-Picks."""
+    hub = ISSUE_HUBS[issue]
+    q_spec = MACHINE_QUESTIONS[issue]
+    question = q_spec[0] if isinstance(q_spec[0], str) else " ".join(q_spec[0])
+    dateline = display_date(author_entry["date"], author_entry["precision"])
+    edr_href = f"{AUDIT_BASE}/issue-{issue:03d}/development/"
+    author_audit = f"{AUDIT_BASE}/issue-{issue:03d}/"
+    machine_audit = f"{AUDIT_BASE}/issue-{issue:03d}/machine-version/audit/"
+    author_audio = AUDIO.get(issue)
+    machine_audio = MACHINE_AUDIO.get(issue)
+    a_dur = f" ({hub['author_audio_duration']})" if hub.get("author_audio_duration") else ""
+    m_dur = f" ({hub['machine_audio_duration']})" if hub.get("machine_audio_duration") else ""
+    a_audio_link = f' · <a href="{author_audio}">Audio{a_dur} &#x2197;</a>' if author_audio else ""
+    m_audio_link = f' · <a href="{machine_audio}">Audio{m_dur} &#x2197;</a>' if machine_audio else ""
+    raw_words = hub.get("raw_notes_words")
+    raw_words_label = f" ({raw_words} words)" if raw_words else ""
+    origin_block = machine_question_html(issue)
+    collision_html = ""
+    if hub.get("collision_html"):
+        collision_html = (
+            '\n<section class="hub-collide" aria-label="Where the two essays collide">\n'
+            '  <p class="hub-eyebrow">Where They Collide</p>\n'
+            f'  <p class="hub-collide-text">{hub["collision_html"]}</p>\n'
+            "</section>"
+        )
+
+    cross = CROSS_PICKS.get(issue, {})
+    cross_html = ""
+    if cross:
+        rows = []
+        if cross.get("author"):
+            rows.append(
+                f'<p><strong>AI editor&rsquo;s cross-pick (author side):</strong> {cross["author"]}</p>'
+            )
+        if cross.get("machine"):
+            rows.append(
+                f'<p><strong>Human author&rsquo;s cross-pick (machine side):</strong> {cross["machine"]}</p>'
+            )
+        cross_html = (
+            '<section class="hub-crosspicks" aria-label="Editorial Cross-Picks">\n'
+            '  <p class="hub-eyebrow">Editorial Divergence · Cross-Picks</p>\n'
+            + "\n".join(f"  {r}" for r in rows)
+            + f'\n  <p class="hub-cross-foot">All eight candidate drafts, revision passes, and the verbatim development chat live in the '
+            f'<a href="{edr_href}">Extended Development Record &#x2197;</a>.</p>\n'
+            "</section>"
+        )
+
+    raw_panel_html = ""
+    raw_tab_btn = ""
+    raw_jump_link = ""
+    if raw_entry:
+        raw_tab_btn = (
+            '<button type="button" class="hub-tab" role="tab" id="tab-raw-notes" '
+            'aria-controls="panel-raw-notes" aria-selected="false" data-tab="raw-notes">'
+            "Raw Notes (No AI)</button>"
+        )
+        raw_jump_link = (
+            f'<a class="hub-pill hub-pill-strong" href="#raw-notes" data-switch="raw-notes">'
+            f"Read full raw notes{raw_words_label} &darr;</a>"
+        )
+        raw_panel_html = f"""<section class="hub-panel" id="panel-raw-notes" role="tabpanel" aria-labelledby="tab-raw-notes" data-panel="raw-notes">
+  <p class="hub-panel-role">Author&rsquo;s Raw Notes · Written Without AI</p>
+  <h2>{html.escape(raw_entry['title'])}</h2>
+  {raw_entry['dek_html']}
+  <p class="hub-panel-meta"><a href="../../p/{raw_entry['slug']}/">Standalone page</a> · <a href="{edr_href}">Full development record &#x2197;</a></p>
+  <div class="hub-body">
+{raw_entry['body']}
+  </div>
+  <div class="hub-next">
+    <span>Ready for the essays?</span>
+    <a href="#author" data-switch="author">Read Author&rsquo;s Essay &rarr;</a>
+  </div>
+</section>"""
+
+    next_after_machine = (
+        f'<a href="#raw-notes" data-switch="raw-notes">Read Author&rsquo;s Raw Notes{raw_words_label} &rarr;</a>'
+        if raw_entry
+        else '<a href="#author" data-switch="author">Back to Author&rsquo;s Essay &rarr;</a>'
+    )
+
+    main = f"""<style>
+.hub-hero {{ margin-bottom: 1.5rem; }}
+.hub-eyebrow {{
+  font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 700; color: var(--muted);
+  margin: 0 0 0.4rem;
+}}
+.hub-question-box {{
+  border-left: 3px solid var(--sun); padding: 0.15rem 0 0.15rem 1.05rem;
+  margin: 0.7rem 0 0.85rem;
+}}
+.hub-question {{
+  font-size: 1.48rem; line-height: 1.32; margin: 0; color: var(--ink);
+  font-weight: 600;
+}}
+.hub-sub {{
+  font-family: var(--sans); font-size: 0.9rem; color: var(--muted);
+  margin: 0; line-height: 1.5;
+}}
+.hub-clash {{
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0.95rem;
+  margin: 0 0 1.25rem;
+}}
+.hub-side {{
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--paper-bright); padding: 1.05rem 1.1rem;
+  display: flex; flex-direction: column;
+}}
+.hub-side h2 {{
+  margin: 0.15rem 0 0.45rem; font-size: 1.16rem; line-height: 1.26;
+}}
+.hub-side-dek {{
+  margin: 0 0 0.9rem; font-size: 0.93rem; line-height: 1.48;
+  color: var(--ink-soft); font-style: italic;
+}}
+.hub-side-links {{
+  margin: auto 0 0; font-family: var(--sans); font-size: 0.82rem; color: var(--muted);
+}}
+.hub-side-links a {{ color: var(--ink-soft); text-decoration-color: var(--line); }}
+.hub-side-links a:hover {{ text-decoration-color: var(--sun); }}
+.hub-side-links a.hub-jump {{
+  color: var(--ink); font-weight: 600; text-decoration-color: var(--sun);
+}}
+.hub-collide {{
+  border: 1px solid var(--line); border-left: 3px solid var(--navy);
+  border-radius: 10px; background: var(--paper-bright);
+  padding: 0.9rem 1.15rem; margin: 0 0 1.25rem;
+}}
+.hub-collide-text {{
+  margin: 0; font-size: 0.97rem; line-height: 1.52; color: var(--ink);
+}}
+.hub-proof {{
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--paper-bright); padding: 1rem 1.15rem;
+  margin: 0 0 1.8rem;
+}}
+.hub-quote {{
+  margin: 0.35rem 0 0.85rem; padding: 0.1rem 0 0.1rem 0.9rem;
+  border-left: 3px solid #7a1f1f; font-size: 0.96rem; line-height: 1.52;
+  color: var(--ink-soft);
+}}
+.hub-pills {{
+  display: flex; flex-wrap: wrap; gap: 0.45rem 0.55rem;
+  font-family: var(--sans); font-size: 0.8rem;
+}}
+.hub-pill {{
+  display: inline-block; padding: 0.3rem 0.72rem; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--paper);
+  color: var(--ink-soft); text-decoration: none;
+}}
+.hub-pill:hover {{ border-color: var(--sun); color: var(--ink); }}
+.hub-pill-strong {{
+  background: #fbe9d0; border-color: rgba(122, 31, 31, 0.28); color: #7a1f1f; font-weight: 600;
+}}
+.hub-pill-strong:hover {{ border-color: #7a1f1f; color: #7a1f1f; }}
+.hub-reader {{ scroll-margin-top: 1rem; }}
+.hub-tabs {{
+  display: flex; flex-wrap: wrap; gap: 0.35rem;
+  border-bottom: 2px solid var(--line); margin: 0 0 1.5rem;
+  padding-bottom: 0;
+}}
+.hub-tab {{
+  appearance: none; background: transparent; border: 0;
+  border-bottom: 2px solid transparent; margin-bottom: -2px;
+  padding: 0.62rem 0.95rem; cursor: pointer;
+  font-family: var(--sans); font-size: 0.88rem; font-weight: 600;
+  color: var(--muted); border-radius: 6px 6px 0 0;
+}}
+.hub-tab:hover {{ color: var(--ink); background: rgba(16, 40, 58, 0.04); }}
+.hub-tab[aria-selected="true"] {{
+  color: var(--ink); border-bottom-color: var(--sun);
+  background: var(--paper-bright);
+}}
+.js-ready .hub-panel {{ display: none; }}
+.js-ready .hub-panel.is-active {{ display: block; }}
+.hub-panel {{ margin-bottom: 2.2rem; }}
+.hub-panel-role {{
+  font-family: var(--sans); font-size: 0.74rem; letter-spacing: 0.08em;
+  text-transform: uppercase; font-weight: 700; color: var(--muted);
+  margin: 0 0 0.25rem;
+}}
+.hub-panel h2 {{ font-size: 1.75rem; line-height: 1.22; margin: 0 0 0.65rem; }}
+.hub-panel-meta {{
+  font-family: var(--sans); font-size: 0.83rem; color: var(--muted);
+  margin: 0 0 1.4rem; padding-bottom: 0.95rem; border-bottom: 1px solid var(--line);
+}}
+.hub-panel-meta a {{ color: var(--ink-soft); text-decoration-color: var(--line); }}
+.hub-panel-meta a:hover {{ text-decoration-color: var(--sun); }}
+.hub-body p {{ margin: 0 0 1.15rem; }}
+.hub-next {{
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 0.6rem; margin-top: 2rem; padding: 0.95rem 1.1rem;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--paper-bright);
+  font-family: var(--sans); font-size: 0.88rem; color: var(--muted);
+}}
+.hub-next a {{
+  color: var(--ink); font-weight: 600; text-decoration-color: var(--sun);
+}}
+.hub-crosspicks {{
+  border: 1px solid var(--line); border-left: 3px solid var(--sun);
+  border-radius: 10px; background: var(--paper-bright);
+  padding: 1.15rem 1.2rem; margin: 2rem 0 0;
+  font-family: var(--sans); font-size: 0.88rem; line-height: 1.55; color: var(--ink-soft);
+}}
+.hub-crosspicks p {{ margin: 0 0 0.7rem; }}
+.hub-crosspicks p:last-child {{ margin-bottom: 0; }}
+.hub-crosspicks strong {{ color: var(--ink); }}
+.hub-crosspicks a {{ color: var(--ink); text-decoration-color: var(--line); }}
+.hub-crosspicks a:hover {{ text-decoration-color: var(--sun); }}
+.hub-cross-foot {{
+  padding-top: 0.65rem; border-top: 1px solid var(--line);
+  font-size: 0.83rem; color: var(--muted);
+}}
+@media (max-width: 620px) {{
+  .hub-clash {{ grid-template-columns: 1fr; }}
+  .hub-question {{ font-size: 1.28rem; }}
+  .hub-panel h2 {{ font-size: 1.48rem; }}
+  .hub-tab {{ padding: 0.55rem 0.7rem; font-size: 0.83rem; }}
+}}
+</style>
+<article class="issue-hub">
+<section class="hub-hero">
+  <p class="kicker">Issue {issue} · {dateline}</p>
+  <div class="hub-question-box">
+    <p class="hub-eyebrow">The Originating Question</p>
+    <h1 class="hub-question">&ldquo;{html.escape(question)}&rdquo;</h1>
+  </div>
+  <p class="hub-sub">One question, two independent essays, plus my unedited raw notes, the verbatim AI conversation, and published claim audits.</p>
+</section>
+
+<section class="hub-clash" aria-label="Two essays compared">
+  <div class="hub-side hub-side-author">
+    <p class="hub-eyebrow">Author&rsquo;s Essay · Human-Directed</p>
+    <h2>{html.escape(author_entry['title'])}</h2>
+    <p class="hub-side-dek">{html.escape(author_entry['dek'])}</p>
+    <p class="hub-side-links"><a class="hub-jump" href="#author" data-switch="author">Read essay &darr;</a>{a_audio_link} · <a href="{author_audit}">Audit &#x2197;</a></p>
+  </div>
+  <div class="hub-side hub-side-machine">
+    <p class="hub-eyebrow">Machine&rsquo;s Essay · AI-Only</p>
+    <h2>{html.escape(machine_entry['title'])}</h2>
+    <p class="hub-side-dek">{html.escape(machine_entry['dek'])}</p>
+    <p class="hub-side-links"><a class="hub-jump" href="#machine" data-switch="machine">Read essay &darr;</a>{m_audio_link} · <a href="{machine_audit}">Audit &#x2197;</a></p>
+  </div>
+</section>{collision_html}
+
+<section class="hub-proof" aria-label="Human origin and provenance">
+  <p class="hub-eyebrow">Where This Started · Author&rsquo;s Raw Notes (No AI)</p>
+  <blockquote class="hub-quote">&ldquo;{html.escape(hub['raw_notes_excerpt'])}&rdquo;</blockquote>
+  <div class="hub-pills">
+    {raw_jump_link}
+    <a class="hub-pill" href="{edr_href}">Verbatim AI conversation &amp; runner-up drafts (EDR) &#x2197;</a>
+    <a class="hub-pill" href="{author_audit}">Author audit &#x2197;</a>
+    <a class="hub-pill" href="{machine_audit}">Machine audit &#x2197;</a>
+  </div>
+</section>
+
+<div class="hub-reader" id="reader">
+  <div class="hub-tabs" role="tablist" aria-label="Issue {issue} reading view">
+    <button type="button" class="hub-tab" role="tab" id="tab-author" aria-controls="panel-author" aria-selected="true" data-tab="author">Author&rsquo;s Essay</button>
+    <button type="button" class="hub-tab" role="tab" id="tab-machine" aria-controls="panel-machine" aria-selected="false" data-tab="machine">Machine&rsquo;s Essay</button>
+    {raw_tab_btn}
+  </div>
+
+  <section class="hub-panel is-active" id="panel-author" role="tabpanel" aria-labelledby="tab-author" data-panel="author">
+    <p class="hub-panel-role">Author&rsquo;s Essay · Built with AI from Author&rsquo;s Raw Notes</p>
+    <h2>{html.escape(author_entry['title'])}</h2>
+    {author_entry['dek_html']}
+    <p class="hub-panel-meta"><a href="../../p/{author_entry['slug']}/">Standalone page</a>{a_audio_link} · <a href="{author_audit}">The audit &#x2197;</a></p>
+    <div class="hub-body">
+{author_entry['body']}
+    </div>
+    <div class="hub-next">
+      <span>Next in Issue {issue}:</span>
+      <a href="#machine" data-switch="machine">Read Machine&rsquo;s Essay ({html.escape(machine_entry['title'])}) &rarr;</a>
+    </div>
+  </section>
+
+  <section class="hub-panel" id="panel-machine" role="tabpanel" aria-labelledby="tab-machine" data-panel="machine">
+    <p class="hub-panel-role">Machine&rsquo;s Essay · AI-Only (Zero Human Input Beyond the Question)</p>
+    <h2>{html.escape(machine_entry['title'])}</h2>
+    {machine_entry['dek_html']}
+    <p class="hub-panel-meta"><a href="../../p/{machine_entry['slug']}/">Standalone page</a>{m_audio_link} · <a href="{machine_audit}">The audit &#x2197;</a></p>
+    {origin_block}
+    <div class="hub-body">
+{machine_entry['body']}
+    </div>
+    <div class="hub-next">
+      <span>Compare with where this started:</span>
+      {next_after_machine}
+    </div>
+  </section>
+
+  {raw_panel_html}
+</div>
+
+{cross_html}
+</article>
+<script>
+(function() {{
+  document.documentElement.classList.add('js-ready');
+  var tabs = document.querySelectorAll('.hub-tab[data-tab]');
+  var panels = document.querySelectorAll('.hub-panel[data-panel]');
+  var valid = {{}};
+  tabs.forEach(function(t) {{ valid[t.getAttribute('data-tab')] = true; }});
+  function activate(name, scrollToReader) {{
+    if (!valid[name]) name = 'author';
+    tabs.forEach(function(t) {{
+      var on = t.getAttribute('data-tab') === name;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    }});
+    panels.forEach(function(p) {{
+      p.classList.toggle('is-active', p.getAttribute('data-panel') === name);
+    }});
+    if (history.replaceState) {{
+      history.replaceState(null, '', '#' + name);
+    }}
+    if (scrollToReader) {{
+      var reader = document.getElementById('reader');
+      if (reader) reader.scrollIntoView({{ behavior: 'smooth', block: 'start' }});
+    }}
+  }}
+  tabs.forEach(function(t) {{
+    t.addEventListener('click', function() {{ activate(t.getAttribute('data-tab'), false); }});
+  }});
+  document.querySelectorAll('[data-switch]').forEach(function(el) {{
+    el.addEventListener('click', function(e) {{
+      e.preventDefault();
+      activate(el.getAttribute('data-switch'), true);
+    }});
+  }});
+  var initial = (location.hash || '').replace(/^#/, '');
+  activate(valid[initial] ? initial : 'author', false);
+  window.addEventListener('hashchange', function() {{
+    var h = (location.hash || '').replace(/^#/, '');
+    if (valid[h]) activate(h, false);
+  }});
+}})();
+</script>"""
+    desc = (
+        f"Issue {issue}: {author_entry['title']} (human-authored) vs. {machine_entry['title']} "
+        f"(machine-only), plus the author's raw notes and full development record."
+    )
+    return render(
+        f"Issue {issue}: {author_entry['title']}",
+        desc,
+        "../../",
+        main,
+        f"/issues/{issue}/",
+        ogtype="article",
+    )
+
+
+def render_home_main(essays, teaser, side_by_issue=None):
     """Homepage body: hero, latest essay, Daily State teaser, recent essays."""
     latest = essays[0]
-    pair = latest_essay_pair(latest)
+    latest_card = render_latest_card(latest, side_by_issue)
     recent = "\n".join(
         f"<p class=\"row\"><a href=\"p/{e['slug']}/\">{html.escape(e['title'])}</a> "
         f"<span class=\"meta\">Issue {e['issue']}</span></p>"
@@ -860,11 +1357,7 @@ def render_home_main(essays, teaser):
 <p class="tagline">Same subject. Two kinds of intelligence.</p>
 <p class="hero-intro">Essays exploring the interplay between AI, judgment, and human consequences. Each issue starts with one question and produces two essays: <strong>the human-authored essay</strong>, built with AI from my raw draft, and <strong>the machine-only essay</strong>, written and edited by AI with no human input. Both are checked by AI, with discovered errors published in the <a href="https://github.com/scipher888/signal-noise-audit-snapshot">audit</a>.</p>
 </section>
-<section class="latest">
-<p class="kicker">Latest — Issue {latest['issue']} · {display_date(latest['date'], latest['precision'])}</p>
-<h2><a href="p/{latest['slug']}/">{html.escape(latest['title'])}</a></h2>
-{pair}{latest['dek_html']}
-</section>
+{latest_card}
 {teaser_block}<section class="recent">
 <h2>Recent</h2>
 {recent}
@@ -872,9 +1365,9 @@ def render_home_main(essays, teaser):
 </section>"""
 
 
-def render_home(essays, teaser):
+def render_home(essays, teaser, side_by_issue=None):
     """Full homepage HTML. `teaser` is the Daily State card from daily_state.render_home_teaser()."""
-    page = render("Signal & Noise", HOME_DESC, "", render_home_main(essays, teaser), "/")
+    page = render("Signal & Noise", HOME_DESC, "", render_home_main(essays, teaser, side_by_issue), "/")
     return page.replace(
         "<title>Signal &amp; Noise — Signal &amp; Noise</title>",
         "<title>Signal &amp; Noise</title>",
@@ -918,11 +1411,33 @@ def build():
     essays = sorted([e for e in entries if e["issue"]], key=lambda e: e["issue"], reverse=True)
     companions = [e for e in entries if not e["issue"]]
 
+    side_by_issue = {}
+    for se in side_entries:
+        side_by_issue.setdefault(se["issue"], {})[se["role"]] = se
+    author_by_issue = {e["issue"]: e for e in essays}
+
+    # unified issue hubs (/issues/<N>/)
+    for hub_issue in sorted(ISSUE_HUBS):
+        a_entry = author_by_issue.get(hub_issue)
+        m_entry = side_by_issue.get(hub_issue, {}).get("machine")
+        r_entry = side_by_issue.get(hub_issue, {}).get("unaided")
+        if a_entry and m_entry:
+            hub_dir = os.path.join(OUT, "issues", str(hub_issue))
+            os.makedirs(hub_dir, exist_ok=True)
+            open(os.path.join(hub_dir, "index.html"), "w", encoding="utf-8").write(
+                render_issue_hub(hub_issue, a_entry, m_entry, r_entry)
+            )
+
     # archive
     rows = []
     for e in essays:
+        hub_note = (
+            f' · <a href="../issues/{e["issue"]}/">Issue hub</a>'
+            if e["issue"] in ISSUE_HUBS
+            else ""
+        )
         rows.append(f"<p class=\"row\"><a href=\"../p/{e['slug']}/\">{html.escape(e['title'])}</a> "
-                    f"<span class=\"meta\">Issue {e['issue']} · {display_date(e['date'], e['precision'])}</span>"
+                    f"<span class=\"meta\">Issue {e['issue']} · {display_date(e['date'], e['precision'])}{hub_note}</span>"
                     + (f"<span class=\"line\">{html.escape(e['dek'])}</span>" if e["dek"] else "") + "</p>")
     comp_rows = [f"<p class=\"row\"><a href=\"../p/{e['slug']}/\">{html.escape(e['title'])}</a> "
                  f"<span class=\"meta\">Process note</span></p>" for e in companions if e["slug"] not in UNLISTED_SLUGS]
@@ -937,7 +1452,7 @@ def build():
     import daily_state
     teaser = daily_state.render_home_teaser_from_repo(OUT)
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
-        render_home(essays, teaser))
+        render_home(essays, teaser, side_by_issue))
 
     # about
     about_main = """<article>
