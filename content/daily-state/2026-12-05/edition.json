@@ -41,7 +41,9 @@
     "sources_sha256": "0b3509f06497557f67ebf5f408dab10a9bf49f6613c1a0da94a271782aead385",
     "neon_run_sha256": "85a25c09b8b316269cc5db8cc4506bee6c27fcd116a1f571a12c8f3772d53f2e",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "82ee400676bc1f24587ad06aa1c1e4c1f48ab6a6825cf9e3e408f49d0c0f6bab",
+    "audit_short_sha256": "2df8840863fb45ce28d3538f20d88253776339878b47fec5281810ecf3399ec8"
   },
   "headline": "AI Progress Outgrows Raw Compute and Loss Curves"
 }
