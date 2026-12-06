@@ -1,0 +1,9 @@
+STORY: Paying for compute emerges as bottleneck for self-sustaining autonomous agents
+verification_status: preliminary
+framing (TechCrunch): TechCrunch reporting citing Perplexity, Palisade Research, UK AISI RepliBench, and outside researchers; incident and benchmark claims not independently replicated here.
+framing (MIT Technology Review): Author-proposed conceptual evaluation (2023); not an empirical benchmark or independent study.
+
+STORY: Debate over US-China ASI race, compute leads, and export-control durability
+verification_status: unverified_debate
+framing (Dwarkesh Podcast): Podcast transcript of two researchers debating AI timelines, US-China coordination, and export controls; forecasts and strategic claims remain unverified opinions.
+framing (Clash Report): Interview report; Clash Report explicitly notes several of Graylin's cited statistics and cyberattack claims have not been independently verified.

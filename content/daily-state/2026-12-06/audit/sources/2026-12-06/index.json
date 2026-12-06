@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-06",
+ "bundle_sha256": "db646884e31c5c06451870f9b110985444f791fa31ef362959f4956cdded7813",
+ "sources": {
+  "primary-runaway-agents-compute-bottleneck": {
+   "file": "primary-runaway-agents-compute-bottleneck.txt",
+   "url": "https://www.technologyreview.com/2023/07/14/1076296/mustafa-suleyman-my-new-turing-test-would-see-if-ai-can-make-1-million/amp/",
+   "title": "Mustafa Suleyman: My new Turing test would see if AI can make $1 million",
+   "kind": "primary",
+   "sha256": "f0fcd3701ad2d3b3fcfb636ff1f7ec44bb6d005768f16159bb9cdb124141c178"
+  },
+  "x-mustafasuleyman": {
+   "file": "x-mustafasuleyman.txt",
+   "url": "https://x.com/mustafasuleyman/status/2129423138874401075",
+   "title": "X post by @mustafasuleyman (Mustafa Suleyman)",
+   "kind": "x_post",
+   "sha256": "e6d63e96618bfc118a53288a6a72e40d27401771c863106b5647693e678abe73"
+  },
+  "x-kelvin2070156": {
+   "file": "x-kelvin2070156.txt",
+   "url": "https://x.com/kelvin2070156/status/2129547666874937642",
+   "title": "X post by @kelvin2070156 (kelvin)",
+   "kind": "x_post",
+   "sha256": "b36d87ab4042ca43cd593acb984965f64b9639d2b52b7550231a880d10ffc766"
+  },
+  "primary-us-china-compute-export-controls": {
+   "file": "primary-us-china-compute-export-controls.txt",
+   "url": "https://clashreport.com/focus/articles/exclusive-graylin-says-no-country-can-dominate-artificial-intelligence-4jt8pbvql8f",
+   "title": "Exclusive: Graylin Says No Country Can Dominate Artificial Intelligence",
+   "kind": "primary",
+   "sha256": "f2b87a088d7057c28be83f82323f3ecc90bc79e7a1460e78d10512ffd1ab4cde"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2129346328765538772",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "cfa0eb7205d6205c2a48e69178ecabd6e3f97e9730e54a19d74b8a36120b3b03"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-06/audit/sources/2026-12-06/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "a4370ad6bde61ca046b9064df54aefdcfc0174ad6c0e77becd9224b2b6f6c873"
+  }
+ }
+}

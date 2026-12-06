@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-06",
+ "status": "ok",
+ "pipeline": "neon",
+ "model": "antigravity/gemini-4-neon",
+ "reasoning_effort": "high",
+ "system_prompt": null,
+ "editor": null,
+ "qa": null,
+ "edits_after_generation": "none (model self-revision only; published as produced)",
+ "fallback": "none (fail closed)",
+ "prompts": {
+  "episode": "Here are today's AI news reports and X threads, along with our recent aired episodes.\n\nRead today's sources and tell me where the center of gravity is, what the real arguments are, and where you land when you genuinely have a view. If a non-obvious or cross-disciplinary insight naturally jumps out, follow it—otherwise leave it alone. Clarity and honest judgment beat cleverness.\n\nWrite it as today's Daily State of AI spoken audio episode, about 700 words (roughly five minutes read aloud), without echoing recent episodes. Plain spoken text only.\n",
+  "critique": "Review this draft against the sources, recent episodes, and the goal. List the most important problems—including any thematic or structural echo of recent days—and say what to change.",
+  "revise": "Revise using the critique. Reply with only the revised episode."
+ },
+ "model_attempts": [
+  {
+   "stage": "episode",
+   "model": "antigravity/gemini-4-neon",
+   "reasoning_effort": "high",
+   "outcome": "ok",
+   "cost_usd": 0.0
+  }
+ ],
+ "words": 726,
+ "duration_seconds": 282.59,
+ "bundle_sha256": "db646884e31c5c06451870f9b110985444f791fa31ef362959f4956cdded7813",
+ "script_sha256": "56b056fb07a8acf62e72a03e32617b7cc7b00b3c16195fa6e9f94edd9a34fe8f",
+ "ethical_floor": {
+  "version": 1,
+  "checked": true,
+  "triggered": false,
+  "status": "clean",
+  "error": null,
+  "audit_runs": 1,
+  "fail_rows_reviewed": 12,
+  "audit_counts": {
+   "initial": {
+    "episode": {
+     "PASS": 15,
+     "FAIL": 9,
+     "NEEDS-HUMAN": 67,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 4,
+     "FAIL": 3,
+     "NEEDS-HUMAN": 17,
+     "ERROR": 0
+    }
+   },
+   "final": {
+    "episode": {
+     "PASS": 15,
+     "FAIL": 9,
+     "NEEDS-HUMAN": 67,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 4,
+     "FAIL": 3,
+     "NEEDS-HUMAN": 17,
+     "ERROR": 0
+    }
+   }
+  },
+  "pre_fix": null,
+  "post_fix": null,
+  "cost_usd": 0.280177,
+  "seconds": 164.0,
+  "violations": [],
+  "edits": 0
+ },
+ "material": {
+  "source": "box_material",
+  "sha256": "081ab319d93913aed6c36f124ad54fa4277280b66c0e82351dd10b0f08cdb4c8",
+  "chars": 139160
+ },
+ "audit": {
+  "gate": false,
+  "status": "ran before TTS (ethical floor check)"
+ }
+}
