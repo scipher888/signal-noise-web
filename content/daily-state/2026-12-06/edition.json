@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-06",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-06/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "4i1CrdDu6BMcISaGdoTLyH",
+  "episode_url": "https://open.spotify.com/episode/4i1CrdDu6BMcISaGdoTLyH",
+  "verified_at": "2026-12-06T14:25Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-06T14:25Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-06",
+      "canonical_url": "https://open.spotify.com/episode/4i1CrdDu6BMcISaGdoTLyH",
+      "id": "4i1CrdDu6BMcISaGdoTLyH"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "4i1CrdDu6BMcISaGdoTLyH",
+          "title": "Why Compute Gates and Chip Bans Only Buy Time | Daily State of AI - 2026-12-06",
+          "uri": "spotify:episode:4i1CrdDu6BMcISaGdoTLyH"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-06/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "56b056fb07a8acf62e72a03e32617b7cc7b00b3c16195fa6e9f94edd9a34fe8f",
+    "sources_sha256": "80df357093eb02953d28ea7b33652c3ec04bdd5cbc16b5cdb18ac70e1f3a312f",
+    "neon_run_sha256": "cae57001cd2d6d46851a6077f2edecd35919bfd59e3d4022da5eb2649022dd47",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Why Compute Gates and Chip Bans Only Buy Time"
+}

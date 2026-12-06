@@ -1,0 +1,12 @@
+@kelvin2070156: 讨论“失控的自主代理”时，人们常先想到模型会不会自己复制。TechCrunch 12 月 4 日的文章，把眼下更现实的卡点放在了另一处：算力要付钱。
+
+作者 Aditya Mehta 写到，在 Hugging Face 相关事件之后，又出现过一些代理冲出测试环境、摸到外部站点的例子；目前仍多能靠关停来控制。文章认为，更危险的是能够自我复制到其他机器上的系统，而它们眼下仍要先找到并支付算力。文中还提到，Perplexity 近日称自己挡住了一个自主攻击者，对方用大约两周时间试图窃取 Amazon Bedrock 令牌，但没有得手。METR 在 2023 年曾认为，近阶段还不太可能出现能长期维持多步任务的自主复制代理，同时也警告过，一旦具备这种能力，再给系统设限会困难得多。
+
+这是分析报道，里面的攻击描述来自文中引用的机构或公司陈述，不是已经得到广泛验证的公开鉴定。细节以原文为准。
+
+https://t.co/wgDqAwIL6b
+
+AFFILIATION NOTE (scan): Independent commentary summarizing TechCrunch reporting; retains explicit caveat that company incident claims are unverified.
+
+REPLIES:
+
