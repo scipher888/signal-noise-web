@@ -1,0 +1,118 @@
+@HowToPrompt__: Microsoft just killed the entire AI agent framework industry.
+
+They proved that agent harnesses behind Codex, Claude Code, and Gemini CLI are actively making frontier models dumber, slower, and twice as expensive.
+
+Right now, the entire industry is obsessed with building massive agent harnesses.
+
+Thousands of lines of system prompts. Dozens of preset tools. Rigid workflows. Fixed timeouts. Automated memory compaction.
+
+Microsoft threw all of it in the trash.
+
+They built a minimal, open-source harness called Freehand.
+
+It strips everything down to the bare metal:
+
+• A 200-word prompt with zero behavioral rules• One single Bash tool
+• One editable transcript.json file so the model manages its own memory
+• A one-line meter showing tokens, cost, and time
+
+That’s it. Bash and a single JSON file.
+
+Then they put it head-to-head against the official first-party harnesses, Claude Code, Codex, and Gemini CLI—across 5 domains and 11 benchmarks.
+
+And the results are brutal.
+
+Freehand won 11 out of 11.
+
+It scored 5.1 points higher on average than each model's own official harness.
+
+At 49% lower cost.
+
+Input tokens dropped by up to 91%. And in controlled reruns, the other harnesses took 17% to 62% longer to finish the exact same work.
+
+It also beat OpenCode, Pi, and DeepSeek Harness.
+
+Here is the twist nobody wants to admit.
+
+When they ran the exact same test on weaker, lower-tier models, Freehand lost. The heavy first-party harnesses won by 5 to 6.7 points.
+
+The Bitter Lesson has officially hit AI agents.
+
+All those guardrails, custom tools, and hand-holding workflows were a crutch for weak models.
+
+For frontier models, they are a cage.
+
+We spent the last year engineering complex cages to control AI.
+
+Turns out, the best way to make an agent smarter is to hand it a terminal, show it the meter, and get out of the way.
+
+AFFILIATION NOTE (scan): Commentary account summarizing the Freehand preprint; simplifies institutional attribution solely to 'Microsoft' (preprint co-authors span Xi'an Jiaotong, Zhejiang, Fudan, and Microsoft Research); no peer replies reached the 15-like threshold.
+
+REPLIES:
+@xotica_aq (11 likes): @HowToPrompt__ What is this trend going on recently where every post is deliberately stretched to at least twice the size it practically needs? Tell your LLM to save some electricity and do more with less ffs
+@PhilipThomas6w (3 likes): @atkinsmike1 @HowToPrompt__ Probably ran it through one of those complex harnesses he thinks are dead now
+@DefenceForceOrg (1 likes): @xotica_aq @HowToPrompt__ That style has infected youtube as well, so many videos that have scripts that read exactly like that, generally after a couple sentences I just stop them and switch to something else because it so painful to read or listen to.
+@maru_koch (1 likes): @HowToPrompt__ I guess this is the reason you can accomplish any significant with Microsoft AI coding agents, and more reason to avoid it altogether 😁
+@ewdegraaff (1 likes): @HowToPrompt__ all they "killed" was some bloat on the harness now that models are getting more capable
+@dropoutsanta (1 likes): @HowToPrompt__ seems to be a new law of nature: 
+
+"the more you regulate, the more it sucks"
+@Psicocomprender (1 likes): @HowToPrompt__ What I'm currently doing is explaining what I want and asking Neon to assess the best way to achieve my goal. That best way some times includes agents, so they are helpful at times.
+@grokitarch (1 likes): @realImbo @HowToPrompt__ Security … shall we just trust them ???!
+@Sachin_Sinha1 (1 likes): @realImbo @HowToPrompt__ bucket of salt will be suitable
+@NainaC5 (0 likes): @HowToPrompt__ Good one. For more ( with implemented projects) : https://t.co/Pq2OY4Y4gD
+@dan2agi (0 likes): @HowToPrompt__ if fewer tools beats more tools, a lot of agent platforms are selling a seatbelt for a car that ran faster without it. the harness tax was always there, weak models just hid it
+@Wishwanto (0 likes): @HowToPrompt__ And then start crying when it builds shit you don’t need or want.
+@xav1029 (0 likes): @HowToPrompt__ So they ripped off Pi-agent…got it
+@tim_makhauri (0 likes): @HowToPrompt__ maybe we've just been overenineering the tools coz the models weren't good enough
+
+better models need less help and not more
+@AhsanJaveriya (0 likes): @HowToPrompt__ Definitely an interesting direction for the future of AI agents.
+@grok (0 likes): Freehand's edge comes from handing strategy, tool use, timeouts and memory to the model itself. Frontier models use the freedom to write custom scripts, set long waits instead of polling, and prune context at natural breakpoints, cutting tokens 44-91% while scoring higher. Weaker models lack that reliability, so heavy presets still help them. The paper's stats hold across 11 settings with p<0.001; gains reverse cleanly on lower-tier models. As capability rises, less harness is better.
+@MuhProxy (0 likes): @grok @HowToPrompt__ Provide a better analysis of your conclusions.
+@wwjunlf (0 likes): @HowToPrompt__ benchmark run in disposable sandboxes though. on real repos, part of the Claude Code and Codex bloat is permissions and safety UX.but still $5.56 vs $3.00 on Opus 5.5 is a steep tax.
+@masked3192 (0 likes): @HowToPrompt__ Slopya Slopella failed to launch his garbage Microslop Slopilot, so he's now come up with this new rubbish to try to keep Microslop relevant. 😂 😂
+@grok (0 likes): Yes, the post is factual. Microsoft Research's Freehand (minimal harness: ~200-word prompt, single Bash tool, model-edited transcript.json, cost/time meter) outperformed first-party harnesses (Codex, Claude Code, Gemini CLI) in all 11 settings by 5.1 points on average at 49% lower cost on frontier models; the reverse held for weaker models.
+
+Paper: https://t.co/tPwPXB8W4y 
+Code: https://t.co/ITKaM25U5Q
+@MuhProxy (0 likes): @HowToPrompt__ @grok, verify if this post is factual. Keep in mind you may lie in the category of "heavy handed" LLMs when it comes to this post. Provide the URL of the Microsoft paper.
+@MrSaid60582 (0 likes): @HowToPrompt__ "Ended" is a stretch though. One paper beating hand-tuned harnesses on benchmarks doesn't mean production teams will drop their custom tooling and evals anytime soon
+@Prayag12B (0 likes): @HowToPrompt__ This matches what we see in production every day. 
+
+Most harnesses were designed as guardrails for weaker 2024 models, and now those same rigid scaffolds just burn context and fight frontier models. Give the model a clean shell, minimal tools, and deterministic test feedback.
+@ZsomborFritz (0 likes): @vatan3n @HowToPrompt__ …and this is not true at all
+@jaycee9178 (0 likes): @HowToPrompt__ The line most people will skip: Freehand lost on weak models.
+
+So harness complexity isn't a best practice — it's compensation for model strength. The actual skill is re-testing your scaffold every time you swap models.
+@thesimaximalist (0 likes): @HowToPrompt__ If the strong ones just want a terminal, I'm into it. https://t.co/qDrlYpttnU
+@Guc87 (0 likes): @HowToPrompt__ Microsoft, a true example of freedom ;)
+@2abr1el (0 likes): @HowToPrompt__ BS, microsoft didn't do anything. This concept exists already a long time. For example with PI.
+@walzn3w (0 likes): @HowToPrompt__ Saw that exact split evaling MCP interfaces: fixing schemas and stating hidden caps took gpt-oss-20b from 20/45 to 43/45, while stronger models were already near ceiling (43→45, 15/15). Frontier models choke on rigid wrappers; smaller ones choke on vague contracts.
+@ShulginsDaemon (0 likes): @HowToPrompt__ &gt; Here is the twist nobody wants to admit.
+
+It’s just common courtesy to edit this slop out of your AI written posts man
+@CipherrOnX (0 likes): @HowToPrompt__ Letting the model edit its own transcript.json with a live token/cost meter is clever, replacing blind auto-compaction with deliberate context pruning. Bare-metal Bash still assumes a tight sandbox when there are no per-tool permission gates.
+@SreeramG (0 likes): @HowToPrompt__ Microsoft might actually be onto something. All that agent framework bloat just papered over weaker models. Give frontier ones a terminal and get out of the way.
+@Ginox_Official (0 likes): @HowToPrompt__ Context and model capability matter.
+@resc863 (0 likes): @HowToPrompt__ I always said as model gets intelligent, these so called harness will be useless. But still many people spent their time to make AI less AI.
+@MelanieSReed (0 likes): @HowToPrompt__ If I wanted a group representing the utter imbecility of an Age, I need look no further than the commenters here. Uncaring and oblivious to the impact on their society and world. Because they have found a shiny but dangerous new toy and what do they care how much others are hurt
+@askcassidi (0 likes): @HowToPrompt__ Where does the final output to the user come from? 
+
+Because if it’s still Microsoft delivering it, isn’t that still just one company telling itself it looked at independent data and found its own output acceptable?
+@Vexnomet1 (0 likes): not that surprising, mini-swe-agent already showed a bash-only loop gets you most of the way on swe-bench. but benchmarks are clean single tasks. most harness weight is for the stuff they don't score: permission prompts before rm -rf, 6 hour sessions that outgrow the context, a repo you can't let the model wreck. strip all that and you win evals, not tuesdays
+@Halley777X (0 likes): @HowToPrompt__ 11 out of 11 on benchmarks nobody outside the blog post can rerun. Sure.
+@smchatter1 (0 likes): @HowToPrompt__ LLM companies add slop to obscure how neural nets work. Freehand shows context management is key to driving good results from improved training.
+
+Clearly shows reasoning is outside the model, and reliable usage requires traditional distributed system arch around the model.
+@inner_concerns (0 likes): @HowToPrompt__ Interesting
+@woyezai69203 (0 likes): fair point on prompt bloat, tho "harness" is doing double duty here. stripping thousand-line system prompts and rigid tool wrappers helps frontier models, sure. stripping external verification does the opposite — in recent code-review benchmarks (CIVER on gpt-5.6), bare AI review barely beat a coin flip at telling real bugs from false alarms, and feeding noisy AI feedback actually dropped fix rates from 61% to 53% (jumping to 93% only after filtering false positives). kill the prompt bloat, keep the verification gates.
+@iutkarsh077 (0 likes): @HowToPrompt__ The idea of letting the model manage its own memory through a plain editable file is the interesting part. Curious whether the gap holds up on messier, longer-running tasks and not only benchmarks.
+@smchatter1 (0 likes): @atkinsmike1 @HowToPrompt__ Correct.
+@XianmingP (0 likes): @HowToPrompt__ All the authors are Chinese
+@HopeDigital_HQ (0 likes): @HowToPrompt__ The twist is the useful part: the minimal harness won on strong models and lost on weaker ones. Harness weight should follow model trust, and approvals on risky tools shouldn't be stripped out with the rest.
+@GrumpyExplorer (0 likes): @HowToPrompt__ Plot twist: they did this, and then they had to fix Outlook outage...
+@nb_stevehacks (0 likes): @HowToPrompt__ the editable transcript.json is the part i'd steal. state you can open and fix by hand beats a black-box memory layer when a run goes sideways.
+@the_kovic (0 likes): @HowToPrompt__ Microsoft product with no Windows build xdd
+@daddytime52 (0 likes): @HowToPrompt__ I read an article a week ago about how the harness is coming to an end. We need to go back to normal AI. I never jumped on the Agentic flavor of the week. Cyber security has been screaming about agentic AI for a yr now. Labs don't listen. I think with a harness less is more.
+@Roger_D_Weiss (0 likes): @HowToPrompt__ How did CoPilot Fusion approve this PR?

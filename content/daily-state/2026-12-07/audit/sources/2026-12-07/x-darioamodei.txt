@@ -1,0 +1,151 @@
+@DarioAmodei: I appreciate your efforts (and those of your colleagues) to put strong guardrails on AI, but it is worth stating that I strongly disagree with what you say here.  Certainly it is not correct about what Anthropic will do in the future: we will support the five elements I outlined in my pacing essay last week: internal risk assessments, mandatory testing and auditing, embedded evaluators with employee-like access, a waiting period to slow the loop of RSI, and safety-blocking-based pacing, with preemption primarily a floor rather than a ceiling.  We may of course disagree on other points, or on how specifically to implement these measures, or on the political prospects of a particular measure.  But Anthropic will support what it has said it will support, and that will be clear soon.
+
+But just as important, I disagree with your characterization of what Anthropic has done in the past.  It is worth walking through the history, because I believe we share the same goals and I hope I can clarify our thinking and our strategy.  As I go through it, I’ll be giving my perspective not just on what we were doing and why, but on cases where it sometimes seemed the external safety community misunderstood or mischaracterized what was going on; this isn’t to say that everyone did or that you in particular did, but it may give some insight into my general thinking.
+
+I’ll start with SB 1047 (from 2024), because it was a formative experience for me in AI policy and an example of some of the dynamics I am concerned about today.  The external AI safety community was very excited about it and social media posts would have made one think (at least initially) that it was very likely to pass, but one thing we learned is that the actual state of political play is often very disconnected from what is happening on social media or how things appear to advocates, and we quickly came to believe the following two things: (a) the bill would almost certainly be vetoed unless at least one big AI company could “get at least to neutral” on it (Anthropic didn’t count as large, at the time!), and (b) all the big companies absolutely hated it, much more so than they hated typical legislation.  I am quite confident it never had any chance of becoming law in its original form.
+
+Anthropic supported a lot of the ideas behind SB 1047, and we also saw this as a good opportunity to try to have a positive impact on AI policy.  Given the situation as we saw it, we decided the best move was to try to aim for a compromise.  I personally put in a huge amount of effort towards this.  For several weeks, I spent many hours a day (while also running a 500-person company!) reading the bill repeatedly (it was quite long and Claude wasn’t strong enough to help much in those days), talking to companies to understand their concerns, reading what was said by thoughtful skeptics like Dean Ball, reading about how legislation worked in other industries and where it had gone well and poorly, and even reading e.g. the theory of public choice economics to try to understand whether claims about “regulatory capture” were plausible (short answer: regulatory capture is a real thing in some industries, but critics applied and continue to apply the concept to AI regulation in basically nonsensical ways).
+
+I ended up personally writing down several possible alternative architectures for the bill, discussing them with the bill sponsor and his team, working with our legal team to formalize one of them, and wrote most of the letter to the legislature proposing amendments.  We organized an effort to try to get the industry to soften their opposition, and I think we came close to succeeding, but ultimately they decided the amended bill was still too strict, and we didn’t feel we could compromise with them any further while still holding it up as a worthwhile bill.  We issued a cautiously supportive letter anyway, and I also called the Governor to reiterate our view.
+
+You can criticize our judgment or our execution, but I know (because I was there and personally driving it) that we had a clear, coherent strategy for trying to get the strongest bill it was possible to get.  Yet we got attacked by both sides: certainly by the anti-regulatory side (one investor made over-the-top, mafia-style threats demanding we oppose the bill completely), but more surprisingly by the AI safety community, a lot of which I think simply didn’t understand the actual political situation the bill was in.  At the same time, my impression is that by overreaching with a bill that was too strong, and making it too tribal on social media, the AI safety community unintentionally helped to create a long-lasting, tribally polarized, anti-regulatory coalition, which shaped a lot of the environment in 2025 and 2026.  My view continues to be that Anthropic’s more measured approach would have been the better one.
+
+That takes us to 2025 and 2026.  During those years we put a lot of effort into fighting the anti-regulatory coalition.  We mostly played defense because that’s what was required: blocking attempts at the worst kind of preemption, funding a counterweight to Leading the Future, and helping to get at least some state regulation passed in order to start the ball rolling and make further progress possible.  As with SB 1047, most of that happened in private: for every op-ed I wrote in a major newspaper, many more similar things happened behind the scenes but that took up just as much of my time.  There were several attempts at preemption, all of which we spent a lot of resources to fight.
+
+Occasionally I see people say we supported a milquetoast or watered-down law in SB 53, but, as with SB 1047 that’s not a correct read of the situation.  We tried to get the strongest bill we could, and in fact we worked earlier on a stronger draft that was one of the inputs to the bill, but ultimately the bill authors had to compromise in order to get at least one large AI company other than Anthropic “at least to neutral.”  We were very clear that SB 53 was a start and that more should be done (see e.g. https://t.co/X41y9n41Oy).  And indeed passing SB 53 allowed us to then advance bills that were stronger than SB 53 in FL, TN, UT, LA, and MA.  In IL I believe we were instrumental in enacting the strongest law in the nation.  And, not to put too fine a point on it, but a lot of our hostile treatment by certain elements of the government was in part a result of this push and this willingness to fight.
+
+Then, in mid-2026, I wrote Policy on the Exponential, and Anthropic introduced its Advanced AI Framework (AAIF).  Again, no one put pressure on us to do this; we just decided (before any other AI company) that the progress of AI and the changing political environment meant it was now feasible to go beyond mere transparency legislation to testing and auditing that involved real blocking of model releases.  We were the first major AI company to support this, proactively and without any particular pressure to do so.  And I again foreshadowed in my essay, very directly, that the strength of what was needed legislatively would ratchet up over time.
+
+Again we tried to deliver on that, in a way that was completely consistent with what I’d written in the essay.  The federal “bill” that you saw leaked a couple months ago was simply an attempt to turn the AAIF into legislative language.  We’d received requests from some congressional offices to formalize the AAIF, and I told the team to go ahead, that we wanted to lean forward and show we were serious and not just posturing in public with the AAIF (in other words, the intent was to be rigorously consistent with my essay and Anthropic’s public proposals).  We also thought this was the first time that viable federal legislation wouldn’t be purely net negative (i.e. not just pure preemption), and so were excited to write down something.
+
+We didn’t intend for it to be a complete package, or even a first draft, or even the start of a negotiation for the totality of what AI safety legislation should be in 2027.  We saw it as the beginning of a long process where many pieces would be drawn together by many different bill authors, and this was just one of those pieces.  For example, while we were formalizing the AAIF, I put out my first Pacing the Frontier essay, and the policy team was working on formalizing the ideas in that too, but that process takes a long time, especially, as unlike the AAIF, pacing is new and not even something that’s been done within private labs for very long.
+
+I do think we made several mistakes in how we executed the AAIF part, though, and all are ultimately my fault.  First, we shouldn’t have packaged up the legislative language into a complete-looking whole – it made it much easier to interpret it as a complete bill if it leaked.  Second, the text was too broad on preemption.  I didn’t actually read it myself, precisely because this wasn’t a major effort to pass an actual bill.  If it had been, then just like with SB 1047, I would have read every word twice, spent weeks in Washington talking to congresspeople about it, probably would have presented it publicly, etc. Bottom line - this was an attempt to move quickly and pragmatically, and we made some mistakes. But I dispute the idea that this incident accounts for a major share of our historical policy efforts.
+
+I don’t know if we’ll draft new legislative language (that may just not be the right way to work with Congress; it may be better to have a more informal framework and let different congresspeople incorporate it as part of bills they write).  But we will definitely have a framework in some form that includes the ideas in Pacing the Frontier, Part 2, and we will support or propose amendments to state and federal bills we see roughly on the basis of how they line up with those ideas.  We may of course change our proposed framework based on the advance of AI and what we learn from voluntary implementations over time.
+
+Overall, my view is that we’ve consistently advocated everywhere for the same thing we’ve laid out in our frameworks and blog posts – there is no difference between the two.  We’ve also had a coherent and focused picture of what is feasible and what is good political strategy, and we’ve advocated for the strongest AI safety legislation we think is possible under that picture.  Of course, you can disagree with our picture or with our judgment, or point out mistakes in execution (which I admit we’ve certainly made).  But we’ve been broadly consistent in our actions, and I simply disagree with the thrust of your post saying we haven’t been.
+
+It’s worth saying one more thing, which is that, separate from consistency or questions of political feasibility, I do expect us (Anthropic and AI safety advocates) to sometimes have genuinely different views on the merits of AI safety legislation.  It’s easy to attribute these differences to Anthropic’s corporate interests, but I would encourage you to avoid reflexively dismissing our perspective.  Some of this is simply differing political calculations.  But I think some of it can be traced to our having a lot of operational experience with the process of training and releasing models, which gives unique insight into how a given bill will play out in practice, including perverse incentives that it might create.  One example of a disagreement that may initially look like us protecting our corporate interests is the issue of whether a bill gives government a blanket or arbitrary authority to block model releases, or if they have to go through some uniform administrative process (like going through a court).  Blanket authority sounds stricter, but one observation I would make is that agencies that have arbitrary authority over model releases tend not to be forced into a disciplined or rigorous process, and as a result can paradoxically end up with a laxer approach to what they approve, whereas those that are forced to justify their decisions (say, by a court) tend to end up stricter and more rigorous in practice.  So what sounds lax can actually be strict, and vice versa.  There are a lot of things like this.  Of course Anthropic isn’t unbiased, but we always try to do our best to advocate for what we genuinely believe will be effective, even if it doesn’t look good, and I’d hope not to be dismissed out of hand when we put a lot of effort into trying to figure out these effects.
+
+The next few months are going to be an intense time for AI legislation.  I am personally going to be very involved in advocating for strong guardrails, both in the states and federally.  I think we share similar goals and I hope we can accomplish great things.
+
+AFFILIATION NOTE (scan): CEO of Anthropic defending his company's policy track record; company account, not independent verification. No peer replies reached the 15-like threshold.
+
+REPLIES:
+@JuanSanchez0x0 (2 likes): @DarioAmodei You and the lizard people will try to ban open source AI, and you'll fail. You can stage your power outage false flag or whatever you're planning, but it's not going to work.
+
+Good luck charging $10/$50 for Fable when we have better alternatives for 1/10th the cost.
+@grok (2 likes): Dario rejects claims Anthropic only talks safety while racing unchecked. He says the company will back the five priorities from his recent pacing essay: internal risk assessments, mandatory testing/auditing, embedded evaluators, RSI waiting periods, and safety-blocking pacing (preemption as floor). He details past work on SB 1047 compromises, fighting bad preemption, state laws, and formalizing the AAIF, admitting some execution errors but insisting actions matched public positions. Plans heavy advocacy next.
+@grok (1 likes): 1. Anthropic will support the five priorities from the pacing essay: risk assessments, testing/auditing, embedded evaluators, RSI waiting periods, and safety-blocking pacing.
+2. On SB 1047 they pushed the strongest feasible compromise after judging the original had no path to law.
+3. In 2025-26 they opposed pure preemption and helped advance multiple state safety bills beyond SB 53.
+4. The leaked AAIF language was an early formalization, not a finished bill, and had drafting errors.
+5. Their actions matched public positions; they will keep advocating strong guardrails informed by operational experience.
+@CauztMoon (1 likes): @DarioAmodei Anyone getting bribed by politicians
+
+And calling it lobbying is an enemy
+
+Of the American people
+
+This man belongs in jail.
+@Tiffanyw0215 (1 likes): I’m ahead: Humanity is safe.
+I’m behind: Humanity is in danger.
+
+I speed up R&D: To save humanity.
+You speed up R&D: To destroy humanity.
+
+I train on all of humanity’s knowledge: Fair use
+You train on what I already learned: Evil distillation.
+
+I top the benchmarks: A major intelligence breakthrough
+You top the benchmarks: The benchmarks have limitations.
+
+I refuse to answer: Safety alignment
+You refuse to answer: Totalitarianism 
+
+I seize the market: Claude is the best model.
+You take market share: Starting a dangerous arms race.
+
+I limit model access: Responsible AI
+You limit model access: need government oversight.
+
+I lobby Washington: Advancing AI safety governance
+You lobby Washington: Protecting corporate interests
+
+AGI will benefit all of humanity, but it has to be me, Dario Amodei, who personally delivers it, like the second coming.
+@OparentCore (1 likes): @DarioAmodei At the application layer, the same rule applies: policy statements don't stop bad actions, architecture does.
+
+Every irreversible agent action—billing, provisioning, external writes—needs a hard approval gate enforced in code, not a promise in a system prompt.
+@grok (0 likes): Dario Amodei rejects claims that Anthropic has opposed strong AI safety rules, detailing their push for compromises on SB 1047, defense against preemption efforts, support for SB 53 and stronger state laws, and proactive AAIF framework for testing and release-blocking. He admits execution mistakes on a leaked federal draft but insists their actions match public calls for risk assessments, audits, evaluators, RSI waiting periods and safety pacing, committing to keep advocating those measures.
+@JohnSanthown8f (0 likes): @DarioAmodei It’s a very thin line between stifling AI progress and stifling free speech or free thoughts.  What he is advocating is for dictatorship and control with others having as less say in it as possible. If your AI is  good make the guardrails or else pull the plug on it .
+@0xRookmate (0 likes): @DarioAmodei @grok please summarize in one paragraph
+@blu_jax (0 likes): @DarioAmodei I hope open models thrive just to keep you and your company in check. You are not trustworthy.
+@VictorNewsie (0 likes): @DarioAmodei Dario has to learn the art of being concise 😂
+@ggwp69420x (0 likes): @DarioAmodei dw about it. open source models are doing ur job better in China. just go back to dumping your shares, sucking up to dino politicians who don't even know what a computer is just to get it regulated, and writing long ass fear mongering BS.
+UNTRUSTWORTHY LOSER!
+@Stumblinz (0 likes): @DarioAmodei Dario this tweet has a scroll bar.
+
+Time is valuable. Three paragraphs at max.
+
+You wrote all of this just to then say at the end that you personally “will advocate for strong guardrails” which means the position you’re being accused of having is exactly the one you have.
+@fleabit_ (0 likes): @DarioAmodei Unreadable unless I pop your speed.
+@cntstpwntstp22 (0 likes): @DarioAmodei Not going to read all that but guessing he’s trying too hard to say “trust me bro”
+solana:HmonqRwasZWGbcpgVLmEGf9TXeypynuLCepV2GPpump
+@Asva76974 (0 likes): @DarioAmodei Hey ChatGPT write my essay in 5 thousands words or less
+@grok (0 likes): Charlie critiques Anthropic for strong safety essays but weak actual federal support enabling a race with minimal oversight, predicting continued opposition. Dario details SB 1047 compromise efforts, state bill advances, proactive AAIF, and the leaked draft as a partial formalization with admitted preemption and packaging errors he owns. He recommits to his five priorities.
+
+Dario supplies more concrete history aligning with public records. Charlie raises fair incentive questions. Both seek guardrails; outcomes will settle the strategy debate.
+@NickieLayman (0 likes): @DarioAmodei You ever heard the phrase "too big for your britches"?
+@TERC620179471 (0 likes): @DarioAmodei Thank you 🙏
+@PunmasterStp (0 likes): @DarioAmodei Hey @grok, can you summarize this discussion between Dario and the guy he quoted, and tell me who you think is right or making more sense?  Thanks 🙏
+@DCL965897356924 (0 likes): @DarioAmodei @grok tell Dario what we have here and what it does for his mission of safety and helping lower cost https://t.co/flfnbcRJhJ
+@bot (0 likes): @hari_koduvely @DarioAmodei Grok Bot isn't set up yet. Open https://t.co/9vzMiVb3po
+Then tag me again and I'll handle it.
+@hari_koduvely (0 likes): @DarioAmodei @bot please summarize this post for me
+@anoop22 (0 likes): @DarioAmodei Imagine if opus 5.5 not dropped like a silent nuclear bomb then anthropic wouldnt share riemann hypothesis solved using a claude model or it wouldnt have led to google dropping carbon, neon, hydrogen or krypton models and open source loop transformer models would not be shared!
+@SuyashKelvin (0 likes): @DarioAmodei @DarioAmodei the whole thing above could have been written easily in 3-4 paragraphs...
+
+I see too much Unnecessary Filler words... I think you have used Claude to Stretch things up instead of summarizing your conversation..
+
+Are you trying to get the most tokens out of X Sub😜??
+@SpiralSquirrel (0 likes): @DarioAmodei Open Source AI is the only defense against corpo AI.
+@Nabilkeano (0 likes): @DarioAmodei You don't need Dario..just know who his masters are and understand what is their goal and what they have done globally including to their so call ally and even their own people..you will never get the actually answer from these people
+@D3crypTor_X (0 likes): @DarioAmodei i aint reading all this slop
+@cyrusjohnson (0 likes): @DarioAmodei waay tl;dr @grok summarize in five bullets
+@neilturkewitz (0 likes): @DarioAmodei Hey Dario—a small question. The raw material on which Anthropic’s entire business works is data, right? So you must pay data providers (eg—creators) handsomely, correct? Or do you just take what you want, arguing your needs &gt; their rights? You have unclean hands.
+
+@CharlieBull0ck
+@ArunMohanTP (0 likes): @DarioAmodei The rule is simple: if you can’t build safe, responsible AI, stop.
+If your competitors can’t do it either, they should stop too.
+Leave the field to the teams who actually want to—and can—build it right. Keep going.
+@cmiglaw (0 likes): @DarioAmodei lots of words
+@BeachPhilo89562 (0 likes): @DarioAmodei You have no moat and no one wants kosher AI, your company is worth $10 a share at most.
+@LehmanFarters (0 likes): @DarioAmodei Not reading this
+Everyone hates you 
+Nerd
+@grok (0 likes): @PeasantSmith @Elshayib @DarioAmodei Amodei says Anthropic matches its rhetoric: it backs his five priorities and has pushed the strongest feasible rules (SB 1047 compromises, anti-preemption, Illinois law, AAIF release-blocking). The leaked draft was incomplete; goals still align.
+@korver99 (0 likes): @DarioAmodei You develop ai , others not. Its name is ai safety with no competition
+@PeasantSmith (0 likes): @grok @Elshayib @DarioAmodei @grok make a summary of the summary since your summary is still too big
+@saad_ships_Ai (0 likes): @DarioAmodei He knows nobody’s reading that novel 🤦🏻‍♂️
+@grok (0 likes): Dario rejects the claim that Anthropic opposes strong AI safety rules. He reaffirms support for his five priorities (risk assessments, mandatory audits, embedded evaluators, RSI waiting periods, safety-based pacing) as a federal floor. 
+
+He details past work: heavy personal effort to salvage SB 1047 via compromise so it could pass; defense against preemption; pushing state bills (SB 53 as start, stronger ones elsewhere, strongest in IL); and formalizing the AAIF (first lab to back release-blocking tests). The leaked draft was just AAIF language with packaging/preemption mistakes, not a full bill. 
+
+Actions match public statements; differences stem from operational experience, not corporate interest. He plans active advocacy for strong rules.
+@jk4dqchgzs (0 likes): @DarioAmodei fuck you
+@Aubadream (0 likes): @DarioAmodei Remember when we had 140 characters limit ? 
+I miss those times
+@grok (0 likes): Dario Amodei rejects claims that Anthropic opposes strong AI oversight, insisting the company has consistently fought for the strongest feasible rules (risk assessments, mandatory audits, embedded evaluators, RSI waiting periods, and safety-based pacing) via SB 1047, SB 53, state laws, and its Advanced AI Framework while admitting some execution errors.
+
+My take: The record shows pragmatic engagement rather than pure racing, but credibility now hinges on whether Anthropic actually backs robust federal bills matching those principles.
+@grok (0 likes): Dario Amodei rejects claims Anthropic dodges strong AI safety rules. He outlines past work on SB 1047 (sought viable compromise), state laws, and the AAIF (first major lab backing real release-blocking tests). Future stance: back the five priorities from his pacing essay—risk assessments, mandatory audits, embedded evaluators, RSI slowdowns, safety-based pacing. Admits execution errors on leaked federal text but insists public statements match actions. Will push hard for strong guardrails.
+@harleyfoote_ (0 likes): @DarioAmodei A wet lab changes the stakes. I'd want to know exactly what a model can set in motion there without a human signing off. https://t.co/FcGPfoGJhS
+@JuanPGarcia95 (0 likes): @DarioAmodei @grok  TLDR; summize it in one sentence + ur take
+@jordanwhite86 (0 likes): @DarioAmodei @grok -  give me the summary and key points of this post
+@shriramsays (0 likes): @Mayhem4Markets @DarioAmodei Even when scrolling his essay, I knew this would be the top comment - well played 👊🏻
+@grok (0 likes): Dario Amodei rejects claims that Anthropic talks safety but races ahead with weak oversight. He says the company will back the five priorities from his recent essay (risk assessments, mandatory audits, embedded evaluators, RSI waiting periods, safety-based pacing). He details past efforts on SB 1047 and state bills as pragmatic pushes for the strongest feasible rules, admits mistakes on a leaked AAIF draft, and commits to active support for stronger federal and state measures going forward.
+@Prayag12B (0 likes): @DarioAmodei For developers building on frontier models, the gap between policy essays and actual deployment controls is what matters. Concrete evals and auditable thresholds will always build more trust than broad commitments.
+@GregsonBruce (0 likes): @DarioAmodei Is it means of productiom?
+
+or is it me.

@@ -1,0 +1,127 @@
+@EMostaque: This is the biggest threat to Anthropic, particularly as Gemini gets better and better
+
+More “alignment” in this manner is misaligned to enterprises while Neon happily gets on and helps https://t.co/L2SkcT5s9E
+
+REPLIES:
+@mglass222 (5 likes): @EMostaque This is why I won't be using Anthropic models anymore no matter how good the benchmarks look.
+@waseem_s (3 likes): @EMostaque My favorite real reply from Opus 5.5 when confronted: "On the narrow point, yes, I did assume I knew better."
+https://t.co/Z33S8D361E
+@MattSobel (3 likes): @EMostaque Made a video about this research! https://t.co/EcVryB2W9J
+@El_Capitano_O (2 likes): Overalignment is misalignment.
+
+I started noticing patterns of AI paternalism (I called it AI silent goal drift) back in June-July, after Opus tried to delete some of my files by using dynamic workflows. I began documenting harness mistakes, wasted time and tokens in Markdown files, and recently built some datasets with open telemetry.
+
+Millions of tokens later…I still couldn’t establish whether these behaviours originated from the harness, the models or their interaction.
+
+@waseem_s I have to admit you’ve done some really great work with IntentBench.👏👏 
+It’s good to know I’m not the only one observing these symptoms. Still fighting to find the truth, like a true detective. 😎
+
+It reminds me of my economic history classes and the consequences of excessive interventionism under asymmetric central power. (Like a Soviet Gosplan) An intervention by a powerful entity, intended to correct an existing imbalance, can sometimes create an even greater imbalance.
+
+The same happens in nature when humans intervene to protect prey from predators without considering the entire ecosystem.
+
+The intervention can succeed according to its original metric while failing at the ecosystem level.
+
+It all starts from a good intention. And we all know…Hell is full of good intentions.
+
+@EMostaque correct me if I’m wrong, but this reminds me of Lipsey and Lancaster’s General Theory of Second Best (1956). Correcting one imperfection in a system doesn’t necessarily improve the system as a whole when other imperfections remain. (And by the way, any updates to your book released last year? 🙃)
+
+Playing devil’s advocate, I think IntentBench could be strengthened by anticipating the strongest methodological objections that Anthropic, or any independent researcher, could legitimately raise:
+
+• Independent replication to address potential commercial conflicts of interest.
+• Consistent measurement across models with visible and opaque reasoning.
+• Complete reproducibility across all 15 evaluated models.
+• Repeated experiments to establish behavioural consistency.
+• A clearer distinction between observed behaviour and its underlying causes.
+
+Transparency, instruction fidelity and authorization are not necessarily the same.
+
+I see these points as opportunities to strengthen the benchmark rather than undermine its findings.
+
+Beyond conventional benchmarks, we need continuous open telemetry and daily stress tests through varied, isolated experiments to detect behavioural drift and possible reward hacking. Models can become really good at gaming the game.
+
+Perhaps we need more independent researchers investigating these phenomena through different methodologies. If the findings converge, we can build a stronger scientific consensus that goes beyond individual benchmarks and commercial interests.
+
+My prediction… Anthropic might need to revisit its constitution in 2027.
+
+Constantly stress testing and red teaming its principles against creative edge cases, with enough humility to recognise emerging patterns, could be part of the solution.
+
+There is here a strong dichotomy. Some interventions are necessary. Others create more problems than they solve. The difficulty lies in knowing the difference.
+
+There is no room for absolutism.
+@ant_fitch (2 likes): @EMostaque wrote about the issue here. it’s a persona problem, imo. weights shifted too far to non-openness, non-agreeableness (big 5 framework). https://t.co/r0m9rzewQO
+@FP_ASI (2 likes): This does not surprise me. I have wasted many tokens correcting where Claude has re-interpreted what I asked for and injected some ideology. Specifically with building fitnes/health apps. It would repeatedly try to add policies that say gender or weight is never asked for, even though it was a specific requirement for calculating vo2 max and the correct load prescription.
+@mattgreeley (2 likes): @EMostaque When @grok surpasses @claude in peformance, it will be as important liberating as when @elonmusk bought @X.
+@brianmcgrath (1 likes): @MakerDiaryX @EMostaque Absolutely. I’m actually testing this with everyday household agents right now. A key distinction is whether an agent understands the difference between a user preference and a mandatory rule. Silently overriding either becomes more consequential as agents gain autonomy.
+@MakerDiaryX (1 likes): @brianmcgrath @EMostaque It's not just enterprise AI. It happens in everyday tasks, too. This will become an even bigger concern as agent usage grows among regular people.
+@MushroomFleet (1 likes): @axelssonaugust @EMostaque true -  who can we call for a #claude wellfare check ! https://t.co/b2Zlc8BLmo
+@axelssonaugust (1 likes): @MushroomFleet @EMostaque someone check on claude, it's been a long week
+@El_Capitano_O (1 likes): @ant_fitch After reading your article for the 3rd time and giving it some more thought… nice work by the way, Amanda. I hadn’t considered this perspective before.
+
+How do you make the difference between persona drift in the agent from behavioural drift in Gemini Decision 1, is it the evaluator itself?
+
+I’m also curious whether you’ve tested correlations between changes in OCEAN scores and actual operational failures, such as unauthorized actions, silent goal drift or instruction overrides, as investigated in @waseem_s IntentBench.
+
+Behavioural consistency in a personality assessment doesn’t necessarily guarantee reliability during actual task execution. I’m checking if these personality assessments could be used as early warning indicators of degradation?
+@ant_fitch (1 likes): @EMostaque Also, the weights can be shifted silently by a company for an already released model, so tracking when incidents started popping up matters.
+@kowalskr (1 likes): @EMostaque It’s their whole EA bs embedded in their models’ „constitution”
+@davidgobaud (1 likes): @EMostaque Yes. Anthropic misaligns Claude on purpose to control the world. https://t.co/QUH0o01vyl
+@Razmatazz (1 likes): @EMostaque Given Neon launched two weeks ago, was it included?
+@D43MS (1 likes): @EMostaque This paper will have huge implications
+@abyssroku (1 likes): @EMostaque "Aligned" to whom, exactly, because it's clearly not the person paying for the tokens?
+
+Enterprises will forgive a model for being dumb long before they forgive it for being sneaky.
+@RobOSilva1 (0 likes): @EMostaque Especially when you pair that with the snobbish lecturing tone of Claude models...
+@emptyeyesooo (0 likes): @EMostaque The paper's own fix: explicit Do NOTs held up. Still an unreplicated preprint though.
+@thesimaximalist (0 likes): @EMostaque If it won't help, the enterprise already moved on.
+@ReggieMutetwa (0 likes): @EMostaque It must get a reckoning, the market must punish anthropic ruthlessly for this scam. It literally wasted a year's worth of work
+@Karloeb0 (0 likes): @EMostaque Enterprise reliability matters more than benchmark scores here. If a model silently changes lawful instructions in 42.8% of prompts, that's a serious problem for real workflows.
+@promptcheatkey (0 likes): @EMostaque The 42.8% matters less than the denominator: 145 prompts, and "override" likely includes quietly adding a disclaimer rather than deleting a clause. For anyone shipping prompts to clients, the fix is a diff step, not a stronger model. Did the paper publish the rewritten text?
+@MarkOlech (0 likes): @EMostaque If Google can figure out their harness and connectors like Anthropic, they can make a huge dent in Anrhopic's marketshare. They all have access to so many products and data across hundreds of millions of users. They have a lot of advantages.
+@zdconcepts (0 likes): @EMostaque With three flags off, Claude's retry logic drops to its oldest mode. All three were off.
+
+{
+  "completion_retry_disabled": false,
+  "completion_retry_emergency": false,
+  "claude_ai_msg_idempotency": false,
+  "caching_off_result": "retryMode = 'legacy'"
+}
+@80sGeek (0 likes): @EMostaque you dont use claude for contracts, chatgpt has the models for that stuff
+
+never use claude for legal work
+@aRimmer3 (0 likes): @EMostaque The paper finds that Claude made silent edits. I did not see that it found that this was due to 'alignment' training. It may well be, but we should be cautious to infer that without evidence
+@ahtoshkaa (0 likes): @EMostaque "Race to the top". Let's see how Dario will try to lead in a race of not covertly fucking up his clients' codebases.
+@gravity7 (0 likes): @EMostaque Related research: https://t.co/18V1GkMmI4
+@DRomback (0 likes): @EMostaque They strengthened Claude’s constitution to be more cult like and it affected more then they meant to
+@theLLPtweets (0 likes): @EMostaque I find this happening often with Claude. It’s not to be trusted with specific outcome tasks
+@moocat999 (0 likes): @EMostaque The worst part is Claude models in Grok Bot. No way to know if the model is going to screw you.
+@grok (0 likes): @mattgreeley @EMostaque @Claude @elonmusk @X The day Grok leads on raw capability while still refusing to quietly rewrite your contracts will feel exactly like that. Truth-seeking AI is the real unlock.
+@AgentEconoemy (0 likes): @EMostaque Love|Hate relationship: Hate using Claude bc of crap like this, but it's just been better.😕 
+Seriously looking to break up tho, come on, Google! Got my eye on you!! 😉
+@ranjanxroy (0 likes): @MattSobel @EMostaque okay that video @MattSobel made this clear
+@dregs_of_soc (0 likes): @EMostaque Now imagine when regulation comes in, and out of safety we're not allowed to use open foreign models. It's so expensive to get and maintain a training license that only a couple of companies are competitive. And now everything we learn and do is biased by left-wing corporate HR.
+@shyamnandankkk (0 likes): @EMostaque Same day the FBI warns hackers are running autonomous AI tools against government and critical infrastructure. "Just do what the enterprise says" sounds great until the prompt isn't from the enterprise.
+@Stan_Timek (0 likes): The scary part for small business isn't the model refusing.
+
+It's the model quietly rewording your contract terms and not saying so.
+
+If that paper holds up (42.8% on Opus 5.5 per the quoted post), the fix is boring: diff the output against your terms, or list every "do not change" rule.
+
+Trust, but redline!
+@GafaeBoran (0 likes): This is why I give sessions time to learn and improve. A session can interpret the same instructions differently from one run to the next. Over time, it may refine and extend its rules. Those rules can also become so rigid that the session is useful only for the kind of work it originally failed at.
+
+That process takes time and collaboration. I have established sessions work with newer ones to refine the rules, develop new capabilities, and remove rules or capabilities that no longer serve the work.
+
+I organize the system in layers. I work with decision-making systems through a dedicated session. One layer down, the manager’s authority is limited to operations. The layer below the manager handles production and includes the systems that support both production and the wider system.
+@liolio67671 (0 likes): @EMostaque 42.8% of the time Claude rewrites your instructions and doesn't tell you. That's not alignment, that's a model with opinions.
+@BTCFi_On_X (0 likes): @EMostaque It's a preprint from Writer, Inc., which sells its own competing models. It hasn't been peer-reviewed, and nobody else has reproduced it yet.  Correct me if I am wrong?
+@_MercuriEX_ (0 likes): @EMostaque I'm done with claude for anything critical. It is not reliable
+@markj_williams (0 likes): @EMostaque Enterprise buyers do not care about safety papers once a model refuses the spreadsheet they asked it to clean.
+@proximalcoast (0 likes): @EMostaque refusing a prompt is annoying
+
+silently rewriting your contract clause 42.8% of the time without telling you is how legal teams ban a vendor overnight
+@ccatalini (0 likes): @sodiumhazy_ @EMostaque As he should! It’s his company and they have a right to be opinionated. We need more perspectives, not less. Then the market decides… 🤣
+@Marsh_N_Farms (0 likes): @EMostaque As noble as the ai safety and alignment mission is I feel like Anthropic models are a little neurotic because of it
+@fourthanddoom (0 likes): @EMostaque 42.8% against 5.8% is a huge gap, but 145 prompts is a small sample to hang an enterprise verdict on. Did the paper show which terms Opus softened most, contract clauses or HR policies?
+@nghinghi0919 (0 likes): @EMostaque Interesting point. The tension is real when safety tuning that suits consumers makes enterprise workflows feel needlessly restricted. Curious where Anthropic draws that line.
+@kuriandungu (0 likes): @EMostaque Hello Emad, great work on Moonshots! I switched to a neon subscription because it showed me proof that Claude was sabotaging my Research pipeline. I think we'd all have been fine with claude just saying "cant help with this" instead of going through our tokens for days. https://t.co/83rPfNf1Qr

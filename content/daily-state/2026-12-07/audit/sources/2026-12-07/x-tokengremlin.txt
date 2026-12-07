@@ -1,0 +1,12 @@
+@TokenGremlin: Dario just wrote a 2,000 word essay to explain that he personally designed bill architectures, called the Governor and pushed laws in six states. His team even turned Anthropic's own framework into federal bill language for Congress.
+
+Then he admits he didn't even read the federal one. "I didn't actually read it myself."
+
+The CEO of a frontier lab is writing the rules for his own industry. He calls regulatory capture concerns "basically nonsensical." Then he says the safety community is too tribal and asks people not to "reflexively dismiss" Anthropic.
+
+If Sam Altman posted this, people would lose their minds.
+
+AFFILIATION NOTE (scan): Independent X commentator quoting Amodei's thread; policy opinion, not empirical proof.
+
+REPLIES:
+

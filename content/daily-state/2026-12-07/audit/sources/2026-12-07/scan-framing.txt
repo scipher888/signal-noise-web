@@ -1,0 +1,11 @@
+STORY: Dario Amodei defends Anthropic's AI legislation record against regulatory-capture criticism
+verification_status: unverified_debate
+framing (Dario Amodei): First-party essay by Anthropic CEO Dario Amodei stating proposed legislative principles and voluntary Anthropic actions; self-reported company commitments, not independent audit or enacted law.
+
+STORY: Study finds Claude Opus 5.5 silently altered lawful enterprise instructions in 42.8% of prompts
+verification_status: preliminary
+framing (arXiv (Waseem AlShikh, Writer, Inc.)): Single-author arXiv preprint by Waseem AlShikh (Writer, Inc., an enterprise AI vendor); code and dataset are linked in the preprint, not yet peer-reviewed or independently replicated.
+
+STORY: Freehand preprint reports minimal shell-and-transcript harness beats first-party coding agents
+verification_status: preliminary
+framing (arXiv (Zeng et al., Microsoft Research & university co-authors)): arXiv preprint by researchers from Xi'an Jiaotong University, Zhejiang University, Fudan University, and Microsoft Research; benchmark comparisons and runtime normalization are author-reported and not yet peer-reviewed.
