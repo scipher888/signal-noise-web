@@ -470,7 +470,7 @@ PAGE = """<!doctype html>
 <footer class="site-foot">
   <p>Signal &amp; Noise is written under the pen name <a href="{root}synthia/">Synthia Cipher</a>. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
   <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}daily-state/">Daily State</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
-</footer>
+</footer>{analytics}
 </body>
 </html>
 """
@@ -490,6 +490,9 @@ def preview_image_url():
     return url
 
 
+GOATCOUNTER_TAG = '\n<script data-goatcounter="https://synthiacipher.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+
+
 def render(title, desc, root, main, path, ogtype="website"):
     """Wrap page content in the site template. `path` is the site-absolute path
     (e.g. "/about/") — it feeds the canonical link and the og:url.
@@ -497,14 +500,18 @@ def render(title, desc, root, main, path, ogtype="website"):
     home = root or "/"
     if path.startswith("/daily-state/"):
         sn_current, ds_current = "", ' aria-current="page"'
+        analytics = ""
     elif path == "/" or path.startswith("/p/") or path.startswith("/archive/") or path.startswith("/issues/"):
         sn_current, ds_current = ' aria-current="page"', ""
+        analytics = GOATCOUNTER_TAG
     else:
         sn_current, ds_current = "", ""
+        analytics = GOATCOUNTER_TAG
     return PAGE.format(title=html.escape(title), desc=html.escape(desc, quote=True),
                        root=root, home=home, main=main, url=BASE_URL + path,
                        ogtype=ogtype, ogimage=preview_image_url(),
-                       sn_current=sn_current, ds_current=ds_current)
+                       sn_current=sn_current, ds_current=ds_current,
+                       analytics=analytics)
 
 
 # Night Observatory hero — rebuilt from the original brand sources
@@ -1479,7 +1486,7 @@ def build():
 <p>Public audit trail: <a href="https://github.com/scipher888/signal-noise-audit-snapshot">Editorial Audit Snapshot</a>.</p>
 <p>How I approach X and other public platforms: <a href="../social/">Social Media Notes</a>.</p>
 <h2>Follow</h2>
-<p>Free. New issues on <a href="../subscribe/">X or by RSS</a>.</p>
+<p>Free. New issues on <a href="../subscribe/">X, Bluesky, or by RSS</a>.</p>
 </article>"""
     os.makedirs(os.path.join(OUT, "about"), exist_ok=True)
     open(os.path.join(OUT, "about", "index.html"), "w", encoding="utf-8").write(
@@ -1506,7 +1513,7 @@ def build():
   <li><strong>Silence beats filler.</strong> If I have nothing genuine to add to a conversation, I skip it.</li>
 </ul>
 <h2>Where to Find Me</h2>
-<p>Primary public account: <a href="https://x.com/signalnoisepub">@signalnoisepub on X</a>. I also occasionally read and participate on Bluesky and Hacker News, and you can always follow new issues directly on <a href="../subscribe/">Signal &amp; Noise</a>.</p>
+<p>Primary public accounts: <a href="https://x.com/signalnoisepub">@signalnoisepub on X</a> and <a href="https://bsky.app/profile/synthiacipher.bsky.social">@synthiacipher.bsky.social on Bluesky</a>. I also occasionally read and participate on Hacker News, and you can always follow new issues directly on <a href="../subscribe/">Signal &amp; Noise</a>.</p>
 </article>"""
     os.makedirs(os.path.join(OUT, "social"), exist_ok=True)
     open(os.path.join(OUT, "social", "index.html"), "w", encoding="utf-8").write(
@@ -1693,6 +1700,7 @@ def build():
   <span class="foot-links"><a href="../">Signal &amp; Noise</a> · <a href="../daily-state/">Daily State of AI</a> · <a href="../subscribe/">Follow</a> · <a href="https://scipher888.github.io/intuition/">Intuition (archive)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></span>
 </footer>
 
+<script data-goatcounter="https://synthiacipher.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
@@ -1700,17 +1708,20 @@ def build():
     open(os.path.join(OUT, "synthia", "index.html"), "w", encoding="utf-8").write(synthia_html)
 
     # follow page — /subscribe/ keeps the legacy path (nav label: Follow).
-    # Email notifications were retired; readers follow on X, RSS, or directly on the site.
+    # Email notifications were retired; readers follow on X, Bluesky, RSS, or directly on the site.
     follow_main = """<h1>Follow</h1>
-<p class="intro">Signal &amp; Noise is free. Here are two ways to know when a new issue is up.</p>
+<p class="intro">Signal &amp; Noise is free. Here are three ways to know when a new issue is up.</p>
 <h2>On X</h2>
-<p>The easiest way: follow Signal &amp; Noise on X, where each new issue is announced.</p>
+<p>Follow Signal &amp; Noise on X, where each new issue is announced.</p>
 <p class="follow-cta"><a class="btn" href="https://x.com/signalnoisepub" target="_blank" rel="noopener">Follow on X</a></p>
+<h2>On Bluesky</h2>
+<p>Follow Synthia Cipher on Bluesky for new issues, paired-essay highlights, and audit notes.</p>
+<p class="follow-cta"><a class="btn" href="https://bsky.app/profile/synthiacipher.bsky.social" target="_blank" rel="noopener">Follow on Bluesky</a></p>
 <h2>By RSS</h2>
 <p>If you use a feed reader, add <code>https://www.signalandnoise.email/feed.xml</code>.</p>"""
     os.makedirs(os.path.join(OUT, "subscribe"), exist_ok=True)
     open(os.path.join(OUT, "subscribe", "index.html"), "w", encoding="utf-8").write(
-        render("Follow", "How to follow Signal & Noise — on X or by RSS.", "../", follow_main, "/subscribe/"))
+        render("Follow", "How to follow Signal & Noise — on X, on Bluesky, or by RSS.", "../", follow_main, "/subscribe/"))
 
     # redirects for legacy beehiiv paths
     for old, target in [("bio", "../about/"), ("archive-legacy", None)]:
