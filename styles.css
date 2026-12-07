@@ -338,6 +338,7 @@ p.note {
 .project-card.project-ai { border-left-color: #0d9488; }
 .project-card.project-sports { border-left-color: #d97706; }
 .project-card.project-math { border-left-color: #4f46e5; }
+.project-card.project-hollis { border-left-color: #c89b54; }
 .project-card.project-archive { border-left-color: var(--muted); background: rgba(255, 253, 248, 0.65); }
 .project-top {
   display: flex;
@@ -539,4 +540,153 @@ body.theme-daily-state .site-foot a {
 }
 body.theme-daily-state .site-foot a:hover {
   color: #0f766e;
+}
+
+/* James Hollis Video Essay (/projects/hollis/) — dark obsidian, warm parchment ivory,
+   and aged amber-gold screening room matching the film's palette. */
+html:has(body.theme-hollis) {
+  background: #090a0d;
+}
+body.theme-hollis {
+  --paper: #090a0d;
+  --paper-bright: #12141b;
+  --ink: #ede6d6;
+  --ink-soft: #cbc3b3;
+  --muted: #8b93a1;
+  --line: rgba(237, 230, 214, 0.14);
+  --navy: #c89b54;
+  --sun: #c89b54;
+  max-width: 820px;
+  background: radial-gradient(ellipse at 50% 0%, #151822 0%, #090a0d 62%);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+body.theme-hollis a {
+  color: #e4bd7a;
+  text-decoration-color: rgba(200, 155, 84, 0.4);
+}
+body.theme-hollis a:hover {
+  color: #f3d295;
+  text-decoration-color: #c89b54;
+}
+body.theme-hollis .masthead {
+  color: var(--ink);
+}
+body.theme-hollis .masthead .mark circle:first-child { stroke: #ede6d6; }
+body.theme-hollis .masthead .mark circle:nth-child(2) { fill: #c89b54; }
+body.theme-hollis .masthead .mark circle:nth-child(3) { fill: #ede6d6; }
+body.theme-hollis .masthead-sep {
+  color: rgba(237, 230, 214, 0.25);
+}
+body.theme-hollis .site-head nav a {
+  color: var(--muted);
+}
+body.theme-hollis .site-head nav a:hover {
+  color: var(--ink);
+}
+body.theme-hollis .hollis-back {
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  margin: 0 0 1.25rem;
+}
+body.theme-hollis .kicker {
+  color: #c89b54;
+  font-weight: 600;
+}
+body.theme-hollis h1 {
+  font-size: 2.3rem;
+  letter-spacing: -0.01em;
+  color: #f5efe2;
+}
+body.theme-hollis h2 {
+  font-size: 1.3rem;
+  color: #f5efe2;
+  margin-top: 2.4rem;
+}
+body.theme-hollis .dek {
+  color: var(--ink-soft);
+  font-size: 1.12rem;
+  line-height: 1.6;
+}
+.hollis-stage {
+  background: #101218;
+  border: 1px solid rgba(200, 155, 84, 0.25);
+  border-radius: 14px;
+  padding: 0.9rem 1rem 1rem;
+  margin: 1.6rem 0 2.2rem;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+}
+.hollis-stage-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.75rem;
+  font-family: var(--sans);
+}
+.hollis-stage-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c89b54;
+}
+.hollis-stage-meta {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.hollis-video-wide {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 9px;
+  background: #000;
+  border: 1px solid rgba(237, 230, 214, 0.1);
+}
+.hollis-stage-vertical {
+  max-width: 420px;
+}
+.hollis-video-tall {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+  border-radius: 9px;
+  background: #000;
+  border: 1px solid rgba(237, 230, 214, 0.1);
+}
+.hollis-principles {
+  padding-left: 1.3rem;
+  margin: 1rem 0 0;
+}
+.hollis-principles li {
+  margin-bottom: 0.75rem;
+  color: var(--ink-soft);
+}
+.hollis-principles strong {
+  color: var(--ink);
+}
+.hollis-colophon {
+  margin-top: 2.2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+}
+body.theme-hollis main code {
+  background: #171a23;
+  border-color: rgba(237, 230, 214, 0.16);
+  color: #e4bd7a;
+}
+body.theme-hollis .site-foot {
+  border-top-color: var(--line);
+  color: var(--muted);
+}
+body.theme-hollis .site-foot a {
+  color: var(--muted);
+}
+body.theme-hollis .site-foot a:hover {
+  color: #e4bd7a;
 }

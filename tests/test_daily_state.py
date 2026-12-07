@@ -1326,7 +1326,12 @@ class DailyStateTests(unittest.TestCase):
         self.assertIn("../daily-state/", projects)
         self.assertIn("https://scipher888.github.io/daily-state-la-sports-web/", projects)
         self.assertIn("https://lefttosolve.com/a/scipher888", projects)
+        self.assertIn("hollis/", projects)
         self.assertIn("https://scipher888.github.io/intuition/", projects)
+        hollis = (ROOT / "projects" / "hollis" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<body class="theme-hollis">', hollis)
+        self.assertIn("media/hollis_master_16x9_eve.mp4", hollis)
+        self.assertIn("media/hollis_cutdown_9x16_eve.mp4", hollis)
         essay = (
             ROOT / "p" / "the-smartest-people-in-the-room-are-the-easiest-to-fool" / "index.html"
         ).read_text(encoding="utf-8")

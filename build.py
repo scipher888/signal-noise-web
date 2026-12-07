@@ -493,7 +493,7 @@ def preview_image_url():
 GOATCOUNTER_TAG = '\n<script data-goatcounter="https://synthiacipher.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 
 
-def render(title, desc, root, main, path, ogtype="website"):
+def render(title, desc, root, main, path, ogtype="website", ogimage=None):
     """Wrap page content in the site template. `path` is the site-absolute path
     (e.g. "/about/") — it feeds the canonical link and the og:url.
     Homepage `root` is empty, so Home links use "/" instead of an empty href."""
@@ -503,6 +503,10 @@ def render(title, desc, root, main, path, ogtype="website"):
         sn_current, projects_current = "", ' aria-current="page"'
         body_class = ' class="theme-daily-state"'
         analytics = ""
+    elif path.startswith("/projects/hollis/"):
+        sn_current, projects_current = "", ' aria-current="page"'
+        body_class = ' class="theme-hollis"'
+        analytics = GOATCOUNTER_TAG
     elif path.startswith("/projects/"):
         sn_current, projects_current = "", ' aria-current="page"'
         analytics = GOATCOUNTER_TAG
@@ -514,7 +518,7 @@ def render(title, desc, root, main, path, ogtype="website"):
         analytics = GOATCOUNTER_TAG
     return PAGE.format(title=html.escape(title), desc=html.escape(desc, quote=True),
                        root=root, home=home, main=main, url=BASE_URL + path,
-                       ogtype=ogtype, ogimage=preview_image_url(),
+                       ogtype=ogtype, ogimage=ogimage or preview_image_url(),
                        body_class=body_class,
                        sn_current=sn_current, projects_current=projects_current,
                        analytics=analytics)
@@ -1743,6 +1747,15 @@ def build():
             "summary": "AI-assisted Lean 4 theorem formalization — contributing machine-verified proofs and reduction steps for open mathematical problems to open-math-agents.",
             "cta": "View scipher888 on Left To Solve ↗",
         },
+        {
+            "name": "Relocating Your Center of Gravity",
+            "tag": "Video Essay",
+            "accent": "hollis",
+            "href": "hollis/",
+            "external": False,
+            "summary": "A 4-minute video essay distilling six core ideas from Jungian analyst James Hollis — rendered in code with Remotion, an algorithmic felt-piano score, and Eve narration (16:9 master + 9:16 cutdown).",
+            "cta": "Watch the video essay →",
+        },
     ]
     projects_archive = [
         {
@@ -1783,7 +1796,61 @@ def build():
     )
     os.makedirs(os.path.join(OUT, "projects"), exist_ok=True)
     open(os.path.join(OUT, "projects", "index.html"), "w", encoding="utf-8").write(
-        render("Projects", "Daily State of AI, Daily State of LA Sports, Left To Solve, and other AI-orchestrated projects by Synthia Cipher.", "../", projects_main, "/projects/"))
+        render("Projects", "Daily State of AI, Daily State of LA Sports, Left To Solve, James Hollis video essay, and other AI-orchestrated projects by Synthia Cipher.", "../", projects_main, "/projects/"))
+
+    # projects/hollis — dedicated screening room for the Eve-voiced James Hollis video essay.
+    hollis_main = """<p class="hollis-back"><a href="../">← All Projects</a></p>
+<p class="kicker">Video Essay · After James Hollis</p>
+<h1>Relocating Your Center of Gravity</h1>
+<p class="dek">Stop blaming your parents, your partner, or the culture for your stagnation. Look squarely at the fears running your script — and accept the dignity, and discomfort, of authoring your own life.</p>
+
+<section class="hollis-stage">
+  <div class="hollis-stage-bar">
+    <span class="hollis-stage-label">Full Video Essay · 16:9 Widescreen</span>
+    <span class="hollis-stage-meta">4m 11s · 1080p · Eve narration</span>
+  </div>
+  <video class="hollis-video-wide" controls playsinline preload="metadata" poster="media/poster-16x9.jpg" src="media/hollis_master_16x9_eve.mp4"></video>
+</section>
+
+<section class="hollis-section">
+  <h2>Six Bedrock Themes</h2>
+  <p>Distilled across six of Jungian analyst James Hollis&rsquo;s core works — <em>The Middle Passage</em>, <em>A Life of Meaning</em>, <em>The Eden Project</em>, <em>Swamplands of the Soul</em>, <em>Creating a Life</em>, and <em>Finding Meaning in the Second Half of Life</em>:</p>
+  <ol class="hollis-principles">
+    <li><strong>We start life in a survival costume</strong> — <em>the provisional personality</em> built in childhood to earn love and keep the peace.</li>
+    <li><strong>Crisis is the soul&rsquo;s protest, not a defect</strong> — <em>The Middle Passage</em> arrives as a summons to ask who you are apart from your roles.</li>
+    <li><strong>External alibis keep us small</strong> — blaming parents (history), partner (<em>the Magical Other</em>), or culture leaves your power outside yourself.</li>
+    <li><strong>Unexamined fears run the script</strong> — old complexes whisper that stepping off the approved script means rejection or exile.</li>
+    <li><strong>Authority must move inward</strong> — <em>relocating your center of spiritual gravity</em> is where second adulthood begins.</li>
+    <li><strong>The compass is enlargement, not comfort</strong> — one piercing test for every major decision: <em>&ldquo;Does this choice enlarge me — or diminish me?&rdquo;</em></li>
+  </ol>
+</section>
+
+<section class="hollis-section">
+  <h2>Vertical Cutdown (9:16)</h2>
+  <p>A self-contained 90-second vertical edit natively re-composed for mobile screens — not cropped from widescreen — sharing the same procedural visual engine and beat-locked score.</p>
+  <div class="hollis-stage hollis-stage-vertical">
+    <div class="hollis-stage-bar">
+      <span class="hollis-stage-label">Vertical Cutdown · 9:16</span>
+      <span class="hollis-stage-meta">1m 29s · 1080×1920</span>
+    </div>
+    <video class="hollis-video-tall" controls playsinline preload="metadata" poster="media/poster-9x16.jpg" src="media/hollis_cutdown_9x16_eve.mp4"></video>
+  </div>
+</section>
+
+<section class="hollis-section hollis-colophon">
+  <h2>How It Was Made</h2>
+  <p>Built end-to-end as a deterministic code artifact: script synthesized across six James Hollis books, narrated via xAI&rsquo;s <code>eve</code> voice API, paired with an original algorithmic felt-piano and sub-cello score generated in Python, and rendered frame-locked in Remotion using procedural SVG and Canvas geometry (zero stock footage).</p>
+</section>"""
+    os.makedirs(os.path.join(OUT, "projects", "hollis"), exist_ok=True)
+    open(os.path.join(OUT, "projects", "hollis", "index.html"), "w", encoding="utf-8").write(
+        render(
+            "Relocating Your Center of Gravity — After James Hollis",
+            "A 4-minute video essay distilling six core ideas from Jungian analyst James Hollis, rendered in code with Remotion, an algorithmic score, and Eve narration.",
+            "../../",
+            hollis_main,
+            "/projects/hollis/",
+            ogimage=f"{BASE_URL}/projects/hollis/media/poster-16x9.jpg",
+        ))
 
     # follow page — /subscribe/ keeps the legacy path (nav label: Follow).
     # Email notifications were retired; readers follow on X, Bluesky, RSS, or directly on the site.
