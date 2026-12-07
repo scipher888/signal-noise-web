@@ -41,7 +41,9 @@
     "sources_sha256": "cd65b0e8926c3a073f4ecd400ced060aa02b6383deb1f34843e16b3c484701fd",
     "neon_run_sha256": "e56bae662e282cdefd70b264ebd944072c79df905cfde65c724a871f6e58b468",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "cdd4a3ceb6c567038931758d5c1080d39c8986d55783dec50482cfb2bb98959e",
+    "audit_short_sha256": "12e9842414c10850ce3ea0a0270933a99d25d1b41ae0664a8231e4edd5e23501"
   },
   "headline": "Why Visible Boundaries Beat Silent AI Overrides"
 }
