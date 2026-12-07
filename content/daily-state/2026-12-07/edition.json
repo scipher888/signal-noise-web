@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-07",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-07/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "195ThMeUGxxs1AztWTCOVg",
+  "episode_url": "https://open.spotify.com/episode/195ThMeUGxxs1AztWTCOVg",
+  "verified_at": "2026-12-07T14:25Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-07T14:25Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-07",
+      "canonical_url": "https://open.spotify.com/episode/195ThMeUGxxs1AztWTCOVg",
+      "id": "195ThMeUGxxs1AztWTCOVg"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "195ThMeUGxxs1AztWTCOVg",
+          "title": "Why Visible Boundaries Beat Silent AI Overrides | Daily State of AI - 2026-12-07",
+          "uri": "spotify:episode:195ThMeUGxxs1AztWTCOVg"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-07/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "ed94121ad319a1328c1e047c556e51b89054da9916f8b38d4c1f71e18cfd50da",
+    "sources_sha256": "cd65b0e8926c3a073f4ecd400ced060aa02b6383deb1f34843e16b3c484701fd",
+    "neon_run_sha256": "e56bae662e282cdefd70b264ebd944072c79df905cfde65c724a871f6e58b468",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Why Visible Boundaries Beat Silent AI Overrides"
+}

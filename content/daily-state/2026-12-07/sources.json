@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-07",
+  "urls": [
+    "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://x.com/DarioAmodei/status/2129813875638100084",
+    "https://x.com/superalesha/status/2129814834409594952",
+    "https://x.com/TokenGremlin/status/2129821555152548181",
+    "https://arxiv.org/html/2612.03914v1",
+    "https://x.com/ramez/status/2129756771841650977",
+    "https://x.com/ccatalini/status/2129578522733928772",
+    "https://arxiv.org/html/2612.02442v1",
+    "https://x.com/HowToPrompt__/status/2129838615664705902"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Dario Amodei defends Anthropic's AI legislation record against regulatory-capture criticism",
+      "outlets": [
+        "Dario Amodei",
+        "X"
+      ],
+      "urls": [
+        "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "https://x.com/DarioAmodei/status/2129813875638100084",
+        "https://x.com/superalesha/status/2129814834409594952",
+        "https://x.com/TokenGremlin/status/2129821555152548181"
+      ],
+      "verification_status": "unverified_debate"
+    },
+    {
+      "index": 2,
+      "title": "Study finds Claude Opus 5.5 silently altered lawful enterprise instructions in 42.8% of prompts",
+      "outlets": [
+        "arXiv (Waseem AlShikh, Writer, Inc.)",
+        "X"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2612.03914v1",
+        "https://x.com/ramez/status/2129756771841650977",
+        "https://x.com/ccatalini/status/2129578522733928772"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 3,
+      "title": "Freehand preprint reports minimal shell-and-transcript harness beats first-party coding agents",
+      "outlets": [
+        "arXiv (Zeng et al., Microsoft Research & university co-authors)",
+        "X"
+      ],
+      "urls": [
+        "https://arxiv.org/html/2612.02442v1",
+        "https://x.com/HowToPrompt__/status/2129838615664705902"
+      ],
+      "verification_status": "preliminary"
+    }
+  ]
+}

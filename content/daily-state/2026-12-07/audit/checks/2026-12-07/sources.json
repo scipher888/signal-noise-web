@@ -1,0 +1,13 @@
+{
+ "anthropic": "primary-anthropic-pacing-legislation-record",
+ "darioamodei": "x-darioamodei",
+ "superalesha": "x-superalesha",
+ "tokengremlin": "x-tokengremlin",
+ "claude": "primary-claude-silent-instruction-overrides",
+ "ramez": "x-ramez",
+ "ccatalini": "x-ccatalini",
+ "freehand": "primary-freehand-minimal-agent-harness",
+ "howtoprompt__": "x-howtoprompt__",
+ "emostaque": "x-emostaque",
+ "framing": "scan-framing"
+}

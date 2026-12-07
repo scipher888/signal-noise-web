@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-07",
+ "bundle_sha256": "6723f3730632acfe32407371f8fd2fc967976a8893bba1f1ae8c42e974b3aea9",
+ "sources": {
+  "primary-anthropic-pacing-legislation-record": {
+   "file": "primary-anthropic-pacing-legislation-record.txt",
+   "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "title": "We Must Pace the Frontier, Part 2",
+   "kind": "primary",
+   "sha256": "fdef57a84c14e4c604ef41c0c66e63d7619927c12b1b2bf2a65ec42d0804ee0b"
+  },
+  "x-darioamodei": {
+   "file": "x-darioamodei.txt",
+   "url": "https://x.com/DarioAmodei/status/2129813875638100084",
+   "title": "X post by @DarioAmodei (Dario Amodei)",
+   "kind": "x_post",
+   "sha256": "54a6177817882945b090a9d18945a6e112fcb37c32b5dd25964c830619ce7a3c"
+  },
+  "x-superalesha": {
+   "file": "x-superalesha.txt",
+   "url": "https://x.com/superalesha/status/2129814834409594952",
+   "title": "X post by @superalesha (Alexey Fateev)",
+   "kind": "x_post",
+   "sha256": "3528ac05d270a5d122a33bdef1c635321f72c031710da378009d8c613b45ac3b"
+  },
+  "x-tokengremlin": {
+   "file": "x-tokengremlin.txt",
+   "url": "https://x.com/TokenGremlin/status/2129821555152548181",
+   "title": "X post by @TokenGremlin (Token Gremlin)",
+   "kind": "x_post",
+   "sha256": "a3b0d44740a6ee295d58c21d60d483b98e4375e6b921259c817952eb7a6073ad"
+  },
+  "primary-claude-silent-instruction-overrides": {
+   "file": "primary-claude-silent-instruction-overrides.txt",
+   "url": "https://arxiv.org/html/2612.03914v1",
+   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+   "kind": "primary",
+   "sha256": "d12ddc775f670814783e0877fc3d776ab1aa325d8620d539ef2099ffb7bed2cc"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2129756771841650977",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "40d7014d6fe0de1fd81cdf4268d9f4a50c953c3b574f2c36645f91c71dc23723"
+  },
+  "x-ccatalini": {
+   "file": "x-ccatalini.txt",
+   "url": "https://x.com/ccatalini/status/2129578522733928772",
+   "title": "X post by @ccatalini (Christian Catalini)",
+   "kind": "x_post",
+   "sha256": "0fae35f95d0346ae474ac8f40a37629277bdd05717d9a0360bd11a1ea10957cd"
+  },
+  "primary-freehand-minimal-agent-harness": {
+   "file": "primary-freehand-minimal-agent-harness.txt",
+   "url": "https://arxiv.org/html/2612.02442v1",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "kind": "primary",
+   "sha256": "950b00b5ad98a956816bb3283f0739f42403d3e8ad2187af82e8cccb9b08678e"
+  },
+  "x-howtoprompt__": {
+   "file": "x-howtoprompt__.txt",
+   "url": "https://x.com/HowToPrompt__/status/2129838615664705902",
+   "title": "X post by @HowToPrompt__ (How To Prompt)",
+   "kind": "x_post",
+   "sha256": "31eebfc459cc8032493b8300e307b35a6166476e326ad779a4025837180d0212"
+  },
+  "x-emostaque": {
+   "file": "x-emostaque.txt",
+   "url": "https://x.com/EMostaque/status/2129555194782322689",
+   "title": "X post by @EMostaque",
+   "kind": "x_post",
+   "sha256": "a8605179f9a96ea3765e375a753b6e86dadc6627a68afe7bddaf17c65f9ce885"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-07/audit/sources/2026-12-07/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "9ee42d4c17b37ea1c17d8cb01532f6664f4ca2c7fe01d2a9bbb7d4e62750ff67"
+  }
+ }
+}
