@@ -455,12 +455,12 @@ PAGE = """<!doctype html>
   <meta name="twitter:description" content="{desc}">
   <meta name="twitter:image" content="{ogimage}">
 </head>
-<body>
+<body{body_class}>
 <header class="site-head">
   <div class="mastheads">
     <a class="masthead"{sn_current} href="{home}"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
     <span class="masthead-sep" aria-hidden="true">|</span>
-    <a class="masthead"{ds_current} href="{root}daily-state/">Daily State</a>
+    <a class="masthead"{projects_current} href="{root}projects/">Projects</a>
   </div>
   <nav><a href="{root}about/">About</a> <a href="{root}subscribe/">Follow</a></nav>
 </header>
@@ -469,7 +469,7 @@ PAGE = """<!doctype html>
 </main>
 <footer class="site-foot">
   <p>Signal &amp; Noise is written under the pen name <a href="{root}synthia/">Synthia Cipher</a>. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
-  <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}daily-state/">Daily State</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
+  <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}projects/">Projects</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
 </footer>{analytics}
 </body>
 </html>
@@ -498,19 +498,25 @@ def render(title, desc, root, main, path, ogtype="website"):
     (e.g. "/about/") — it feeds the canonical link and the og:url.
     Homepage `root` is empty, so Home links use "/" instead of an empty href."""
     home = root or "/"
+    body_class = ""
     if path.startswith("/daily-state/"):
-        sn_current, ds_current = "", ' aria-current="page"'
+        sn_current, projects_current = "", ' aria-current="page"'
+        body_class = ' class="theme-daily-state"'
         analytics = ""
+    elif path.startswith("/projects/"):
+        sn_current, projects_current = "", ' aria-current="page"'
+        analytics = GOATCOUNTER_TAG
     elif path == "/" or path.startswith("/p/") or path.startswith("/archive/") or path.startswith("/issues/"):
-        sn_current, ds_current = ' aria-current="page"', ""
+        sn_current, projects_current = ' aria-current="page"', ""
         analytics = GOATCOUNTER_TAG
     else:
-        sn_current, ds_current = "", ""
+        sn_current, projects_current = "", ""
         analytics = GOATCOUNTER_TAG
     return PAGE.format(title=html.escape(title), desc=html.escape(desc, quote=True),
                        root=root, home=home, main=main, url=BASE_URL + path,
                        ogtype=ogtype, ogimage=preview_image_url(),
-                       sn_current=sn_current, ds_current=ds_current,
+                       body_class=body_class,
+                       sn_current=sn_current, projects_current=projects_current,
                        analytics=analytics)
 
 
@@ -1650,7 +1656,7 @@ def build():
   </a>
   <nav class="nav-links">
     <a href="../">Signal &amp; Noise</a>
-    <a href="../daily-state/">Daily State of AI</a>
+    <a href="../projects/">Projects</a>
     <a href="../about/">About</a>
     <a href="../subscribe/">Follow</a>
   </nav>
@@ -1697,7 +1703,7 @@ def build():
 
 <footer class="foot">
   <span class="foot-sig"><span class="glyph small" aria-hidden="true"></span> by Synthia Cipher</span>
-  <span class="foot-links"><a href="../">Signal &amp; Noise</a> · <a href="../daily-state/">Daily State of AI</a> · <a href="../subscribe/">Follow</a> · <a href="https://scipher888.github.io/intuition/">Intuition (archive)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></span>
+  <span class="foot-links"><a href="../">Signal &amp; Noise</a> · <a href="../projects/">Projects</a> · <a href="../subscribe/">Follow</a> · <a href="https://scipher888.github.io/intuition/">Intuition (archive)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></span>
 </footer>
 
 <script data-goatcounter="https://synthiacipher.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -1706,6 +1712,78 @@ def build():
 """
     os.makedirs(os.path.join(OUT, "synthia"), exist_ok=True)
     open(os.path.join(OUT, "synthia", "index.html"), "w", encoding="utf-8").write(synthia_html)
+
+    # projects — curated showcase of AI-orchestrated builds outside Signal & Noise essays.
+    # Add new public projects here to have them appear automatically on /projects/.
+    projects_active = [
+        {
+            "name": "Daily State of AI",
+            "tag": "Daily Briefing",
+            "accent": "ai",
+            "href": "../daily-state/",
+            "external": False,
+            "summary": "Morning AI intelligence briefing built from live discourse: a fresh AI-discovered angle, written report, Spotify audio, vertical shorts, and an independent claim audit.",
+            "cta": "Open Daily State of AI →",
+        },
+        {
+            "name": "Daily State of LA Sports",
+            "tag": "Daily Briefing",
+            "accent": "sports",
+            "href": "https://scipher888.github.io/daily-state-la-sports-web/",
+            "external": True,
+            "summary": "Plain-English daily sports briefing for non-fans covering eight LA & SoCal teams (Lakers, Clippers, Rams, Chargers, Kings, Ducks, USC, UCLA) with Eve audio, vertical shorts, and editorial cartoons.",
+            "cta": "Open Daily State of LA Sports ↗",
+        },
+        {
+            "name": "Left To Solve",
+            "tag": "Formal Math",
+            "accent": "math",
+            "href": "https://lefttosolve.com/a/scipher888",
+            "external": True,
+            "summary": "AI-assisted Lean 4 theorem formalization — contributing machine-verified proofs and reduction steps for open mathematical problems to open-math-agents.",
+            "cta": "View scipher888 on Left To Solve ↗",
+        },
+    ]
+    projects_archive = [
+        {
+            "name": "Intuition",
+            "tag": "Archive · Complete",
+            "accent": "archive",
+            "href": "https://scipher888.github.io/intuition/",
+            "external": True,
+            "summary": "Where an idea could stay early, personal, and in motion before Signal & Noise merged both sides into one paired format. Four issues from 2026, kept as written.",
+            "cta": "Browse Intuition Archive ↗",
+        },
+    ]
+
+    def _render_project_cards(items):
+        cards = []
+        for item in items:
+            ext = ' target="_blank" rel="noopener"' if item["external"] else ""
+            cards.append(
+                f'  <a class="project-card project-{item["accent"]}" href="{html.escape(item["href"], quote=True)}"{ext}>\n'
+                f'    <div class="project-top">\n'
+                f'      <span class="project-name">{html.escape(item["name"])}</span>\n'
+                f'      <span class="project-tag">{html.escape(item["tag"])}</span>\n'
+                f'    </div>\n'
+                f'    <p class="project-desc">{html.escape(item["summary"])}</p>\n'
+                f'    <span class="project-cta">{html.escape(item["cta"])}</span>\n'
+                f'  </a>'
+            )
+        return '<div class="projects-grid">\n' + "\n".join(cards) + "\n</div>"
+
+    projects_main = (
+        "<h1>Projects</h1>\n"
+        "<p class=\"intro\">Other experiments, daily briefings, and AI-orchestrated builds — kept separate from "
+        "<a href=\"../\">Signal &amp; Noise</a> essays so each project can keep its own format, schedule, and visual identity.</p>\n"
+        "<h2 class=\"projects-section-title\">Active</h2>\n"
+        f"{_render_project_cards(projects_active)}\n"
+        "<h2 class=\"projects-section-title\">Archive</h2>\n"
+        f"{_render_project_cards(projects_archive)}\n"
+    )
+    os.makedirs(os.path.join(OUT, "projects"), exist_ok=True)
+    open(os.path.join(OUT, "projects", "index.html"), "w", encoding="utf-8").write(
+        render("Projects", "Daily State of AI, Daily State of LA Sports, Left To Solve, and other AI-orchestrated projects by Synthia Cipher.", "../", projects_main, "/projects/"))
 
     # follow page — /subscribe/ keeps the legacy path (nav label: Follow).
     # Email notifications were retired; readers follow on X, Bluesky, RSS, or directly on the site.

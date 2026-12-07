@@ -1318,17 +1318,24 @@ class DailyStateTests(unittest.TestCase):
         self.assertIn("daily-state/%s/" % date, teaser)
         self.assertIn("All editions", teaser)
         header = re.search(r'<header class="site-head">.*?</header>', home, re.S).group(0)
-        self.assertIn("daily-state/", header)
-        self.assertIn("Daily State", header)
+        self.assertIn("projects/", header)
+        self.assertIn("Projects", header)
+        self.assertNotIn("daily-state/", header)
         self.assertNotIn("archive/", header)
+        projects = (ROOT / "projects" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("../daily-state/", projects)
+        self.assertIn("https://scipher888.github.io/daily-state-la-sports-web/", projects)
+        self.assertIn("https://lefttosolve.com/a/scipher888", projects)
+        self.assertIn("https://scipher888.github.io/intuition/", projects)
         essay = (
             ROOT / "p" / "the-smartest-people-in-the-room-are-the-easiest-to-fool" / "index.html"
         ).read_text(encoding="utf-8")
         essay_header = re.search(r'<header class="site-head">.*?</header>', essay, re.S).group(0)
-        self.assertIn("daily-state/", essay_header)
+        self.assertIn("projects/", essay_header)
         edition = (ROOT / "daily-state" / date / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<body class="theme-daily-state">', edition)
         edition_header = re.search(r'<header class="site-head">.*?</header>', edition, re.S).group(0)
-        self.assertIn("daily-state/", edition_header)
+        self.assertIn("projects/", edition_header)
 
     def test_source_link_label_makes_x_posts_readable(self):
         self.assertEqual(

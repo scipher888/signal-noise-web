@@ -302,3 +302,241 @@ p.note {
 .follow-cta { margin: 1.1rem 0 1.6rem; }
 .btn { display: inline-block; font-family: var(--sans); font-size: 0.98rem; font-weight: 600; color: var(--paper-bright); background: var(--navy); padding: 0.62rem 1.35rem; border-radius: 999px; text-decoration: none; border: 1px solid var(--navy); }
 .btn:hover, .btn:focus-visible { background: var(--ink-soft); color: var(--paper-bright); box-shadow: 0 0 0 3px var(--sun); outline: none; }
+
+/* Projects showcase (/projects/) */
+.projects-section-title {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 2rem 0 0.85rem;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.95rem;
+}
+.project-card {
+  display: block;
+  background: var(--paper-bright);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--navy);
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+.project-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(16, 40, 58, 0.07);
+  border-color: rgba(16, 40, 58, 0.28);
+  text-decoration: none;
+}
+.project-card.project-ai { border-left-color: #0d9488; }
+.project-card.project-sports { border-left-color: #d97706; }
+.project-card.project-math { border-left-color: #4f46e5; }
+.project-card.project-archive { border-left-color: var(--muted); background: rgba(255, 253, 248, 0.65); }
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  margin-bottom: 0.45rem;
+}
+.project-name {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.project-tag {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.14rem 0.55rem;
+}
+.project-desc {
+  margin: 0 0 0.75rem;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.project-cta {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.project-card:hover .project-cta {
+  text-decoration: underline;
+  text-decoration-color: var(--sun);
+  text-underline-offset: 0.22em;
+}
+
+/* Daily State of AI — crisp cool-light intelligence brief aesthetic.
+   Visually distinct from Signal & Noise's warm parchment serif essays
+   and Daily State of LA Sports's dark navy/gold scoreboard look. */
+html:has(body.theme-daily-state) {
+  background: #f2f6fa;
+}
+body.theme-daily-state {
+  --paper: #f2f6fa;
+  --paper-bright: #ffffff;
+  --ink: #0f172a;
+  --ink-soft: #334155;
+  --muted: #64748b;
+  --line: rgba(15, 23, 42, 0.11);
+  --navy: #0f766e;
+  --sun: #0d9488;
+  --ds-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  max-width: 740px;
+  font-family: var(--sans);
+  font-size: 1.02rem;
+  line-height: 1.68;
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+body.theme-daily-state a {
+  color: #0f766e;
+  text-decoration-color: rgba(15, 118, 110, 0.32);
+}
+body.theme-daily-state a:hover {
+  color: #0d9488;
+  text-decoration-color: #0d9488;
+}
+body.theme-daily-state .site-head {
+  border-bottom-color: rgba(15, 23, 42, 0.12);
+  margin-bottom: 2rem;
+}
+body.theme-daily-state .masthead {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1.02rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+body.theme-daily-state .masthead[aria-current="page"] {
+  color: #0f766e;
+  text-decoration-color: #0d9488;
+}
+body.theme-daily-state .site-head nav a {
+  color: var(--muted);
+}
+body.theme-daily-state .site-head nav a:hover {
+  color: var(--ink);
+}
+body.theme-daily-state h1 {
+  font-family: var(--sans);
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+}
+body.theme-daily-state h2 {
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line);
+}
+body.theme-daily-state .kicker,
+body.theme-daily-state article:has(> p.ds-headline) > h1 {
+  font-family: var(--ds-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0f766e;
+}
+body.theme-daily-state article p.ds-headline {
+  font-family: var(--sans);
+  font-size: 1.95rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: var(--ink);
+}
+body.theme-daily-state time,
+body.theme-daily-state .row .meta {
+  font-family: var(--ds-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+body.theme-daily-state .ds-latest {
+  background: var(--paper-bright);
+  border: 1px solid var(--line);
+  border-top: 3px solid #0d9488;
+  border-radius: 12px;
+  padding: 1.35rem 1.45rem;
+  margin-bottom: 2.2rem;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+body.theme-daily-state .ds-links {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding-top: 0.85rem;
+  margin: 0.6rem 0 0;
+  border-top: 1px solid var(--line);
+}
+body.theme-daily-state .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  padding: 0.62rem 0;
+  margin: 0;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+}
+body.theme-daily-state .row a {
+  color: var(--ink);
+  font-weight: 600;
+}
+body.theme-daily-state .row a:hover {
+  color: #0f766e;
+}
+body.theme-daily-state article blockquote,
+body.theme-daily-state article figure.ds-prompt {
+  background: var(--paper-bright);
+  border: 1px solid var(--line);
+  border-left: 3px solid #0d9488;
+  border-radius: 0 8px 8px 0;
+}
+body.theme-daily-state article pre {
+  background: #f8fafc;
+  border-color: var(--line);
+  font-family: var(--ds-mono);
+}
+body.theme-daily-state article table {
+  background: var(--paper-bright);
+  border-radius: 8px;
+  overflow: hidden;
+}
+body.theme-daily-state article th {
+  background: #f8fafc;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+body.theme-daily-state .site-foot {
+  border-top-color: rgba(15, 23, 42, 0.12);
+}
+body.theme-daily-state .site-foot a {
+  color: var(--muted);
+}
+body.theme-daily-state .site-foot a:hover {
+  color: #0f766e;
+}
