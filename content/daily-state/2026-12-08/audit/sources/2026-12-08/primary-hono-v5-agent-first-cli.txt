@@ -1,0 +1,392 @@
+Release v5.0.0 · honojs/hono · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+honojs
+hono
+Repository navigation
+Code
+Issues286 (286)
+Pull requests96 (96)Only collaborators can create PRs
+Discussions
+Actions
+Security and quality64 (64)
+Insights
+More items
+Releases
+v5.0.0
+v5.0.0
+Latest
+Latest
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+yusukebe
+released this
+08 Dec 02:22
+v5.0.0
+f2d1868
+Hono v5.0.0 is now available! Smaller, and the first agent-first Hono.
+This is a major release. Hono gets smaller. The package is about half the size: hono is ESM only, the runtime adapters move to their own packages, and deprecated APIs are removed. It also adds a new way to write handlers and Signals for Hono JSX. And with Hono CLI 1.0, the new starter templates and the Hono skills, Hono is agent-first.
+ESM only
+Runtime adapters in @hono/* packages
+hono/handler and defineHandler()
+Signals for Hono JSX
+Agent-first
+There are breaking changes. Please read the Migration Guide before you upgrade.
+About half the size
+The hono package is about half the size of v4.
+v4.13.23
+v5.0.0
+Install size
+1.32 MB
+0.71 MB
+-46%
+Files
+577
+318
+-45%
+Tarball
+251 KB
+172 KB
+-32%
+This is because the CommonJS build is removed, the runtime adapters move to their own packages, and JSDoc is dropped from the published .js files.
+1. ESM only
+hono is now published as ESM only. The CommonJS build is removed.
+On Node.js, version 22.12 or later is required. require('hono') still works there, because Node.js 22.12 can require() ES modules.
+With TypeScript, set moduleResolution to bundler, node16 or nodenext.
+{
+"compilerOptions": {
+- "moduleResolution": "node"
++ "module": "esnext",
++ "moduleResolution": "bundler"
+}
+}
+If module is already es2015 or later, you do not need to change it.
+2. Runtime adapters in @hono/* packages
+The runtime adapters are no longer bundled with hono. Each one is a separate package now, with its own version. Install the package and import from it.
+Before
+After
+hono/aws-lambda
+@hono/aws-lambda
+hono/bun
+@hono/bun
+hono/cloudflare-workers
+@hono/cloudflare-workers
+hono/deno
+@hono/deno
+hono/lambda-edge
+@hono/lambda-edge
+hono/netlify
+@hono/netlify
+hono/service-worker
+@hono/service-worker
+hono/vercel
+@hono/vercel
+// From
+import { serveStatic } from 'hono/bun'
+// To
+import { serveStatic } from '@hono/bun'
+These packages also work with Hono v4.13.9 or later, so you can move to them before you upgrade to v5.
+hono/cloudflare-pages is removed without a replacement. Use hono on Cloudflare Workers with static assets instead. hono/adapter (env(), getRuntimeKey()) stays in hono.
+3. hono/handler and defineHandler()
+hono/handler is a new entry point. It has defineHandler(), defineMiddleware() and composeHandlers().
+defineHandler()
+defineHandler() defines a handler outside of the app. The value you return becomes the Response: an object is returned as JSON, and a string or JSX as HTML.
+import { Hono } from 'hono'
+import { defineHandler } from 'hono/handler'
+const app = new Hono()
+app.get(
+'/ping',
+defineHandler(() => ({ pong: true }))
+)
+With options, it validates the request and the response in one place. Each option accepts a Standard Schema, so you can use Zod, Valibot, ArkType and others. No dependency is added.
+import * as v from 'valibot'
+const schema = {
+param: v.object({ id: v.string() }),
+json: v.object({ name: v.string() }),
+response: v.object({ id: v.string(), name: v.string() }),
+}
+const handler = defineHandler(schema)(async (c, { param, json }) => {
+c.status(201)
+return { id: param.id, ...json }
+})
+app.post('/users/:id', handler)
+The request targets are param, query, json, form, header, cookie and body. body is the request body as JSON or as a form.
+The validated values are passed to the handler as the second argument.
+When the request is not valid, the response is 400. When the returned value does not match response, it is 500.
+handler.respondWith() returns the same handler with another way to make the Response. So one handler can serve both data and a page.
+const loader = defineHandler(() => ({ at: new Date() }))
+app.get('/data', loader)
+app.get(
+'/page',
+loader.respondWith((c, value) => c.html(<Page at={value.at} />))
+)
+defineHandler() is experimental. The API might change.
+The same shape as Void
+The shape of defineHandler() is the same as defineHandler in Void, which is built on Hono. A handler that returns a value, with or without middleware before it, moves between Hono and Void. You only change where you import it from. defineMiddleware() is the same.
+-import { defineHandler } from 'void'
++import { defineHandler } from 'hono/handler'
+export const loader = defineHandler(auth, (c) => {
+return { user: c.get('user') }
+})
+Validation is written in a different way. Void has defineHandler.withValidator({ body, query, params }), and Hono has defineHandler({ json, query, param }).
+composeHandlers()
+composeHandlers() makes one handler from middleware and a handler.
+import { composeHandlers } from 'hono/handler'
+const handler = composeHandlers(auth, logger(), (c) => {
+return c.json({ user: c.var.user })
+})
+app.get('/me', handler)
+4. Signals for Hono JSX
+hono/jsx/signal adds Signals to Hono JSX: signal, computed, effect, batch and untracked.
+import { render } from 'hono/jsx/dom'
+import { signal, computed } from 'hono/jsx/signal'
+const Counter = () => {
+const count = signal(0)
+const double = computed(() => count.value * 2)
+return (
+<div>
+<p>
+{count} * 2 = {double}
+</p>
+<button onClick={() => count.value++}>+1</button>
+</div>
+)
+}
+render(<Counter />, document.getElementById('root')!)
+When you pass a signal as a child or as an attribute, hono/jsx/dom updates only that text or attribute. The component does not render again. It is a lighter way to add interactivity than hooks.
+In HonoX islands
+Signals work in the islands of HonoX too. A signal created outside a component can be shared by different islands.
+// app/lib/cart.ts
+import { signal, computed } from 'hono/jsx/signal'
+export const items = signal<string[]>([])
+export const count = computed(() => items.value.length)
+// app/islands/add-button.tsx
+import { items } from '../lib/cart'
+export default function AddButton({ name }: { name: string }) {
+return <button onClick={() => (items.value = [...items.value, name])}>Add {name}</button>
+}
+// app/islands/cart-badge.tsx
+import { count } from '../lib/cart'
+export default function CartBadge() {
+return <span>Cart: {count}</span>
+}
+When you click the button, the badge in the other island is updated. You need no Context and no props.
+On the server, all requests share a signal created outside a component. So the server render reads it as it was created, and ignores a value written to it. Write to it only in the browser.
+Signals are experimental in v5. We are also talking about the future of the hooks in Hono JSX. Please join the discussion: #5706
+5. Agent-first
+Today a coding agent writes a lot of Hono code. With v5 we release the tools that help an agent do it well: Hono CLI 1.0, the new starter templates and the Hono skills.
+Hono CLI 1.0
+Hono CLI is a command-line tool made for coding agents. It loads your Hono app directly, so an agent can check the app without starting a server. All commands print JSON.
+Run this in your Hono project. It adds @hono/cli to the project and writes how to use it into AGENTS.md.
+npx @hono/cli agent-init
+npx hono request /
+hono request sends one request to the app, like curl.
+hono batch runs many requests as steps. Each step can have an expect, and cookies are kept between steps.
+hono routes lists the routes.
+hono snapshot and hono diff show how your changes change the answers of the app.
+hono browse loads a page, runs its JavaScript, and can fill a form or click a button.
+hono init adds a template to the current directory. hono agent-init writes how to use Hono CLI into AGENTS.md.
+On Cloudflare Workers, c.env has the real local bindings such as KV, D1 and R2.
+New starter templates
+create-hono 0.20 makes a Hono v5 project. Every template has an AGENTS.md. It tells an agent to use Hono CLI and not to start a dev server.
+npm create hono@latest
+Hono skills
+honojs/skills has three skills: hono, hono-jsx and hono-void. They teach an agent the Hono API, Hono JSX and how to use Hono CLI.
+npx skills add honojs/skills
+Agent DX
+We measure how well coding agents work with Hono. We call it Agent DX. Here are some results.
+We asked agents to add endpoints to a project made by create-hono for Cloudflare Workers. Without Hono CLI, the agent started a dev server in 15 of 15 runs. Some runs never finished, because the server kept running. With Hono CLI and the skill, the agent started a server in 0 of 15 runs, and all runs passed.
+Without Hono CLI, 24 of 44 runs stopped the dev servers of other projects on the machine with a command like pkill -f vite. With Hono CLI, it was 0 of 84 runs.
+We also asked agents to build the same app with Hono and without a framework. With Hono, the agent wrote 30–40% less code and used 15–30% fewer tokens.
+Hono CLI does not make every task faster. But the agent checks its work, and it does not break other things on your machine. See Agent DX for the details.
+Other changes
+Safer defaults
+c.req.json() returns unknown instead of any. Pass the type, or use a validator.
+c.req.query() and c.req.queries() without a key may return undefined values.
+c.json() throws a TypeError for a value that is not JSON serializable, such as undefined. This is the same as Response.json().
+A value that is not an Error, thrown from a handler or middleware, now goes to onError.
+Signed cookies include the cookie name in the signature. Signed cookies issued by v4 fail verification in v5, so the application should set them again.
+Routers
+Wildcard matching is now the same in every router. Several edge cases in RegExpRouter and TrieRouter are fixed.
+A * at the end of a segment is a wildcard, and it may match nothing.
+A * in the middle of a segment, such as /x*y, is not a wildcard.
+An optional parameter right after a wildcard, such as /files/*/:name?, is no longer supported.
+Thanks @usualoma!
+Cloudflare Access context
+c.executionCtx.access is typed now. On Cloudflare Workers, it is available for requests authenticated by Cloudflare Access.
+Thanks @bndnsmth!
+Ant adapter
+There is a new adapter for the Ant runtime: @hono/ant. Thanks @theMackabu!
+Removed deprecated APIs
+app.fire(), app.mount(), req.matchedRoutes, req.routePath and other deprecated APIs are removed. The Migration Guide has the full list and what to use instead.
+Hono v4
+Hono v4 gets security fixes only, until the end of April 2027. They are released from the v4 branch. New features and other fixes go to v5, so please upgrade when you can. See #5707 for the details.
+All changes
+chore: remove deprecated export types and fix format of jsdoc #2940
+chore!: remove runtime adapters moved to @hono/* packages #5499
+chore!: remove deprecated APIs #5500
+chore!(ssg): remove deprecated hook options from toSSG #5501
+chore!(utils): make timingSafeEqual string-only #5502
+fix(reg-exp-router): reject param patterns that can match an empty string #5488
+fix(router): respect strict trailing-slash routing #5510
+chore!: remove deprecated app.mount() #5511
+chore!: drop CJS support and related tooling #5114
+fix(package.json): use the ESM-only layout for the mount export #5516
+fix(hono): handle non-Error throws with onError #5513
+fix(trie-router): match a pattern node once when the path is its token #5318
+fix(compose): preserve c.req.routeIndex after next() #4424
+perf(context): defer method binding in Context to reduce init cost #4755
+feat(request)!: query() and queries() may return undefined #5532
+feat(request)!: json() returns unknown #5533
+feat(context)!: throw on a value that is not JSON serializable in c.json() #5534
+refactor(logger)!: make color detection synchronous for v5 #5402
+feat(factory): add experimental defineHandler() #5531
+fix(adapters): accept Hono v5 prereleases in the hono peer range #5537
+chore: remove typesVersion from package.json #5519
+build: drop JSDoc from the published .js files #5542
+feat(types): add Cloudflare Access context #5233
+fix(router): support a wildcard in the middle of a path #5243
+fix(reg-exp-router): support line terminators in route paths for v5 #5547
+fix(router): handle slashes after regex quantifiers #5552
+feat(adapter): add Ant adapter #5393
+fix(ant): allow hono v5 prereleases in peerDependencies #5577
+fix(mount): resolve dynamic path prefixes #5553
+fix(reg-exp-router): correct wildcard middleware coverage #5556
+refactor(request)!: derive body representations from the cached bytes #5385
+feat(cookie): include the cookie name in signed cookie signatures #5589
+feat(jsx): introduce hono/jsx/signal #5657
+fix(jsx): ignore a value written to a shared signal on the server #5703
+fix(router)!: reject an optional parameter right after a wildcard #5558
+feat(factory): add respondWith() to a handler defined by defineHandler() #5686
+feat(factory): add the body target to defineHandler() #5687
+feat(handler): add hono/handler and composeHandlers() #5693
+chore(ant): do not publish to JSR #5702
+Contributors
+Thanks to everyone who worked on v5: @usualoma, @theMackabu, @BlankParticle, @bndnsmth, @EdamAme-x, @RubenPari, @MahathirMohammadShuvo, @Kjubikstronk and @ashunar0.
+Contributors
+usualoma, bndnsmth, and 7 other contributors
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+👍
+11
+tindecken, macieklamberski, JoseGalRe, Kyoloro, teamwebmaker, isaced, viocha, olriko, wuyonggen, alexasomba, and mtri-git reacted with thumbs up emoji
+🎉
+18
+mfulton26, johannes-he, parasARK, macieklamberski, JoseGalRe, kurachiweb, foooomio, dannote, lord007tn, teamwebmaker, and 8 more reacted with hooray emoji
+❤️
+3
+felipeadeildo, laurynas-karvelis, and acoBOYZ reacted with heart emoji
+🚀
+6
+SymphonySimper, teamwebmaker, azizbecha, wuyonggen, alexasomba, and laurynas-karvelis reacted with rocket emoji
+All reactions
+👍
+11 reactions
+🎉
+18 reactions
+❤️
+3 reactions
+🚀
+6 reactions
+27 people reacted
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

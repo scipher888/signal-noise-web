@@ -1,0 +1,23 @@
+When teams talk about AI productivity, they usually treat model access as the finish line. Today's big study and two developer releases show why the real bottleneck sits in the workflow around the model.
+
+Welcome to the Daily State of AI for Tuesday, December 8th, 2026.
+
+The cleanest test comes from outside software engineering. On December 7th, MIT and Anthropic researchers published a six-month randomized controlled trial of quantitative social scientists. Out of twelve hundred eight qualified academics, two hundred forty-eight already used coding agents. From the rest, the team randomly gave four hundred researchers two months of free Claude Max access to run Claude Code, worth two hundred dollars, against five hundred sixty controls.
+
+During the free trial, coding agent use in the treated group hit eighty percent. By October, forty-six percent remained regular users, and thirty-one percent paid out of pocket versus fourteen percent of controls. Treated researchers used AI more for data cleaning, statistical coding, and robustness checks, and started fourteen percent more empirical projects.
+
+Yet on finished output, the trial posted a flat null result. After six months, treated researchers had not submitted or posted more papers than controls, and an automated Claude Opus 5.5 grader scored their drafts no higher on quality or effort. Meanwhile, the early adopters who sought out coding agents on their own did publish more papers and scored higher on quality, even after adjusting for prior output.
+
+Six months is short for academic publishing, so extra papers may still arrive later. Still, the survey reveals two deeper limits. First, researchers called finding data and writing prose their main bottlenecks, not coding, and the command-line tool stayed mostly inside coding and robustness checks rather than broader tasks like organizing qualitative text. Second, equal access did not close adoption gaps. Six months in, sixty-six percent of treated scholars at top twenty-five universities still used coding agents versus forty-one percent elsewhere, with economists far ahead. Buying seats sparks tinkering, not workflow redesign.
+
+That is why today's web framework news stands out. On December 8th, the Hono team released version five as an explicit agent-first framework. Dropping older module formats and moving runtime adapters into separate packages cut install size by forty-six percent. More importantly, Hono paired starter templates containing agent instruction files and skills with Hono CLI one point zero, a command-line runner built for coding agents.
+
+Instead of booting a background dev server on a network port, Hono CLI loads the app directly and prints JSON for routes, multi-step test batches, and simulated browser clicks. In Hono's internal benchmarks, which have not been independently replicated, coding agents using standard setups started a dev server in all fifteen test runs, sometimes hanging forever, and in twenty-four of forty-four runs killed other projects' servers on the same machine. With Hono's direct CLI, zero of fifteen started a server, all fifteen passed, and zero of eighty-four killed neighboring processes, while agents wrote thirty to forty percent less code using fifteen to thirty percent fewer tokens.
+
+We see the same pattern in Cohere's open-weight speech recognition launch on December 7th. Cohere shipped Transcribe 2, a two billion parameter model, alongside a four hundred fifty million parameter Nano variant under an Apache two point zero license. Both add word-level timestamps, automatic language detection, and clean or verbatim modes across fourteen languages, with offline throughput topping eight thousand seven hundred times real time on H200 hardware.
+
+Transcribe 2 leads open models on English benchmarks and noisy far-field audio, while Nano runs under one gigabyte and edges out commercial APIs like ElevenLabs Scribe version three in English, though Microsoft and ElevenLabs still lead on some European and code-switching tests. Even with that speed, the models only process finished audio clips, not live streams. So developer Simon Willison used Claude Code remotely from his phone to build a local web app that detects brief pauses and re-transcribes growing clips up to twenty seconds, updating words live as speech arrives.
+
+Put these together, and the lesson is clear. Raw model capability is no longer the scarce part. Real gains arrive when you reshape the workflow around what the tool struggles with, whether that means tackling non-coding bottlenecks in research or stripping away server ports and batch limits in software.
+
+That is the Daily State of AI for Tuesday, and we will see you tomorrow.

@@ -1,0 +1,12 @@
+STORY: Anthropic RCT on 400 social scientists compares Claude Code access against early adopters
+verification_status: company_reported
+framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.
+
+STORY: Cohere releases Apache 2.0 Transcribe 2 and Nano speech recognition models
+verification_status: company_reported
+framing (Cohere): First-party Cohere launch blog reporting benchmark WER, vLLM throughput, and partner quotes; company-reported evaluations, not independent third-party audit.
+framing (Simon Willison's Weblog): Independent developer hands-on report documenting local model sizes and a live-transcription workaround built with Claude Opus 5.5.
+
+STORY: Hono v5 ships half-size ESM framework and Hono CLI 1.0 built for coding agents
+verification_status: author_reported
+framing (GitHub (honojs/hono)): Official Hono v5.0.0 release notes by maintainer Yusuke Wada (yusukebe); Agent DX run counts and token savings are maintainer-reported, not independent benchmark replication.

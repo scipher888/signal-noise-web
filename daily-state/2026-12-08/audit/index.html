@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-08 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-08. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-08/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=b833ad4e">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-08">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-08. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-08/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-08">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-08. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-08</h1>
+<p><time datetime="2026-12-08">December 8, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 54 PASS / 10 FAIL / 16 NEEDS-HUMAN
+Takeaways 26 PASS / 3 FAIL / 0 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, the 13 FAIL rows in this audit were checked against a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. None fell below it, so nothing was edited.</p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · on finished output, the trial posted a flat null result</summary>
+<p>Claim: on finished output, the trial posted a flat null result</p>
+<p>Result: FAIL</p>
+<p>Source quote: Treated participants started 14% more empirical projects than control participants, but they didn&#x27;t submit or post significantly more papers (Figure 5A).</p>
+<p>The result was a lack of a statistically significant increase on measured outcomes, not proof of a flat effect on finished output.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e19-flat-null.py">checks/2026-12-08/e19-flat-null.py</a></p>
+</details>
+<details open>
+<summary>FAIL · After six months, treated researchers had not submitted or posted more papers than controls</summary>
+<p>Claim: After six months, treated researchers had not submitted or posted more papers than controls</p>
+<p>Result: FAIL</p>
+<p>Source quote: Treated participants started 14% more empirical projects than control participants, but they didn&#x27;t submit or post significantly more papers (Figure 5A).</p>
+<p>The detailed result is no significant increase, not a literal no-increase claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e20-paper-count.py">checks/2026-12-08/e20-paper-count.py</a></p>
+</details>
+<details open>
+<summary>FAIL · the early adopters who sought out coding agents on their own did publish more papers and scored higher on quality</summary>
+<p>Claim: the early adopters who sought out coding agents on their own did publish more papers and scored higher on quality</p>
+<p>Result: FAIL</p>
+<p>Source quote: Early adopters both started more empirical projects and submitted or posted more papers.</p>
+<p>Submissions and public postings are not necessarily publications. Higher automated quality scores are separately supported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e22-early-adopter-output.py">checks/2026-12-08/e22-early-adopter-output.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Dropping older module formats and moving runtime adapters into separate packages cut install size by forty-six percent</summary>
+<p>Claim: Dropping older module formats and moving runtime adapters into separate packages cut install size by forty-six percent</p>
+<p>Result: FAIL</p>
+<p>Source quote: This is because the CommonJS build is removed, the runtime adapters move to their own packages, and JSDoc is dropped from the published .js files.</p>
+<p>The 46% is the combined reduction; the source also credits removal of JSDoc, not the two changes alone.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e35-install-size-causes.py">checks/2026-12-08/e35-install-size-causes.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Hono paired starter templates containing agent instruction files and skills with Hono CLI one point zero</summary>
+<p>Claim: Hono paired starter templates containing agent instruction files and skills with Hono CLI one point zero</p>
+<p>Result: FAIL</p>
+<p>Source quote: With v5 we release the tools that help an agent do it well: Hono CLI 1.0, the new starter templates and the Hono skills.</p>
+<p>The release lists skills separately from templates; only the instruction file is documented as included in every template.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e36-templates-and-skills.py">checks/2026-12-08/e36-templates-and-skills.py</a></p>
+</details>
+<details open>
+<summary>FAIL · agents wrote thirty to forty percent less code</summary>
+<p>Claim: agents wrote thirty to forty percent less code</p>
+<p>Result: FAIL</p>
+<p>Source quote: With Hono, an agent wrote 30-40% less code and used 15-30% fewer tokens than without a framework.</p>
+<p>In the episode this follows the CLI tests without identifying the different comparator: Hono versus no framework, not CLI versus no CLI.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e48-code-comparator.py">checks/2026-12-08/e48-code-comparator.py</a></p>
+</details>
+<details open>
+<summary>FAIL · using fifteen to thirty percent fewer tokens</summary>
+<p>Claim: using fifteen to thirty percent fewer tokens</p>
+<p>Result: FAIL</p>
+<p>Source quote: With Hono, an agent wrote 30-40% less code and used 15-30% fewer tokens than without a framework.</p>
+<p>The savings were measured against building without a framework, not in the preceding CLI versus no-CLI tests.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e49-token-comparator.py">checks/2026-12-08/e49-token-comparator.py</a></p>
+</details>
+<details open>
+<summary>FAIL · State the lack of peer review.</summary>
+<p>Claim: State the lack of peer review.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe2-trial-peer-review.py">checks/2026-12-08/oe2-trial-peer-review.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute benchmark and throughput claims to Cohere rather than presenting them as independent findings.</summary>
+<p>Claim: Attribute benchmark and throughput claims to Cohere rather than presenting them as independent findings.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Cohere): First-party Cohere launch blog reporting benchmark WER, vLLM throughput, and partner quotes; company-reported evaluations, not independent third-party audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe7-cohere-first-party.py">checks/2026-12-08/oe7-cohere-first-party.py</a></p>
+</details>
+<details open>
+<summary>FAIL · State that Cohere’s reported evaluations are not an independent audit.</summary>
+<p>Claim: State that Cohere’s reported evaluations are not an independent audit.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Cohere): First-party Cohere launch blog reporting benchmark WER, vLLM throughput, and partner quotes; company-reported evaluations, not independent third-party audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe8-cohere-independent-audit.py">checks/2026-12-08/oe8-cohere-independent-audit.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · When teams talk about AI productivity, they usually treat model access as the finish line</summary>
+<p>Claim: When teams talk about AI productivity, they usually treat model access as the finish line</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The sources do not measure how teams usually talk about AI productivity.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e01-access-finish-line.py">checks/2026-12-08/e01-access-finish-line.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the real bottleneck sits in the workflow around the model</summary>
+<p>Claim: the real bottleneck sits in the workflow around the model</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: But realizing the full potential of these tools likely requires substantial changes in scientific workflow, rather than automating individual coding tasks.</p>
+<p>Editorial synthesis, not an established general bottleneck.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e03-workflow-bottleneck.py">checks/2026-12-08/e03-workflow-bottleneck.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Tuesday, December 8th, 2026</summary>
+<p>Claim: Tuesday, December 8th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The source sentences do not state the episode date and weekday together.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e04-episode-date.py">checks/2026-12-08/e04-episode-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · The cleanest test comes from outside software engineering</summary>
+<p>Claim: The cleanest test comes from outside software engineering</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This study also provides a rare evaluation of the impact of AI coding agents on productivity in knowledge work other than software engineering.</p>
+<p>Cleanest is an editorial ranking.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e05-cleanest-test.py">checks/2026-12-08/e05-cleanest-test.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Six months is short for academic publishing</summary>
+<p>Claim: Six months is short for academic publishing</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The experiment also allowed only six months for treated participants to complete papers accelerated by coding agents.</p>
+<p>Short is a contextual judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e24-short-window.py">checks/2026-12-08/e24-short-window.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the survey reveals two deeper limits</summary>
+<p>Claim: the survey reveals two deeper limits</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research.</p>
+<p>The two-limit grouping is editorial, not a source enumeration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e26-two-limits.py">checks/2026-12-08/e26-two-limits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · with economists far ahead</summary>
+<p>Claim: with economists far ahead</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Gaps in coding agent use between disciplines narrowed somewhat in the treated group, particularly between economics and sociology, but meaningful gaps persisted-and in some cases increased.</p>
+<p>The explicit 72% economist result is for untreated respondents; verify the magnitude in the treated group in Figure 3.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e31-economist-gap.py">checks/2026-12-08/e31-economist-gap.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Buying seats sparks tinkering, not workflow redesign</summary>
+<p>Claim: Buying seats sparks tinkering, not workflow redesign</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: It showed that researchers randomly receiving AI access mainly used it to accelerate coding and analysis, but didn&#x27;t otherwise substantially change how they worked.</p>
+<p>Editorial generalization beyond the studied intervention.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e32-buying-seats.py">checks/2026-12-08/e32-buying-seats.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · today&#x27;s web framework news stands out</summary>
+<p>Claim: today&#x27;s web framework news stands out</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e33-release-stands-out.py">checks/2026-12-08/e33-release-stands-out.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · prints JSON for routes, multi-step test batches, and simulated browser clicks</summary>
+<p>Claim: prints JSON for routes, multi-step test batches, and simulated browser clicks</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e39-json-commands.py">checks/2026-12-08/e39-json-commands.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · We see the same pattern in Cohere&#x27;s open-weight speech recognition launch on December 7th</summary>
+<p>Claim: We see the same pattern in Cohere&#x27;s open-weight speech recognition launch on December 7th</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Today, we&#x27;re releasing Cohere Transcribe 2 and Transcribe 2 Nano, two open-weight models that set a new standard for transcription accuracy and efficiency.</p>
+<p>The launch is factual; the asserted same pattern is an editorial analogy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e50-same-pattern.py">checks/2026-12-08/e50-same-pattern.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Nano runs under one gigabyte</summary>
+<p>Claim: Nano runs under one gigabyte</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The full model is 4.32GB while the Nano model is just 933MB.</p>
+<p>933 MB supports model size, not a sub-1 GB runtime memory requirement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e60-nano-footprint.py">checks/2026-12-08/e60-nano-footprint.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Raw model capability is no longer the scarce part</summary>
+<p>Claim: Raw model capability is no longer the scarce part</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Broad editorial conclusion; the sources do not measure relative scarcity.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e68-model-scarcity.py">checks/2026-12-08/e68-model-scarcity.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Real gains arrive when you reshape the workflow around what the tool struggles with, whether that means tackling non-coding bottlenecks in research or stripping away server ports and batch limits in software</summary>
+<p>Claim: Real gains arrive when you reshape the workflow around what the tool struggles with, whether that means tackling non-coding bottlenecks in research or stripping away server ports and batch limits in software</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Live transcription isn&#x27;t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>
+<p>Editorial synthesis; the transcription workaround still uses capped clips and does not remove batch processing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e69-workflow-synthesis.py">checks/2026-12-08/e69-workflow-synthesis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the Daily State of AI for Tuesday</summary>
+<p>Claim: the Daily State of AI for Tuesday</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No source sentence confirms the weekday of this episode.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e70-tuesday-signoff.py">checks/2026-12-08/e70-tuesday-signoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>A future scheduling promise is not verified by these sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e71-tomorrow-signoff.py">checks/2026-12-08/e71-tomorrow-signoff.py</a></p>
+</details>
+<details>
+<summary>PASS · Today&#x27;s big study and two developer releases</summary>
+<p>Claim: Today&#x27;s big study and two developer releases</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic RCT on 400 social scientists compares Claude Code access against early adopters … STORY: Cohere releases Apache 2.0 Transcribe 2 and Nano speech recognition models … STORY: Hono v5 ships half-size ESM framework and Hono CLI 1.0 built for coding agents</p>
+<p>One study and two releases; big is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e02-story-count.py">checks/2026-12-08/e02-story-count.py</a></p>
+</details>
+<details>
+<summary>PASS · On December 7th, MIT and Anthropic researchers published a six-month randomized controlled trial of quantitative social scientists</summary>
+<p>Claim: On December 7th, MIT and Anthropic researchers published a six-month randomized controlled trial of quantitative social scientists</p>
+<p>Result: PASS</p>
+<p>Source quote: PublishedDec 7, 2026</p>
+<p>Attribution: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed. Duration: Here, we present the results of the trial, asking how access to Claude Code changed participants&#x27; research over the six months. Population: We recruited participants over email, targeting quantitative social scientists actively engaged in research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e06-trial-publication.py">checks/2026-12-08/e06-trial-publication.py</a></p>
+</details>
+<details>
+<summary>PASS · six-month randomized controlled trial</summary>
+<p>Claim: six-month randomized controlled trial</p>
+<p>Result: PASS</p>
+<p>Source quote: In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers&#x27; productivity. … We then surveyed them and a control group over the following six months.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e07-trial-duration.py">checks/2026-12-08/e07-trial-duration.py</a></p>
+</details>
+<details>
+<summary>PASS · Out of twelve hundred eight qualified academics, two hundred forty-eight already used coding agents</summary>
+<p>Claim: Out of twelve hundred eight qualified academics, two hundred forty-eight already used coding agents</p>
+<p>Result: PASS</p>
+<p>Source quote: We recruited participants over email, targeting quantitative social scientists actively engaged in research. … In total, 1,208 respondents qualified for the study. … Of these, 248 were already using coding agents; we excluded these early adopters from random assignment but included them in follow-up surveys.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e08-baseline-sample.py">checks/2026-12-08/e08-baseline-sample.py</a></p>
+</details>
+<details>
+<summary>PASS · From the rest, the team randomly gave four hundred researchers two months of free Claude Max access to run Claude Code, worth two hundred dollars, against five hundred sixty controls</summary>
+<p>Claim: From the rest, the team randomly gave four hundred researchers two months of free Claude Max access to run Claude Code, worth two hundred dollars, against five hundred sixty controls</p>
+<p>Result: PASS</p>
+<p>Source quote: Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group. … In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants. … The treatment amounted to a relatively small subscription fee ($200 for the two months) that changed researchers&#x27; AI use and allowed them to initiate more research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e09-random-assignment.py">checks/2026-12-08/e09-random-assignment.py</a></p>
+</details>
+<details>
+<summary>PASS · four hundred researchers</summary>
+<p>Claim: four hundred researchers</p>
+<p>Result: PASS</p>
+<p>Source quote: Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e10-treated-count.py">checks/2026-12-08/e10-treated-count.py</a></p>
+</details>
+<details>
+<summary>PASS · two months of free Claude Max access</summary>
+<p>Claim: two months of free Claude Max access</p>
+<p>Result: PASS</p>
+<p>Source quote: In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e11-free-duration.py">checks/2026-12-08/e11-free-duration.py</a></p>
+</details>
+<details>
+<summary>PASS · worth two hundred dollars</summary>
+<p>Claim: worth two hundred dollars</p>
+<p>Result: PASS</p>
+<p>Source quote: The treatment amounted to a relatively small subscription fee ($200 for the two months) that changed researchers&#x27; AI use and allowed them to initiate more research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e12-access-value.py">checks/2026-12-08/e12-access-value.py</a></p>
+</details>
+<details>
+<summary>PASS · five hundred sixty controls</summary>
+<p>Claim: five hundred sixty controls</p>
+<p>Result: PASS</p>
+<p>Source quote: Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e13-control-count.py">checks/2026-12-08/e13-control-count.py</a></p>
+</details>
+<details>
+<summary>PASS · During the free trial, coding agent use in the treated group hit eighty percent</summary>
+<p>Claim: During the free trial, coding agent use in the treated group hit eighty percent</p>
+<p>Result: PASS</p>
+<p>Source quote: During the two months after we gave them free access to Claude Max, their coding agent use rose to 80%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e14-trial-adoption.py">checks/2026-12-08/e14-trial-adoption.py</a></p>
+</details>
+<details>
+<summary>PASS · By October, forty-six percent remained regular users</summary>
+<p>Claim: By October, forty-six percent remained regular users</p>
+<p>Result: PASS</p>
+<p>Source quote: By October, months after their free trial ended, 46% of the treated group were regularly using coding agents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e15-october-adoption.py">checks/2026-12-08/e15-october-adoption.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-one percent paid out of pocket versus fourteen percent of controls</summary>
+<p>Claim: thirty-one percent paid out of pocket versus fourteen percent of controls</p>
+<p>Result: PASS</p>
+<p>Source quote: After their free months ended, 31% paid for Claude Max, compared with 14% of the control group.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e16-paid-adoption.py">checks/2026-12-08/e16-paid-adoption.py</a></p>
+</details>
+<details>
+<summary>PASS · Treated researchers used AI more for data cleaning, statistical coding, and robustness checks</summary>
+<p>Claim: Treated researchers used AI more for data cleaning, statistical coding, and robustness checks</p>
+<p>Result: PASS</p>
+<p>Source quote: Their AI use did increase in some later stages of the research process: data cleaning; analysis and coding; robustness checks; and revising. … Compared with the control group, treated participants were 40% more likely to use AI for data cleaning (34% vs. 25%), 20% more likely for analysis (42% vs. 35%), and 40% more likely for running robustness checks (39% vs. 28%). Free Claude accounts changed researchers&#x27; work, particularly in the empirical core of implementing and reporting on research. However, treatment didn&#x27;t push researchers into the use patterns of early adopters. Indeed, it is possible that the CLI and coding agent interface actually narrowed treated researchers&#x27; use of agentic AI to focus on coding, analysis, and data cleaning. Overall, treated participants used AI more similarly to the control group than to the early adopters. More and better research? To see whether access to Claude Code made researchers more productive, we asked them in the six-month survey how many papers they had started in the previous six months and how many they had posted publicly or submitted to a journal. Treated participants started 14% more empirical projects than control participants, but they didn&#x27;t submit or post significantly more papers (Figure 5A). These estimates all control for baseline characteristics and baseline output for both treated and control groups. The experiment also allowed only six months for treated participants to complete papers accelerated by coding agents. So it&#x27;s possible that these researchers will submit or post more papers in later periods. AI use and the quantity of research. Both panels show differences in outcomes at the six-month survey. Models and outcomes were preregistered. Models adjust for discipline, career stage, prior AI use, and the baseline value of each outcome. &quot;Projects started&quot; is the self-reported number of empirical projects started. &quot;Papers out&quot; is the number of journal submissions, resubmissions, and working papers posted. Early adopters were not randomized; their estimates compare them with the control group using the same model as the treated comparison. Error bars show 95% CIs. We also compared output between early adopters and the control group. Early adopters both started more empirical projects and submitted or posted more papers. The contrast in output between early adopters and treated researchers suggests that early adopters selected positively into coding agent use. However, in these comparisons we control for early adopters&#x27; baseline productivity (their output in the six months prior to the initial survey, mostly before they had started using coding agents themselves). So early adopters not only submitted or posted more papers than the control group, but also became more productive relative to that group. Note also that in our baseline survey, early adopters were starting more projects, but not yet submitting more papers. Are coding agent users churning out more low-quality projects, as one journal&#x27;s study of AI-assisted writing suggests? In each survey, we asked participants to share a recent draft or working paper with us to assess whether coding agents affected the quality of research. An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM. For quality, we instructed the grader to rate papers on six dimensions and took their mean: the importance of the contribution, theoretical grounding, research design, data, the execution and robustness of the analysis, and the alignment of claims with evidence. For paper effort, we asked the grader to judge how much effort a competent team using pre-2023 tools would have needed to produce the paper, relative to published empirical papers in the same discipline. These are difficult concepts to measure, and our methods clearly can&#x27;t capture some dimensions of quality. But the measures strongly predict correlates of quality and effort.2 When we validated the measures, the quality score predicted journal placement, department status, and career stage. Quality was lowest for PhD students and peaked mid-career. The effort measure increased with the number of coauthors and research assistants, the number of tables and figures, and the existence of replication packages. AI use and the quality of research. Both panels show differences in LLM-graded paper quality and effort at the six-month survey. Models and outcomes were preregistered. Models adjust for discipline, career stage, prior AI use, and the baseline value of each outcome. Early adopters were not randomized; their estimates compare them with the control group using the same model as the treated comparison. Error bars show 95% CIs. At six months, early adopters&#x27; papers scored higher than the control group&#x27;s on both quality and effort, after accounting for their baseline paper scores. Treated participants, in contrast, produced papers that scored no better or worse than the control group&#x27;s, suggesting that Claude Code access didn&#x27;t substantially raise the quality or effort of the research they pursued. One possible explanation for this result is that social science research isn&#x27;t constrained only by code but by other inputs into the process like developing ideas, designing research, and collecting data. To assess this, we asked participants which areas of research were a major constraint on producing more and better research-specifically, &quot;How much does each of the following currently limit the quantity and quality of research you produce?&quot; Figure 7 plots non-coding agent users&#x27; responses to those questions against how much more the treated participants and early adopters used AI for each step in the research process. Research bottlenecks and AI use. Plots array research steps based on how much of a constraint participants who didn&#x27;t use coding agents said the step was to producing more or better research. The y-axis shows how much treated participants and early-adopter researchers used AI for the step relative to the control group. Error bars show 95% CIs. As Figure 4 showed, few researchers in the treated or control groups used AI to come up with ideas. But coming up with ideas wasn&#x27;t a commonly reported bottleneck. About a third of control participants called data cleaning and coding a moderate or major constraint, and both treated participants and early adopters used AI substantially more for that task. However, some of the most common bottlenecks were finding and accessing suitable data and actually writing the paper. For these tasks, treated participants looked quite similar to controls in their AI use, while early adopters reported substantially more AI use. These patterns suggest that access to coding agents to accelerate coding and analysis may be insufficient to improve social science output. But patterns of use among early adopters suggest that more thoroughly molding a research workflow around AI, like using coding agents to categorize a substantial corpus of qualitative text or consolidate new public data, could deliver stronger gains. Researchers&#x27; views of the implications of AI How did exposure to coding agents change researchers&#x27; views of AI? We asked a suite of questions about what researchers predicted for the future. We didn&#x27;t preregister most of these questions, so we treat the results as exploratory. Early adopters were more optimistic that AI would make social science better and make social scientists more productive (Figure 8). Treated participants were more optimistic than controls, on average, although the difference was small and marginally significant. Still, these patterns suggest that coding agent use is associated with greater positivity about AI&#x27;s future impact. We also asked whether participants expected AI to be as good as the best researchers by 2030 for a variety of tasks. Researchers overwhelmingly expected AI to match the best humans in data analysis (89%), data gathering (73%), and writing (70%). Fewer expected AI capabilities to match humans in the full research cycle (36%) or in deriving breakthrough findings (29%). Early adopters were more optimistic across the areas we asked about; there was very little difference between treated and control groups. Taken together, the findings suggest that random exposure to coding agents-and by extension, use of AI-didn&#x27;t change researchers&#x27; expectations of AI&#x27;s capabilities. Researchers&#x27; predictions about AI and institutional change. Bars show each group&#x27;s six-month mean, adjusted for discipline, career stage, and prior AI use (prior AI use is not adjusted for in the early-adopter comparison). Lines show 95% CIs. Stars mark differences from control: * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001. What other changes do researchers expect, for both collaborations in the field and the institutions through which they work? We predicted that exposure to coding agents would reduce researchers&#x27; interest in collaborative research, but we found little difference between the control and treated groups on whether they said they were likely to coauthor their next research project. Finally, we asked researchers how they expected AI to reshape their field as a whole. Most respondents expected that by 2030, AI would be used extensively in review and publication. They also anticipated that an increase in the volume of published research would fracture scholarly communities. However, across these predictions, there were few differences by coding agent exposure. Small differences did emerge when we asked about employment, promotion, and training. Treated participants were somewhat less likely to expect labor-replacing institutional changes, such as layoffs of tenured faculty and dropping coding and statistics classes from doctoral programs. Perhaps experience with prompting coding agents showed researchers that human input remained valuable for research output. Together, these results provide mixed evidence on how exposure to coding agents affects how researchers view AI and think about the future. Researchers with ambitious expectations about the trajectory of AI capabilities selected into early adoption of coding agents. But exposure to coding agents, at least in this sample, did little to change researchers&#x27; views relative to controls. Discussion This study evaluates the effect of coding agents on social scientists&#x27; research productivity. Early adoption of coding agents was associated with increased research output, and this research scored higher on an LLM-based quality measure. Randomly assigning access to coding agents increased AI use and the number of projects started, but it didn&#x27;t increase the number of papers posted or submitted to journals over the course of six months, and it had no detectable impact on research quality compared with controls. Treated participants primarily increased AI use to do coding and robustness checks</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e17-ai-use-by-task.py">checks/2026-12-08/e17-ai-use-by-task.py</a></p>
+</details>
+<details>
+<summary>PASS · started fourteen percent more empirical projects</summary>
+<p>Claim: started fourteen percent more empirical projects</p>
+<p>Result: PASS</p>
+<p>Source quote: Treated participants started 14% more empirical projects than control participants, but they didn&#x27;t submit or post significantly more papers (Figure 5A).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e18-project-increase.py">checks/2026-12-08/e18-project-increase.py</a></p>
+</details>
+<details>
+<summary>PASS · an automated Claude Opus 5.5 grader scored their drafts no higher on quality or effort</summary>
+<p>Claim: an automated Claude Opus 5.5 grader scored their drafts no higher on quality or effort</p>
+<p>Result: PASS</p>
+<p>Source quote: An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM. … Treated participants, in contrast, produced papers that scored no better or worse than the control group&#x27;s, suggesting that Claude Code access didn&#x27;t substantially raise the quality or effort of the research they pursued.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e21-automated-grader.py">checks/2026-12-08/e21-automated-grader.py</a></p>
+</details>
+<details>
+<summary>PASS · even after adjusting for prior output</summary>
+<p>Claim: even after adjusting for prior output</p>
+<p>Result: PASS</p>
+<p>Source quote: However, in these comparisons we control for early adopters&#x27; baseline productivity (their output in the six months prior to the initial survey, mostly before they had started using coding agents themselves).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e23-baseline-adjustment.py">checks/2026-12-08/e23-baseline-adjustment.py</a></p>
+</details>
+<details>
+<summary>PASS · extra papers may still arrive later</summary>
+<p>Claim: extra papers may still arrive later</p>
+<p>Result: PASS</p>
+<p>Source quote: So it&#x27;s possible that these researchers will submit or post more papers in later periods.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e25-later-papers.py">checks/2026-12-08/e25-later-papers.py</a></p>
+</details>
+<details>
+<summary>PASS · researchers called finding data and writing prose their main bottlenecks, not coding</summary>
+<p>Claim: researchers called finding data and writing prose their main bottlenecks, not coding</p>
+<p>Result: PASS</p>
+<p>Source quote: Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e27-reported-bottlenecks.py">checks/2026-12-08/e27-reported-bottlenecks.py</a></p>
+</details>
+<details>
+<summary>PASS · the command-line tool stayed mostly inside coding and robustness checks rather than broader tasks like organizing qualitative text</summary>
+<p>Claim: the command-line tool stayed mostly inside coding and robustness checks rather than broader tasks like organizing qualitative text</p>
+<p>Result: PASS</p>
+<p>Source quote: Treated participants primarily increased AI use to do coding and robustness checks, without pointing it toward other bottlenecks such as finding and accessing data. … But patterns of use among early adopters suggest that more thoroughly molding a research workflow around AI, like using coding agents to categorize a substantial corpus of qualitative text or consolidate new public data, could deliver stronger gains.</p>
+<p>This describes observed use, not a restriction on what the tool can do.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e28-cli-task-scope.py">checks/2026-12-08/e28-cli-task-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · equal access did not close adoption gaps</summary>
+<p>Claim: equal access did not close adoption gaps</p>
+<p>Result: PASS</p>
+<p>Source quote: Gaps in coding agent use between disciplines narrowed somewhat in the treated group, particularly between economics and sociology, but meaningful gaps persisted-and in some cases increased.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e29-persistent-gaps.py">checks/2026-12-08/e29-persistent-gaps.py</a></p>
+</details>
+<details>
+<summary>PASS · Six months in, sixty-six percent of treated scholars at top twenty-five universities still used coding agents versus forty-one percent elsewhere</summary>
+<p>Claim: Six months in, sixty-six percent of treated scholars at top twenty-five universities still used coding agents versus forty-one percent elsewhere</p>
+<p>Result: PASS</p>
+<p>Source quote: For example, six months after receiving Claude access, 66% of researchers at top-25 institutions were using a coding agent, compared with 41% outside of the top 25.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e30-university-gap.py">checks/2026-12-08/e30-university-gap.py</a></p>
+</details>
+<details>
+<summary>PASS · On December 8th, the Hono team released version five as an explicit agent-first framework</summary>
+<p>Claim: On December 8th, the Hono team released version five as an explicit agent-first framework</p>
+<p>Result: PASS</p>
+<p>Source quote: yusukebe released this 08 Dec … Hono v5.0.0 is now available! … Smaller, and the first agent-first Hono.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e34-hono-release.py">checks/2026-12-08/e34-hono-release.py</a></p>
+</details>
+<details>
+<summary>PASS · a command-line runner built for coding agents</summary>
+<p>Claim: a command-line runner built for coding agents</p>
+<p>Result: PASS</p>
+<p>Source quote: Hono CLI is a command-line tool made for coding agents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e37-cli-audience.py">checks/2026-12-08/e37-cli-audience.py</a></p>
+</details>
+<details>
+<summary>PASS · Instead of booting a background dev server on a network port, Hono CLI loads the app directly</summary>
+<p>Claim: Instead of booting a background dev server on a network port, Hono CLI loads the app directly</p>
+<p>Result: PASS</p>
+<p>Source quote: It loads your app directly, so no dev server and no port.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e38-direct-app-load.py">checks/2026-12-08/e38-direct-app-load.py</a></p>
+</details>
+<details>
+<summary>PASS · In Hono&#x27;s internal benchmarks</summary>
+<p>Claim: In Hono&#x27;s internal benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (honojs/hono)): Official Hono v5.0.0 release notes by maintainer Yusuke Wada (yusukebe); Agent DX run counts and token savings are maintainer-reported, not independent benchmark replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e40-benchmark-attribution.py">checks/2026-12-08/e40-benchmark-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · which have not been independently replicated</summary>
+<p>Claim: which have not been independently replicated</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Same-author thread continuation reporting internal Agent DX benchmarks by @honojs; not independently replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e41-replication-status.py">checks/2026-12-08/e41-replication-status.py</a></p>
+</details>
+<details>
+<summary>PASS · coding agents using standard setups started a dev server in all fifteen test runs</summary>
+<p>Claim: coding agents using standard setups started a dev server in all fifteen test runs</p>
+<p>Result: PASS</p>
+<p>Source quote: We asked agents to add endpoints to a project made by create-hono for Cloudflare Workers. … Without Hono CLI, the agent started a dev server in 15 of 15 runs.</p>
+<p>Specific no-CLI Cloudflare Workers setup, not all standard setups.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e42-baseline-starts.py">checks/2026-12-08/e42-baseline-starts.py</a></p>
+</details>
+<details>
+<summary>PASS · sometimes hanging forever</summary>
+<p>Claim: sometimes hanging forever</p>
+<p>Result: PASS</p>
+<p>Source quote: Some runs never finished, because the server kept running.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e43-unfinished-runs.py">checks/2026-12-08/e43-unfinished-runs.py</a></p>
+</details>
+<details>
+<summary>PASS · in twenty-four of forty-four runs killed other projects&#x27; servers on the same machine</summary>
+<p>Claim: in twenty-four of forty-four runs killed other projects&#x27; servers on the same machine</p>
+<p>Result: PASS</p>
+<p>Source quote: Without Hono CLI, 24 of 44 runs stopped the dev servers of other projects on the machine with a command like pkill -f vite.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e44-baseline-server-stops.py">checks/2026-12-08/e44-baseline-server-stops.py</a></p>
+</details>
+<details>
+<summary>PASS · With Hono&#x27;s direct CLI, zero of fifteen started a server</summary>
+<p>Claim: With Hono&#x27;s direct CLI, zero of fifteen started a server</p>
+<p>Result: PASS</p>
+<p>Source quote: With Hono CLI and the skill, the agent started a server in 0 of 15 runs, and all runs passed.</p>
+<p>The tested configuration included the skill.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e45-cli-server-starts.py">checks/2026-12-08/e45-cli-server-starts.py</a></p>
+</details>
+<details>
+<summary>PASS · all fifteen passed</summary>
+<p>Claim: all fifteen passed</p>
+<p>Result: PASS</p>
+<p>Source quote: With Hono CLI and the skill, the agent started a server in 0 of 15 runs, and all runs passed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e46-cli-tests-passed.py">checks/2026-12-08/e46-cli-tests-passed.py</a></p>
+</details>
+<details>
+<summary>PASS · zero of eighty-four killed neighboring processes</summary>
+<p>Claim: zero of eighty-four killed neighboring processes</p>
+<p>Result: PASS</p>
+<p>Source quote: Without Hono CLI, 24 of 44 runs stopped the dev servers of other projects on the machine with a command like pkill -f vite. … With Hono CLI, it was 0 of 84 runs.</p>
+<p>Neighboring processes here means other projects’ dev servers, the measured outcome.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e47-cli-server-stops.py">checks/2026-12-08/e47-cli-server-stops.py</a></p>
+</details>
+<details>
+<summary>PASS · Cohere&#x27;s open-weight speech recognition launch on December 7th</summary>
+<p>Claim: Cohere&#x27;s open-weight speech recognition launch on December 7th</p>
+<p>Result: PASS</p>
+<p>Source quote: Dec 07, 2026 … Today, we&#x27;re releasing Cohere Transcribe 2 and Transcribe 2 Nano, two open-weight models that set a new standard for transcription accuracy and efficiency. … Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e51-cohere-launch-date.py">checks/2026-12-08/e51-cohere-launch-date.py</a></p>
+</details>
+<details>
+<summary>PASS · Cohere shipped Transcribe 2, a two billion parameter model, alongside a four hundred fifty million parameter Nano variant under an Apache two point zero license</summary>
+<p>Claim: Cohere shipped Transcribe 2, a two billion parameter model, alongside a four hundred fifty million parameter Nano variant under an Apache two point zero license</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, we&#x27;re releasing Cohere Transcribe 2 and Transcribe 2 Nano, two open-weight models that set a new standard for transcription accuracy and efficiency. … 2B (Transcribe 2) … 450M (Transcribe 2 Nano) … Both models are released under Apache 2.0, with the flexibility to run them on-device, in your own cloud environment or Model Vault, or via OpenRouter for $0.000025 (Transcribe 2) and $0.00000833 (Transcribe 2 Nano) per second of audio.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e52-model-launch-specs.py">checks/2026-12-08/e52-model-launch-specs.py</a></p>
+</details>
+<details>
+<summary>PASS · a two billion parameter model</summary>
+<p>Claim: a two billion parameter model</p>
+<p>Result: PASS</p>
+<p>Source quote: 2B (Transcribe 2)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e53-full-parameter-count.py">checks/2026-12-08/e53-full-parameter-count.py</a></p>
+</details>
+<details>
+<summary>PASS · a four hundred fifty million parameter Nano variant</summary>
+<p>Claim: a four hundred fifty million parameter Nano variant</p>
+<p>Result: PASS</p>
+<p>Source quote: Meet Transcribe 2 Nano: a 450M-parameter option that brings rapid, accurate transcription to the edge.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e54-nano-parameter-count.py">checks/2026-12-08/e54-nano-parameter-count.py</a></p>
+</details>
+<details>
+<summary>PASS · under an Apache two point zero license</summary>
+<p>Claim: under an Apache two point zero license</p>
+<p>Result: PASS</p>
+<p>Source quote: Both models are released under Apache 2.0, with the flexibility to run them on-device, in your own cloud environment or Model Vault, or via OpenRouter for $0.000025 (Transcribe 2) and $0.00000833 (Transcribe 2 Nano) per second of audio.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e55-apache-license.py">checks/2026-12-08/e55-apache-license.py</a></p>
+</details>
+<details>
+<summary>PASS · Both add word-level timestamps, automatic language detection, and clean or verbatim modes across fourteen languages</summary>
+<p>Claim: Both add word-level timestamps, automatic language detection, and clean or verbatim modes across fourteen languages</p>
+<p>Result: PASS</p>
+<p>Source quote: Both models deliver significant throughput improvements and introduce several features requested by our community and enterprise partners: best-in-class word-level timestamps, automatic language detection and configurable verbatim and clean transcription modes. … trained on 14 languages:</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e56-model-features.py">checks/2026-12-08/e56-model-features.py</a></p>
+</details>
+<details>
+<summary>PASS · across fourteen languages</summary>
+<p>Claim: across fourteen languages</p>
+<p>Result: PASS</p>
+<p>Source quote: FLEURS reflects the average across 14 languages supported by Cohere Transcribe 2.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e57-language-count.py">checks/2026-12-08/e57-language-count.py</a></p>
+</details>
+<details>
+<summary>PASS · offline throughput topping eight thousand seven hundred times real time on H200 hardware</summary>
+<p>Claim: offline throughput topping eight thousand seven hundred times real time on H200 hardware</p>
+<p>Result: PASS</p>
+<p>Source quote: Batch-offline throughput … Transcribe 2 maintains the lowest English WER and runs at over 8,700× real time, more than 30× faster than the next most accurate model, Ishiki Labs&#x27; Ishiki-ASR-1.0. … Results measured on NVIDIA H200 GPUs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e58-offline-throughput.py">checks/2026-12-08/e58-offline-throughput.py</a></p>
+</details>
+<details>
+<summary>PASS · Transcribe 2 leads open models on English benchmarks and noisy far-field audio</summary>
+<p>Claim: Transcribe 2 leads open models on English benchmarks and noisy far-field audio</p>
+<p>Result: PASS</p>
+<p>Source quote: Transcribe 2 is now the highest-ranked open-weight model on the Hugging Face Open ASR Leaderboard, across both English and multilingual evaluation tracks. … On CHiME-6, natural multi-speaker conversations recorded with distant microphones, Transcribe 2 outperforms every model we evaluated, including commercial APIs. … Transcribe 2 takes the top spot on the Far-Field ASR Leaderboard, which evaluates speech recognition on audio captured at a distance from the speaker.</p>
+<p>Supported for the cited benchmarks, not every noisy-audio test.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e59-english-far-field-lead.py">checks/2026-12-08/e59-english-far-field-lead.py</a></p>
+</details>
+<details>
+<summary>PASS · edges out commercial APIs like ElevenLabs Scribe version three in English</summary>
+<p>Claim: edges out commercial APIs like ElevenLabs Scribe version three in English</p>
+<p>Result: PASS</p>
+<p>Source quote: Transcribe 2 Nano also manages to outperform commercial APIs including ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3 on English, with a WER of 5.22%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e61-nano-english-api.py">checks/2026-12-08/e61-nano-english-api.py</a></p>
+</details>
+<details>
+<summary>PASS · Microsoft and ElevenLabs still lead on some European and code-switching tests</summary>
+<p>Claim: Microsoft and ElevenLabs still lead on some European and code-switching tests</p>
+<p>Result: PASS</p>
+<p>Source quote: On code-switching, common in multinational business settings, Transcribe 2 is the strongest open-weight model by a wide margin: it makes 64% fewer errors than NVIDIA Nemotron 3.5 Transcribe on SwitchLingua and trails only Microsoft MAI-Transcribe-2 on CS-FLEURS.</p>
+<p>The European table also puts ElevenLabs ahead on the six-language average: ElevenLabs Scribe v3 2.45 2.96 2.38 2.56 1.81 1.99 3.00 Cohere Transcribe 2 2.55</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e62-commercial-test-leads.py">checks/2026-12-08/e62-commercial-test-leads.py</a></p>
+</details>
+<details>
+<summary>PASS · the models only process finished audio clips, not live streams</summary>
+<p>Claim: the models only process finished audio clips, not live streams</p>
+<p>Result: PASS</p>
+<p>Source quote: Live transcription isn&#x27;t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>
+<p>Each model invocation receives a clip; the recording as a whole need not end.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e63-no-native-streaming.py">checks/2026-12-08/e63-no-native-streaming.py</a></p>
+</details>
+<details>
+<summary>PASS · developer Simon Willison used Claude Code remotely from his phone to build a local web app</summary>
+<p>Claim: developer Simon Willison used Claude Code remotely from his phone to build a local web app</p>
+<p>Result: PASS</p>
+<p>Source quote: Simon Willison&#x27;s Weblog … I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. … I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. … After some iteration-almost all of it through my phone, previewing the app via Tailscale-I had something that worked really well.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e64-phone-remote-app.py">checks/2026-12-08/e64-phone-remote-app.py</a></p>
+</details>
+<details>
+<summary>PASS · detects brief pauses and re-transcribes growing clips up to twenty seconds</summary>
+<p>Claim: detects brief pauses and re-transcribes growing clips up to twenty seconds</p>
+<p>Result: PASS</p>
+<p>Source quote: Live transcription isn&#x27;t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e65-pause-workaround.py">checks/2026-12-08/e65-pause-workaround.py</a></p>
+</details>
+<details>
+<summary>PASS · up to twenty seconds</summary>
+<p>Claim: up to twenty seconds</p>
+<p>Result: PASS</p>
+<p>Source quote: Live transcription isn&#x27;t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e66-clip-cap.py">checks/2026-12-08/e66-clip-cap.py</a></p>
+</details>
+<details>
+<summary>PASS · updating words live as speech arrives</summary>
+<p>Claim: updating words live as speech arrives</p>
+<p>Result: PASS</p>
+<p>Source quote: The best feature is the live transcription mode, which displays results directly as you talk. … The UI occasionally has to replace a word-&quot;ocean&quot; becoming &quot;oceonography&quot; for example-when the extended audio clip reveals that the original guess was incorrect.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/e67-live-word-updates.py">checks/2026-12-08/e67-live-word-updates.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe1-trial-company-report.py">checks/2026-12-08/oe1-trial-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe3-early-adopter-selection.py">checks/2026-12-08/oe3-early-adopter-selection.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe4-automated-scoring.py">checks/2026-12-08/oe4-automated-scoring.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (honojs/hono)): Official Hono v5.0.0 release notes by maintainer Yusuke Wada (yusukebe); Agent DX run counts and token savings are maintainer-reported, not independent benchmark replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe5-hono-maintainer-report.py">checks/2026-12-08/oe5-hono-maintainer-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (honojs/hono)): Official Hono v5.0.0 release notes by maintainer Yusuke Wada (yusukebe); Agent DX run counts and token savings are maintainer-reported, not independent benchmark replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe6-hono-replication.py">checks/2026-12-08/oe6-hono-replication.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Simon Willison&#x27;s Weblog): Independent developer hands-on report documenting local model sizes and a live-transcription workaround built with Claude Opus 5.5.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/oe9-willison-workaround.py">checks/2026-12-08/oe9-willison-workaround.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · State the lack of peer review.</summary>
+<p>Claim: State the lack of peer review.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/ot2-trial-peer-review.py">checks/2026-12-08/ot2-trial-peer-review.py</a></p>
+</details>
+<details open>
+<summary>FAIL · posted no more papers</summary>
+<p>Claim: posted no more papers</p>
+<p>Result: FAIL</p>
+<p>Source quote: Treated participants started 14% more empirical projects than control participants, but they didn&#x27;t submit or post significantly more papers (Figure 5A).</p>
+<p>No significant increase in submissions or postings is not a literal no-increase result for postings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t09-paper-postings.py">checks/2026-12-08/t09-paper-postings.py</a></p>
+</details>
+<details open>
+<summary>FAIL · because data access and writing remained the main bottlenecks</summary>
+<p>Claim: because data access and writing remained the main bottlenecks</p>
+<p>Result: FAIL</p>
+<p>Source quote: These null results on research quality and papers submitted or posted could reflect the limited range of research tasks the treated researchers applied coding agents to.</p>
+<p>The source offers a possible explanation and reports perceived bottlenecks; it does not establish causality.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t12-bottleneck-causality.py">checks/2026-12-08/t12-bottleneck-causality.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/ot1-trial-company-report.py">checks/2026-12-08/ot1-trial-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/ot3-automated-quality.py">checks/2026-12-08/ot3-automated-quality.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (honojs/hono)): Official Hono v5.0.0 release notes by maintainer Yusuke Wada (yusukebe); Agent DX run counts and token savings are maintainer-reported, not independent benchmark replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/ot4-hono-maintainer-report.py">checks/2026-12-08/ot4-hono-maintainer-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (honojs/hono)): Official Hono v5.0.0 release notes by maintainer Yusuke Wada (yusukebe); Agent DX run counts and token savings are maintainer-reported, not independent benchmark replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/ot5-hono-replication.py">checks/2026-12-08/ot5-hono-replication.py</a></p>
+</details>
+<details>
+<summary>PASS · six-month</summary>
+<p>Claim: six-month</p>
+<p>Result: PASS</p>
+<p>Source quote: We then surveyed them and a control group over the following six months.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t01-trial-duration.py">checks/2026-12-08/t01-trial-duration.py</a></p>
+</details>
+<details>
+<summary>PASS · MIT and Anthropic randomized trial</summary>
+<p>Claim: MIT and Anthropic randomized trial</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Lyttelton, Massenkoff, and Wilmers)): Preregistered randomized controlled trial by Anthropic and MIT researchers (400 treated, 560 control, 248 non-randomized early adopters); paper quality and effort scores rely on an automated Claude Opus 5.5 grader and have not been peer-reviewed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t02-trial-team.py">checks/2026-12-08/t02-trial-team.py</a></p>
+</details>
+<details>
+<summary>PASS · randomized trial</summary>
+<p>Claim: randomized trial</p>
+<p>Result: PASS</p>
+<p>Source quote: In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t03-randomization.py">checks/2026-12-08/t03-randomization.py</a></p>
+</details>
+<details>
+<summary>PASS · 400 social scientists</summary>
+<p>Claim: 400 social scientists</p>
+<p>Result: PASS</p>
+<p>Source quote: At baseline, we treated 400 social scientists, compared with 560 control respondents and 248 early adopters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t04-treated-scientists.py">checks/2026-12-08/t04-treated-scientists.py</a></p>
+</details>
+<details>
+<summary>PASS · social scientists given free Claude Code access</summary>
+<p>Claim: social scientists given free Claude Code access</p>
+<p>Result: PASS</p>
+<p>Source quote: We recruited participants over email, targeting quantitative social scientists actively engaged in research. … In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t05-free-access-recipients.py">checks/2026-12-08/t05-free-access-recipients.py</a></p>
+</details>
+<details>
+<summary>PASS · free Claude Code access</summary>
+<p>Claim: free Claude Code access</p>
+<p>Result: PASS</p>
+<p>Source quote: In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t06-free-access.py">checks/2026-12-08/t06-free-access.py</a></p>
+</details>
+<details>
+<summary>PASS · researchers started 14 percent more empirical projects</summary>
+<p>Claim: researchers started 14 percent more empirical projects</p>
+<p>Result: PASS</p>
+<p>Source quote: Treated participants started 14% more empirical projects than control participants, but they didn&#x27;t submit or post significantly more papers (Figure 5A).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t07-project-comparator.py">checks/2026-12-08/t07-project-comparator.py</a></p>
+</details>
+<details>
+<summary>PASS · 14 percent more empirical projects</summary>
+<p>Claim: 14 percent more empirical projects</p>
+<p>Result: PASS</p>
+<p>Source quote: Treated participants started 14% more empirical projects than control participants, but they didn&#x27;t submit or post significantly more papers (Figure 5A).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t08-project-percentage.py">checks/2026-12-08/t08-project-percentage.py</a></p>
+</details>
+<details>
+<summary>PASS · scored no higher on automated quality ratings</summary>
+<p>Claim: scored no higher on automated quality ratings</p>
+<p>Result: PASS</p>
+<p>Source quote: An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM. … Treated participants, in contrast, produced papers that scored no better or worse than the control group&#x27;s, suggesting that Claude Code access didn&#x27;t substantially raise the quality or effort of the research they pursued.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t10-quality-comparison.py">checks/2026-12-08/t10-quality-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · automated quality ratings</summary>
+<p>Claim: automated quality ratings</p>
+<p>Result: PASS</p>
+<p>Source quote: An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t11-quality-ratings.py">checks/2026-12-08/t11-quality-ratings.py</a></p>
+</details>
+<details>
+<summary>PASS · Hono v5 cut its install size by 46 percent</summary>
+<p>Claim: Hono v5 cut its install size by 46 percent</p>
+<p>Result: PASS</p>
+<p>Source quote: The hono package is about half the size of v4. … Install size 1.32 MB 0.71 MB -46%</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t13-install-size-comparison.py">checks/2026-12-08/t13-install-size-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · 46 percent</summary>
+<p>Claim: 46 percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Install size 1.32 MB 0.71 MB -46%</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t14-install-size-percentage.py">checks/2026-12-08/t14-install-size-percentage.py</a></p>
+</details>
+<details>
+<summary>PASS · shipped a server-free CLI for coding agents</summary>
+<p>Claim: shipped a server-free CLI for coding agents</p>
+<p>Result: PASS</p>
+<p>Source quote: With v5 we release the tools that help an agent do it well: Hono CLI 1.0, the new starter templates and the Hono skills. … Hono CLI is a command-line tool made for coding agents. … It loads your Hono app directly, so an agent can check the app without starting a server.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t15-cli-release.py">checks/2026-12-08/t15-cli-release.py</a></p>
+</details>
+<details>
+<summary>PASS · server-free CLI for coding agents</summary>
+<p>Claim: server-free CLI for coding agents</p>
+<p>Result: PASS</p>
+<p>Source quote: Hono CLI is a command-line tool made for coding agents. … It loads your Hono app directly, so an agent can check the app without starting a server.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t16-server-free-cli.py">checks/2026-12-08/t16-server-free-cli.py</a></p>
+</details>
+<details>
+<summary>PASS · Hono&#x27;s internal benchmarks</summary>
+<p>Claim: Hono&#x27;s internal benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Same-author thread continuation reporting internal Agent DX benchmarks by @honojs; not independently replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t17-internal-benchmarks.py">checks/2026-12-08/t17-internal-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · not independently replicated</summary>
+<p>Claim: not independently replicated</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Same-author thread continuation reporting internal Agent DX benchmarks by @honojs; not independently replicated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t18-replication-status.py">checks/2026-12-08/t18-replication-status.py</a></p>
+</details>
+<details>
+<summary>PASS · passed all 15 test runs without starting a server</summary>
+<p>Claim: passed all 15 test runs without starting a server</p>
+<p>Result: PASS</p>
+<p>Source quote: With Hono CLI and the skill, the agent started a server in 0 of 15 runs, and all runs passed.</p>
+<p>The tested configuration included the skill.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t19-passed-test-count.py">checks/2026-12-08/t19-passed-test-count.py</a></p>
+</details>
+<details>
+<summary>PASS · without starting a server</summary>
+<p>Claim: without starting a server</p>
+<p>Result: PASS</p>
+<p>Source quote: With Hono CLI and the skill, the agent started a server in 0 of 15 runs, and all runs passed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t20-no-server-start.py">checks/2026-12-08/t20-no-server-start.py</a></p>
+</details>
+<details>
+<summary>PASS · eliminated neighboring server kills across 84 runs</summary>
+<p>Claim: eliminated neighboring server kills across 84 runs</p>
+<p>Result: PASS</p>
+<p>Source quote: Without Hono CLI, 24 of 44 runs stopped the dev servers of other projects on the machine with a command like pkill -f vite. … With Hono CLI, it was 0 of 84 runs.</p>
+<p>Zero observed in the tested runs, not a universal guarantee.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t21-neighboring-server-kills.py">checks/2026-12-08/t21-neighboring-server-kills.py</a></p>
+</details>
+<details>
+<summary>PASS · 84 runs</summary>
+<p>Claim: 84 runs</p>
+<p>Result: PASS</p>
+<p>Source quote: With Hono CLI, it was 0 of 84 runs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/t22-server-kill-run-count.py">checks/2026-12-08/t22-server-kill-run-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://www.anthropic.com/research/social-science-rct, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://www.anthropic.com/research/social-science-rct, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/tc01-citation.py">checks/2026-12-08/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://github.com/honojs/hono/releases/tag/v5.0.0, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://github.com/honojs/hono/releases/tag/v5.0.0, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-08/audit/checks/2026-12-08/tc02-citation.py">checks/2026-12-08/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Projects</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

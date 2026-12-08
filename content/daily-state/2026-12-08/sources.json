@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-08",
+  "urls": [
+    "https://www.anthropic.com/research/social-science-rct",
+    "https://x.com/emollick/status/2130136492358201712",
+    "https://cohere.com/blog/transcribe-2",
+    "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "https://x.com/simonw/status/2130056958887780487",
+    "https://github.com/honojs/hono/releases/tag/v5.0.0",
+    "https://x.com/honojs/status/2130138379635560496",
+    "https://x.com/honojs/status/2130138643042099626",
+    "https://x.com/honojs/status/2130138911154585855"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic RCT on 400 social scientists compares Claude Code access against early adopters",
+      "outlets": [
+        "Anthropic (Lyttelton, Massenkoff, and Wilmers)",
+        "X"
+      ],
+      "urls": [
+        "https://www.anthropic.com/research/social-science-rct",
+        "https://x.com/emollick/status/2130136492358201712"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Cohere releases Apache 2.0 Transcribe 2 and Nano speech recognition models",
+      "outlets": [
+        "Cohere",
+        "Simon Willison's Weblog",
+        "X"
+      ],
+      "urls": [
+        "https://cohere.com/blog/transcribe-2",
+        "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "https://x.com/simonw/status/2130056958887780487"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "Hono v5 ships half-size ESM framework and Hono CLI 1.0 built for coding agents",
+      "outlets": [
+        "GitHub (honojs/hono)",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/honojs/hono/releases/tag/v5.0.0",
+        "https://x.com/honojs/status/2130138379635560496",
+        "https://x.com/honojs/status/2130138643042099626",
+        "https://x.com/honojs/status/2130138911154585855"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}
