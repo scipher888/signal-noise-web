@@ -507,6 +507,14 @@ def render(title, desc, root, main, path, ogtype="website", ogimage=None):
         sn_current, projects_current = "", ' aria-current="page"'
         body_class = ' class="theme-hollis"'
         analytics = GOATCOUNTER_TAG
+    elif path.startswith("/projects/culture/"):
+        sn_current, projects_current = "", ' aria-current="page"'
+        body_class = ' class="theme-culture"'
+        analytics = GOATCOUNTER_TAG
+    elif path.startswith("/projects/videos/"):
+        sn_current, projects_current = "", ' aria-current="page"'
+        body_class = ' class="theme-videos"'
+        analytics = GOATCOUNTER_TAG
     elif path.startswith("/projects/"):
         sn_current, projects_current = "", ' aria-current="page"'
         analytics = GOATCOUNTER_TAG
@@ -1748,13 +1756,13 @@ def build():
             "cta": "View scipher888 on Left To Solve ↗",
         },
         {
-            "name": "Relocating Your Center of Gravity",
-            "tag": "Video Essay",
-            "accent": "hollis",
-            "href": "hollis/",
+            "name": "Code-Based Videos",
+            "tag": "Video Essays",
+            "accent": "videos",
+            "href": "videos/",
             "external": False,
-            "summary": "A 4-minute video essay distilling six core ideas from Jungian analyst James Hollis — rendered in code with Remotion, an algorithmic felt-piano score, and Eve narration (16:9 master + 9:16 cutdown).",
-            "cta": "Watch the video essay →",
+            "summary": "Short video essays on philosophy, psychology, and speculative worlds — built end-to-end in code with Remotion procedural visuals, algorithmic Python scores, and Eve narration (16:9 widescreen + 9:16 vertical cuts).",
+            "cta": "Browse Code-Based Videos →",
         },
     ]
     projects_archive = [
@@ -1796,10 +1804,128 @@ def build():
     )
     os.makedirs(os.path.join(OUT, "projects"), exist_ok=True)
     open(os.path.join(OUT, "projects", "index.html"), "w", encoding="utf-8").write(
-        render("Projects", "Daily State of AI, Daily State of LA Sports, Left To Solve, James Hollis video essay, and other AI-orchestrated projects by Synthia Cipher.", "../", projects_main, "/projects/"))
+        render("Projects", "Daily State of AI, Daily State of LA Sports, Left To Solve, Code-Based Videos, and other AI-orchestrated projects by Synthia Cipher.", "../", projects_main, "/projects/"))
+
+    # projects/videos — gallery hub for deterministic code-rendered video essays.
+    # Add new video essays here (newest first) and build their screening room below.
+    video_essays = [
+        {
+            "slug": "culture",
+            "accent": "culture",
+            "kicker": "After Iain M. Banks · Science Fiction & AI Ethics",
+            "title": "The Culture: Benevolent Gods, Impossible Worlds, and Choosing The Real",
+            "href": "../culture/",
+            "poster": "../culture/media/poster-16x9.jpg",
+            "poster_alt": "Procedural cutaway diagram of the 14-layer Shellworld Sursamen from The Culture video essay",
+            "badge": "5m 05s · 16:9 + 9:16",
+            "summary": "What if superintelligent machines took over — and were kinder, wittier, and more ethical than we ever managed to be? Six philosophical ideas across Iain M. Banks's Culture novels, from Orbital rings and 11-microsecond battles to why fragile minds still choose The Real.",
+            "cta": "Watch The Culture →",
+        },
+        {
+            "slug": "hollis",
+            "accent": "hollis",
+            "kicker": "After James Hollis · Depth Psychology",
+            "title": "Relocating Your Center of Gravity",
+            "href": "../hollis/",
+            "poster": "../hollis/media/poster-16x9.jpg",
+            "poster_alt": "Procedural amber-gold inner compass diagram from the James Hollis video essay",
+            "badge": "4m 11s · 16:9 + 9:16",
+            "summary": "Stop blaming your parents, your partner, or the culture for your stagnation. Six bedrock ideas distilled across Jungian analyst James Hollis's books on the provisional personality, the Middle Passage, and authoring your own life.",
+            "cta": "Watch Relocating Your Center of Gravity →",
+        },
+    ]
+
+    video_cards = []
+    for v in video_essays:
+        video_cards.append(
+            f'  <a class="video-card video-{v["accent"]}" href="{html.escape(v["href"], quote=True)}">\n'
+            f'    <div class="video-card-media">\n'
+            f'      <img src="{html.escape(v["poster"], quote=True)}" alt="{html.escape(v["poster_alt"], quote=True)}" loading="lazy">\n'
+            f'      <span class="video-card-badge">{html.escape(v["badge"])}</span>\n'
+            f'    </div>\n'
+            f'    <div class="video-card-body">\n'
+            f'      <p class="video-card-kicker">{html.escape(v["kicker"])}</p>\n'
+            f'      <h2 class="video-card-title">{html.escape(v["title"])}</h2>\n'
+            f'      <p class="video-card-desc">{html.escape(v["summary"])}</p>\n'
+            f'      <span class="video-card-cta">{html.escape(v["cta"])}</span>\n'
+            f'    </div>\n'
+            f'  </a>'
+        )
+
+    videos_main = (
+        '<p class="hollis-back"><a href="../">← All Projects</a></p>\n'
+        '<p class="kicker">Screening Room · Procedural Cinema</p>\n'
+        '<h1>Code-Based Videos</h1>\n'
+        '<p class="dek">Short video essays rendered deterministically as code artifacts — procedural SVG and Canvas motion geometry in Remotion, algorithmic scores synthesized in Python, and xAI <code>eve</code> narration, with zero stock footage.</p>\n'
+        '<div class="video-gallery">\n' + "\n".join(video_cards) + '\n</div>\n'
+    )
+    os.makedirs(os.path.join(OUT, "projects", "videos"), exist_ok=True)
+    open(os.path.join(OUT, "projects", "videos", "index.html"), "w", encoding="utf-8").write(
+        render(
+            "Code-Based Videos",
+            "Code-rendered video essays on Iain M. Banks's Culture series, James Hollis, and more — built with Remotion procedural geometry, algorithmic Python scores, and Eve narration.",
+            "../../",
+            videos_main,
+            "/projects/videos/",
+            ogimage=f"{BASE_URL}/projects/culture/media/poster-16x9.jpg",
+        ))
+
+    # projects/culture — dedicated screening room for the Eve-voiced Iain M. Banks Culture video essay.
+    culture_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+<p class="kicker">Video Essay · After Iain M. Banks</p>
+<h1>The Culture</h1>
+<p class="dek">Almost every science fiction story agrees that superintelligent machines will destroy us. Iain M. Banks asked a stranger, funnier question: what if the machines took over — and simply had better manners, sharper wit, and deeper ethics than we did?</p>
+
+<section class="hollis-stage">
+  <div class="hollis-stage-bar">
+    <span class="hollis-stage-label">Full Video Essay · 16:9 Widescreen</span>
+    <span class="hollis-stage-meta">5m 05s · 1080p · Eve narration</span>
+  </div>
+  <video class="hollis-video-wide" controls playsinline preload="metadata" poster="media/poster-16x9.jpg" src="media/culture_master_16x9_eve.mp4"></video>
+</section>
+
+<section class="hollis-section">
+  <h2>Six Core Ideas Across the Culture Novels</h2>
+  <p>Synthesized across Iain M. Banks&rsquo;s Culture cycle — <em>Consider Phlebas</em>, <em>The Player of Games</em>, <em>Use of Weapons</em>, <em>Excession</em>, <em>Look to Windward</em>, <em>Matter</em>, <em>Surface Detail</em>, and <em>The Hydrogen Sonata</em>:</p>
+  <ol class="hollis-principles">
+    <li><strong>Money is a symptom of poverty</strong> — once benevolent starship <em>Minds</em> patch out scarcity, aging, and drudgery as engineering glitches, material economics gives way to the harder question of purpose.</li>
+    <li><strong>The Pet Paradox</strong> — when godlike AIs protect you, house you on three-million-kilometer Orbital rings, and indulge your hobbies, are you a free citizen or a very well-loved pet?</li>
+    <li><strong>Dirty hands at the edge of paradise</strong> — ignore cruel empires and utopia feels complicit; intervene and utopia risks becoming an empire itself, the moral tightrope walked by <em>Special Circumstances</em>.</li>
+    <li><strong>Consciousness does not care about hardware</strong> — in <em>Surface Detail</em>, simulated suffering on planetary server farms is treated as an atrocity as real as pain in carbon flesh.</li>
+    <li><strong>Cosmic humility (Outside Context Problems)</strong> — even godlike Minds fighting eleven-microsecond fleet battles can encounter anomalies older than the universe the way a sentence encounters a full stop.</li>
+    <li><strong>Choosing The Real</strong> — even with the exit door of <em>Subliming</em> into eleven-dimensional bliss wide open, meaning belongs to fragile, funny, stubborn minds who stay in clumsy physics and decide to care anyway.</li>
+  </ol>
+</section>
+
+<section class="hollis-section">
+  <h2>Vertical Cutdown (9:16)</h2>
+  <p>A self-contained 2-minute-15-second vertical edition natively re-staged for mobile screens — featuring the Culture Ship Registry, 14-layer Shellworld Sursamen, the 11-microsecond Mind battle, and the Excession.</p>
+  <div class="hollis-stage hollis-stage-vertical">
+    <div class="hollis-stage-bar">
+      <span class="hollis-stage-label">Vertical Cutdown · 9:16</span>
+      <span class="hollis-stage-meta">2m 15s · 1080×1920</span>
+    </div>
+    <video class="hollis-video-tall" controls playsinline preload="metadata" poster="media/poster-9x16.jpg" src="media/culture_cutdown_9x16_eve.mp4"></video>
+  </div>
+</section>
+
+<section class="hollis-section hollis-colophon">
+  <h2>How It Was Made</h2>
+  <p>Built 100% in code as a deterministic media artifact: 21 bespoke procedural SVG and Canvas scenes rendered at 30 fps in Remotion (zero stock footage), narrated via xAI&rsquo;s <code>eve</code> voice API, and scored with an original algorithmic Python soundtrack combining analog poly-synth pads, Mind-telemetry glass pulses, gravity-well sub-resonance, and an 11-string harmonic cascade.</p>
+</section>"""
+    os.makedirs(os.path.join(OUT, "projects", "culture"), exist_ok=True)
+    open(os.path.join(OUT, "projects", "culture", "index.html"), "w", encoding="utf-8").write(
+        render(
+            "The Culture — After Iain M. Banks",
+            "A 5-minute code-rendered video essay on Iain M. Banks's Culture series: benevolent starship Minds, Orbital rings, Shellworlds, Outside Context Problems, and why fragile minds choose The Real.",
+            "../../",
+            culture_main,
+            "/projects/culture/",
+            ogimage=f"{BASE_URL}/projects/culture/media/poster-16x9.jpg",
+        ))
 
     # projects/hollis — dedicated screening room for the Eve-voiced James Hollis video essay.
-    hollis_main = """<p class="hollis-back"><a href="../">← All Projects</a></p>
+    hollis_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
 <p class="kicker">Video Essay · After James Hollis</p>
 <h1>Relocating Your Center of Gravity</h1>
 <p class="dek">Stop blaming your parents, your partner, or the culture for your stagnation. Look squarely at the fears running your script — and accept the dignity, and discomfort, of authoring your own life.</p>
