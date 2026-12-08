@@ -1,0 +1,6 @@
+@simonw: Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a live transcription mode, details here: https://t.co/lnwlBwtPDH https://t.co/8qdlnMbJFY
+
+AFFILIATION NOTE (scan): Independent developer reporting hands-on local testing of Cohere's speech recognition release; no peer replies reached the 15-like threshold on @cohere's root thread.
+
+REPLIES:
+

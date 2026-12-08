@@ -1,0 +1,10 @@
+{
+ "anthropic": "primary-anthropic-social-science-rct",
+ "emollick": "x-emollick",
+ "cohere": "primary-cohere-transcribe-2-open-asr",
+ "simonw": "x-simonw",
+ "hono": "primary-hono-v5-agent-first-cli",
+ "honojs": "x-honojs",
+ "framing": "scan-framing",
+ "cohere2": "primary-cohere-transcribe-2-simonw"
+}

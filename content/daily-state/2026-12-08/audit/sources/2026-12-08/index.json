@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-08",
+ "bundle_sha256": "c0457eca448e9653547e9d2addddb7f56c29a790c31c4af8f434a7017b475d0d",
+ "sources": {
+  "primary-anthropic-social-science-rct": {
+   "file": "primary-anthropic-social-science-rct.txt",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "title": "Can coding agents accelerate social science?",
+   "kind": "primary",
+   "sha256": "7db43ba4dbbcd7093cd1d4a3a3c71198e7da103344d4568a2f3c517b9d4dc834"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2130136492358201712",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "07ad1e4973c2985d2aff3e8352da0fe2408c03ca7d63b067b4383a86fe12822a"
+  },
+  "primary-cohere-transcribe-2-open-asr": {
+   "file": "primary-cohere-transcribe-2-open-asr.txt",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "title": "Introducing Transcribe 2 \u2014 the new frontier for open-weight speech recognition",
+   "kind": "primary",
+   "sha256": "a0ed038fba3057fdfa5f18d7107f98267661a85df058e034565643a48a69ba8c"
+  },
+  "x-simonw": {
+   "file": "x-simonw.txt",
+   "url": "https://x.com/simonw/status/2130056958887780487",
+   "title": "X post by @simonw (Simon Willison)",
+   "kind": "x_post",
+   "sha256": "978ebd339cbf2c0a2de32181d4ef10ce92f9a3a680a1038577fbee49aa2e88f8"
+  },
+  "primary-hono-v5-agent-first-cli": {
+   "file": "primary-hono-v5-agent-first-cli.txt",
+   "url": "https://github.com/honojs/hono/releases/tag/v5.0.0",
+   "title": "Release v5.0.0 \u00b7 honojs/hono",
+   "kind": "primary",
+   "sha256": "684b06a03fbdce679c0bd138ac9b604d7429e478ca3f16235c1ad6b88e9139bd"
+  },
+  "x-honojs": {
+   "file": "x-honojs.txt",
+   "url": "https://x.com/honojs/status/2130138379635560496",
+   "title": "X thread by @honojs (Hono)",
+   "kind": "x_post",
+   "sha256": "820ddf3ca63c60a575f0407151fd7c77982d7612811e30c4a2093c57b4908aae"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-08/audit/sources/2026-12-08/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "2b1a84ceac88515e3b0b95f19ecde91180426418dda6df820fe7b53b82abf75b"
+  },
+  "primary-cohere-transcribe-2-simonw": {
+   "file": "primary-cohere-transcribe-2-simonw.txt",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "kind": "primary",
+   "sha256": "cbad68521c746f9bf20e0dd502845ffe2234b9cd1c2d4abe70dd773897042813"
+  }
+ }
+}

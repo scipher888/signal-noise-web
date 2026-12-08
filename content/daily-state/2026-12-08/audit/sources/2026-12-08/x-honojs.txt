@@ -1,0 +1,28 @@
+@honojs (https://x.com/honojs/status/2130138379635560496): Hono v5 is here!
+
+Smaller, and the first agent-first Hono.
+
+- About half the size
+- ESM only
+- Signals for Hono JSX
+- defineHandler()
+- Hono CLI 1.0, made for coding agents
+
+Your agent does not need a dev server anymore.
+
+https://t.co/k5jZiQJlro
+AFFILIATION NOTE (scan): Official @honojs project account announcing its own release; no independent peer replies reached the 15-like threshold.
+
+@honojs (https://x.com/honojs/status/2130138643042099626): 2/ Hono CLI 1.0
+
+Made for coding agents. It loads your app directly, so no dev server and no port.
+
+npx @ hono/cli agent-init https://t.co/GlcBUzwU7M
+AFFILIATION NOTE (scan): Same-author thread continuation by @honojs, not independent corroboration.
+
+@honojs (https://x.com/honojs/status/2130138911154585855): 5/ We measured it
+
+With Hono, an agent wrote 30–40% less code and used 15–30% fewer tokens than without a framework.
+
+https://t.co/mDqj7St7Hs https://t.co/XBfr86aket
+AFFILIATION NOTE (scan): Same-author thread continuation reporting internal Agent DX benchmarks by @honojs; not independently replicated.
