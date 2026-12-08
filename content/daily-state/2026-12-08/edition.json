@@ -41,7 +41,9 @@
     "sources_sha256": "0755f66c211b76920a616ef34399819a9734ab83c922ab5c9a338dad3970078e",
     "neon_run_sha256": "33b7b8a7aa75aa12718b0fc6bcf27072992af630a7b97d981203ecc4ee9e1a9c",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "8c014fe8ffb15df61b8625a086eb887d626ac6eefee8010d7166fdc0a7aec228",
+    "audit_short_sha256": "aed33f2793d11d8e63024b565fcbecd4ae9891a09cb91cf16f81a58db914ff71"
   },
   "headline": "Coding Agents Need Redesigned Workflows, Not Just Access"
 }
