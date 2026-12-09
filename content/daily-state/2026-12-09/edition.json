@@ -41,7 +41,9 @@
     "sources_sha256": "36db723697c1cc9ad61b040d543cb2e9d4aeaebb141078cdd90bebf9eb35a113",
     "neon_run_sha256": "f1301b0985ef4f91574fb613af82f7db64fabd494970952109dbea676c01d75f",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "1623848de442a460246d274569681cb7def30c4e0394ab4dc30e40af963050f7",
+    "audit_short_sha256": "5ded84945693a9b915b36175904e041926ca74b9ab73b4e3c4ad3e09dac28f17"
   },
   "headline": "Shared AI Agents Need Open Identity and Auditable Controls"
 }
