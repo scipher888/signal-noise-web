@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-09",
+ "bundle_sha256": "60c9b6cad2dd72c2029c1108ce7ef0869a71f6836894084442798d1e1a408da2",
+ "sources": {
+  "primary-anthropic-workload-authorization-grant": {
+   "file": "primary-anthropic-workload-authorization-grant.txt",
+   "url": "https://claude.com/blog/workload-authorization-grant",
+   "title": "Workload Authorization Grant: an open standard for secure agent access",
+   "kind": "primary",
+   "sha256": "9d6d6f28c6c7dd8b64f827689346f28d6689a945750e13184784455ab8ea48f7"
+  },
+  "x-claudedevs": {
+   "file": "x-claudedevs.txt",
+   "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+   "title": "X post by @ClaudeDevs (ClaudeDevs)",
+   "kind": "x_post",
+   "sha256": "3e52940aa849193c2f6f536b05e71663b2029213885472acd7e11f3e29750be3"
+  },
+  "primary-langchain-persistent-agents": {
+   "file": "primary-langchain-persistent-agents.txt",
+   "url": "https://www.langchain.com/blog/building-persistent-agents",
+   "title": "Building Persistent Agents",
+   "kind": "primary",
+   "sha256": "5fe4086c27075b3070778453d51728e6e29174487fbbd91054692dc3d73ca27f"
+  },
+  "x-hwchase17": {
+   "file": "x-hwchase17.txt",
+   "url": "https://x.com/hwchase17/status/2130361119625879797",
+   "title": "X post by @hwchase17 (Harrison Chase)",
+   "kind": "x_post",
+   "sha256": "d5d250ad9599c903164de05ccf165eafa076d44a551553c33670bfb9e433e438"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-09/audit/sources/2026-12-09/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "4ce426b5673b6f7a7b3d7d6db7f6d9042830795a49c7b36eca566e635a16a05f"
+  }
+ }
+}

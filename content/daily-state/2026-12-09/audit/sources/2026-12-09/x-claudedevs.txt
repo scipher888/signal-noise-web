@@ -1,0 +1,10 @@
+@ClaudeDevs: Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.
+
+WAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity. 
+
+https://t.co/LOAAN3CenQ https://t.co/xilaTTpzH6
+
+AFFILIATION NOTE (scan): First-party @ClaudeDevs account (Anthropic); company announcement, not independent verification. No peer replies reached the 15-like threshold.
+
+REPLIES:
+

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-09",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-09/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "462gPrbPPnfwjKEdyEWxMF",
+  "episode_url": "https://open.spotify.com/episode/462gPrbPPnfwjKEdyEWxMF",
+  "verified_at": "2026-12-09T14:25Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-09T14:25Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-09",
+      "canonical_url": "https://open.spotify.com/episode/462gPrbPPnfwjKEdyEWxMF",
+      "id": "462gPrbPPnfwjKEdyEWxMF"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "462gPrbPPnfwjKEdyEWxMF",
+          "title": "Shared AI Agents Need Open Identity and Auditable Controls | Daily State of AI - 2026-12-09",
+          "uri": "spotify:episode:462gPrbPPnfwjKEdyEWxMF"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-09/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "6035a2221339e23a349eb65db45176b0520ee7f3b6c960f1bec6f1117fe71e81",
+    "sources_sha256": "36db723697c1cc9ad61b040d543cb2e9d4aeaebb141078cdd90bebf9eb35a113",
+    "neon_run_sha256": "f1301b0985ef4f91574fb613af82f7db64fabd494970952109dbea676c01d75f",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Shared AI Agents Need Open Identity and Auditable Controls"
+}

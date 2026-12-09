@@ -1,0 +1,7 @@
+STORY: Anthropic launches Workload Authorization Grants beta for agent identity and permissions
+verification_status: company_reported
+framing (Anthropic (Claude Blog)): Company-reported product update and open-standard announcement; partner integrations listed by Anthropic.
+
+STORY: LangChain outlines architecture and deterministic governance for persistent agents
+verification_status: company_reported
+framing (LangChain): Vendor-published architectural white paper and LangSmith product guidance; not independent empirical validation.

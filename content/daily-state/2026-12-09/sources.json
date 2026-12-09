@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "urls": [
+    "https://claude.com/blog/workload-authorization-grant",
+    "https://x.com/ClaudeDevs/status/2130359349377986909",
+    "https://www.langchain.com/blog/building-persistent-agents",
+    "https://x.com/hwchase17/status/2130361119625879797"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic launches Workload Authorization Grants beta for agent identity and permissions",
+      "outlets": [
+        "Anthropic (Claude Blog)",
+        "X"
+      ],
+      "urls": [
+        "https://claude.com/blog/workload-authorization-grant",
+        "https://x.com/ClaudeDevs/status/2130359349377986909"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "LangChain outlines architecture and deterministic governance for persistent agents",
+      "outlets": [
+        "LangChain",
+        "X"
+      ],
+      "urls": [
+        "https://www.langchain.com/blog/building-persistent-agents",
+        "https://x.com/hwchase17/status/2130361119625879797"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

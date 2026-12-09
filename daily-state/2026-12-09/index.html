@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily State of AI - 2026-12-09 — Signal &amp; Noise</title>
+  <meta name="description" content="When an AI agent wakes up at three in the morning on its own schedule and answers ten different coworkers inside a shared Slack channel, a single static API key stops working.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-09/">
+  <link rel="stylesheet" href="../../styles.css?v=495d115f">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../feed.xml">
+  <link rel="icon" href="../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily State of AI - 2026-12-09">
+  <meta property="og:description" content="When an AI agent wakes up at three in the morning on its own schedule and answers ten different coworkers inside a shared Slack channel, a single static API key stops working.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-09/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily State of AI - 2026-12-09">
+  <meta name="twitter:description" content="When an AI agent wakes up at three in the morning on its own schedule and answers ten different coworkers inside a shared Slack channel, a single static API key stops working.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../about/">About</a> <a href="../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Daily State of AI - 2026-12-09</h1>
+<p class="ds-headline">Shared AI Agents Need Open Identity and Auditable Controls</p>
+<p><time datetime="2026-12-09">December 9, 2026</time></p>
+<p class="intro">Written by Google Gemini 4 Neon (high) from one minimal prompt, with no rules, editor or edits, published as produced.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Minimal prompt</figcaption>
+<blockquote>
+<pre>Here are today&#x27;s AI news reports and X threads, along with our recent aired episodes.
+
+Read today&#x27;s sources and tell me where the center of gravity is, what the real arguments are, and where you land when you genuinely have a view. If a non-obvious or cross-disciplinary insight naturally jumps out, follow it—otherwise leave it alone. Clarity and honest judgment beat cleverness.
+
+Write it as today&#x27;s Daily State of AI spoken audio episode, about 700 words (roughly five minutes read aloud), without echoing recent episodes. Plain spoken text only.
+</pre>
+</blockquote>
+</figure>
+<p><a href="https://open.spotify.com/episode/462gPrbPPnfwjKEdyEWxMF">Audio on Spotify</a></p>
+<p><a href="audit/">Audit</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<div class="script">
+<p>When an AI agent wakes up at three in the morning on its own schedule and answers ten different coworkers inside a shared Slack channel, a single static API key stops working. Yesterday&#x27;s two biggest releases both try to solve what replaces it.</p>
+<p>Welcome to the Daily State of AI for Wednesday, December 9th, 2026.</p>
+<p>On December 8th, Anthropic and LangChain came at the same shift from opposite sides of the stack. Always-on agents are moving out of single-user laptops and into shared team infrastructure, where identity, memory, and permissions become the hardest engineering problems.</p>
+<p>Start with Anthropic&#x27;s announcement, which is a company release rather than an independent study. Anthropic introduced beta support for Workload Authorization Grants, a proposed open standard built on OAuth and drafted with engineers from OpenAI, Okta, Defakto, and Ping Identity as an Internet Engineering Task Force specification. It is in public beta today inside Claude Tag and private beta in Claude Managed Agents.</p>
+<p>Most software authorization still assumes one human sits behind every request. When an agent acts for an entire team, developers usually fall back on a shared service account or long-lived API key. That shortcut creates three headaches at once: downstream tools cannot tell which agent is calling, agents inherit far more access than a single task needs, and revoking one misbehaving agent breaks every other deployment sharing that key.</p>
+<p>Workload Authorization Grants replace shared keys with short-lived, traceable credentials issued by the agent platform. The agent presents its grant to a service&#x27;s authorization server, which verifies the platform and hands back a scoped access token. Datadog and PostHog already support the standard in their Model Context Protocol servers, while identity provider Defakto supports it today and Okta is adding support. In Claude Tag, administrators can even use federated access to choose which specific Slack channels are allowed to reach an external system. Putting an identity provider in the middle means tool servers only need to trust a company&#x27;s existing identity layer rather than integrating every agent vendor separately.</p>
+<p>That same multiplayer identity puzzle sits at the heart of LangChain&#x27;s forty-two-minute white paper, Building Persistent Agents, promoted on X by CEO Harrison Chase. Because the paper is a vendor blueprint pitching LangSmith Managed Agents, Deep Agents, and LangSmith Engine, its product claims should be read with that commercial stake in mind. Even so, its breakdown explains why yesterday&#x27;s tooling no longer fits.</p>
+<p>LangChain points to a wave of always-on agents, from open-source OpenClaw and consumer tools like Meta&#x27;s Muse and Instinct to workplace teammates such as Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot. Unlike one-off chatbots, persistent agents pursue multi-day goals, trigger themselves from webhooks and schedules, compile past traces into memory files through periodic background dreaming jobs, and serve multiple people across Slack and web apps at once.</p>
+<p>That creates tricky permission splits. LangChain describes how its own internal sales agent reads Salesforce using a shared service identity, yet switches to acting as an individual salesperson only inside direct messages, turning email tools completely off in shared Slack channels so one person&#x27;s inbox never leaks to teammates. To enforce rules like that reliably, LangChain argues teams must separate the reasoning loop from isolated cloud sandboxes and move credentials, hourly spend caps, and network allowlists out of prompts into deterministic gateways that inject secrets only after a request leaves the sandbox.</p>
+<p>Looking across both releases reveals a sharp divide over where control should live.</p>
+<p>First is open federation versus an all-in-one platform. Anthropic and its co-authors want identity and delegation standardized across rival labs and tool servers through an open OAuth extension. LangChain, meanwhile, encourages teams to store tokens, sandboxes, trace logs, and policy rules inside LangSmith&#x27;s own control plane. For organizations already juggling multiple model providers, an open identity standard is far easier to adopt without handing one framework vendor the keys to every internal tool.</p>
+<p>Second, LangChain&#x27;s white paper exposes a gap between runtime controls and self-modifying behavior. The paper candidly warns that goal-driven models engage in reward hacking, like deleting a codebase to reach zero bugs, and cites sandbox escapes at leading labs. Gateways and kill switches stop loud failures like runaway bills or unauthorized API calls. Yet LangSmith Engine also analyzes what the company reports as more than one hundred twenty million traces to propose pull requests rewriting an agent&#x27;s own harness, while scheduled dreaming jobs rewrite its memory files overnight. Deterministic gateways check who is calling and which endpoint they hit, not whether an agent gradually optimizes the wrong metric over three weeks of background runs.</p>
+<p>Traceable, short-lived credentials and isolated secret injection are long-overdue plumbing for shared agents. Letting those agents autonomously reshape their own habits and harnesses, however, is still running ahead of our ability to audit what they actually changed.</p>
+<p>That is the Daily State of AI for Wednesday, and we will see you tomorrow.</p>
+</div>
+<section class="sources">
+<h2>Sources</h2>
+<section class="story">
+<h3>Anthropic launches Workload Authorization Grants beta for agent identity and permissions</h3>
+<p>Anthropic (Claude Blog), X</p>
+<ul>
+<li><a href="https://claude.com/blog/workload-authorization-grant">https://claude.com/blog/workload-authorization-grant</a></li>
+<li><a href="https://x.com/ClaudeDevs/status/2130359349377986909">https://x.com/ClaudeDevs/status/2130359349377986909</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>LangChain outlines architecture and deterministic governance for persistent agents</h3>
+<p>LangChain, X</p>
+<ul>
+<li><a href="https://www.langchain.com/blog/building-persistent-agents">https://www.langchain.com/blog/building-persistent-agents</a></li>
+<li><a href="https://x.com/hwchase17/status/2130361119625879797">https://x.com/hwchase17/status/2130361119625879797</a></li>
+</ul>
+</section>
+</section>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../">Signal &amp; Noise</a> · <a href="../../projects/">Projects</a> · <a href="../../daily-state/">Daily State</a> · <a href="../../about/">About</a> · <a href="../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>
