@@ -57,9 +57,9 @@ ASSET_SHA256 = {
 }
 LIVE_PAGE_SHA256 = {
     "daily-state/2026-11-20/index.html":
-        "2fc11e78bb08a65687d49cd78347b726b85a7ce1072f875834b2bae483aef8c6",
+        "1622edc4f07fe71995fe4f5aac6ba2aaab10b27935d6b79c36c700271c4bf60f",
     "daily-state/2026-11-20/editors-notes/index.html":
-        "0a5a75b1517be854df1406d7a3d1670c59f0d26a40fd1e0bf40d29dedc0502cb",
+        "caa432269d0793dd107a32aa8900bfe2903653d1ad42f5d88fbae39728676afb",
 }
 
 

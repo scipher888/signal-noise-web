@@ -511,6 +511,10 @@ def render(title, desc, root, main, path, ogtype="website", ogimage=None):
         sn_current, projects_current = "", ' aria-current="page"'
         body_class = ' class="theme-culture"'
         analytics = GOATCOUNTER_TAG
+    elif path.startswith("/projects/biceps/"):
+        sn_current, projects_current = "", ' aria-current="page"'
+        body_class = ' class="theme-biceps"'
+        analytics = GOATCOUNTER_TAG
     elif path.startswith("/projects/videos/"):
         sn_current, projects_current = "", ' aria-current="page"'
         body_class = ' class="theme-videos"'
@@ -1761,7 +1765,7 @@ def build():
             "accent": "videos",
             "href": "videos/",
             "external": False,
-            "summary": "Short video essays on philosophy, psychology, and speculative worlds — built end-to-end in code with Remotion procedural visuals, algorithmic Python scores, and Eve narration (16:9 widescreen + 9:16 vertical cuts).",
+            "summary": "Short video essays on biomechanics, philosophy, psychology, and speculative worlds — built end-to-end in code with Remotion procedural visuals, algorithmic Python scores, and Eve narration.",
             "cta": "Browse Code-Based Videos →",
         },
     ]
@@ -1809,6 +1813,18 @@ def build():
     # projects/videos — gallery hub for deterministic code-rendered video essays.
     # Add new video essays here (newest first) and build their screening room below.
     video_essays = [
+        {
+            "slug": "biceps",
+            "accent": "biceps",
+            "kicker": "After Dr. Rishi Garg et al. · Orthopedic Biomechanics",
+            "title": "The Over-the-Dome Pulley: Role of the Biceps Tendon as a Humeral Head Depressor",
+            "href": "../biceps/",
+            "poster": "../biceps/media/poster-16x9.jpg",
+            "poster_alt": "Procedural surgical-blueprint vector proof showing capstan pulley depression and concavity compression of the long head of the biceps tendon",
+            "badge": "4m 50s · 16:9",
+            "summary": "Why does an elbow muscle anchor inside the shoulder joint? Grounded in Chapter 5 of The Management of Biceps Pathology (Springer, 2021) by Dr. Rishi Garg and colleagues, this visual physics essay unpacks capstan pulley vectors, the long-head vs. short-head paradox, rotator cuff compensation, and arthroscopic biceps rerouting.",
+            "cta": "Watch The Over-the-Dome Pulley →",
+        },
         {
             "slug": "culture",
             "accent": "culture",
@@ -1863,11 +1879,61 @@ def build():
     open(os.path.join(OUT, "projects", "videos", "index.html"), "w", encoding="utf-8").write(
         render(
             "Code-Based Videos",
-            "Code-rendered video essays on Iain M. Banks's Culture series, James Hollis, and more — built with Remotion procedural geometry, algorithmic Python scores, and Eve narration.",
+            "Code-rendered video essays on orthopedic biomechanics, Iain M. Banks's Culture series, James Hollis, and more — built with Remotion procedural geometry, algorithmic Python scores, and Eve narration.",
             "../../",
             videos_main,
             "/projects/videos/",
-            ogimage=f"{BASE_URL}/projects/culture/media/poster-16x9.jpg",
+            ogimage=f"{BASE_URL}/projects/biceps/media/poster-16x9.jpg",
+        ))
+
+    # projects/biceps — dedicated screening room for the orthopedic biomechanics video essay after Dr. Rishi Garg et al.
+    biceps_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+<p class="kicker">Video Essay · Orthopedic Biomechanics · After Dr. Rishi Garg et al.</p>
+<h1>The Over-the-Dome Pulley</h1>
+<p class="dek">Most people know the biceps as an elbow flexor. Grounded in Chapter 5 of <em>The Management of Biceps Pathology</em> (Springer, 2021) by orthopedic surgeon Dr. Rishi Garg and his biomechanics collaborators, this visual physics essay reveals how the long head of the biceps turns curved intra-articular geometry into a dynamic humeral head depressor.</p>
+
+<section class="hollis-stage">
+  <div class="hollis-stage-bar">
+    <span class="hollis-stage-label">Full Video Essay · 16:9 Widescreen</span>
+    <span class="hollis-stage-meta">4m 50s · 1080p · Eve narration</span>
+  </div>
+  <video class="hollis-video-wide" controls playsinline preload="metadata" poster="media/poster-16x9.jpg" src="media/biceps_humeral_head_depressor_16x9_eve.mp4"></video>
+</section>
+
+<section class="hollis-section">
+  <h2>Five Core Biomechanical Principles</h2>
+  <p>Visualized directly from the shoulder kinematics and clinical biomechanics literature reviewed in Dr. Garg&rsquo;s chapter:</p>
+  <ol class="hollis-principles">
+    <li><strong>The golf-ball-on-a-tee paradox</strong> &mdash; the shallow glenoid socket covers less than a third of the humeral head; when the deltoid fires to lift the arm, its upward shear drives the humeral head toward the acromial roof unless active depressors counter-balance it.</li>
+    <li><strong>Capstan pulley vector physics</strong> &mdash; anchored inside the joint at the supraglenoid tubercle and superior labrum, the long head of the biceps tendon (LHBT) arches over the humeral dome and turns 30&deg;&ndash;40&deg; into the bicipital groove, turning longitudinal tension into a radial inward-and-downward resultant (<code>|F_net| = 2T &middot; sin(&theta;/2)</code>) that delivers humeral head depression and concavity compression simultaneously.</li>
+    <li><strong>The two-head paradox &amp; position-dependent check-rein</strong> &mdash; cadaveric kinematics (McGarry, Nguyen, Quigley &amp; Lee, 2016) show that loading the long head shifts the humeral head apex posteriorly and inferiorly, whereas isolating the short head (pulling straight from the coracoid) elevates the head and increases internal rotation; during overhead abduction and external rotation, the LHBT acts as a torsional check-rein at the cost of superior labral peel-back stress.</li>
+    <li><strong>The rotator cuff stress test &amp; compensatory overload</strong> &mdash; when the supraspinatus tears, active LHBT contraction acts as a secondary backup depressor (and can chronically hypertrophy), yet absorbing loads meant for an entire cuff leads to pulley friction, fraying, and secondary tendinopathy (&ldquo;the rotator cuff&rsquo;s partner in crime&rdquo;).</li>
+    <li><strong>The redundancy equation &amp; reconstructive frontier</strong> &mdash; tenotomy and tenodesis preserve stable kinematics when intact cuff force couples absorb the loss; in massive, irreparable cuff tears where redundancy is gone, arthroscopic biceps rerouting repurposes the native tendon as a biological superior tether to reduce superior translation and subacromial contact pressure.</li>
+  </ol>
+</section>
+
+<section class="hollis-section">
+  <h2>Primary Sources</h2>
+  <ul class="hollis-principles">
+    <li><strong>Garg R</strong>, Boydstun SM, Shafer BI, McGarry MH, Adamson GJ, Lee TQ. &ldquo;Role of the Biceps Tendon as a Humeral Head Depressor.&rdquo; In: Romeo AA, Erickson BJ, Griffin JW (eds), <em>The Management of Biceps Pathology: A Clinical Guide from the Shoulder to the Elbow</em>. Springer, 2021, pp. 77&ndash;85.</li>
+    <li>McGarry MH, Nguyen ML, Quigley RJ, Hanypsiak B, Gupta R, Lee TQ. &ldquo;The effect of long and short head biceps loading on glenohumeral joint rotational range of motion and humeral head position.&rdquo; <em>Knee Surg Sports Traumatol Arthrosc</em> (2016).</li>
+    <li>Kido T et al. (2000) active humeral head depression fluoroscopy in rotator cuff deficiency; Han SY, Lee TQ, McGarry MH et al. arthroscopic biceps rerouting biomechanics.</li>
+  </ul>
+</section>
+
+<section class="hollis-section hollis-colophon">
+  <h2>How It Was Made</h2>
+  <p>Built 100% in code as a deterministic media artifact: 18 bespoke surgical-blueprint anatomical SVG and vector-kinematics scenes rendered at 30 fps in Remotion (zero stock footage), narrated via xAI&rsquo;s <code>eve</code> voice API, and scored with an original algorithmic Python chamber-precision soundtrack mastered to &minus;16 LUFS.</p>
+</section>"""
+    os.makedirs(os.path.join(OUT, "projects", "biceps"), exist_ok=True)
+    open(os.path.join(OUT, "projects", "biceps", "index.html"), "w", encoding="utf-8").write(
+        render(
+            "The Over-the-Dome Pulley — Role of the Biceps Tendon as a Humeral Head Depressor",
+            "A 4m 50s code-rendered biomechanics video essay based on Chapter 5 of The Management of Biceps Pathology (Springer, 2021) by Dr. Rishi Garg and collaborators.",
+            "../../",
+            biceps_main,
+            "/projects/biceps/",
+            ogimage=f"{BASE_URL}/projects/biceps/media/poster-16x9.jpg",
         ))
 
     # projects/culture — dedicated screening room for the Eve-voiced Iain M. Banks Culture video essay.
