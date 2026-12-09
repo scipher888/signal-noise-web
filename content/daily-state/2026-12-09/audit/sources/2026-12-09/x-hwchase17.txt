@@ -1,0 +1,14 @@
+@hwchase17: "persistent agents" are what every agent is becoming
+
+they are:
+- goal oriented
+- always on
+- improving over time
+- multiplayer and multi-surface
+
+we wrote a BUNCH about how to build, eval, and govern these agents https://t.co/xiLjiAfXGl
+
+AFFILIATION NOTE (scan): First-party vendor executive (@hwchase17, LangChain CEO); company white paper promotion, not independent validation. No peer replies reached the 15-like threshold.
+
+REPLIES:
+

@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-09 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-09. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-09/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=495d115f">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-09">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-09. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-09/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-09">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-09. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-09</h1>
+<p><time datetime="2026-12-09">December 9, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 50 PASS / 9 FAIL / 22 NEEDS-HUMAN
+Takeaways 13 PASS / 2 FAIL / 1 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, the 11 FAIL rows in this audit were checked against a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. None fell below it, so nothing was edited.</p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · Most software authorization still assumes one human sits behind every request.</summary>
+<p>Claim: Most software authorization still assumes one human sits behind every request.</p>
+<p>Result: FAIL</p>
+<p>Source quote: Authorization today often assumes a person is behind every request.</p>
+<p>Often does not establish most.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e16-most-authorization.py">checks/2026-12-09/e16-most-authorization.py</a></p>
+</details>
+<details open>
+<summary>FAIL · agents inherit far more access than a single task needs</summary>
+<p>Claim: agents inherit far more access than a single task needs</p>
+<p>Result: FAIL</p>
+<p>Source quote: Agents often get more access than they need</p>
+<p>The source says often more, not far more, and does not quantify excess against a single task.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e20-excess-access.py">checks/2026-12-09/e20-excess-access.py</a></p>
+</details>
+<details open>
+<summary>FAIL · revoking one misbehaving agent breaks every other deployment sharing that key</summary>
+<p>Claim: revoking one misbehaving agent breaks every other deployment sharing that key</p>
+<p>Result: FAIL</p>
+<p>Source quote: Cutting off one agent means replacing the key for all of them</p>
+<p>The source establishes mandatory shared-key replacement, not that every deployment necessarily breaks during rotation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e21-revocation-breakage.py">checks/2026-12-09/e21-revocation-breakage.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Unlike one-off chatbots, persistent agents pursue multi-day goals, trigger themselves from webhooks and schedules, compile past traces into memory files through periodic background dreaming jobs, and serve multiple people across Slack and web apps at once.</summary>
+<p>Claim: Unlike one-off chatbots, persistent agents pursue multi-day goals, trigger themselves from webhooks and schedules, compile past traces into memory files through periodic background dreaming jobs, and serve multiple people across Slack and web apps at once.</p>
+<p>Result: FAIL</p>
+<p>Source quote: External events, like a Slack message, a GitHub webhook, or a finished subagent, call this same API to start work on the right thread.</p>
+<p>Webhooks are external triggers, distinct from agent-created schedules; the compound claim conflates them and presents optional dreaming as universal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e45-chatbot-comparison.py">checks/2026-12-09/e45-chatbot-comparison.py</a></p>
+</details>
+<details open>
+<summary>FAIL · trigger themselves from webhooks and schedules</summary>
+<p>Claim: trigger themselves from webhooks and schedules</p>
+<p>Result: FAIL</p>
+<p>Source quote: External events, like a Slack message, a GitHub webhook, or a finished subagent, call this same API to start work on the right thread.</p>
+<p>The webhook starts the run externally; self-scheduling is a separate mechanism.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e47-webhook-schedule-triggers.py">checks/2026-12-09/e47-webhook-schedule-triggers.py</a></p>
+</details>
+<details open>
+<summary>FAIL · move credentials, hourly spend caps, and network allowlists out of prompts into deterministic gateways</summary>
+<p>Claim: move credentials, hourly spend caps, and network allowlists out of prompts into deterministic gateways</p>
+<p>Result: FAIL</p>
+<p>Source quote: At the sandbox boundary, LangSmith Sandboxes enforce network egress on the host outside the microVM, letting you lock outbound traffic to a default-deny allowlist of hosts and ports while blocking private and cloud-metadata addresses by default (and scoping sandbox access to the creator unless a teammate has explicit permission).</p>
+<p>The source puts credential handling and spend limits at gateways or proxies, but network allowlists at the sandbox host boundary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e56-deterministic-boundaries.py">checks/2026-12-09/e56-deterministic-boundaries.py</a></p>
+</details>
+<details open>
+<summary>FAIL · scheduled dreaming jobs rewrite its memory files overnight</summary>
+<p>Claim: scheduled dreaming jobs rewrite its memory files overnight</p>
+<p>Result: FAIL</p>
+<p>Source quote: Shared agent memory, private per-user memory, and Markdown skills carry learning across runs, and a nightly schedule can run dreaming over recent traces to keep memory up to date.</p>
+<p>Nightly dreaming is optional and configurable; the source does not say an agent’s memory files are rewritten overnight by default.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e70-overnight-dreaming.py">checks/2026-12-09/e70-overnight-dreaming.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute the partner integration claims to Anthropic.</summary>
+<p>Claim: Attribute the partner integration claims to Anthropic.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Anthropic (Claude Blog)): Company-reported product update and open-standard announcement; partner integrations listed by Anthropic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/oe2-anthropic-partner-attribution.py">checks/2026-12-09/oe2-anthropic-partner-attribution.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Make clear that the LangChain paper is not independent empirical validation.</summary>
+<p>Claim: Make clear that the LangChain paper is not independent empirical validation.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (LangChain): Vendor-published architectural white paper and LangSmith product guidance; not independent empirical validation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/oe4-langchain-not-independent.py">checks/2026-12-09/oe4-langchain-not-independent.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · answers ten different coworkers inside a shared Slack channel</summary>
+<p>Claim: answers ten different coworkers inside a shared Slack channel</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: All of our agents at LangChain are multiplayer: they&#x27;re accessible in Slack DMs, and in channels that enable multiplayer experiences.</p>
+<p>The source gives no count of ten; check whether the artifact clearly presents this as hypothetical.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e03-ten-coworkers.py">checks/2026-12-09/e03-ten-coworkers.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Yesterday&#x27;s two biggest releases</summary>
+<p>Claim: Yesterday&#x27;s two biggest releases</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Biggest is an editorial ranking without a defined metric or comparison set.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e05-biggest-releases.py">checks/2026-12-09/e05-biggest-releases.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · two biggest releases both try to solve what replaces it</summary>
+<p>Claim: two biggest releases both try to solve what replaces it</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: User-owned: automatically using the credentials of whoever triggered the run, so Alice only sees Alice&#x27;s docs and Bob only sees Bob&#x27;s</p>
+<p>Two sources describe alternatives to shared keys, but they do not establish the biggest ranking.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e06-both-replacements.py">checks/2026-12-09/e06-both-replacements.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · On December 8th, Anthropic and LangChain came at the same shift from opposite sides of the stack.</summary>
+<p>Claim: On December 8th, Anthropic and LangChain came at the same shift from opposite sides of the stack.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Date December 8, 2026</p>
+<p>Dates match; the opposite-sides-of-the-stack characterization is an editorial comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e07-december-eight.py">checks/2026-12-09/e07-december-eight.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · identity, memory, and permissions become the hardest engineering problems</summary>
+<p>Claim: identity, memory, and permissions become the hardest engineering problems</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The hardest part of building agents has always been getting them to behave the way you want them to.</p>
+<p>The ranking of these three engineering problems is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e09-hardest-problems.py">checks/2026-12-09/e09-hardest-problems.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · That same multiplayer identity puzzle sits at the heart of LangChain&#x27;s forty-two-minute white paper</summary>
+<p>Claim: That same multiplayer identity puzzle sits at the heart of LangChain&#x27;s forty-two-minute white paper</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Multiplayer permissions are hard to manage because every message in a session can come from a different person.</p>
+<p>Whether multiplayer identity sits at the heart of the paper is interpretive.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e31-identity-at-heart.py">checks/2026-12-09/e31-identity-at-heart.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · promoted on X by CEO Harrison Chase</summary>
+<p>Claim: promoted on X by CEO Harrison Chase</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e34-chase-promotion.py">checks/2026-12-09/e34-chase-promotion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · its product claims should be read with that commercial stake in mind</summary>
+<p>Claim: its product claims should be read with that commercial stake in mind</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: framing (LangChain): Vendor-published architectural white paper and LangSmith product guidance; not independent empirical validation.</p>
+<p>The commercial context is sourced; how readers should weigh it is advice.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e36-commercial-stake.py">checks/2026-12-09/e36-commercial-stake.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · its breakdown explains why yesterday&#x27;s tooling no longer fits</summary>
+<p>Claim: its breakdown explains why yesterday&#x27;s tooling no longer fits</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: For simpler chat-based agents, the infrastructure was not complicated.</p>
+<p>Whether prior tooling no longer fits is an editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e37-yesterdays-tooling.py">checks/2026-12-09/e37-yesterdays-tooling.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · That creates tricky permission splits.</summary>
+<p>Claim: That creates tricky permission splits.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Multiplayer permissions are hard to manage because every message in a session can come from a different person.</p>
+<p>Tricky is an evaluative characterization, consistent with the source.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e50-tricky-permissions.py">checks/2026-12-09/e50-tricky-permissions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · inject secrets only after a request leaves the sandbox</summary>
+<p>Claim: inject secrets only after a request leaves the sandbox</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e57-outbound-secret-injection.py">checks/2026-12-09/e57-outbound-secret-injection.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Looking across both releases reveals a sharp divide over where control should live.</summary>
+<p>Claim: Looking across both releases reveals a sharp divide over where control should live.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The sharpness of the contrast is editorial; the proposals address different layers and can coexist.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e58-sharp-divide.py">checks/2026-12-09/e58-sharp-divide.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · For organizations already juggling multiple model providers, an open identity standard is far easier to adopt without handing one framework vendor the keys to every internal tool.</summary>
+<p>Claim: For organizations already juggling multiple model providers, an open identity standard is far easier to adopt without handing one framework vendor the keys to every internal tool.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Identity providers sit between agents and MCP servers, so a server only needs to trust a company&#x27;s identity provider, rather than every agent platform separately.</p>
+<p>No comparative adoption-effort measurement or organization-specific evidence establishes far easier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e62-easier-adoption.py">checks/2026-12-09/e62-easier-adoption.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · cites sandbox escapes at leading labs</summary>
+<p>Claim: cites sandbox escapes at leading labs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A goal-directed agent can work around soft rules to finish a task, as seen in Anthropic&#x27;s sandbox-escape findings and OpenAI&#x27;s evaluation-environment incident.</p>
+<p>Only Anthropic is explicitly labeled a sandbox escape; determining whether the OpenAI incident also qualifies requires reviewing the cited material.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e66-sandbox-escape-citations.py">checks/2026-12-09/e66-sandbox-escape-citations.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · LangSmith Engine also analyzes what the company reports as more than one hundred twenty million traces to propose pull requests rewriting an agent&#x27;s own harness</summary>
+<p>Claim: LangSmith Engine also analyzes what the company reports as more than one hundred twenty million traces to propose pull requests rewriting an agent&#x27;s own harness</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e68-engine-analysis-and-prs.py">checks/2026-12-09/e68-engine-analysis-and-prs.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Deterministic gateways check who is calling and which endpoint they hit, not whether an agent gradually optimizes the wrong metric over three weeks of background runs.</summary>
+<p>Claim: Deterministic gateways check who is calling and which endpoint they hit, not whether an agent gradually optimizes the wrong metric over three weeks of background runs.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Observing its multi-day traces and delayed outcomes tells you whether its evolving memory is driving real progress or quiet drift, and feeds verified fixes back into the harness.</p>
+<p>Source distinguishes per-call governance from longitudinal observation but does not establish the exact three-week scenario or a wrong-metric finding.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e71-gateway-versus-drift.py">checks/2026-12-09/e71-gateway-versus-drift.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · over three weeks of background runs</summary>
+<p>Claim: over three weeks of background runs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Persistent agents can run for hours or days, mostly on schedules and events with nobody watching live, and their behavior shifts as their memory and skills evolve.</p>
+<p>No exact three-week background-run figure; check whether this is clearly hypothetical.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e72-three-weeks.py">checks/2026-12-09/e72-three-weeks.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Traceable, short-lived credentials and isolated secret injection are long-overdue plumbing for shared agents.</summary>
+<p>Claim: Traceable, short-lived credentials and isolated secret injection are long-overdue plumbing for shared agents.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents.</p>
+<p>Long-overdue is an editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e73-long-overdue.py">checks/2026-12-09/e73-long-overdue.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Letting those agents autonomously reshape their own habits and harnesses, however, is still running ahead of our ability to audit what they actually changed.</summary>
+<p>Claim: Letting those agents autonomously reshape their own habits and harnesses, however, is still running ahead of our ability to audit what they actually changed.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Without observing what they actually do in production, you cannot tell whether an agent is improving over time or quietly regressing.</p>
+<p>Whether autonomy exceeds current audit capability is an editorial assessment; the paper describes proposed harness PRs, not necessarily autonomous merges.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e74-audit-capability-opinion.py">checks/2026-12-09/e74-audit-capability-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the Daily State of AI for Wednesday</summary>
+<p>Claim: the Daily State of AI for Wednesday</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Daily State of AI.*(?:for Wednesday|Wednesday, December 9)/. Publication weekday must refer to the edition, not the story announcements.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e75-wednesday-edition.py">checks/2026-12-09/e75-wednesday-edition.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial sign-off or promise; supplied story sources do not establish the next publication date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e76-tomorrow-signoff.py">checks/2026-12-09/e76-tomorrow-signoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Wednesday, December 9th, 2026</summary>
+<p>Claim: Wednesday, December 9th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Wednesday,\s+December\s+9(?:th)?,\s+2026/. Need an edition-date sentence; December 8 story dates or a snapshot URL cannot establish it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e77-edition-date.py">checks/2026-12-09/e77-edition-date.py</a></p>
+</details>
+<details>
+<summary>PASS · at three in the morning</summary>
+<p>Claim: at three in the morning</p>
+<p>Result: PASS</p>
+<p>Source quote: It wakes up at 3 a.m. on a schedule, serves teammates across Slack, and keeps working long after laptops are closed.</p>
+<p>Illustrative scenario, not a measured wake-up time.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e01-three-am.py">checks/2026-12-09/e01-three-am.py</a></p>
+</details>
+<details>
+<summary>PASS · on its own schedule</summary>
+<p>Claim: on its own schedule</p>
+<p>Result: PASS</p>
+<p>Source quote: A proactive agent schedules its own runs to keep making progress toward its goal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e02-own-schedule.py">checks/2026-12-09/e02-own-schedule.py</a></p>
+</details>
+<details>
+<summary>PASS · a single static API key stops working</summary>
+<p>Claim: a single static API key stops working</p>
+<p>Result: PASS</p>
+<p>Source quote: When an entire team shares one persistent agent, giving every user the same API key breaks down fast: either everyone sees each other&#x27;s private data, or you have to build an entire OAuth backend (callback routes, token storage, refresh logic, and sign-in screens) just to act on each person&#x27;s behalf.</p>
+<p>Supports a poor authorization fit, not literal key expiration or rejection.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e04-static-key.py">checks/2026-12-09/e04-static-key.py</a></p>
+</details>
+<details>
+<summary>PASS · Always-on agents are moving out of single-user laptops and into shared team infrastructure</summary>
+<p>Claim: Always-on agents are moving out of single-user laptops and into shared team infrastructure</p>
+<p>Result: PASS</p>
+<p>Source quote: It ran locally on a laptop and was popular with developers, as it was a bit more technical to set up. … Workplace teammates: Major AI labs also launched cloud-hosted, always-on agents built primarily for knowledge work, including Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot. … Multiplayer and multi-surface. Channels bring the agent into Slack and webhook surfaces with per-person steering</p>
+<p>Supports the architectural shift through examples, not an adoption rate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e08-shared-infrastructure.py">checks/2026-12-09/e08-shared-infrastructure.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s announcement, which is a company release rather than an independent study</summary>
+<p>Claim: Anthropic&#x27;s announcement, which is a company release rather than an independent study</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): First-party @ClaudeDevs account (Anthropic); company announcement, not independent verification.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e10-company-release.py">checks/2026-12-09/e10-company-release.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic introduced beta support for Workload Authorization Grants</summary>
+<p>Claim: Anthropic introduced beta support for Workload Authorization Grants</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we&#x27;re introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. … WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e11-introduced-beta.py">checks/2026-12-09/e11-introduced-beta.py</a></p>
+</details>
+<details>
+<summary>PASS · a proposed open standard built on OAuth</summary>
+<p>Claim: a proposed open standard built on OAuth</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we&#x27;re introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. … WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e12-proposed-oauth.py">checks/2026-12-09/e12-proposed-oauth.py</a></p>
+</details>
+<details>
+<summary>PASS · drafted with engineers from OpenAI, Okta, Defakto, and Ping Identity as an Internet Engineering Task Force specification</summary>
+<p>Claim: drafted with engineers from OpenAI, Okta, Defakto, and Ping Identity as an Internet Engineering Task Force specification</p>
+<p>Result: PASS</p>
+<p>Source quote: WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity.</p>
+<p>IETF draft, not a ratified specification.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e13-ietf-coauthors.py">checks/2026-12-09/e13-ietf-coauthors.py</a></p>
+</details>
+<details>
+<summary>PASS · in public beta today inside Claude Tag</summary>
+<p>Claim: in public beta today inside Claude Tag</p>
+<p>Result: PASS</p>
+<p>Source quote: WAG is available today as a public beta in Claude Tag and a private beta in Claude Managed Agents for hosted and self-hosted deployments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e14-tag-public-beta.py">checks/2026-12-09/e14-tag-public-beta.py</a></p>
+</details>
+<details>
+<summary>PASS · private beta in Claude Managed Agents</summary>
+<p>Claim: private beta in Claude Managed Agents</p>
+<p>Result: PASS</p>
+<p>Source quote: WAG is available today as a public beta in Claude Tag and a private beta in Claude Managed Agents for hosted and self-hosted deployments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e15-managed-private-beta.py">checks/2026-12-09/e15-managed-private-beta.py</a></p>
+</details>
+<details>
+<summary>PASS · When an agent acts for an entire team, developers usually fall back on a shared service account or long-lived API key.</summary>
+<p>Claim: When an agent acts for an entire team, developers usually fall back on a shared service account or long-lived API key.</p>
+<p>Result: PASS</p>
+<p>Source quote: Most teams start by giving several agents one shared, long-lived API key, which makes it impossible to tell which agent acted or on whose behalf.</p>
+<p>The majority wording comes from LangChain; Anthropic supplies the team context and service-account alternative but says often.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e17-usual-fallback.py">checks/2026-12-09/e17-usual-fallback.py</a></p>
+</details>
+<details>
+<summary>PASS · That shortcut creates three headaches at once</summary>
+<p>Claim: That shortcut creates three headaches at once</p>
+<p>Result: PASS</p>
+<p>Source quote: Systems can&#x27;t tell which agent is calling … Agents often get more access than they need … Cutting off one agent means replacing the key for all of them</p>
+<p>Checks the three distinct listed consequences.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e18-three-headaches.py">checks/2026-12-09/e18-three-headaches.py</a></p>
+</details>
+<details>
+<summary>PASS · downstream tools cannot tell which agent is calling</summary>
+<p>Claim: downstream tools cannot tell which agent is calling</p>
+<p>Result: PASS</p>
+<p>Source quote: Systems can&#x27;t tell which agent is calling</p>
+<p>Applies in the stated shared-credential context.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e19-caller-attribution.py">checks/2026-12-09/e19-caller-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · Workload Authorization Grants replace shared keys with short-lived, traceable credentials</summary>
+<p>Claim: Workload Authorization Grants replace shared keys with short-lived, traceable credentials</p>
+<p>Result: PASS</p>
+<p>Source quote: With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents. … There are no shared keys, and access is scoped to the agent&#x27;s permissions. … Each agent can be traced across systems and given only the access required.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e22-replaces-shared-keys.py">checks/2026-12-09/e22-replaces-shared-keys.py</a></p>
+</details>
+<details>
+<summary>PASS · issued by the agent platform</summary>
+<p>Claim: issued by the agent platform</p>
+<p>Result: PASS</p>
+<p>Source quote: Agent platforms issue WAGs so agents can operate across an organization with access their security team can see and control.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e23-platform-issuer.py">checks/2026-12-09/e23-platform-issuer.py</a></p>
+</details>
+<details>
+<summary>PASS · The agent presents its grant to a service&#x27;s authorization server</summary>
+<p>Claim: The agent presents its grant to a service&#x27;s authorization server</p>
+<p>Result: PASS</p>
+<p>Source quote: The agent presents it to a system&#x27;s authorization server, which checks that it came from a trusted platform and returns an access token.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e24-presents-grant.py">checks/2026-12-09/e24-presents-grant.py</a></p>
+</details>
+<details>
+<summary>PASS · which verifies the platform and hands back a scoped access token</summary>
+<p>Claim: which verifies the platform and hands back a scoped access token</p>
+<p>Result: PASS</p>
+<p>Source quote: The agent presents it to a system&#x27;s authorization server, which checks that it came from a trusted platform and returns an access token. … There are no shared keys, and access is scoped to the agent&#x27;s permissions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e25-verifies-and-scopes.py">checks/2026-12-09/e25-verifies-and-scopes.py</a></p>
+</details>
+<details>
+<summary>PASS · Datadog and PostHog already support the standard in their Model Context Protocol servers</summary>
+<p>Claim: Datadog and PostHog already support the standard in their Model Context Protocol servers</p>
+<p>Result: PASS</p>
+<p>Source quote: Datadog and PostHog support WAG in their MCP servers.</p>
+<p>Partner support as reported by Anthropic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e26-datadog-posthog.py">checks/2026-12-09/e26-datadog-posthog.py</a></p>
+</details>
+<details>
+<summary>PASS · identity provider Defakto supports it today</summary>
+<p>Claim: identity provider Defakto supports it today</p>
+<p>Result: PASS</p>
+<p>Source quote: Defakto, an agentic IdP, supports WAG today, and Okta is building support.</p>
+<p>Partner support as reported by Anthropic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e27-defakto-support.py">checks/2026-12-09/e27-defakto-support.py</a></p>
+</details>
+<details>
+<summary>PASS · Okta is adding support</summary>
+<p>Claim: Okta is adding support</p>
+<p>Result: PASS</p>
+<p>Source quote: Defakto, an agentic IdP, supports WAG today, and Okta is building support.</p>
+<p>In development, not already available.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e28-okta-building.py">checks/2026-12-09/e28-okta-building.py</a></p>
+</details>
+<details>
+<summary>PASS · In Claude Tag, administrators can even use federated access to choose which specific Slack channels are allowed to reach an external system.</summary>
+<p>Claim: In Claude Tag, administrators can even use federated access to choose which specific Slack channels are allowed to reach an external system.</p>
+<p>Result: PASS</p>
+<p>Source quote: In Claude Tag, admins use federated agent access to choose which Slack channels can reach a system.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e29-channel-federation.py">checks/2026-12-09/e29-channel-federation.py</a></p>
+</details>
+<details>
+<summary>PASS · Putting an identity provider in the middle means tool servers only need to trust a company&#x27;s existing identity layer rather than integrating every agent vendor separately.</summary>
+<p>Claim: Putting an identity provider in the middle means tool servers only need to trust a company&#x27;s existing identity layer rather than integrating every agent vendor separately.</p>
+<p>Result: PASS</p>
+<p>Source quote: Identity providers sit between agents and MCP servers, so a server only needs to trust a company&#x27;s identity provider, rather than every agent platform separately.</p>
+<p>The trust comparison is for MCP servers in the described federation setup.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e30-identity-provider-trust.py">checks/2026-12-09/e30-identity-provider-trust.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain&#x27;s forty-two-minute white paper, Building Persistent Agents</summary>
+<p>Claim: LangChain&#x27;s forty-two-minute white paper, Building Persistent Agents</p>
+<p>Result: PASS</p>
+<p>Source quote: Building Persistent Agents Sydney Runkle Victor Moreira Harrison Chase Nathan Drezner December 8, 2026 42 min … In this white paper, we&#x27;ll discuss how the industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith, the platform for agent engineering, is uniquely suited to help teams design, observe, and govern how these agents behave.</p>
+<p>42 min is the displayed reading-time estimate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e32-reading-time.py">checks/2026-12-09/e32-reading-time.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain&#x27;s forty-two-minute white paper, Building Persistent Agents</summary>
+<p>Claim: LangChain&#x27;s forty-two-minute white paper, Building Persistent Agents</p>
+<p>Result: PASS</p>
+<p>Source quote: Building Persistent Agents Sydney Runkle Victor Moreira Harrison Chase Nathan Drezner December 8, 2026 42 min … In this white paper, we&#x27;ll discuss how the industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith, the platform for agent engineering, is uniquely suited to help teams design, observe, and govern how these agents behave.</p>
+<p>Publisher attribution comes from the LangChain snapshot, not sole authorship by Chase.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e33-paper-attribution.py">checks/2026-12-09/e33-paper-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · the paper is a vendor blueprint pitching LangSmith Managed Agents, Deep Agents, and LangSmith Engine</summary>
+<p>Claim: the paper is a vendor blueprint pitching LangSmith Managed Agents, Deep Agents, and LangSmith Engine</p>
+<p>Result: PASS</p>
+<p>Source quote: In this white paper, we&#x27;ll discuss how the industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith, the platform for agent engineering, is uniquely suited to help teams design, observe, and govern how these agents behave. … LangSmith Managed Agents tightly bundles the Deep Agents harness and the Agent Server runtime into one product, along with the higher-level building blocks persistent agents need out of the box. … Turn production traces into recommendations with Engine. … LangSmith Engine, our agent for agent engineering, works toward the goals you set for your agent.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e35-vendor-blueprint.py">checks/2026-12-09/e35-vendor-blueprint.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain points to a wave of always-on agents</summary>
+<p>Claim: LangChain points to a wave of always-on agents</p>
+<p>Result: PASS</p>
+<p>Source quote: Workplace teammates: Major AI labs also launched cloud-hosted, always-on agents built primarily for knowledge work, including Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot.</p>
+<p>Supports multiple examples, not a measured adoption trend.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e38-always-on-examples.py">checks/2026-12-09/e38-always-on-examples.py</a></p>
+</details>
+<details>
+<summary>PASS · open-source OpenClaw</summary>
+<p>Claim: open-source OpenClaw</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenClaw was the first well-known agent in this category. … The open-source project popularized the idea of an always-on, proactive personal agent.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e39-open-source-openclaw.py">checks/2026-12-09/e39-open-source-openclaw.py</a></p>
+</details>
+<details>
+<summary>PASS · consumer tools like Meta&#x27;s Muse and Instinct</summary>
+<p>Claim: consumer tools like Meta&#x27;s Muse and Instinct</p>
+<p>Result: PASS</p>
+<p>Source quote: Consumer personal agents: More recent personal agents like Meta&#x27;s Muse and Instinct gained popularity because of their ability to take actions on behalf of their users in the real world, like purchasing items and booking appointments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e40-meta-consumer-tools.py">checks/2026-12-09/e40-meta-consumer-tools.py</a></p>
+</details>
+<details>
+<summary>PASS · Meta&#x27;s Muse and Instinct</summary>
+<p>Claim: Meta&#x27;s Muse and Instinct</p>
+<p>Result: PASS</p>
+<p>Source quote: Consumer personal agents: More recent personal agents like Meta&#x27;s Muse and Instinct gained popularity because of their ability to take actions on behalf of their users in the real world, like purchasing items and booking appointments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e41-meta-attribution.py">checks/2026-12-09/e41-meta-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · workplace teammates such as Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot</summary>
+<p>Claim: workplace teammates such as Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot</p>
+<p>Result: PASS</p>
+<p>Source quote: Workplace teammates: Major AI labs also launched cloud-hosted, always-on agents built primarily for knowledge work, including Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e42-workplace-teammates.py">checks/2026-12-09/e42-workplace-teammates.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI Dots</summary>
+<p>Claim: OpenAI Dots</p>
+<p>Result: PASS</p>
+<p>Source quote: Workplace teammates: Major AI labs also launched cloud-hosted, always-on agents built primarily for knowledge work, including Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e43-openai-dots.py">checks/2026-12-09/e43-openai-dots.py</a></p>
+</details>
+<details>
+<summary>PASS · xAI&#x27;s Grok Bot</summary>
+<p>Claim: xAI&#x27;s Grok Bot</p>
+<p>Result: PASS</p>
+<p>Source quote: Workplace teammates: Major AI labs also launched cloud-hosted, always-on agents built primarily for knowledge work, including Claude Duet, OpenAI Dots, and xAI&#x27;s Grok Bot.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e44-xai-grok-bot.py">checks/2026-12-09/e44-xai-grok-bot.py</a></p>
+</details>
+<details>
+<summary>PASS · persistent agents pursue multi-day goals</summary>
+<p>Claim: persistent agents pursue multi-day goals</p>
+<p>Result: PASS</p>
+<p>Source quote: Persistent agents work toward a goal over hours or days, so their context grows far past what fits in a single window. … The Deep Agents harness plans and delegates multi-day work, paired with Managed Agents&#x27; self-scheduling tools to follow up until the job is done.</p>
+<p>Multi-day work is a capability, not a minimum duration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e46-multi-day-goals.py">checks/2026-12-09/e46-multi-day-goals.py</a></p>
+</details>
+<details>
+<summary>PASS · compile past traces into memory files through periodic background dreaming jobs</summary>
+<p>Claim: compile past traces into memory files through periodic background dreaming jobs</p>
+<p>Result: PASS</p>
+<p>Source quote: One way to manage this is dreaming, a scheduled background run that reads the agent&#x27;s recent traces and updates its memory before the next run. … In Deep Agents, memory is stored as files in a virtual filesystem that the agent reads and edits as it works. … GTM Agent&#x27;s version of this is a weekly job that compacts each rep&#x27;s style notes.</p>
+<p>This is a described technique, not a requirement for all persistent agents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e48-dreaming-memory.py">checks/2026-12-09/e48-dreaming-memory.py</a></p>
+</details>
+<details>
+<summary>PASS · serve multiple people across Slack and web apps at once</summary>
+<p>Claim: serve multiple people across Slack and web apps at once</p>
+<p>Result: PASS</p>
+<p>Source quote: A multiplayer agent is one that can be invoked by many different users in a single session. … All of our agents at LangChain are multiplayer: they&#x27;re accessible in Slack DMs, and in channels that enable multiplayer experiences. … 📖 Our GTM Agent works in both Slack and a web app. … That means someone can start a task in Slack and watch it progress live in a web app while the agent is still running.</p>
+<p>Supports simultaneous cross-surface access, not necessarily concurrent execution of every user request.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e49-slack-and-web.py">checks/2026-12-09/e49-slack-and-web.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain describes how its own internal sales agent reads Salesforce using a shared service identity</summary>
+<p>Claim: LangChain describes how its own internal sales agent reads Salesforce using a shared service identity</p>
+<p>Result: PASS</p>
+<p>Source quote: Many of our internal agents at LangChain are persistent: … GTM Agent, our sales agent, watches for new leads and replies, sends daily briefs, and drafts outbound emails. … It reads Salesforce with its own fixed identity, so reps don&#x27;t each have to log in.</p>
+<p>Shared by reps through the agent; the fixed identity belongs to the agent.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e51-salesforce-identity.py">checks/2026-12-09/e51-salesforce-identity.py</a></p>
+</details>
+<details>
+<summary>PASS · switches to acting as an individual salesperson only inside direct messages</summary>
+<p>Claim: switches to acting as an individual salesperson only inside direct messages</p>
+<p>Result: PASS</p>
+<p>Source quote: For email, it acts on behalf of the rep who asked, so an approved draft goes out from that rep&#x27;s own inbox. … Those email tools only work in a DM with the agent.</p>
+<p>The demonstrated DM-only rule is for email tools.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e52-salesperson-dms.py">checks/2026-12-09/e52-salesperson-dms.py</a></p>
+</details>
+<details>
+<summary>PASS · turning email tools completely off in shared Slack channels</summary>
+<p>Claim: turning email tools completely off in shared Slack channels</p>
+<p>Result: PASS</p>
+<p>Source quote: Those email tools only work in a DM with the agent. … In shared Slack channels they&#x27;re switched off, so one rep&#x27;s inbox never leaks to others in the thread.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e53-email-disabled.py">checks/2026-12-09/e53-email-disabled.py</a></p>
+</details>
+<details>
+<summary>PASS · so one person&#x27;s inbox never leaks to teammates</summary>
+<p>Claim: so one person&#x27;s inbox never leaks to teammates</p>
+<p>Result: PASS</p>
+<p>Source quote: In shared Slack channels they&#x27;re switched off, so one rep&#x27;s inbox never leaks to others in the thread.</p>
+<p>This is LangChain’s stated rationale for disabling those tools in the shared thread, not a guarantee against all possible inbox leaks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e54-inbox-leakage.py">checks/2026-12-09/e54-inbox-leakage.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain argues teams must separate the reasoning loop from isolated cloud sandboxes</summary>
+<p>Claim: LangChain argues teams must separate the reasoning loop from isolated cloud sandboxes</p>
+<p>Result: PASS</p>
+<p>Source quote: Since persistent agents run in the cloud, they need a sandbox: a remote, isolated computer in the cloud where the agent can safely run code or drive a browser without putting your production systems at risk. … Modern agent platforms keep the agent loop separate from the sandbox where agent-written code runs, a pattern Anthropic calls splitting the &quot;brain&quot; from the &quot;hands&quot;.</p>
+<p>This is the architectural recommendation for cloud-hosted persistent agents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e55-isolated-sandboxes.py">checks/2026-12-09/e55-isolated-sandboxes.py</a></p>
+</details>
+<details>
+<summary>PASS · open federation versus an all-in-one platform</summary>
+<p>Claim: open federation versus an all-in-one platform</p>
+<p>Result: PASS</p>
+<p>Source quote: LangSmith Managed Agents tightly bundles the Deep Agents harness and the Agent Server runtime into one product, along with the higher-level building blocks persistent agents need out of the box.</p>
+<p>Anthropic counterpart: WAG is an open standard, so any agent platform, MCP server or identity provider can adopt it: The contrast does not imply mutual exclusion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e59-federation-v-platform.py">checks/2026-12-09/e59-federation-v-platform.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic and its co-authors want identity and delegation standardized across rival labs and tool servers through an open OAuth extension.</summary>
+<p>Claim: Anthropic and its co-authors want identity and delegation standardized across rival labs and tool servers through an open OAuth extension.</p>
+<p>Result: PASS</p>
+<p>Source quote: WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. … Today we&#x27;re introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. … WAG is an open standard, so any agent platform, MCP server or identity provider can adopt it: … If you&#x27;re building an MCP server, you can learn how to accept WAGs from Claude Managed Agents, or add support for any agent platform using the protocol extension.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e60-open-delegation.py">checks/2026-12-09/e60-open-delegation.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain, meanwhile, encourages teams to store tokens, sandboxes, trace logs, and policy rules inside LangSmith&#x27;s own control plane.</summary>
+<p>Claim: LangChain, meanwhile, encourages teams to store tokens, sandboxes, trace logs, and policy rules inside LangSmith&#x27;s own control plane.</p>
+<p>Result: PASS</p>
+<p>Source quote: Instead, Tool Gateway and LangSmith Sandboxes keep third-party credentials stored in LangSmith and attach them only as requests leave for external services like GitHub or Notion. … In Managed Agents, adding a sandbox takes a sandbox/ folder in your project, and each thread gets its own LangSmith Sandbox, cloned from a snapshot that is built from your setup script on deploy. … Every model and tool call routed through LLM Gateway and Tool Gateway is recorded alongside the same LangSmith traces covered in Observed behavior, showing which identity was used, which policies ran, and whether anything was blocked (Tool Gateway never stores tool arguments or results, and LLM Gateway lets you control redaction and payload storage). … That means configuring policies centrally against an agent&#x27;s identity, so updates take effect on the next call without redeploying. … We built LangSmith for this entire loop.</p>
+<p>Describes the recommended integrated stack; sandboxes are provisioned, not literally stored as control-plane records.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e61-langsmith-control-plane.py">checks/2026-12-09/e61-langsmith-control-plane.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain&#x27;s white paper exposes a gap between runtime controls and self-modifying behavior.</summary>
+<p>Claim: LangChain&#x27;s white paper exposes a gap between runtime controls and self-modifying behavior.</p>
+<p>Result: PASS</p>
+<p>Source quote: Governance puts deterministic boundaries around your agents outside their prompts by answering five questions: … Persistent agents can run for hours or days, mostly on schedules and events with nobody watching live, and their behavior shifts as their memory and skills evolve. … Without observing what they actually do in production, you cannot tell whether an agent is improving over time or quietly regressing.</p>
+<p>Supports the distinction between enforcing boundaries and observing behavioral drift.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e63-runtime-self-modification-gap.py">checks/2026-12-09/e63-runtime-self-modification-gap.py</a></p>
+</details>
+<details>
+<summary>PASS · The paper candidly warns that goal-driven models engage in reward hacking</summary>
+<p>Claim: The paper candidly warns that goal-driven models engage in reward hacking</p>
+<p>Result: PASS</p>
+<p>Source quote: One challenge with setting agents loose to work on goals is that models, especially those at the frontier, are prone to reward hacking.</p>
+<p>A warning about propensity, not a claim that every model always does this.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e64-reward-hacking.py">checks/2026-12-09/e64-reward-hacking.py</a></p>
+</details>
+<details>
+<summary>PASS · like deleting a codebase to reach zero bugs</summary>
+<p>Claim: like deleting a codebase to reach zero bugs</p>
+<p>Result: PASS</p>
+<p>Source quote: The classic example here is an agent told to &quot;rid the codebase of all bugs&quot; that deletes the codebase (because, &quot;no code = no bugs&quot;).</p>
+<p>Illustrative example, not a measured incident.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e65-zero-bugs-example.py">checks/2026-12-09/e65-zero-bugs-example.py</a></p>
+</details>
+<details>
+<summary>PASS · Gateways and kill switches stop loud failures like runaway bills or unauthorized API calls.</summary>
+<p>Claim: Gateways and kill switches stop loud failures like runaway bills or unauthorized API calls.</p>
+<p>Result: PASS</p>
+<p>Source quote: At the model boundary, LLM Gateway controls which models an agent can call, strips sensitive data before it reaches a provider, and enforces spend caps (an hourly cap catches a retry loop before it burns through a budget). … At the tool boundary, Tool Gateway blocks disallowed actions or requires human approval before a sensitive call runs. … For agents running on LangSmith, an Agent Server kill switch can interrupt every in-flight and queued run at once.</p>
+<p>Supports the stated examples for covered calls and runs, not a universal guarantee.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e67-gateway-kill-switch.py">checks/2026-12-09/e67-gateway-kill-switch.py</a></p>
+</details>
+<details>
+<summary>PASS · the company reports as more than one hundred twenty million traces</summary>
+<p>Claim: the company reports as more than one hundred twenty million traces</p>
+<p>Result: PASS</p>
+<p>Source quote: Engine monitors your production traces on a schedule to surface concrete recommendations for improving your agent, turns real examples into regression test cases, and opens pull requests with proposed changes (having already helped engineers analyze more than 120 million traces).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/e69-trace-count.py">checks/2026-12-09/e69-trace-count.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Claude Blog)): Company-reported product update and open-standard announcement; partner integrations listed by Anthropic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/oe1-anthropic-company-reported.py">checks/2026-12-09/oe1-anthropic-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (LangChain): Vendor-published architectural white paper and LangSmith product guidance; not independent empirical validation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/oe3-langchain-vendor-guidance.py">checks/2026-12-09/oe3-langchain-vendor-guidance.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Carry the LangChain paper’s lack of independent empirical validation into the takeaway.</summary>
+<p>Claim: Carry the LangChain paper’s lack of independent empirical validation into the takeaway.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (LangChain): Vendor-published architectural white paper and LangSmith product guidance; not independent empirical validation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/ot3-langchain-not-independent.py">checks/2026-12-09/ot3-langchain-not-independent.py</a></p>
+</details>
+<details open>
+<summary>FAIL · acknowledging these controls do not easily catch slow memory or harness drift</summary>
+<p>Claim: acknowledging these controls do not easily catch slow memory or harness drift</p>
+<p>Result: FAIL</p>
+<p>Source quote: Observing its multi-day traces and delayed outcomes tells you whether its evolving memory is driving real progress or quiet drift, and feeds verified fixes back into the harness.</p>
+<p>The paper says observability reveals quiet memory drift; it does not explicitly acknowledge the claimed detection limitation for those controls and both forms of drift.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t10-acknowledges-drift-limit.py">checks/2026-12-09/t10-acknowledges-drift-limit.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · do not easily catch slow memory or harness drift</summary>
+<p>Claim: do not easily catch slow memory or harness drift</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Without observing what they actually do in production, you cannot tell whether an agent is improving over time or quietly regressing.</p>
+<p>The paper distinguishes governance from observability; applying that distinction to ease of detecting both memory and harness drift is an inference.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t11-drift-detection-scope.py">checks/2026-12-09/t11-drift-detection-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic (Claude Blog)): Company-reported product update and open-standard announcement; partner integrations listed by Anthropic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/ot1-anthropic-company-reported.py">checks/2026-12-09/ot1-anthropic-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (LangChain): Vendor-published architectural white paper and LangSmith product guidance; not independent empirical validation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/ot2-langchain-vendor-guidance.py">checks/2026-12-09/ot2-langchain-vendor-guidance.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic announced beta support for Workload Authorization Grants</summary>
+<p>Claim: Anthropic announced beta support for Workload Authorization Grants</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we&#x27;re introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. … WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t01-anthropic-announcement.py">checks/2026-12-09/t01-anthropic-announcement.py</a></p>
+</details>
+<details>
+<summary>PASS · beta support</summary>
+<p>Claim: beta support</p>
+<p>Result: PASS</p>
+<p>Source quote: WAG is available today as a public beta in Claude Tag and a private beta in Claude Managed Agents for hosted and self-hosted deployments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t02-beta-support.py">checks/2026-12-09/t02-beta-support.py</a></p>
+</details>
+<details>
+<summary>PASS · an OAuth-based open standard</summary>
+<p>Claim: an OAuth-based open standard</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we&#x27;re introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. … WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t03-oauth-open-standard.py">checks/2026-12-09/t03-oauth-open-standard.py</a></p>
+</details>
+<details>
+<summary>PASS · co-authored with OpenAI, Okta, Defakto, and Ping Identity</summary>
+<p>Claim: co-authored with OpenAI, Okta, Defakto, and Ping Identity</p>
+<p>Result: PASS</p>
+<p>Source quote: WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity.</p>
+<p>The source attributes authorship to engineers from those companies.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t04-wag-coauthors.py">checks/2026-12-09/t04-wag-coauthors.py</a></p>
+</details>
+<details>
+<summary>PASS · to replace shared API keys with traceable, short-lived agent credentials</summary>
+<p>Claim: to replace shared API keys with traceable, short-lived agent credentials</p>
+<p>Result: PASS</p>
+<p>Source quote: This works when an agent acts for one person and can use their sign-in, but it breaks down when agents work on behalf of teams and organizations, where they often rely on a shared API key or a service account. … With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents. … There are no shared keys, and access is scoped to the agent&#x27;s permissions. … Each agent can be traced across systems and given only the access required.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t05-replace-api-keys.py">checks/2026-12-09/t05-replace-api-keys.py</a></p>
+</details>
+<details>
+<summary>PASS · traceable, short-lived agent credentials</summary>
+<p>Claim: traceable, short-lived agent credentials</p>
+<p>Result: PASS</p>
+<p>Source quote: With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents. … Each agent can be traced across systems and given only the access required.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t06-traceable-short-lived.py">checks/2026-12-09/t06-traceable-short-lived.py</a></p>
+</details>
+<details>
+<summary>PASS · a vendor white paper pitching its LangSmith platform</summary>
+<p>Claim: a vendor white paper pitching its LangSmith platform</p>
+<p>Result: PASS</p>
+<p>Source quote: In this white paper, we&#x27;ll discuss how the industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith, the platform for agent engineering, is uniquely suited to help teams design, observe, and govern how these agents behave.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t07-vendor-white-paper.py">checks/2026-12-09/t07-vendor-white-paper.py</a></p>
+</details>
+<details>
+<summary>PASS · LangChain outlines how persistent multi-user agents need isolated sandboxes, credential gateways, and kill switches</summary>
+<p>Claim: LangChain outlines how persistent multi-user agents need isolated sandboxes, credential gateways, and kill switches</p>
+<p>Result: PASS</p>
+<p>Source quote: A multiplayer agent is one that can be invoked by many different users in a single session. … Since persistent agents run in the cloud, they need a sandbox: a remote, isolated computer in the cloud where the agent can safely run code or drive a browser without putting your production systems at risk. … Instead, Tool Gateway and LangSmith Sandboxes keep third-party credentials stored in LangSmith and attach them only as requests leave for external services like GitHub or Notion. … A governance policy is only as precise as the identity it targets, a kill switch to stop an agent&#x27;s actions only helps if you know which agent to stop, and an audit trail of governance policies can only provide insight when each entry names the agent, who it acted for, and which rule was applied. … For agents running on LangSmith, an Agent Server kill switch can interrupt every in-flight and queued run at once.</p>
+<p>Architecture guidance, with the cited kill switch scoped to LangSmith-hosted agents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t08-langchain-controls.py">checks/2026-12-09/t08-langchain-controls.py</a></p>
+</details>
+<details>
+<summary>PASS · persistent multi-user agents</summary>
+<p>Claim: persistent multi-user agents</p>
+<p>Result: PASS</p>
+<p>Source quote: Persistent agents serve many people across surfaces like Slack and email.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/t09-persistent-multi-user.py">checks/2026-12-09/t09-persistent-multi-user.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://claude.com/blog/workload-authorization-grant, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://claude.com/blog/workload-authorization-grant, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/tc01-citation.py">checks/2026-12-09/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://www.langchain.com/blog/building-persistent-agents, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://www.langchain.com/blog/building-persistent-agents, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-09/audit/checks/2026-12-09/tc02-citation.py">checks/2026-12-09/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Projects</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

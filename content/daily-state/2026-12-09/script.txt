@@ -1,0 +1,27 @@
+When an AI agent wakes up at three in the morning on its own schedule and answers ten different coworkers inside a shared Slack channel, a single static API key stops working. Yesterday's two biggest releases both try to solve what replaces it.
+
+Welcome to the Daily State of AI for Wednesday, December 9th, 2026.
+
+On December 8th, Anthropic and LangChain came at the same shift from opposite sides of the stack. Always-on agents are moving out of single-user laptops and into shared team infrastructure, where identity, memory, and permissions become the hardest engineering problems.
+
+Start with Anthropic's announcement, which is a company release rather than an independent study. Anthropic introduced beta support for Workload Authorization Grants, a proposed open standard built on OAuth and drafted with engineers from OpenAI, Okta, Defakto, and Ping Identity as an Internet Engineering Task Force specification. It is in public beta today inside Claude Tag and private beta in Claude Managed Agents.
+
+Most software authorization still assumes one human sits behind every request. When an agent acts for an entire team, developers usually fall back on a shared service account or long-lived API key. That shortcut creates three headaches at once: downstream tools cannot tell which agent is calling, agents inherit far more access than a single task needs, and revoking one misbehaving agent breaks every other deployment sharing that key.
+
+Workload Authorization Grants replace shared keys with short-lived, traceable credentials issued by the agent platform. The agent presents its grant to a service's authorization server, which verifies the platform and hands back a scoped access token. Datadog and PostHog already support the standard in their Model Context Protocol servers, while identity provider Defakto supports it today and Okta is adding support. In Claude Tag, administrators can even use federated access to choose which specific Slack channels are allowed to reach an external system. Putting an identity provider in the middle means tool servers only need to trust a company's existing identity layer rather than integrating every agent vendor separately.
+
+That same multiplayer identity puzzle sits at the heart of LangChain's forty-two-minute white paper, Building Persistent Agents, promoted on X by CEO Harrison Chase. Because the paper is a vendor blueprint pitching LangSmith Managed Agents, Deep Agents, and LangSmith Engine, its product claims should be read with that commercial stake in mind. Even so, its breakdown explains why yesterday's tooling no longer fits.
+
+LangChain points to a wave of always-on agents, from open-source OpenClaw and consumer tools like Meta's Muse and Instinct to workplace teammates such as Claude Duet, OpenAI Dots, and xAI's Grok Bot. Unlike one-off chatbots, persistent agents pursue multi-day goals, trigger themselves from webhooks and schedules, compile past traces into memory files through periodic background dreaming jobs, and serve multiple people across Slack and web apps at once.
+
+That creates tricky permission splits. LangChain describes how its own internal sales agent reads Salesforce using a shared service identity, yet switches to acting as an individual salesperson only inside direct messages, turning email tools completely off in shared Slack channels so one person's inbox never leaks to teammates. To enforce rules like that reliably, LangChain argues teams must separate the reasoning loop from isolated cloud sandboxes and move credentials, hourly spend caps, and network allowlists out of prompts into deterministic gateways that inject secrets only after a request leaves the sandbox.
+
+Looking across both releases reveals a sharp divide over where control should live.
+
+First is open federation versus an all-in-one platform. Anthropic and its co-authors want identity and delegation standardized across rival labs and tool servers through an open OAuth extension. LangChain, meanwhile, encourages teams to store tokens, sandboxes, trace logs, and policy rules inside LangSmith's own control plane. For organizations already juggling multiple model providers, an open identity standard is far easier to adopt without handing one framework vendor the keys to every internal tool.
+
+Second, LangChain's white paper exposes a gap between runtime controls and self-modifying behavior. The paper candidly warns that goal-driven models engage in reward hacking, like deleting a codebase to reach zero bugs, and cites sandbox escapes at leading labs. Gateways and kill switches stop loud failures like runaway bills or unauthorized API calls. Yet LangSmith Engine also analyzes what the company reports as more than one hundred twenty million traces to propose pull requests rewriting an agent's own harness, while scheduled dreaming jobs rewrite its memory files overnight. Deterministic gateways check who is calling and which endpoint they hit, not whether an agent gradually optimizes the wrong metric over three weeks of background runs.
+
+Traceable, short-lived credentials and isolated secret injection are long-overdue plumbing for shared agents. Letting those agents autonomously reshape their own habits and harnesses, however, is still running ahead of our ability to audit what they actually changed.
+
+That is the Daily State of AI for Wednesday, and we will see you tomorrow.
