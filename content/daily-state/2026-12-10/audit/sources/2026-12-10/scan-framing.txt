@@ -1,0 +1,3 @@
+STORY: OpenAI publishes ChatGPT and Codex energy, water, and emissions technical report
+verification_status: company_reported
+framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.

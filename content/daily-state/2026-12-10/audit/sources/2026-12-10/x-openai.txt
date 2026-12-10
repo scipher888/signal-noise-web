@@ -1,0 +1,8 @@
+@OpenAI: We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.
+
+So we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: https://t.co/jmkW8X4EaC
+
+AFFILIATION NOTE (scan): First-party company account (@OpenAI); company-reported analysis rather than an independent audit.
+
+REPLIES:
+

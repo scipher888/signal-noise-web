@@ -1,0 +1,6 @@
+{
+ "openai": "primary-openai-chatgpt-codex-energy-water-report",
+ "openai2": "x-openai",
+ "emollick": "x-emollick",
+ "framing": "scan-framing"
+}

@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-10 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-10. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-10/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=ce4621c8">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-10">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-10. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-10/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-10">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-10. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-10</h1>
+<p><time datetime="2026-12-10">December 10, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 61 PASS / 2 FAIL / 22 NEEDS-HUMAN
+Takeaways 16 PASS / 1 FAIL / 2 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, the 3 FAIL rows in this audit were checked against a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. None fell below it, so nothing was edited.</p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · evaporative cooling consumes more water in order to use less electricity</summary>
+<p>Claim: evaporative cooling consumes more water in order to use less electricity</p>
+<p>Result: FAIL</p>
+<p>Source quote: Others cool through evaporation, which consumes water but can use less electricity.</p>
+<p>The source says evaporation can use less electricity, not that the saving is assured or the purpose in every case.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e34-evaporation-tradeoff.py">checks/2026-12-10/e34-evaporation-tradeoff.py</a></p>
+</details>
+<details open>
+<summary>FAIL · OpenAI says future owned campuses will publish custom water plans and actual usage</summary>
+<p>Claim: OpenAI says future owned campuses will publish custom water plans and actual usage</p>
+<p>Result: FAIL</p>
+<p>Source quote: Under our National Community Compact⁠(opens in a new window), every future data center we own and operate will have a custom water plan, and we&#x27;ll report the actual amount of water we use publicly.</p>
+<p>OpenAI promises to have plans and publish usage, not to publish the plans; the commitment is for sites it owns and operates.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e77-owned-campus-plans.py">checks/2026-12-10/e77-owned-campus-plans.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the answers sound like they come from different planets</summary>
+<p>Claim: the answers sound like they come from different planets</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Subjective characterization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e01-different-planets.py">checks/2026-12-10/e01-different-planets.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Yesterday, OpenAI published a technical report explaining why those estimates sit so far apart, and where the real resource costs actually hide</summary>
+<p>Claim: Yesterday, OpenAI published a technical report explaining why those estimates sit so far apart, and where the real resource costs actually hide</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Publication date, publisher, or explanation not established.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e06-report-release.py">checks/2026-12-10/e06-report-release.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Thursday, December 10th, 2026</summary>
+<p>Claim: Thursday, December 10th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The date is in the snapshot URL, not an edition-date sentence in the source text.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e07-edition-date.py">checks/2026-12-10/e07-edition-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · OpenAI&#x27;s own company-reported analysis of ChatGPT and Codex traffic from July 2026</summary>
+<p>Claim: OpenAI&#x27;s own company-reported analysis of ChatGPT and Codex traffic from July 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e08-company-scope.py">checks/2026-12-10/e08-company-scope.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · unusually detailed</summary>
+<p>Claim: unusually detailed</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No objective benchmark for unusual detail.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e12-detail-opinion.py">checks/2026-12-10/e12-detail-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · breaking out median, average, and ninetieth percentile figures from real requests</summary>
+<p>Claim: breaking out median, average, and ninetieth percentile figures from real requests</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e13-distribution-scope.py">checks/2026-12-10/e13-distribution-scope.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · If you stop at those medians, the resource debate looks overblown</summary>
+<p>Claim: If you stop at those medians, the resource debate looks overblown</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e26-debate-overblown.py">checks/2026-12-10/e26-debate-overblown.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · The biggest gap sits between direct and indirect water</summary>
+<p>Claim: The biggest gap sits between direct and indirect water</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: And because each median is separate rather than different pieces of the same query, they shouldn&#x27;t be added together.</p>
+<p>Biggest requires a defined set of comparisons and a common metric.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e27-biggest-gap.py">checks/2026-12-10/e27-biggest-gap.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Just as striking is the gap between routine chats and heavy workloads</summary>
+<p>Claim: Just as striking is the gap between routine chats and heavy workloads</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Whether the gap is striking is subjective.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e35-striking-gap.py">checks/2026-12-10/e35-striking-gap.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · An average rarely sits above the ninetieth percentile</summary>
+<p>Claim: An average rarely sits above the ninetieth percentile</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This brings the average up, in some cases even above the 90th percentile.</p>
+<p>The source does not establish how often this happens across distributions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e40-rare-average.py">checks/2026-12-10/e40-rare-average.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · like asking Codex to overhaul a codebase</summary>
+<p>Claim: like asking Codex to overhaul a codebase</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /If you’re overhauling code, you’re going to use far more resources than if you’re asking ChatGPT for recipe advice/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e42-codebase-overhaul.py">checks/2026-12-10/e42-codebase-overhaul.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · burns far more compute than a quick prompt</summary>
+<p>Claim: burns far more compute than a quick prompt</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query.</p>
+<p>Reported power or resource use is not a direct measure of compute.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e43-compute-versus-power.py">checks/2026-12-10/e43-compute-versus-power.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Wharton professor Ethan Mollick</summary>
+<p>Claim: Wharton professor Ethan Mollick</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent academic commentator (@emollick, Wharton); interpreting OpenAI&#x27;s company-reported figures without independent replication.</p>
+<p>Wharton affiliation is stated; professor title is not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e48-wharton-professor.py">checks/2026-12-10/e48-wharton-professor.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · On X, Wharton professor Ethan Mollick, interpreting OpenAI&#x27;s numbers without independent replication, noted that a median of zero point three three watt-hours sits right where language models were two years ago and roughly matches a 2009 Google search, even though today&#x27;s models do far more inference work per request</summary>
+<p>Claim: On X, Wharton professor Ethan Mollick, interpreting OpenAI&#x27;s numbers without independent replication, noted that a median of zero point three three watt-hours sits right where language models were two years ago and roughly matches a 2009 Google search, even though today&#x27;s models do far more inference work per request</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent academic commentator (@emollick, Wharton); interpreting OpenAI&#x27;s company-reported figures without independent replication.</p>
+<p>The attributed comparisons are supported; the professor title is not stated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e49-full-mollick-attribution.py">checks/2026-12-10/e49-full-mollick-attribution.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · early rules of thumb miss in both directions</summary>
+<p>Claim: early rules of thumb miss in both directions</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The short answer is that different studies measure different things.</p>
+<p>The estimates need comparable workloads and accounting boundaries.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e61-rules-of-thumb.py">checks/2026-12-10/e61-rules-of-thumb.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Comparing a routine chat prompt to pouring out a water bottle is outdated</summary>
+<p>Claim: Comparing a routine chat prompt to pouring out a water bottle is outdated</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water⁠(opens in a new window), or that creating a five-second AI video used as much electricity as running a microwave⁠(opens in a new window) for more than an hour.</p>
+<p>Outdated is an editorial conclusion across different workloads and scopes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e62-bottle-outdated.py">checks/2026-12-10/e62-bottle-outdated.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · focusing only on medians hides the heavy tail of multi-step coding and reasoning tasks</summary>
+<p>Claim: focusing only on medians hides the heavy tail of multi-step coding and reasoning tasks</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query.</p>
+<p>The source supports a high-use tail and gives examples, but does not establish its composition by task category.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e63-heavy-tail.py">checks/2026-12-10/e63-heavy-tail.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · OpenAI also deserves credit for naming what the study leaves out</summary>
+<p>Claim: OpenAI also deserves credit for naming what the study leaves out</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Whether OpenAI deserves credit is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e65-deserves-credit.py">checks/2026-12-10/e65-deserves-credit.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · That local view is the real test ahead</summary>
+<p>Claim: That local view is the real test ahead</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment about which evidence matters most.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e76-real-test.py">checks/2026-12-10/e76-real-test.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Until independent audits track those local footprints alongside power-plant demand</summary>
+<p>Claim: Until independent audits track those local footprints alongside power-plant demand</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p>This is a proposed condition for future evidence; the source does not establish the scope of future audits.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e80-future-audits.py">checks/2026-12-10/e80-future-audits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · per-query medians are only the starting line</summary>
+<p>Claim: per-query medians are only the starting line</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial assessment of evidentiary sufficiency.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e81-starting-line.py">checks/2026-12-10/e81-starting-line.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Sign-off and future publication are not established by the sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e82-sign-off.py">checks/2026-12-10/e82-sign-off.py</a></p>
+</details>
+<details>
+<summary>PASS · One early estimate claimed a short email cost a bottle of water</summary>
+<p>Claim: One early estimate claimed a short email cost a bottle of water</p>
+<p>Result: PASS</p>
+<p>Source quote: Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water⁠(opens in a new window), or that creating a five-second AI video used as much electricity as running a microwave⁠(opens in a new window) for more than an hour.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e02-email-estimate.py">checks/2026-12-10/e02-email-estimate.py</a></p>
+</details>
+<details>
+<summary>PASS · Another claimed five drops</summary>
+<p>Claim: Another claimed five drops</p>
+<p>Result: PASS</p>
+<p>Source quote: More recently, AI companies have published much smaller numbers, like five drops of water⁠(opens in a new window) for a typical prompt.</p>
+<p>This is a later company estimate for a typical prompt, not another estimate for the same email.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e03-five-drop-estimate.py">checks/2026-12-10/e03-five-drop-estimate.py</a></p>
+</details>
+<details>
+<summary>PASS · a bottle of water</summary>
+<p>Claim: a bottle of water</p>
+<p>Result: PASS</p>
+<p>Source quote: Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water⁠(opens in a new window), or that creating a five-second AI video used as much electricity as running a microwave⁠(opens in a new window) for more than an hour.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e04-bottle.py">checks/2026-12-10/e04-bottle.py</a></p>
+</details>
+<details>
+<summary>PASS · five drops</summary>
+<p>Claim: five drops</p>
+<p>Result: PASS</p>
+<p>Source quote: More recently, AI companies have published much smaller numbers, like five drops of water⁠(opens in a new window) for a typical prompt.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e05-drops.py">checks/2026-12-10/e05-drops.py</a></p>
+</details>
+<details>
+<summary>PASS · July 2026</summary>
+<p>Claim: July 2026</p>
+<p>Result: PASS</p>
+<p>Source quote: That&#x27;s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them.1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e09-study-month.py">checks/2026-12-10/e09-study-month.py</a></p>
+</details>
+<details>
+<summary>PASS · covering a little over a quarter of its inference capacity</summary>
+<p>Claim: covering a little over a quarter of its inference capacity</p>
+<p>Result: PASS</p>
+<p>Source quote: Our data covers just over a quarter of our inference capacity.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e10-quarter-capacity.py">checks/2026-12-10/e10-quarter-capacity.py</a></p>
+</details>
+<details>
+<summary>PASS · rather than an independent audit</summary>
+<p>Claim: rather than an independent audit</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): First-party company account (@OpenAI); company-reported analysis rather than an independent audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e11-not-audit.py">checks/2026-12-10/e11-not-audit.py</a></p>
+</details>
+<details>
+<summary>PASS · half of requests use less and half use more</summary>
+<p>Claim: half of requests use less and half use more</p>
+<p>Result: PASS</p>
+<p>Source quote: That&#x27;s why we&#x27;re reporting three numbers for each measure: the median, or typical query (half used less, half used more); the average; and the 90th percentile, which includes some of the biggest queries.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e14-median-definition.py">checks/2026-12-10/e14-median-definition.py</a></p>
+</details>
+<details>
+<summary>PASS · For a median query</summary>
+<p>Claim: For a median query</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e15-median-qualifier.py">checks/2026-12-10/e15-median-qualifier.py</a></p>
+</details>
+<details>
+<summary>PASS · ChatGPT or Codex takes zero point three three watt-hours of electricity</summary>
+<p>Claim: ChatGPT or Codex takes zero point three three watt-hours of electricity</p>
+<p>Result: PASS</p>
+<p>Source quote: It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. … Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e16-median-electricity.py">checks/2026-12-10/e16-median-electricity.py</a></p>
+</details>
+<details>
+<summary>PASS · about what a television uses in fifteen seconds</summary>
+<p>Claim: about what a television uses in fifteen seconds</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e17-tv-seconds.py">checks/2026-12-10/e17-tv-seconds.py</a></p>
+</details>
+<details>
+<summary>PASS · Direct water consumed at the data center is two thousandths of a milliliter</summary>
+<p>Claim: Direct water consumed at the data center is two thousandths of a milliliter</p>
+<p>Result: PASS</p>
+<p>Source quote: Water consumed at the data center: … Median: 0.002 milliliters, a drop about the size of a sesame seed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e18-direct-water.py">checks/2026-12-10/e18-direct-water.py</a></p>
+</details>
+<details>
+<summary>PASS · a drop about the size of a sesame seed</summary>
+<p>Claim: a drop about the size of a sesame seed</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.002 milliliters, a drop about the size of a sesame seed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e19-sesame-drop.py">checks/2026-12-10/e19-sesame-drop.py</a></p>
+</details>
+<details>
+<summary>PASS · At United States sites</summary>
+<p>Claim: At United States sites</p>
+<p>Result: PASS</p>
+<p>Source quote: Indirect water and emissions are analyzed for U.S. sites only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e20-us-emissions.py">checks/2026-12-10/e20-us-emissions.py</a></p>
+</details>
+<details>
+<summary>PASS · that median query produces fifteen hundredths of a gram of carbon dioxide equivalent</summary>
+<p>Claim: that median query produces fifteen hundredths of a gram of carbon dioxide equivalent</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e21-emissions-grams.py">checks/2026-12-10/e21-emissions-grams.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly what a gas car emits driving two feet</summary>
+<p>Claim: roughly what a gas car emits driving two feet</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e22-car-two-feet.py">checks/2026-12-10/e22-car-two-feet.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI estimates a billion queries with that mix would use under three percent of what televisions in United States homes consume in one day</summary>
+<p>Claim: OpenAI estimates a billion queries with that mix would use under three percent of what televisions in United States homes consume in one day</p>
+<p>Result: PASS</p>
+<p>Source quote: A hypothetical one billion queries, with the same mix as our study, would use less than 3% of the electricity that TVs in U.S. homes use on an average day.6</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e23-openai-scale-estimate.py">checks/2026-12-10/e23-openai-scale-estimate.py</a></p>
+</details>
+<details>
+<summary>PASS · a billion queries with that mix</summary>
+<p>Claim: a billion queries with that mix</p>
+<p>Result: PASS</p>
+<p>Source quote: A hypothetical one billion queries, with the same mix as our study, would use less than 3% of the electricity that TVs in U.S. homes use on an average day.6</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e24-billion-mix.py">checks/2026-12-10/e24-billion-mix.py</a></p>
+</details>
+<details>
+<summary>PASS · under three percent of what televisions in United States homes consume in one day</summary>
+<p>Claim: under three percent of what televisions in United States homes consume in one day</p>
+<p>Result: PASS</p>
+<p>Source quote: A hypothetical one billion queries, with the same mix as our study, would use less than 3% of the electricity that TVs in U.S. homes use on an average day.6</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e25-under-three-percent.py">checks/2026-12-10/e25-under-three-percent.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI says this is the first industry study to measure both the water consumed at the data center and the water power plants use to generate the electricity</summary>
+<p>Claim: OpenAI says this is the first industry study to measure both the water consumed at the data center and the water power plants use to generate the electricity</p>
+<p>Result: PASS</p>
+<p>Source quote: That&#x27;s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them.1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries.</p>
+<p>Supports OpenAI’s stated belief, not independently verified priority.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e28-first-study-attribution.py">checks/2026-12-10/e28-first-study-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · first industry study to measure both the water consumed at the data center and the water power plants use to generate the electricity</summary>
+<p>Claim: first industry study to measure both the water consumed at the data center and the water power plants use to generate the electricity</p>
+<p>Result: PASS</p>
+<p>Source quote: That&#x27;s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them.1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries.</p>
+<p>The comparison is attributed to OpenAI in the enclosing sentence.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e29-first-study-comparison.py">checks/2026-12-10/e29-first-study-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · At United States sites, generating power for that median query consumes zero point nine one milliliters of water</summary>
+<p>Claim: At United States sites, generating power for that median query consumes zero point nine one milliliters of water</p>
+<p>Result: PASS</p>
+<p>Source quote: Water consumed to generate electricity (U.S. sites only):2 … Median: 0.91 milliliters, about a fifth of a teaspoon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e30-indirect-median.py">checks/2026-12-10/e30-indirect-median.py</a></p>
+</details>
+<details>
+<summary>PASS · about a fifth of a teaspoon</summary>
+<p>Claim: about a fifth of a teaspoon</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.91 milliliters, about a fifth of a teaspoon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e31-fifth-teaspoon.py">checks/2026-12-10/e31-fifth-teaspoon.py</a></p>
+</details>
+<details>
+<summary>PASS · That indirect footprint is over four hundred fifty times larger than the sesame-seed drop at the data center itself</summary>
+<p>Claim: That indirect footprint is over four hundred fifty times larger than the sesame-seed drop at the data center itself</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.91 milliliters, about a fifth of a teaspoon.</p>
+<p>0.91 divided by 0.002 is 455 using the reported rounded figures. Direct-water source: Median: 0.002 milliliters, a drop about the size of a sesame seed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e32-water-ratio.py">checks/2026-12-10/e32-water-ratio.py</a></p>
+</details>
+<details>
+<summary>PASS · closed-loop cooling recirculates water with minimal ongoing loss</summary>
+<p>Claim: closed-loop cooling recirculates water with minimal ongoing loss</p>
+<p>Result: PASS</p>
+<p>Source quote: Some use closed-loop cooling, recirculating the same water with very little ongoing water consumption.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e33-closed-loop.py">checks/2026-12-10/e33-closed-loop.py</a></p>
+</details>
+<details>
+<summary>PASS · the median query uses zero point three three watt-hours</summary>
+<p>Claim: the median query uses zero point three three watt-hours</p>
+<p>Result: PASS</p>
+<p>Source quote: Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e36-heavy-median.py">checks/2026-12-10/e36-heavy-median.py</a></p>
+</details>
+<details>
+<summary>PASS · the ninetieth percentile jumps to two point seven watt-hours</summary>
+<p>Claim: the ninetieth percentile jumps to two point seven watt-hours</p>
+<p>Result: PASS</p>
+<p>Source quote: 90th percentile: 2.7 watt-hours, about two minutes of TV.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e37-heavy-p90.py">checks/2026-12-10/e37-heavy-p90.py</a></p>
+</details>
+<details>
+<summary>PASS · the overall average climbs even higher to two point nine watt-hours</summary>
+<p>Claim: the overall average climbs even higher to two point nine watt-hours</p>
+<p>Result: PASS</p>
+<p>Source quote: Average: 2.9 watt-hours, a little over two minutes of TV. … 90th percentile: 2.7 watt-hours, about two minutes of TV.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e38-heavy-average.py">checks/2026-12-10/e38-heavy-average.py</a></p>
+</details>
+<details>
+<summary>PASS · a bit over two minutes of television</summary>
+<p>Claim: a bit over two minutes of television</p>
+<p>Result: PASS</p>
+<p>Source quote: Average: 2.9 watt-hours, a little over two minutes of TV.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e39-tv-minutes.py">checks/2026-12-10/e39-tv-minutes.py</a></p>
+</details>
+<details>
+<summary>PASS · a small share of long, demanding jobs</summary>
+<p>Claim: a small share of long, demanding jobs</p>
+<p>Result: PASS</p>
+<p>Source quote: The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e41-small-share.py">checks/2026-12-10/e41-small-share.py</a></p>
+</details>
+<details>
+<summary>PASS · pulls the mean up nearly ninefold</summary>
+<p>Claim: pulls the mean up nearly ninefold</p>
+<p>Result: PASS</p>
+<p>Source quote: Average: 2.9 watt-hours, a little over two minutes of TV.</p>
+<p>2.9 / 0.33 is about 8.79, relative to the median, not a counterfactual mean. Median source: Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds. Explanation: The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e44-nearly-ninefold.py">checks/2026-12-10/e44-nearly-ninefold.py</a></p>
+</details>
+<details>
+<summary>PASS · On indirect power-plant water, the average hits eleven milliliters</summary>
+<p>Claim: On indirect power-plant water, the average hits eleven milliliters</p>
+<p>Result: PASS</p>
+<p>Source quote: Water consumed to generate electricity (U.S. sites only):2 … Average: 11 milliliters, a little over two teaspoons.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e45-indirect-average.py">checks/2026-12-10/e45-indirect-average.py</a></p>
+</details>
+<details>
+<summary>PASS · more than two teaspoons per query</summary>
+<p>Claim: more than two teaspoons per query</p>
+<p>Result: PASS</p>
+<p>Source quote: Average: 11 milliliters, a little over two teaspoons.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e46-two-teaspoons.py">checks/2026-12-10/e46-two-teaspoons.py</a></p>
+</details>
+<details>
+<summary>PASS · software efficiency gains are real</summary>
+<p>Claim: software efficiency gains are real</p>
+<p>Result: PASS</p>
+<p>Source quote: From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens. … Most of that came from improvements to our software.</p>
+<p>Supported as a company-reported improvement, not independent confirmation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e47-software-gains.py">checks/2026-12-10/e47-software-gains.py</a></p>
+</details>
+<details>
+<summary>PASS · interpreting OpenAI&#x27;s numbers without independent replication</summary>
+<p>Claim: interpreting OpenAI&#x27;s numbers without independent replication</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent academic commentator (@emollick, Wharton); interpreting OpenAI&#x27;s company-reported figures without independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e50-mollick-replication.py">checks/2026-12-10/e50-mollick-replication.py</a></p>
+</details>
+<details>
+<summary>PASS · a median of zero point three three watt-hours</summary>
+<p>Claim: a median of zero point three three watt-hours</p>
+<p>Result: PASS</p>
+<p>Source quote: Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp;amp; same as doing a Google search back in 2009), despite a lot more inference per query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e51-mollick-median.py">checks/2026-12-10/e51-mollick-median.py</a></p>
+</details>
+<details>
+<summary>PASS · sits right where language models were two years ago</summary>
+<p>Claim: sits right where language models were two years ago</p>
+<p>Result: PASS</p>
+<p>Source quote: Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp;amp; same as doing a Google search back in 2009), despite a lot more inference per query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e52-two-years.py">checks/2026-12-10/e52-two-years.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly matches a 2009 Google search</summary>
+<p>Claim: roughly matches a 2009 Google search</p>
+<p>Result: PASS</p>
+<p>Source quote: Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp;amp; same as doing a Google search back in 2009), despite a lot more inference per query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e53-google-2009.py">checks/2026-12-10/e53-google-2009.py</a></p>
+</details>
+<details>
+<summary>PASS · today&#x27;s models do far more inference work per request</summary>
+<p>Claim: today&#x27;s models do far more inference work per request</p>
+<p>Result: PASS</p>
+<p>Source quote: Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp;amp; same as doing a Google search back in 2009), despite a lot more inference per query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e54-more-inference.py">checks/2026-12-10/e54-more-inference.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI reports that between March and July alone, average electricity per query fell twenty-seven percent and direct data-center water dropped forty-nine percent, mostly from software improvements even as the average query used more tokens</summary>
+<p>Claim: OpenAI reports that between March and July alone, average electricity per query fell twenty-seven percent and direct data-center water dropped forty-nine percent, mostly from software improvements even as the average query used more tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens. … Most of that came from improvements to our software.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e55-efficiency-attribution.py">checks/2026-12-10/e55-efficiency-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · between March and July alone</summary>
+<p>Claim: between March and July alone</p>
+<p>Result: PASS</p>
+<p>Source quote: From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e56-march-july.py">checks/2026-12-10/e56-march-july.py</a></p>
+</details>
+<details>
+<summary>PASS · average electricity per query fell twenty-seven percent</summary>
+<p>Claim: average electricity per query fell twenty-seven percent</p>
+<p>Result: PASS</p>
+<p>Source quote: From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e57-electricity-decline.py">checks/2026-12-10/e57-electricity-decline.py</a></p>
+</details>
+<details>
+<summary>PASS · direct data-center water dropped forty-nine percent</summary>
+<p>Claim: direct data-center water dropped forty-nine percent</p>
+<p>Result: PASS</p>
+<p>Source quote: From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens.</p>
+<p>The decline is in average per-query use, not total water use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e58-water-decline.py">checks/2026-12-10/e58-water-decline.py</a></p>
+</details>
+<details>
+<summary>PASS · mostly from software improvements</summary>
+<p>Claim: mostly from software improvements</p>
+<p>Result: PASS</p>
+<p>Source quote: Most of that came from improvements to our software.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e59-software-cause.py">checks/2026-12-10/e59-software-cause.py</a></p>
+</details>
+<details>
+<summary>PASS · the average query used more tokens</summary>
+<p>Claim: the average query used more tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e60-more-tokens.py">checks/2026-12-10/e60-more-tokens.py</a></p>
+</details>
+<details>
+<summary>PASS · total use can still grow as adoption expands</summary>
+<p>Claim: total use can still grow as adoption expands</p>
+<p>Result: PASS</p>
+<p>Source quote: Of course total use can still grow as more people use our products and ask more of them.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e64-adoption-growth.py">checks/2026-12-10/e64-adoption-growth.py</a></p>
+</details>
+<details>
+<summary>PASS · The headline figures exclude API traffic, chip manufacturing, building data centers, and pretraining</summary>
+<p>Claim: The headline figures exclude API traffic, chip manufacturing, building data centers, and pretraining</p>
+<p>Result: PASS</p>
+<p>Source quote: The headline numbers don&#x27;t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e66-headline-exclusions.py">checks/2026-12-10/e66-headline-exclusions.py</a></p>
+</details>
+<details>
+<summary>PASS · pretraining, which adds roughly two point four three watt-hours per query so far for a recent flagship model</summary>
+<p>Claim: pretraining, which adds roughly two point four three watt-hours per query so far for a recent flagship model</p>
+<p>Result: PASS</p>
+<p>Source quote: The headline numbers don&#x27;t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.</p>
+<p>An amortized cost for one model, not a fixed increment to the reported inference median.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e67-pretraining-figure.py">checks/2026-12-10/e67-pretraining-figure.py</a></p>
+</details>
+<details>
+<summary>PASS · so far for a recent flagship model</summary>
+<p>Claim: so far for a recent flagship model</p>
+<p>Result: PASS</p>
+<p>Source quote: The headline numbers don&#x27;t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e68-pretraining-model.py">checks/2026-12-10/e68-pretraining-model.py</a></p>
+</details>
+<details>
+<summary>PASS · before falling with scale</summary>
+<p>Claim: before falling with scale</p>
+<p>Result: PASS</p>
+<p>Source quote: The headline numbers don&#x27;t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e69-pretraining-scale.py">checks/2026-12-10/e69-pretraining-scale.py</a></p>
+</details>
+<details>
+<summary>PASS · Grid figures cover only the United States</summary>
+<p>Claim: Grid figures cover only the United States</p>
+<p>Result: PASS</p>
+<p>Source quote: Grid water and emissions are U.S.-only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e70-us-grid.py">checks/2026-12-10/e70-us-grid.py</a></p>
+</details>
+<details>
+<summary>PASS · emissions reflect local grids rather than clean-energy purchases</summary>
+<p>Claim: emissions reflect local grids rather than clean-energy purchases</p>
+<p>Result: PASS</p>
+<p>Source quote: Emissions reflect the local grid, not clean-energy purchases.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e71-local-grid-accounting.py">checks/2026-12-10/e71-local-grid-accounting.py</a></p>
+</details>
+<details>
+<summary>PASS · clean-energy purchases, which cut emissions eighty-nine percent on Google-hosted sites when counted</summary>
+<p>Claim: clean-energy purchases, which cut emissions eighty-nine percent on Google-hosted sites when counted</p>
+<p>Result: PASS</p>
+<p>Source quote: For Google sites, counting the renewable energy our providers buy lowers emissions by 89%.</p>
+<p>An accounting comparison, not a measured physical emissions reduction.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e72-google-emissions.py">checks/2026-12-10/e72-google-emissions.py</a></p>
+</details>
+<details>
+<summary>PASS · on Google-hosted sites when counted</summary>
+<p>Claim: on Google-hosted sites when counted</p>
+<p>Result: PASS</p>
+<p>Source quote: For Google sites, counting the renewable energy our providers buy lowers emissions by 89%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e73-google-sites.py">checks/2026-12-10/e73-google-sites.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI mostly rented capacity</summary>
+<p>Claim: OpenAI mostly rented capacity</p>
+<p>Result: PASS</p>
+<p>Source quote: Because we&#x27;ve rented capacity rather than built our own, we don&#x27;t have that data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e74-rented-capacity.py">checks/2026-12-10/e74-rented-capacity.py</a></p>
+</details>
+<details>
+<summary>PASS · Because OpenAI mostly rented capacity, the study cannot measure local grid or water stress at specific campuses</summary>
+<p>Claim: Because OpenAI mostly rented capacity, the study cannot measure local grid or water stress at specific campuses</p>
+<p>Result: PASS</p>
+<p>Source quote: This study doesn&#x27;t show our total footprint, or how any particular data center affects a community&#x27;s water supply or grid. … Because we&#x27;ve rented capacity rather than built our own, we don&#x27;t have that data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e75-local-stress.py">checks/2026-12-10/e75-local-stress.py</a></p>
+</details>
+<details>
+<summary>PASS · partner campuses in Milam County, Texas and Port Washington, Wisconsin aiming to become water positive within five years</summary>
+<p>Claim: partner campuses in Milam County, Texas and Port Washington, Wisconsin aiming to become water positive within five years</p>
+<p>Result: PASS</p>
+<p>Source quote: In Milam County, Texas, for example, OpenAI and SB Energy are aiming to become water positive within the first five years of operations by supporting local water conservation and restoration. … At Project Lighthouse in Port Washington, Wisconsin, Oracle and Vantage are trying to do the same.</p>
+<p>An aim, not a guarantee; Wisconsin is described by reference to the preceding Texas commitment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e78-water-positive-sites.py">checks/2026-12-10/e78-water-positive-sites.py</a></p>
+</details>
+<details>
+<summary>PASS · within five years</summary>
+<p>Claim: within five years</p>
+<p>Result: PASS</p>
+<p>Source quote: In Milam County, Texas, for example, OpenAI and SB Energy are aiming to become water positive within the first five years of operations by supporting local water conservation and restoration.</p>
+<p>The clock starts at operations, and the time frame is a goal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/e79-five-years.py">checks/2026-12-10/e79-five-years.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/oe1-company-reported.py">checks/2026-12-10/oe1-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/oe2-sample-scope.py">checks/2026-12-10/oe2-sample-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/oe3-independent-verification.py">checks/2026-12-10/oe3-independent-verification.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · OpenAI&#x27;s headline figures still exclude pretraining, API traffic, hardware manufacturing, and local community impacts</summary>
+<p>Claim: OpenAI&#x27;s headline figures still exclude pretraining, API traffic, hardware manufacturing, and local community impacts</p>
+<p>Result: FAIL</p>
+<p>Source quote: The headline numbers don&#x27;t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.</p>
+<p>The source specifically excludes chip manufacturing; hardware manufacturing is broader. The local-impact limitation is supported: This study doesn&#x27;t show our total footprint, or how any particular data center affects a community&#x27;s water supply or grid.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t14-exclusions.py">checks/2026-12-10/t14-exclusions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · covering just over a quarter of its July 2026 inference capacity</summary>
+<p>Claim: covering just over a quarter of its July 2026 inference capacity</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t02-quarter-scope.py">checks/2026-12-10/t02-quarter-scope.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Wharton professor Ethan Mollick</summary>
+<p>Claim: Wharton professor Ethan Mollick</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent academic commentator (@emollick, Wharton); interpreting OpenAI&#x27;s company-reported figures without independent replication.</p>
+<p>The source identifies the affiliation but not the professor title.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t10-wharton-title.py">checks/2026-12-10/t10-wharton-title.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/ot1-company-reported.py">checks/2026-12-10/ot1-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/ot2-sample-scope.py">checks/2026-12-10/ot2-sample-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/ot3-independent-verification.py">checks/2026-12-10/ot3-independent-verification.py</a></p>
+</details>
+<details>
+<summary>PASS · company-reported study</summary>
+<p>Claim: company-reported study</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported technical analysis covering a sample of over a quarter of OpenAI inference capacity in July 2026; not independent third-party replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t01-company-reported.py">checks/2026-12-10/t01-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · without an independent audit</summary>
+<p>Claim: without an independent audit</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): First-party company account (@OpenAI); company-reported analysis rather than an independent audit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t03-no-audit.py">checks/2026-12-10/t03-no-audit.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI reports a median ChatGPT or Codex query uses 0.33 watt-hours and 0.002 milliliters of direct data-center water, while indirect U.S. power-plant water is 0.91 milliliters at the median and heavy jobs pull average electricity to 2.9 watt-hours</summary>
+<p>Claim: OpenAI reports a median ChatGPT or Codex query uses 0.33 watt-hours and 0.002 milliliters of direct data-center water, while indirect U.S. power-plant water is 0.91 milliliters at the median and heavy jobs pull average electricity to 2.9 watt-hours</p>
+<p>Result: PASS</p>
+<p>Source quote: It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. … Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds. … Water consumed at the data center: … Median: 0.002 milliliters, a drop about the size of a sesame seed. … Water consumed to generate electricity (U.S. sites only):2 … Median: 0.91 milliliters, about a fifth of a teaspoon. … Average: 2.9 watt-hours, a little over two minutes of TV. … The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query.</p>
+<p>These are separate medians, not necessarily measurements from one request.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t04-resource-summary.py">checks/2026-12-10/t04-resource-summary.py</a></p>
+</details>
+<details>
+<summary>PASS · a median ChatGPT or Codex query uses 0.33 watt-hours</summary>
+<p>Claim: a median ChatGPT or Codex query uses 0.33 watt-hours</p>
+<p>Result: PASS</p>
+<p>Source quote: It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. … Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t05-electricity-median.py">checks/2026-12-10/t05-electricity-median.py</a></p>
+</details>
+<details>
+<summary>PASS · a median ChatGPT or Codex query uses 0.33 watt-hours and 0.002 milliliters of direct data-center water</summary>
+<p>Claim: a median ChatGPT or Codex query uses 0.33 watt-hours and 0.002 milliliters of direct data-center water</p>
+<p>Result: PASS</p>
+<p>Source quote: It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. … Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds. … Water consumed at the data center: … Median: 0.002 milliliters, a drop about the size of a sesame seed.</p>
+<p>Supported as separate metric medians, not as one observed query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t06-electricity-direct-water.py">checks/2026-12-10/t06-electricity-direct-water.py</a></p>
+</details>
+<details>
+<summary>PASS · indirect U.S. power-plant water is 0.91 milliliters at the median</summary>
+<p>Claim: indirect U.S. power-plant water is 0.91 milliliters at the median</p>
+<p>Result: PASS</p>
+<p>Source quote: Water consumed to generate electricity (U.S. sites only):2 … Median: 0.91 milliliters, about a fifth of a teaspoon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t07-us-indirect-water.py">checks/2026-12-10/t07-us-indirect-water.py</a></p>
+</details>
+<details>
+<summary>PASS · heavy jobs pull average electricity to 2.9 watt-hours</summary>
+<p>Claim: heavy jobs pull average electricity to 2.9 watt-hours</p>
+<p>Result: PASS</p>
+<p>Source quote: Average: 2.9 watt-hours, a little over two minutes of TV. … The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t08-heavy-jobs-mean.py">checks/2026-12-10/t08-heavy-jobs-mean.py</a></p>
+</details>
+<details>
+<summary>PASS · without independent replication</summary>
+<p>Claim: without independent replication</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent academic commentator (@emollick, Wharton); interpreting OpenAI&#x27;s company-reported figures without independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t09-no-replication.py">checks/2026-12-10/t09-no-replication.py</a></p>
+</details>
+<details>
+<summary>PASS · Ethan Mollick notes the 0.33 watt-hour median matches language models from two years ago despite heavier inference per request</summary>
+<p>Claim: Ethan Mollick notes the 0.33 watt-hour median matches language models from two years ago despite heavier inference per request</p>
+<p>Result: PASS</p>
+<p>Source quote: Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp;amp; same as doing a Google search back in 2009), despite a lot more inference per query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t11-mollick-summary.py">checks/2026-12-10/t11-mollick-summary.py</a></p>
+</details>
+<details>
+<summary>PASS · the 0.33 watt-hour median matches language models from two years ago</summary>
+<p>Claim: the 0.33 watt-hour median matches language models from two years ago</p>
+<p>Result: PASS</p>
+<p>Source quote: Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp;amp; same as doing a Google search back in 2009), despite a lot more inference per query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t12-historical-match.py">checks/2026-12-10/t12-historical-match.py</a></p>
+</details>
+<details>
+<summary>PASS · heavier inference per request</summary>
+<p>Claim: heavier inference per request</p>
+<p>Result: PASS</p>
+<p>Source quote: Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp;amp; same as doing a Google search back in 2009), despite a lot more inference per query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/t13-inference-work.py">checks/2026-12-10/t13-inference-work.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://openai.com/index/how-much-water-and-electricity-does-ai-use/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://openai.com/index/how-much-water-and-electricity-does-ai-use/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/tc01-citation.py">checks/2026-12-10/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://x.com/emollick/status/2130775776727335120, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://x.com/emollick/status/2130775776727335120, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-10/audit/checks/2026-12-10/tc02-citation.py">checks/2026-12-10/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Projects</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>
