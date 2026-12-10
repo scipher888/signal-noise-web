@@ -1,0 +1,8 @@
+@emollick: New data from OpenAI looking at energy &amp; water use for a sample of actual queries.
+
+Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp; same as doing a Google search back in 2009), despite a lot more inference per query. Some efficiency gains. https://t.co/aNBv8jpwBA
+
+AFFILIATION NOTE (scan): Independent academic commentator (@emollick, Wharton); interpreting OpenAI's company-reported figures without independent replication.
+
+REPLIES:
+

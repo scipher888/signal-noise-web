@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-10",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-10/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "4V27VInkefozmHf0AhvR3x",
+  "episode_url": "https://open.spotify.com/episode/4V27VInkefozmHf0AhvR3x",
+  "verified_at": "2026-12-10T14:25Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-10T14:25Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-10",
+      "canonical_url": "https://open.spotify.com/episode/4V27VInkefozmHf0AhvR3x",
+      "id": "4V27VInkefozmHf0AhvR3x"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "4V27VInkefozmHf0AhvR3x",
+          "title": "AI Query Medians Hide Grid Water and Heavy Workloads | Daily State of AI - 2026-12-10",
+          "uri": "spotify:episode:4V27VInkefozmHf0AhvR3x"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-10/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "d1ef10fd322f690aedf28b32937bff28987d7abf01d69c32f108cfd5ef9b7b13",
+    "sources_sha256": "8a368a6192dccec53f075866ca79f62700923ac11bdc63423ca5b2f90addb54c",
+    "neon_run_sha256": "3ae3f1a48f68987b0ea88101a6bf90cb4850099812301aa0a24be3331724a006",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "AI Query Medians Hide Grid Water and Heavy Workloads"
+}

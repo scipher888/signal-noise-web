@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "urls": [
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "https://x.com/OpenAI/status/2130769873542205743",
+    "https://x.com/emollick/status/2130775776727335120"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "OpenAI publishes ChatGPT and Codex energy, water, and emissions technical report",
+      "outlets": [
+        "OpenAI",
+        "X"
+      ],
+      "urls": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "https://x.com/OpenAI/status/2130769873542205743",
+        "https://x.com/emollick/status/2130775776727335120"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}
