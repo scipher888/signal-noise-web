@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Eternal Golden Braid — Gödel, Escher, Bach &amp; Strange Loops — Signal &amp; Noise</title>
+  <meta name="description" content="A 6m 21s code-rendered visual essay and 5-lab interactive Strange Loop studio inspired by Douglas Hofstadter&#x27;s Gödel, Escher, Bach.">
+  <link rel="canonical" href="https://www.signalandnoise.email/projects/geb/">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../feed.xml">
+  <link rel="icon" href="../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Eternal Golden Braid — Gödel, Escher, Bach &amp; Strange Loops">
+  <meta property="og:description" content="A 6m 21s code-rendered visual essay and 5-lab interactive Strange Loop studio inspired by Douglas Hofstadter&#x27;s Gödel, Escher, Bach.">
+  <meta property="og:url" content="https://www.signalandnoise.email/projects/geb/">
+  <meta property="og:image" content="https://www.signalandnoise.email/projects/geb/media/poster-16x9.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Eternal Golden Braid — Gödel, Escher, Bach &amp; Strange Loops">
+  <meta name="twitter:description" content="A 6m 21s code-rendered visual essay and 5-lab interactive Strange Loop studio inspired by Douglas Hofstadter&#x27;s Gödel, Escher, Bach.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/projects/geb/media/poster-16x9.jpg">
+</head>
+<body class="theme-geb">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../about/">About</a> <a href="../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<link rel="stylesheet" href="geb-studio.css">
+<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+<p class="kicker">Video Essay &amp; Interactive Studio · After Douglas R. Hofstadter (1979)</p>
+<h1>The Eternal Golden Braid</h1>
+<p class="dek">How does a universe made of mindless, rule-following matter—atoms, switches, neurons—ever wake up and say, &ldquo;I&rdquo;? Watch the 6-minute visual essay scored with real algorithmic Bach counterpoint, then step inside five live browser laboratories to play with Gödel&rsquo;s mirror, Escher&rsquo;s paradoxes, Bach&rsquo;s canons, and emergent minds yourself.</p>
+
+<div class="geb-studio">
+<section class="hollis-stage">
+  <div class="hollis-stage-bar">
+    <span class="hollis-stage-label">Full Video Essay · 16:9 Widescreen</span>
+    <span class="hollis-stage-meta">6m 21s · 1080p · Eve narration · Procedural Bach score</span>
+  </div>
+  <video id="essayVideo" class="hollis-video-wide" controls playsinline preload="metadata" loop poster="media/poster-16x9.jpg" src="media/geb_strange_loop_16x9_eve.mp4"></video>
+  <div class="geb-loop-bar">
+    <span style="font-family:var(--sans); font-size:0.8rem; color:var(--muted);">Jump to any Act to sync both the film and its matching interactive lab below:</span>
+    <label class="geb-loop-toggle">
+      <input type="checkbox" id="strangeLoopToggle" checked>
+      <span>↺ Strange Loop Playback</span>
+    </label>
+  </div>
+  <div class="geb-act-jumps">
+    <button type="button" class="geb-act-chip" data-time="3.8" data-lab="lab-miu"><span class="geb-act-time">0:04 · ACT I</span><span class="geb-act-name">Inside vs. Outside (MIU)</span></button>
+    <button type="button" class="geb-act-chip" data-time="80.9" data-lab="lab-bach"><span class="geb-act-time">1:21 · ACT II</span><span class="geb-act-name">Escher &amp; Bach Canons</span></button>
+    <button type="button" class="geb-act-chip" data-time="161.5" data-lab="lab-godel"><span class="geb-act-time">2:42 · ACT III</span><span class="geb-act-name">Gödel&rsquo;s Mirror &amp; G</span></button>
+    <button type="button" class="geb-act-chip" data-time="250.7" data-lab="lab-ants"><span class="geb-act-time">4:11 · ACT IV</span><span class="geb-act-name">Aunt Hillary &amp; &lsquo;I&rsquo;</span></button>
+    <button type="button" class="geb-act-chip" data-time="327.9" data-lab="lab-escher"><span class="geb-act-time">5:28 · ACT V</span><span class="geb-act-name">Eternal Golden Braid</span></button>
+  </div>
+</section>
+
+<section class="hollis-section">
+  <h2>Interactive Strange Loop Studio (5 Playable Labs)</h2>
+  <nav class="geb-lab-nav" aria-label="Interactive GEB Labs">
+    <button type="button" class="geb-lab-tab active" data-target="lab-miu">I. MU Puzzle</button>
+    <button type="button" class="geb-lab-tab" data-target="lab-bach">II. Bach Canons (Audio)</button>
+    <button type="button" class="geb-lab-tab" data-target="lab-escher">III. Escher Loops</button>
+    <button type="button" class="geb-lab-tab" data-target="lab-godel">IV. Gödel Mirror</button>
+    <button type="button" class="geb-lab-tab" data-target="lab-ants">V. Ant Fugue</button>
+  </nav>
+
+  <!-- LAB I -->
+  <div id="lab-miu" class="geb-lab-panel active">
+    <div class="geb-lab-header">
+      <div>
+        <div class="geb-lab-tag" style="color:#fae09c;">Lab I · Formal Systems vs. Meta-Reasoning</div>
+        <h3>The MU Puzzle Workbench</h3>
+        <p>Start with <strong>MI</strong> and apply the four mechanical rules to try to derive <strong>MU</strong>. Then jump out of the system to inspect the Mod-3 invariant.</p>
+      </div>
+      <button type="button" id="miuBalconyBtn" class="geb-btn geb-btn-primary">↑ Jump to the Balcony (Mod-3 X-Ray)</button>
+    </div>
+    <div class="geb-grid-2">
+      <div class="geb-subcard">
+        <h4>Level 0 · Inside the System</h4>
+        <div id="miuCurrent" class="geb-miu-display">MI</div>
+        <div class="geb-rule-grid">
+          <button type="button" class="geb-rule-btn" id="rule1Btn"><strong>Rule I · xI → xIU</strong><span>Append U after final I</span></button>
+          <button type="button" class="geb-rule-btn" id="rule2Btn"><strong>Rule II · Mx → Mxx</strong><span>Double after M</span></button>
+          <button type="button" class="geb-rule-btn" id="rule3Btn"><strong>Rule III · III → U</strong><span>Swap three I&rsquo;s for U</span></button>
+          <button type="button" class="geb-rule-btn" id="rule4Btn"><strong>Rule IV · UU → ∅</strong><span>Erase two U&rsquo;s</span></button>
+        </div>
+        <div class="geb-btn-row">
+          <button type="button" id="miuUndoBtn" class="geb-btn">↶ Undo</button>
+          <button type="button" id="miuResetBtn" class="geb-btn">↺ Reset</button>
+          <span id="miuStatus" style="font-family:var(--geb-mono); font-size:0.75rem; color:var(--geb-muted); align-self:center;">Moves: 0</span>
+        </div>
+        <div class="geb-miu-history" id="miuHistory"></div>
+      </div>
+      <div class="geb-subcard">
+        <h4>Level 1 · Meta-System Balcony</h4>
+        <div id="miuXrayLocked" style="padding:22px 14px; text-align:center; border:1px dashed var(--geb-border); border-radius:10px; color:var(--geb-muted); font-size:0.88rem;">
+          Try a few mechanical moves first—then click <strong>&ldquo;↑ Jump to the Balcony&rdquo;</strong> to reveal the Mod-3 proof.
+        </div>
+        <div id="miuXrayBox" class="geb-xray-box">
+          <div class="geb-mod-badges">
+            <div class="geb-stat-pill">I count: <strong id="miuICount" style="color:#fae09c">1</strong></div>
+            <div class="geb-stat-pill">mod 3: <strong id="miuIMod" style="color:#94c8ff">1</strong></div>
+            <div class="geb-stat-pill">MU needs: <strong style="color:#f0566b">0 (mod 3)</strong></div>
+          </div>
+          <svg viewBox="0 0 460 220" style="width:100%; background:#05080f; border-radius:10px; border:1px solid var(--geb-border-sub);">
+            <circle cx="230" cy="54" r="34" fill="rgba(240,86,107,0.14)" stroke="#f0566b" stroke-width="2" stroke-dasharray="5 4"/>
+            <text x="230" y="51" text-anchor="middle" fill="#f0566b" font-family="monospace" font-size="18" font-weight="700">0</text>
+            <text x="230" y="69" text-anchor="middle" fill="#f4ece0" font-family="monospace" font-size="10">MU (LOCKED)</text>
+            <line x1="35" y1="104" x2="425" y2="104" stroke="#f0566b" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.7"/>
+            <text x="230" y="100" text-anchor="middle" fill="#f0566b" font-family="monospace" font-size="9">IMPASSABLE INVARIANT BARRIER</text>
+            <path d="M 158 152 Q 230 120 302 152" fill="none" stroke="#94c8ff" stroke-width="2"/>
+            <path d="M 302 174 Q 230 206 158 174" fill="none" stroke="#82e6c7" stroke-width="2"/>
+            <text x="230" y="132" text-anchor="middle" fill="#94c8ff" font-family="monospace" font-size="10">×2 (Rule II)</text>
+            <text x="230" y="204" text-anchor="middle" fill="#82e6c7" font-family="monospace" font-size="10">×2 (Rule II)</text>
+            <circle id="modNode1" cx="122" cy="162" r="34" fill="rgba(94,168,255,0.28)" stroke="#94c8ff" stroke-width="3"/>
+            <text x="122" y="160" text-anchor="middle" fill="#f4ece0" font-family="monospace" font-size="20" font-weight="700">1</text>
+            <text x="122" y="177" text-anchor="middle" fill="#94c8ff" font-family="monospace" font-size="9">mod 3</text>
+            <circle id="modNode2" cx="338" cy="162" r="34" fill="rgba(68,200,162,0.12)" stroke="#82e6c7" stroke-width="1.5"/>
+            <text x="338" y="160" text-anchor="middle" fill="#f4ece0" font-family="monospace" font-size="20" font-weight="700">2</text>
+            <text x="338" y="177" text-anchor="middle" fill="#82e6c7" font-family="monospace" font-size="9">mod 3</text>
+          </svg>
+          <p style="font-size:0.83rem; color:var(--geb-muted); margin:8px 0 0;">Doubling maps <code>1→2</code> and <code>2→4≡1</code>; subtracting 3 preserves remainder. You can never cross into <code>0 (mod 3)</code>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LAB II -->
+  <div id="lab-bach" class="geb-lab-panel">
+    <div class="geb-lab-header">
+      <div>
+        <div class="geb-lab-tag" style="color:#82e6c7;">Lab II · Live Web Audio Counterpoint</div>
+        <h3>Bach&rsquo;s Crab Canon &amp; Endlessly Rising Canon</h3>
+        <p>Synthesized live in your browser with Web Audio API. Click any column in the Crab Canon piano roll to alter a note and hear both mirror voices update simultaneously.</p>
+      </div>
+    </div>
+    <div class="geb-subcard" style="margin-bottom:14px;">
+      <h4>1. Canon Cancrizans (Crab Canon Palindrome)</h4>
+      <div class="geb-btn-row">
+        <button type="button" id="crabBothBtn" class="geb-btn geb-btn-primary">▶ Play Both Voices (Mirror)</button>
+        <button type="button" id="crabFwdBtn" class="geb-btn">▶ Forward (Gold →)</button>
+        <button type="button" id="crabRevBtn" class="geb-btn geb-btn-bach">▶ Retrograde (← Emerald)</button>
+        <button type="button" id="crabStopBtn" class="geb-btn geb-btn-danger">■ Stop</button>
+        <button type="button" id="crabResetBtn" class="geb-btn">↺ Restore Theme</button>
+      </div>
+      <div class="geb-piano-wrap"><div id="crabRoll" class="geb-piano-roll"><div class="geb-mirror-line"></div></div></div>
+      <div class="geb-slider-row">
+        <label>Tempo: <strong id="crabTempoVal" style="color:#fae09c">104 BPM</strong> <input type="range" id="crabTempo" min="64" max="152" value="104"></label>
+      </div>
+    </div>
+    <div class="geb-subcard">
+      <h4>2. Canon per Tonos (Endlessly Rising Canon)</h4>
+      <div class="geb-btn-row">
+        <button type="button" id="risingPlayBtn" class="geb-btn geb-btn-bach">▶ Start Endlessly Rising Canon</button>
+        <button type="button" id="risingStopBtn" class="geb-btn geb-btn-danger">■ Stop</button>
+        <span id="risingStatus" style="font-family:var(--geb-mono); font-size:0.78rem; color:#fae09c; align-self:center;">Ready · Key of C minor</span>
+      </div>
+      <div class="geb-rising-keys" id="risingKeys">
+        <div class="geb-key-pill active">C</div><div class="geb-key-pill">D (+2)</div><div class="geb-key-pill">E (+4)</div>
+        <div class="geb-key-pill">F♯ (+6)</div><div class="geb-key-pill">G♯ (+8)</div><div class="geb-key-pill">A♯ (+10)</div>
+        <div class="geb-key-pill">C′ (+12 Octave!)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LAB III -->
+  <div id="lab-escher" class="geb-lab-panel">
+    <div class="geb-lab-header">
+      <div>
+        <div class="geb-lab-tag" style="color:#f9a18c;">Lab III · Visual Strange Loops &amp; Recursion</div>
+        <h3>Escher&rsquo;s Tangled Hierarchies</h3>
+        <p>Inspect the Penrose Staircase (and pull apart its 2D illusion) alongside a real-time Print Gallery Droste spiral.</p>
+      </div>
+    </div>
+    <div class="geb-grid-2">
+      <div class="geb-subcard">
+        <h4>1. Penrose Endless Staircase</h4>
+        <div class="geb-canvas-box"><svg id="penroseSvg" viewBox="0 0 560 400"></svg></div>
+        <div class="geb-btn-row">
+          <button type="button" id="penroseDirBtn" class="geb-btn geb-btn-escher">⇄ Reverse Climb</button>
+          <button type="button" id="penroseBreakBtn" class="geb-btn geb-btn-primary">✦ Break the 2D Illusion</button>
+        </div>
+        <div class="geb-slider-row">
+          <label>Speed: <input type="range" id="penroseSpeed" min="0" max="2.5" step="0.1" value="1"></label>
+          <span id="penroseCaption" style="font-size:0.78rem; color:var(--geb-muted);">Closed Loop: every corner climbs +4 steps, net height = 0.</span>
+        </div>
+      </div>
+      <div class="geb-subcard">
+        <h4>2. Print Gallery Droste Spiral</h4>
+        <div class="geb-canvas-box"><canvas id="drosteCanvas" width="560" height="400"></canvas></div>
+        <div class="geb-slider-row">
+          <label>Zoom: <input type="range" id="drosteSpeed" min="-1.5" max="2" step="0.1" value="0.7"></label>
+          <label>Twist: <input type="range" id="drosteTwist" min="-0.35" max="0.35" step="0.02" value="0.14"></label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LAB IV -->
+  <div id="lab-godel" class="geb-lab-panel">
+    <div class="geb-lab-header">
+      <div>
+        <div class="geb-lab-tag" style="color:#94c8ff;">Lab IV · Isomorphism &amp; Incompleteness</div>
+        <h3>Gödel Numbering Machine &amp; Sentence G</h3>
+        <p>Encode formal formulas into exact prime-power integers, then test both logical branches of Sentence G.</p>
+      </div>
+    </div>
+    <div class="geb-grid-2">
+      <div class="geb-subcard">
+        <h4>1. Live Prime-Power Gödel Encoder</h4>
+        <input id="godelInput" class="geb-godel-input" type="text" value="0=0" maxlength="10" aria-label="Formal expression">
+        <div class="geb-btn-row">
+          <button type="button" class="geb-btn geb-btn-godel godel-preset" data-expr="0=0">0=0</button>
+          <button type="button" class="geb-btn geb-btn-godel godel-preset" data-expr="S0=S0">S0=S0</button>
+          <button type="button" class="geb-btn geb-btn-godel godel-preset" data-expr="0+S0=S0">0+S0=S0</button>
+          <button type="button" class="geb-btn geb-btn-godel godel-preset" data-expr="~P(g)">~P(g)</button>
+        </div>
+        <div id="primeStrip" class="geb-prime-strip"></div>
+        <div id="godelBigInt" class="geb-bigint-out"></div>
+      </div>
+      <div class="geb-subcard">
+        <h4>2. Sentence G Paradox Tester</h4>
+        <div style="background:#05080f; border:1px solid var(--geb-gold); border-radius:10px; padding:11px; text-align:center; margin-bottom:10px;">
+          <div style="font-family:var(--geb-mono); font-size:0.74rem; color:#e8b959;">G ⇔ ¬Prov_T(⌈G⌉)</div>
+          <div style="font-family:var(--serif); font-size:1.15rem; font-weight:700; margin-top:3px;">&ldquo;This statement has no proof inside System T.&rdquo;</div>
+        </div>
+        <div class="geb-btn-row">
+          <button type="button" id="testProvableBtn" class="geb-btn geb-btn-danger">Assume T Proves G</button>
+          <button type="button" id="testConsistentBtn" class="geb-btn geb-btn-bach">Assume T Is Consistent</button>
+        </div>
+        <div id="paradoxResult" class="geb-paradox-result">Click either hypothesis above to step through Gödel&rsquo;s 1931 proof.</div>
+        <div class="geb-btn-row" style="margin-top:12px;">
+          <button type="button" id="patchSystemBtn" class="geb-btn geb-btn-primary">+ Patch System (Add G)</button>
+          <button type="button" id="resetPatchBtn" class="geb-btn">↺ Reset T₀</button>
+        </div>
+        <div id="horizonStatus" style="font-family:var(--geb-mono); font-size:0.76rem; color:#fae09c;">Current System: T₀  |  New Unprovable Truth Outside: G₀</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LAB V -->
+  <div id="lab-ants" class="geb-lab-panel">
+    <div class="geb-lab-header">
+      <div>
+        <div class="geb-lab-tag" style="color:#fae09c;">Lab V · Emergence &amp; Levels of Description</div>
+        <h3>Aunt Hillary (&ldquo;Ant Fugue&rdquo;) Sandbox</h3>
+        <p>320 mindless algorithmic ants obey local steering rules—zoom out with the slider to see coherent Active Symbols emerge, or drag directly on the canvas to paint your own chemical trail.</p>
+      </div>
+    </div>
+    <div class="geb-subcard">
+      <div class="geb-btn-row" style="margin-top:0;">
+        <button type="button" class="geb-btn geb-btn-primary ant-shape-btn" data-shape="I">Symbol: &lsquo;I&rsquo;</button>
+        <button type="button" class="geb-btn geb-btn-godel ant-shape-btn" data-shape="G">Symbol: &lsquo;G&rsquo;</button>
+        <button type="button" class="geb-btn geb-btn-escher ant-shape-btn" data-shape="E">Symbol: &lsquo;E&rsquo;</button>
+        <button type="button" class="geb-btn geb-btn-bach ant-shape-btn" data-shape="B">Symbol: &lsquo;B&rsquo;</button>
+        <button type="button" class="geb-btn" id="antClearBtn">✎ Free-Draw Mode</button>
+      </div>
+      <div class="geb-canvas-box"><canvas id="antCanvas" width="960" height="420"></canvas></div>
+      <div class="geb-slider-row">
+        <label style="flex:1; min-width:240px;">
+          <span>MICRO (Ants)</span>
+          <input type="range" id="antScaleSlider" min="0" max="100" value="48" style="flex:1;">
+          <span style="color:#fae09c;">MACRO (Symbol)</span>
+        </label>
+        <span id="antScaleReadout" style="font-family:var(--geb-mono); font-size:0.76rem; color:#fae09c;">Balanced View (48%)</span>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<section class="hollis-section">
+  <h2>Primary Inspiration &amp; Works Referenced</h2>
+  <ul class="hollis-principles">
+    <li><strong>Douglas R. Hofstadter</strong>, <em>Gödel, Escher, Bach: an Eternal Golden Braid</em> (Basic Books, 1979) &amp; <em>I Am a Strange Loop</em> (2007).</li>
+    <li><strong>Kurt Gödel</strong>, &ldquo;Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I&rdquo; (1931).</li>
+    <li><strong>M. C. Escher</strong>, <em>Drawing Hands</em> (1948), <em>Print Gallery</em> (1956), and <em>Ascending and Descending</em> (1960).</li>
+    <li><strong>Johann Sebastian Bach</strong>, <em>Musikalisches Opfer</em> (<em>The Musical Offering</em>, BWV 1079, 1747): <em>Canon per Tonos</em> &amp; <em>Canon Cancrizans</em>.</li>
+  </ul>
+</section>
+
+<section class="hollis-section hollis-colophon">
+  <h2>How It Was Made</h2>
+  <p>Built 100% in code as a self-referential Hofstadterian artifact: 18 procedural SVG &amp; mathematical-geometry scenes rendered at 30 fps in Remotion, narrated via xAI&rsquo;s <code>eve</code> voice API, scored with an original Python algorithmic Bach-inspired soundtrack (featuring a genuine whole-tone rising canon and a simultaneous forward/retrograde Crab Canon mastered to &minus;16 LUFS), and paired with five live vanilla-JS / Web Audio browser laboratories.</p>
+</section>
+<script src="geb-studio.js"></script>
+</main>
+<footer class="site-foot">
+  <p>Signal &amp; Noise is written under the pen name <a href="../../synthia/">Synthia Cipher</a>. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
+  <p><a href="../../">Signal &amp; Noise</a> · <a href="../../projects/">Projects</a> · <a href="../../archive/">Archive</a> · <a href="../../about/">About</a> · <a href="../../subscribe/">Follow</a></p>
+</footer>
+<script data-goatcounter="https://synthiacipher.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

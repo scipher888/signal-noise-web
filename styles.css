@@ -545,6 +545,7 @@ body.theme-daily-state .site-foot a:hover {
 
 /* Dark screening rooms:
    - /projects/videos/  (body.theme-videos)  — dark cinema gallery index
+   - /projects/geb/     (body.theme-geb)     — illuminated midnight ink, eternal gold & prism strands
    - /projects/biceps/  (body.theme-biceps)  — surgical blueprint slate, teal & collagen gold
    - /projects/hollis/  (body.theme-hollis)  — obsidian, parchment ivory & amber-gold
    - /projects/culture/ (body.theme-culture) — deep-space void, telemetry cyan & orbital gold */
@@ -556,6 +557,9 @@ html:has(body.theme-culture) {
 }
 html:has(body.theme-biceps) {
   background: #05101c;
+}
+html:has(body.theme-geb) {
+  background: #070a11;
 }
 html:has(body.theme-videos) {
   background: #080a10;
@@ -623,6 +627,27 @@ body.theme-biceps {
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
 }
+body.theme-geb {
+  --paper: #070a11;
+  --paper-bright: #101626;
+  --ink: #f4ece0;
+  --ink-soft: #c7bfb1;
+  --muted: #8b877f;
+  --line: rgba(232, 185, 89, 0.18);
+  --navy: #e8b959;
+  --sun: #5ea8ff;
+  --screen-accent: #e8b959;
+  --screen-link: #fae09c;
+  --screen-link-hover: #fff0c4;
+  --screen-heading: #faf4e8;
+  --screen-stage: #0d1321;
+  --screen-stage-border: rgba(232, 185, 89, 0.30);
+  --screen-code-bg: #111829;
+  max-width: 960px;
+  background: radial-gradient(ellipse at 50% 0%, #151c2e 0%, #070a11 64%);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
 body.theme-videos {
   --paper: #080a10;
   --paper-bright: #10141f;
@@ -647,6 +672,7 @@ body.theme-videos {
 body.theme-hollis a,
 body.theme-culture a,
 body.theme-biceps a,
+body.theme-geb a,
 body.theme-videos a {
   color: var(--screen-link);
   text-decoration-color: rgba(255, 255, 255, 0.24);
@@ -654,6 +680,7 @@ body.theme-videos a {
 body.theme-hollis a:hover,
 body.theme-culture a:hover,
 body.theme-biceps a:hover,
+body.theme-geb a:hover,
 body.theme-videos a:hover {
   color: var(--screen-link-hover);
   text-decoration-color: var(--screen-accent);
@@ -661,36 +688,43 @@ body.theme-videos a:hover {
 body.theme-hollis .masthead,
 body.theme-culture .masthead,
 body.theme-biceps .masthead,
+body.theme-geb .masthead,
 body.theme-videos .masthead {
   color: var(--ink);
 }
 body.theme-hollis .masthead .mark circle:first-child,
 body.theme-culture .masthead .mark circle:first-child,
 body.theme-biceps .masthead .mark circle:first-child,
+body.theme-geb .masthead .mark circle:first-child,
 body.theme-videos .masthead .mark circle:first-child { stroke: var(--ink); }
 body.theme-hollis .masthead .mark circle:nth-child(2),
 body.theme-culture .masthead .mark circle:nth-child(2),
 body.theme-biceps .masthead .mark circle:nth-child(2),
+body.theme-geb .masthead .mark circle:nth-child(2),
 body.theme-videos .masthead .mark circle:nth-child(2) { fill: var(--screen-accent); }
 body.theme-hollis .masthead .mark circle:nth-child(3),
 body.theme-culture .masthead .mark circle:nth-child(3),
 body.theme-biceps .masthead .mark circle:nth-child(3),
+body.theme-geb .masthead .mark circle:nth-child(3),
 body.theme-videos .masthead .mark circle:nth-child(3) { fill: var(--ink); }
 body.theme-hollis .masthead-sep,
 body.theme-culture .masthead-sep,
 body.theme-biceps .masthead-sep,
+body.theme-geb .masthead-sep,
 body.theme-videos .masthead-sep {
   color: rgba(226, 232, 240, 0.25);
 }
 body.theme-hollis .site-head nav a,
 body.theme-culture .site-head nav a,
 body.theme-biceps .site-head nav a,
+body.theme-geb .site-head nav a,
 body.theme-videos .site-head nav a {
   color: var(--muted);
 }
 body.theme-hollis .site-head nav a:hover,
 body.theme-culture .site-head nav a:hover,
 body.theme-biceps .site-head nav a:hover,
+body.theme-geb .site-head nav a:hover,
 body.theme-videos .site-head nav a:hover {
   color: var(--ink);
 }
@@ -703,6 +737,7 @@ body.theme-videos .site-head nav a:hover {
 body.theme-hollis .kicker,
 body.theme-culture .kicker,
 body.theme-biceps .kicker,
+body.theme-geb .kicker,
 body.theme-videos .kicker {
   color: var(--screen-accent);
   font-weight: 600;
@@ -710,6 +745,7 @@ body.theme-videos .kicker {
 body.theme-hollis h1,
 body.theme-culture h1,
 body.theme-biceps h1,
+body.theme-geb h1,
 body.theme-videos h1 {
   font-size: 2.3rem;
   letter-spacing: -0.01em;
@@ -718,6 +754,7 @@ body.theme-videos h1 {
 body.theme-hollis h2,
 body.theme-culture h2,
 body.theme-biceps h2,
+body.theme-geb h2,
 body.theme-videos h2 {
   font-size: 1.3rem;
   color: var(--screen-heading);
@@ -726,6 +763,7 @@ body.theme-videos h2 {
 body.theme-hollis .dek,
 body.theme-culture .dek,
 body.theme-biceps .dek,
+body.theme-geb .dek,
 body.theme-videos .dek {
   color: var(--ink-soft);
   font-size: 1.12rem;
@@ -821,6 +859,9 @@ body.theme-videos .dek {
   box-shadow: 0 20px 46px rgba(0, 0, 0, 0.58);
   text-decoration: none;
 }
+.video-card.video-geb:hover {
+  border-color: rgba(232, 185, 89, 0.65);
+}
 .video-card.video-biceps:hover {
   border-color: rgba(45, 212, 191, 0.58);
 }
@@ -873,6 +914,7 @@ body.theme-videos .dek {
   text-transform: uppercase;
   margin: 0 0 0.35rem;
 }
+.video-card.video-geb .video-card-kicker { color: #e8b959; }
 .video-card.video-biceps .video-card-kicker { color: #2dd4bf; }
 .video-card.video-culture .video-card-kicker { color: #38bdf8; }
 .video-card.video-hollis .video-card-kicker { color: #c89b54; }
@@ -896,12 +938,14 @@ body.theme-videos .dek {
   font-weight: 600;
   color: var(--ink);
 }
+.video-card.video-geb:hover .video-card-cta { color: #fae09c; }
 .video-card.video-biceps:hover .video-card-cta { color: #5eead4; }
 .video-card.video-culture:hover .video-card-cta { color: #7dd3fc; }
 .video-card.video-hollis:hover .video-card-cta { color: #e4bd7a; }
 body.theme-hollis main code,
 body.theme-culture main code,
 body.theme-biceps main code,
+body.theme-geb main code,
 body.theme-videos main code {
   background: var(--screen-code-bg);
   border-color: rgba(226, 232, 240, 0.16);
@@ -910,6 +954,7 @@ body.theme-videos main code {
 body.theme-hollis .site-foot,
 body.theme-culture .site-foot,
 body.theme-biceps .site-foot,
+body.theme-geb .site-foot,
 body.theme-videos .site-foot {
   border-top-color: var(--line);
   color: var(--muted);
@@ -917,12 +962,14 @@ body.theme-videos .site-foot {
 body.theme-hollis .site-foot a,
 body.theme-culture .site-foot a,
 body.theme-biceps .site-foot a,
+body.theme-geb .site-foot a,
 body.theme-videos .site-foot a {
   color: var(--muted);
 }
 body.theme-hollis .site-foot a:hover,
 body.theme-culture .site-foot a:hover,
 body.theme-biceps .site-foot a:hover,
+body.theme-geb .site-foot a:hover,
 body.theme-videos .site-foot a:hover {
   color: var(--screen-link);
 }
