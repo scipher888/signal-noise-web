@@ -1,0 +1,8 @@
+@AnthropicAI: We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.
+
+In this post, we summarize these updates, and describe our approach to reducing these risks: https://t.co/FCrMtYr5Z1
+
+AFFILIATION NOTE (scan): Official Anthropic account; company-reported assessment, not independent replication.
+
+REPLIES:
+

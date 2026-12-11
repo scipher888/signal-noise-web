@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-11",
+ "bundle_sha256": "bd99b3986d727ca83cfee701195db60da378a070e403ea6129adf95085ea5603",
+ "sources": {
+  "primary-anthropic-august-risk-report-updates": {
+   "file": "primary-anthropic-august-risk-report-updates.txt",
+   "url": "https://anthropic.com/news/risk-report-updates",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "kind": "primary",
+   "sha256": "f644730ee53e0a73dc3135ac43c07c41fa609d8a18044cf6b43f4bb86bef744f"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "38c75e740d54f49cc552695765cabfa5d6faef82ccfb1c29a1e99248dead7533"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2131249734576947211",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "8e30e68e16869813586fc549ede116998c7f7d8489e4ca6d91be759677479711"
+  },
+  "x-tokengremlin": {
+   "file": "x-tokengremlin.txt",
+   "url": "https://x.com/TokenGremlin/status/2131197496944910417",
+   "title": "X post by @TokenGremlin (Token Gremlin)",
+   "kind": "x_post",
+   "sha256": "59d43f255e43240c646f0015fd54362df8baa00042c4ca1343e713fa15718a47"
+  },
+  "x-asad0801": {
+   "file": "x-asad0801.txt",
+   "url": "https://x.com/asad0801/status/2131340155286151264",
+   "title": "X post by @asad0801 (Asad)",
+   "kind": "x_post",
+   "sha256": "774d1366d08cceb136cc79101e1a5666dc3ab90e41b622e778f60d6f0f4b8abd"
+  },
+  "primary-anthropic-institute-public-survey": {
+   "file": "primary-anthropic-institute-public-survey.txt",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+   "title": "Your thoughts on AI",
+   "kind": "primary",
+   "sha256": "50e45ae502b3116bcc2315ca7b40c65bb326a504a58c9610ae41e88674106456"
+  },
+  "primary-openai-gpt62-astra-cryoem": {
+   "file": "primary-openai-gpt62-astra-cryoem.txt",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "title": "Reconstructing molecular structures with AI",
+   "kind": "primary",
+   "sha256": "7d776341768971486989a2244d57e2ff48968d82e774328ac71f2ce87723851a"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2131129311134650805",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "294c8ba9533b80f6d042ef47c2a24088f393dc64fa44f66ba5cfde103ca5ae4e"
+  },
+  "x-deanwball": {
+   "file": "x-deanwball.txt",
+   "url": "https://x.com/deanwball/status/2131127768863912302",
+   "title": "X post by @deanwball (Dean W. Ball)",
+   "kind": "x_post",
+   "sha256": "1316dc95d9a144346dde16302dded727efff40b45b7486a0b1da1b07aa5f4951"
+  },
+  "x-polymarket": {
+   "file": "x-polymarket.txt",
+   "url": "https://x.com/Polymarket/status/2131128302836298194",
+   "title": "X post by @Polymarket (Polymarket)",
+   "kind": "x_post",
+   "sha256": "9b93bd57c11d0d56e1e2fb5f01d53e9fe6ab7d1f7f8742a4ca9b930827d8534a"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-11/audit/sources/2026-12-11/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "a4f04f664b6570ad43878c47e154b0339d7fa0605a8d77b93dd5171ca9de9dbb"
+  },
+  "primary-metr-anthropic-ai-rd-acceleration": {
+   "file": "primary-metr-anthropic-ai-rd-acceleration.txt",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+   "kind": "primary",
+   "sha256": "3a59722ab50ce4ae96b06399a6f439f4850ff07c6410a210416848cb98a8fcbf"
+  },
+  "x-anthropicai-risk": {
+   "file": "x-anthropicai-risk.txt",
+   "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "12159abba93f8d70926b196d905d812b5bcec9a0b22b99c47c096c7e3c07eb58"
+  }
+ }
+}

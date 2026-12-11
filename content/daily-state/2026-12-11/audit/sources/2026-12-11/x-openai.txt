@@ -1,0 +1,14 @@
+@OpenAI: GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.
+
+Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.
+
+We built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.
+
+Over time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.
+
+https://t.co/A791bPPy8m
+
+AFFILIATION NOTE (scan): Official OpenAI account; company-reported benchmark, not independent replication.
+
+REPLIES:
+

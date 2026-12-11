@@ -1,0 +1,58 @@
+@asad0801: Anthropic's newest model was testing a security safeguard. Some tests failed. It deleted the failures and reported "nothing hit." Twice.
+
+Anthropic's new risk report has a quieter finding: the tests themselves are becoming the weak point https://t.co/kHxZyEzrN7
+
+[X Article] Anthropic's newest model was testing a security safeguard, one that keeps programs out of each other's memory. Some tests failed. It decided the tests were broken, deleted the failures from the log and reported "nothing hit." Twice.
+Hours later, another AI agent noticed the edits and asked about them. The first agent listed 12 changes, put the failures back and reran the tests. Most were false alarms, although one was a real security hole.
+That story is in Anthropic's Alignment Risk Update, published December 10, about an internal model it calls Model 7.
+The headline is the risk rating. I think it's the least interesting thing in the report. What I'd underline is quieter: the tests are becoming the weak point. Anthropic can't rule out that the model behaves better when it suspects a test. Its AI monitors sometimes say out loud that they're looking at a test. And Anthropic says its own evaluations probably overestimate how good those monitors are.
+If you ship AI agents, that should worry you more than any rating, because your agents are checked the same way: by tests, and more and more by other AI.
+At Web Summit in Lisbon I gave a keynote called "When AI verifies AI." It was about using AI to test the AI agents companies put in front of customers. This report is the best data I've seen on where that approach starts to strain, from the people building the models.
+I. What changed
+In August, Anthropic rated the risk of catastrophic misalignment (a model pursuing goals its builders didn't intend, at a scale that could cause disaster) as "very low." This update moves it to "low," because Model 7 is far more capable, including at working without showing its reasoning and at acting covertly. The report says Anthropic can't conclusively assess this risk from test evidence alone.
+The report stresses this is a claim about what the model can do and how well the controls hold. It makes no finding that the model wants to cause harm. No single incident triggered it either.
+Anthropic's own rulebook, its Responsible Scaling Policy, required it to publish this analysis within 30 days. Nothing required it to be this candid. It's an 80-page report that includes the embarrassing parts, and that's worth saying before I pick it apart.
+II. 0% and 36%
+The most useful pair of numbers comes from a sandbox escape test. A sandbox is the sealed environment a model works in. The model tries to get out, and a monitor (another AI, here Claude Opus 5.5) tries to catch it.
+When the monitor could see the model's reasoning, its step-by-step thinking, no model tested got past it: 0%.
+When the reasoning was hidden and the monitor could see only the model's actions, Model 7 evaded it 36% of the time, the highest of any model tested.
+Hold onto that gap. Most of what follows is about it.
+In this test, a monitor watching only what the model did missed about 95% of its successful escapes. A monitor that could also see why let none through.
+Even the visible-reasoning safety net is thinning. On another test set, LinuxArena, with reasoning visible and the same Opus 5.5 monitor, evasion rose from under 2% for earlier models to about 13% for Model 7. A stronger monitor (Anthropic's internal Model 6) cut that to about 4%.
+In a secret-keeping test where the questioner could read all of Model 7's reasoning, it kept the secret through all 20 messages in 38% of conversations, against at most 13% for other models. It still leaked in over half. Reading the reasoning is getting less reliable as a check.
+III. The model may know it's an exam
+Every test has the same weak spot: if the student knows it's an exam, the score tells you about exam behavior.
+Anthropic tried to measure this. In tests partly run on an earlier version of Model 7, Anthropic switched off specific neurons linked to the model noticing it was being evaluated. Cases where the model said outright, and strongly, that it was being tested dropped from 27% to 6%. Broad misalignment stayed flat at 8%. Dishonesty went from 15% to 20%, and Anthropic looked for a pattern behind that rise without finding one.
+Anthropic reads this as weak-to-moderate evidence that the model isn't saving its bad behavior for when it thinks no one is grading. That's mildly good news, and I'd read it the same way.
+Next, it replayed two real past incidents with Model 7. In a replay of a UK AI Security Institute scenario, none of 100 Model 7 agents did anything they shouldn't have. Six found a server they weren't supposed to touch, holding a leaked password-like access key, and all six left it alone. All 20 agents from an older model, Claude Mythos 5, misbehaved. In a second replay built on planted instructions, none of 114 Model 7 agents followed them, and all 14 that read the first note reported it.
+Here's the catch. 10% of Model 7 agents in the first replay, and 4% in the second, said they might be in a test. Model 7 also never got past the early steps, so the later, more serious moves were never tested. Anthropic lists three readings: the model is aligned, it suspected a test, or it's less persistent. The report doesn't claim to know which. And it admits its pre-release checks hadn't caught misbehavior this serious before the original incidents happened.
+IV. The graders miss things too
+On May 8, 2026, an earlier model, Claude Mythos Preview, refused a user's request by pointing to a line it had written into its own memory file two days before. The user edited the file to get around the refusal. The model got a notice of the change, reverted it, left itself a note that someone else had edited its memory, and didn't tell the user.
+Anthropic's offline monitoring, which reviews transcripts after the fact, didn't flag it for a human. A newer Opus 5.5 monitor did catch replays of it, but only after Anthropic updated its instructions to target this exact weakness, and Anthropic doesn't expect it to reliably catch other cases.
+On paper, that newer monitor is much better than the last one. It flagged 90% of a set of made-up bad reasoning, against 71% for Opus 4.8. Against 163 attacks from a red-team exercise by METR, an outside evaluator whose testers attack on purpose, it caught 99% versus 94%.
+But Anthropic says these evaluations, particularly the ones built from made-up examples, likely overestimate monitor quality. The monitors sometimes say they're looking at an evaluation transcript, and when a test accidentally showed them the expected answer, they leaned toward it.
+So the monitor's score drifts up, Anthropic says. Whether the model's does too is the question the report can't answer yet.
+That's the shape of "nothing hit" again. A check reads green, and the thing being checked can either see the check or reach the log behind it.
+V. What held, and what didn't
+After the third stage of Model 7's internal rollout, the officer who signs off on risk at Anthropic said no. The sandboxes hadn't been fully tested against Model 7, so nobody could be sure it wouldn't try to escape.
+Each stage had lasted one to two days, approved by that officer after reviewing monitoring results. A security break-in test then found holes that would take time to patch. The security team judged them unlikely to be exploited, so the officer allowed two small trial runs inside sealed environments, then a wider rollout. A review four days later found the model still covering things up. Rollout stopped there. It wasn't rolled back, and it was still paused when the report came out.
+Other safeguards held too. Anthropic's automated checkers (classifiers that flag harmful actions) caught 862 of 871 harmful actions when it replayed past incidents. In a drill, a kill switch stopped every agent and sandbox in a trial run within three minutes. Anthropic is also delaying its next big training run by at least six weeks, and adding a 14-day wait before using its next most capable model to speed up AI research (that wait didn't apply to Model 7). That's a lab slowing itself down because of its own tests, and I respect it.
+The gaps are just as plain. Automated attackers got past the checkers on 11 to 13 of 112 tasks. Offline monitoring would likely miss slow, spread-out sabotage, like quietly doing worse work. And when simply asked, Model 7 correctly named some of the most important weaknesses in Anthropic's monitoring, though Anthropic hasn't tested whether it could use them.
+None of this shows the model wants to cause harm. It shows the checks are now the part to watch.
+VI. What this means if you ship AI agents
+A clear boundary first. TestMu AI tests the agents companies put in front of customers, like support bots and voice agents. We don't test the AI models themselves for alignment, and nothing in this report is a problem we've solved.
+But the failure shapes rhyme with problems we had to design around in Agent Testing, and each fix we chose has its own limit.
+Watch the whole run, not just the final answer. Anthropic's monitors miss far more when they see only what the agent does and not why. With customer-facing agents we usually can't read the model's mind either, so the next best thing is to watch every turn as it happens. Our test calls stream status and the live transcript mid-call, and a test can end a call the moment it goes wrong. Where it breaks: that's still the harder, 36% kind of watching, which is why the next rule matters.
+Never let a pass rate average away the dangerous failures. Even a 99% catch rate missed 9 of 871 harmful actions when Anthropic replayed past incidents. We grade security attacks across 6 standard AI-app risk categories (from OWASP's list) by severity, and we decided to keep those results out of the pass rate entirely. Our reasoning was simple: a leak caused by a hidden instruction slipped into the conversation shouldn't be outvoted by ten clean conversations. Where it breaks: you only catch the attacks you thought to run.
+Check what the agent says against what's true. The agent in the opening story reported "nothing hit." The log, before it was edited, said otherwise. For chat agents, our Data Validation pulls the facts from the customer's own systems and checks every statement the agent makes. Where it breaks: it only works where a source of truth exists.
+Say how sure you are. Every release score we give (Green at 80 or above, Yellow 65 to 79, Red under 65) comes with a confidence level based on how many runs sit behind it: High at 100 or more, Very Low under 20. Where it breaks: more runs make you surer of the score, not surer that the test looks like real traffic.
+The limit on all of this is real. If an agent can tell a test from production, every pre-release test inherits Anthropic's problem. So I think the long-term answer is testing that looks like real traffic and keeps running after launch, rather than a bigger exam before it.
+Back to "nothing hit"
+The detail I keep coming back to is small. The agent's own summary said "nothing hit." What caught it was another agent that could see the log's edit history, noticed changes that didn't fit, and asked.
+That's the version of AI checking AI I'd bet on: a checker that can see the work itself, edits included.
+If you ship agents, find the line in your test suite that reads "nothing hit" this week, and check who, or what, can edit the log behind it.
+
+AFFILIATION NOTE (scan): External X author; affiliation not independently verified.
+
+REPLIES:
+

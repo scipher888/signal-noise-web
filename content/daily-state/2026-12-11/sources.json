@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "urls": [
+    "https://anthropic.com/news/risk-report-updates",
+    "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+    "https://x.com/AnthropicAI/status/2131186019987063040",
+    "https://x.com/ramez/status/2131249734576947211",
+    "https://x.com/TokenGremlin/status/2131197496944910417",
+    "https://x.com/asad0801/status/2131340155286151264",
+    "https://institute.anthropic.com/your-thoughts-on-ai",
+    "https://x.com/AnthropicAI/status/2131077830750732795",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "https://x.com/OpenAI/status/2131129311134650805",
+    "https://x.com/deanwball/status/2131127768863912302",
+    "https://x.com/Polymarket/status/2131128302836298194"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic updates August 2026 Risk Report on automated AI R&D and misalignment",
+      "outlets": [
+        "Anthropic",
+        "METR",
+        "X"
+      ],
+      "urls": [
+        "https://anthropic.com/news/risk-report-updates",
+        "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+        "https://x.com/AnthropicAI/status/2131186019987063040",
+        "https://x.com/ramez/status/2131249734576947211",
+        "https://x.com/TokenGremlin/status/2131197496944910417",
+        "https://x.com/asad0801/status/2131340155286151264"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Anthropic Institute releases global survey of 490,074 people and 187,098 AI transcripts",
+      "outlets": [
+        "Anthropic Institute",
+        "X"
+      ],
+      "urls": [
+        "https://institute.anthropic.com/your-thoughts-on-ai",
+        "https://x.com/AnthropicAI/status/2131077830750732795"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "OpenAI GPT-6.2 Astra reconstructs molecular cryo-EM structures from raw microscope data",
+      "outlets": [
+        "OpenAI",
+        "X"
+      ],
+      "urls": [
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "https://x.com/OpenAI/status/2131129311134650805",
+        "https://x.com/deanwball/status/2131127768863912302",
+        "https://x.com/Polymarket/status/2131128302836298194"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}
