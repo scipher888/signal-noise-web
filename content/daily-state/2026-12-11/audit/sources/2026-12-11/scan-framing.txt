@@ -1,0 +1,12 @@
+STORY: Anthropic updates August 2026 Risk Report on automated AI R&D and misalignment
+verification_status: company_reported
+framing (Anthropic): Company-reported risk assessment; not independent replication.
+framing (METR): Independent assessment by METR with Anthropic-redacted underlying evidence noted.
+
+STORY: Anthropic Institute releases global survey of 490,074 people and 187,098 AI transcripts
+verification_status: company_reported
+framing (Anthropic Institute): Company-conducted survey report and consented transcript release; methodology details beyond overview not independently audited here.
+
+STORY: OpenAI GPT-6.2 Astra reconstructs molecular cryo-EM structures from raw microscope data
+verification_status: company_reported
+framing (OpenAI): Company-reported benchmark with Ligo Biosciences; not independent replication.

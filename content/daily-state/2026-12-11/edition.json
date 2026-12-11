@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-11",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-11/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": null,
+  "episode_id": "4gIwdBf7qqLGHKDtM8xnX1",
+  "episode_url": "https://open.spotify.com/episode/4gIwdBf7qqLGHKDtM8xnX1",
+  "verified_at": "2026-12-11T14:25Z",
+  "verification": {
+    "method": "public_episode_and_show",
+    "checked_at": "2026-12-11T14:25Z",
+    "episode": {
+      "title": "Daily State of AI - 2026-12-11",
+      "canonical_url": "https://open.spotify.com/episode/4gIwdBf7qqLGHKDtM8xnX1",
+      "id": "4gIwdBf7qqLGHKDtM8xnX1"
+    },
+    "show": {
+      "id": "1AC7qV1tyVIICLtJVwBapp",
+      "episodes": [
+        {
+          "id": "4gIwdBf7qqLGHKDtM8xnX1",
+          "title": "Anthropic Delays Training as AI Outruns Internal Safety Tests | Daily State of AI - 2026-12-11",
+          "uri": "spotify:episode:4gIwdBf7qqLGHKDtM8xnX1"
+        }
+      ]
+    }
+  },
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-11/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "883fa637da46fd3e6805d0d3f6bc3d27848621a9704514f64ca444bb83429153",
+    "sources_sha256": "ddbadfa883823a2925984d4d19c22f1e5da2b55e36f6c54e8ace1ed8f2825045",
+    "neon_run_sha256": "aa03bb389af7036f46c4ce5b74db697be3de96f21ea36441f05bb8af46dbfa60",
+    "episode_sha256": null,
+    "short_sha256": null
+  },
+  "headline": "Anthropic Delays Training as AI Outruns Internal Safety Tests"
+}
