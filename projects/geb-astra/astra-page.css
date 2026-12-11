@@ -1,0 +1,179 @@
+/* Scoped styles for /projects/geb-astra/ (GPT-6.3 Astra head-to-head GEB screening room) */
+.astra-compare-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  padding: 13px 16px;
+  margin: 0 0 1.4rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.11), rgba(232, 185, 89, 0.08));
+  border: 1px solid rgba(45, 212, 191, 0.34);
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+.astra-compare-banner strong {
+  color: #f4ece0;
+}
+.astra-compare-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  background: rgba(232, 185, 89, 0.14);
+  border: 1px solid rgba(232, 185, 89, 0.45);
+  color: #fae09c !important;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.astra-compare-link:hover {
+  background: rgba(232, 185, 89, 0.24);
+  border-color: #e8b959;
+}
+
+.astra-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.astra-chap-btn {
+  flex: 1 1 140px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(45, 212, 191, 0.22);
+  border-radius: 10px;
+  padding: 8px 10px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--ink);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.astra-chap-btn:hover {
+  border-color: rgba(45, 212, 191, 0.65);
+  background: rgba(45, 212, 191, 0.08);
+}
+.astra-chap-time {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: #5eead4;
+  margin-bottom: 2px;
+}
+.astra-chap-name {
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.astra-companion-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.astra-companion-head h2 {
+  margin: 0 !important;
+}
+.astra-companion-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 9px;
+  background: #2dd4bf;
+  color: #07131a !important;
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+.astra-companion-cta:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+.astra-embed-shell {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(45, 212, 191, 0.28);
+  background: #0d1b24;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+.astra-embed-frame {
+  display: block;
+  width: 100%;
+  height: 760px;
+  border: 0;
+  background: #0d1b24;
+}
+@media (max-width: 720px) {
+  .astra-embed-frame {
+    height: 640px;
+  }
+}
+
+.astra-telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 14px 0 18px;
+}
+.astra-stat {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(232, 185, 89, 0.18);
+  border-radius: 10px;
+  padding: 11px 13px;
+}
+.astra-stat-label {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.astra-stat-val {
+  display: block;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #f4ece0;
+}
+
+.astra-prompt-box {
+  background: rgba(5, 9, 18, 0.82);
+  border: 1px solid rgba(232, 185, 89, 0.2);
+  border-radius: 11px;
+  padding: 14px 16px;
+  margin-top: 12px;
+}
+.astra-prompt-box summary {
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #fae09c;
+}
+.astra-prompt-box pre {
+  margin: 12px 0 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--mono);
+  font-size: 0.77rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}

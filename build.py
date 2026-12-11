@@ -515,7 +515,7 @@ def render(title, desc, root, main, path, ogtype="website", ogimage=None):
         sn_current, projects_current = "", ' aria-current="page"'
         body_class = ' class="theme-biceps"'
         analytics = GOATCOUNTER_TAG
-    elif path.startswith("/projects/geb/"):
+    elif path.startswith("/projects/geb/") or path.startswith("/projects/geb-astra/"):
         sn_current, projects_current = "", ' aria-current="page"'
         body_class = ' class="theme-geb"'
         analytics = GOATCOUNTER_TAG
@@ -1820,14 +1820,26 @@ def build():
         {
             "slug": "geb",
             "accent": "geb",
-            "kicker": "After Douglas R. Hofstadter · Mathematics, Art, Music & Mind",
+            "kicker": "Head-to-Head Benchmark · Gemini Build · After Douglas R. Hofstadter",
             "title": "The Eternal Golden Braid: Gödel, Escher, Bach & Strange Loops",
             "href": "../geb/",
             "poster": "../geb/media/poster-16x9.jpg",
             "poster_alt": "Procedural three-strand luminous Eternal Golden Braid diagram uniting Kurt Gödel, M. C. Escher, and Johann Sebastian Bach",
-            "badge": "6m 21s · 16:9 + 5 Interactive Labs",
-            "summary": "How does mindless, rule-following matter ever wake up and say 'I'? This code-rendered visual essay—scored with a real whole-tone rising canon and a simultaneous forward/retrograde Crab Canon—pairs with five playable browser labs: the MU Puzzle, Web Audio Bach canons, Escher's Penrose & Droste loops, a live Gödel prime encoder, and an Ant Fugue emergence sandbox.",
-            "cta": "Watch & Explore The Eternal Golden Braid →",
+            "badge": "6m 21s · 16:9 + 5 Labs · Gemini",
+            "summary": "How does mindless, rule-following matter ever wake up and say 'I'? Built in Remotion with a real whole-tone rising canon and simultaneous forward/retrograde Crab Canon (xAI eve narration), paired with five playable browser labs. Compare directly with GPT-6.3 Astra's single-shot take right next to it.",
+            "cta": "Watch & Explore Gemini's Build →",
+        },
+        {
+            "slug": "geb-astra",
+            "accent": "biceps",
+            "kicker": "Head-to-Head Benchmark · GPT-6.3 Astra (Max Reasoning) · Single-Shot",
+            "title": "Strange Loops: Gödel, Escher, Bach — An Interactive Field Guide & Essay",
+            "href": "../geb-astra/",
+            "poster": "../geb-astra/media/poster-16x9.jpg",
+            "poster_alt": "GPT-6.3 Astra procedural trefoil braid and editorial typography title frame for Gödel, Escher, Bach",
+            "badge": "6m 22s · 16:9 + 6 Labs · GPT-6.3 Astra",
+            "summary": "The exact same minimal Gödel, Escher, Bach brief handed single-shot to OpenAI's GPT-6.3 Astra (max reasoning via OpenRouter, $10.12 total spend). Astra independently chose Node @napi-rs/canvas, xAI lux narration with word timestamps, procedural Python music, embedded subtitles, and six museum-grade interactive experiments.",
+            "cta": "Watch & Explore GPT-6.3 Astra's Build →",
         },
         {
             "slug": "biceps",
@@ -1888,7 +1900,7 @@ def build():
         '<p class="hollis-back"><a href="../">← All Projects</a></p>\n'
         '<p class="kicker">Screening Room · Procedural Cinema</p>\n'
         '<h1>Code-Based Videos</h1>\n'
-        '<p class="dek">Short video essays rendered deterministically as code artifacts — procedural SVG and Canvas motion geometry in Remotion, algorithmic scores synthesized in Python, and xAI <code>eve</code> narration, with zero stock footage.</p>\n'
+        '<p class="dek">Video essays rendered deterministically as code artifacts — procedural SVG and Canvas motion geometry, algorithmic Python scores, and neural narration, with zero stock footage. Now featuring our first frontier-model head-to-head: <strong>Gemini vs. GPT-6.3 Astra</strong> on the same <em>Gödel, Escher, Bach</em> brief.</p>\n'
         '<div class="video-gallery">\n' + "\n".join(video_cards) + '\n</div>\n'
     )
     os.makedirs(os.path.join(OUT, "projects", "videos"), exist_ok=True)
@@ -1905,9 +1917,13 @@ def build():
     # projects/geb — dedicated screening room + 5-lab Interactive Strange Loop Studio after Douglas R. Hofstadter
     geb_main = """<link rel="stylesheet" href="geb-studio.css">
 <p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
-<p class="kicker">Video Essay &amp; Interactive Studio · After Douglas R. Hofstadter (1979)</p>
+<p class="kicker">Video Essay &amp; Interactive Studio · Gemini Build · After Douglas R. Hofstadter (1979)</p>
 <h1>The Eternal Golden Braid</h1>
 <p class="dek">How does a universe made of mindless, rule-following matter—atoms, switches, neurons—ever wake up and say, &ldquo;I&rdquo;? Watch the 6-minute visual essay scored with real algorithmic Bach counterpoint, then step inside five live browser laboratories to play with Gödel&rsquo;s mirror, Escher&rsquo;s paradoxes, Bach&rsquo;s canons, and emergent minds yourself.</p>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;padding:13px 16px;margin:0 0 1.4rem;border-radius:12px;background:linear-gradient(135deg,rgba(232,185,89,0.11),rgba(45,212,191,0.08));border:1px solid rgba(232,185,89,0.34);font-family:var(--sans);font-size:0.88rem;line-height:1.45;color:var(--ink-soft);">
+  <span><strong style="color:#f4ece0;">Head-to-Head Experiment:</strong> We gave the same minimal <em>Gödel, Escher, Bach</em> brief single-shot to <strong>GPT-6.3 Astra (max)</strong> in an isolated sandbox to compare both unedited outputs side-by-side.</span>
+  <a href="../geb-astra/" style="display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:8px;background:rgba(45,212,191,0.14);border:1px solid rgba(45,212,191,0.45);color:#5eead4;font-family:var(--sans);font-size:0.82rem;font-weight:600;text-decoration:none;white-space:nowrap;">Compare GPT-6.3 Astra&rsquo;s Build →</a>
+</div>
 
 <div class="geb-studio">
 <section class="hollis-stage">
@@ -2171,6 +2187,113 @@ def build():
             geb_main,
             "/projects/geb/",
             ogimage=f"{BASE_URL}/projects/geb/media/poster-16x9.jpg",
+        ))
+
+    # projects/geb-astra — single-shot GPT-6.3 Astra (max reasoning) GEB video essay & 6-experiment interactive field guide
+    geb_astra_prompt = html.escape("""Create a 100%-code-generated video essay (16:9, 1920x1080, roughly 4 to 7 minutes) and a standalone interactive web companion distilling Douglas R. Hofstadter's *Gödel, Escher, Bach: an Eternal Golden Braid*.
+
+You have complete creative and technical freedom over the narrative structure, visual aesthetic, animation/rendering stack, music/audio/narration approach, and interactive experiences. Prioritize substantive intellectual clarity and genuinely memorable design over superficial polish.
+
+Deliverables (save inside the workspace):
+1. Final rendered video: `out/geb_video.mp4` (1920x1080, 16:9, H.264/AAC, web-ready)
+2. Standalone interactive web companion: `companion/index.html` (plus any local CSS/JS/assets it loads cleanly via relative paths, playable in any modern desktop or mobile browser with no build step required to open)
+
+Verification expectations:
+- Render the complete final MP4 and verify its duration, resolution, and audio streams with `ffprobe`.
+- Visually inspect key rendered frames (using your `view_image` tool) and fix any text overlaps, clipping, or layout bugs before finalizing.
+- Verify your interactive companion has clean syntax and working controls (you can also screenshot/test it with headless Chromium/Playwright if helpful).
+
+Local environment facts:
+- OS: macOS (Apple Silicon)
+- Installed runtimes/CLIs: `node` (v26.5), `npm`, `npx`, `python3`, `ffmpeg`, `ffprobe`, `playwright`, `chromium`, macOS `say`
+- Audio/narration is completely open: use whatever mix of narration, procedural music/sound, TTS, or Web Audio you think serves the piece best. (`XAI_API_KEY` is available in your shell environment if you wish to use xAI APIs; you may also install packages via `npm` or a local Python `.venv` inside the workspace.)""")
+
+    geb_astra_main = f"""<link rel="stylesheet" href="astra-page.css">
+<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+<p class="kicker">Head-to-Head Benchmark · GPT-6.3 Astra (Max Reasoning) · Single-Shot Autonomous Build</p>
+<h1>Strange Loops: Gödel, Escher, Bach</h1>
+<p class="dek">What does OpenAI&rsquo;s <strong>GPT-6.3 Astra</strong> (running at <code>reasoning.effort = &quot;max&quot;</code> via OpenRouter) produce when handed a single minimal prompt in a completely isolated sandbox? Below are its unedited 6m 22s code-rendered video essay and six-experiment interactive field guide &mdash; published untouched so you can compare it directly against Gemini&rsquo;s build.</p>
+
+<div class="astra-compare-banner">
+  <span><strong>Same Subject, Two Frontier Models:</strong> Compare GPT-6.3 Astra&rsquo;s single-shot output directly against Gemini&rsquo;s <em>Eternal Golden Braid</em> video essay &amp; 5-lab studio.</span>
+  <a class="astra-compare-link" href="../geb/">← Compare Gemini&rsquo;s Build</a>
+</div>
+
+<section class="hollis-stage">
+  <div class="hollis-stage-bar">
+    <span class="hollis-stage-label">Full Video Essay · 16:9 Widescreen (Unedited)</span>
+    <span class="hollis-stage-meta">6m 22s · 1080p · xAI lux narration · Procedural Python score · CC</span>
+  </div>
+  <video id="astraVideo" class="hollis-video-wide" controls playsinline preload="metadata" poster="media/poster-16x9.jpg" src="media/geb_video_astra.mp4">
+    <track kind="subtitles" srclang="en" label="English (GPT-6.3 Astra)" src="media/subtitles.vtt">
+  </video>
+  <div class="astra-chapters">
+    <button type="button" class="astra-chap-btn" data-t="0"><span class="astra-chap-time">0:00 · CH 01</span><span class="astra-chap-name">A self-portrait</span></button>
+    <button type="button" class="astra-chap-btn" data-t="34.68"><span class="astra-chap-time">0:35 · CH 02</span><span class="astra-chap-name">Bach · Pattern</span></button>
+    <button type="button" class="astra-chap-btn" data-t="90.58"><span class="astra-chap-time">1:31 · CH 03</span><span class="astra-chap-name">Escher · Strange Loop</span></button>
+    <button type="button" class="astra-chap-btn" data-t="125.57"><span class="astra-chap-time">2:06 · CH 04</span><span class="astra-chap-name">MU Puzzle · In &amp; Out</span></button>
+    <button type="button" class="astra-chap-btn" data-t="190.40"><span class="astra-chap-time">3:10 · CH 05</span><span class="astra-chap-name">Gödel · Self-Reference</span></button>
+    <button type="button" class="astra-chap-btn" data-t="305.93"><span class="astra-chap-time">5:06 · CH 06</span><span class="astra-chap-name">Hofstadter · The Self</span></button>
+  </div>
+</section>
+
+<section class="hollis-section">
+  <div class="astra-companion-head">
+    <div>
+      <h2>Interactive Field Guide (Unedited Standalone App)</h2>
+      <p style="margin:6px 0 0; color:var(--ink-soft); font-size:0.95rem;">Six interactive experiments built from scratch by GPT-6.3 Astra &mdash; <em>The sentence</em>, <em>The canon</em>, <em>The drawing</em>, <em>The MU puzzle</em>, <em>The code</em>, and <em>The colony</em> &mdash; with a draggable 3D trefoil cover and self-hosted typography.</p>
+    </div>
+    <a class="astra-companion-cta" href="companion/" target="_blank" rel="noopener">Open Full-Screen Field Guide ↗</a>
+  </div>
+  <div class="astra-embed-shell">
+    <iframe class="astra-embed-frame" src="companion/" title="GPT-6.3 Astra Interactive Field Guide for Gödel, Escher, Bach" loading="lazy" allow="autoplay"></iframe>
+  </div>
+</section>
+
+<section class="hollis-section">
+  <h2>Experiment Telemetry &amp; Methodology</h2>
+  <div class="astra-telemetry-grid">
+    <div class="astra-stat"><span class="astra-stat-label">Model</span><span class="astra-stat-val">GPT-6.3 Astra</span></div>
+    <div class="astra-stat"><span class="astra-stat-label">Reasoning</span><span class="astra-stat-val">effort = max</span></div>
+    <div class="astra-stat"><span class="astra-stat-label">OpenRouter Cost</span><span class="astra-stat-val">$10.12</span></div>
+    <div class="astra-stat"><span class="astra-stat-label">Wall Clock</span><span class="astra-stat-val">38m 09s</span></div>
+    <div class="astra-stat"><span class="astra-stat-label">Agent Turns</span><span class="astra-stat-val">120 (127 calls)</span></div>
+    <div class="astra-stat"><span class="astra-stat-label">Visual QA Frames</span><span class="astra-stat-val">43 inspected</span></div>
+  </div>
+  <ul class="hollis-principles">
+    <li><strong>Independent stack choices:</strong> Rather than Remotion, Astra rendered all 11,460 frames (30 fps) with Node <code>@napi-rs/canvas</code> piped to FFmpeg, paired with alternating parchment and astronomical-indigo editorial design and self-hosted Newsreader, DM Sans, and IBM Plex Mono fonts.</li>
+    <li><strong>Audio &amp; sync choices:</strong> Left completely open in the prompt, Astra queried xAI&rsquo;s live TTS docs, selected the <code>lux</code> voice with word-level timestamps for visual sync, synthesized a procedural Python score mastered to EBU R128 loudness, and embedded both MP4 chapter markers and closed captions.</li>
+    <li><strong>Autonomous verification:</strong> Astra inspected 43 rendered video frames and desktop/mobile companion screenshots via vision tools, and ran headless Playwright checks across Chromium, WebKit, and Firefox before finishing.</li>
+    <li><strong>Publication integrity:</strong> Only the master MP4 was web-transcoded with <code>-movflags +faststart</code> to fit GitHub Pages file limits; zero creative, visual, audio, or companion code edits were made.</li>
+  </ul>
+  <details class="astra-prompt-box">
+    <summary>Read the exact verbatim single-shot prompt given to GPT-6.3 Astra</summary>
+    <pre>{geb_astra_prompt}</pre>
+  </details>
+</section>
+
+<script>
+(function(){{
+  var v = document.getElementById('astraVideo');
+  if (!v) return;
+  document.querySelectorAll('.astra-chap-btn').forEach(function(btn){{
+    btn.addEventListener('click', function(){{
+      var t = parseFloat(btn.getAttribute('data-t') || '0');
+      v.currentTime = t;
+      v.play().catch(function(){{}});
+    }});
+  }});
+}})();
+</script>"""
+    os.makedirs(os.path.join(OUT, "projects", "geb-astra"), exist_ok=True)
+    open(os.path.join(OUT, "projects", "geb-astra", "index.html"), "w", encoding="utf-8").write(
+        render(
+            "Strange Loops — GPT-6.3 Astra Single-Shot GEB Video & Field Guide",
+            "Head-to-head frontier model benchmark: GPT-6.3 Astra's unedited 6m 22s code-rendered Gödel, Escher, Bach video essay and 6-experiment interactive field guide built from a single minimal prompt.",
+            "../../",
+            geb_astra_main,
+            "/projects/geb-astra/",
+            ogimage=f"{BASE_URL}/projects/geb-astra/media/poster-16x9.jpg",
         ))
 
     # projects/biceps — dedicated screening room for the orthopedic biomechanics video essay after Dr. Rishi Garg et al.

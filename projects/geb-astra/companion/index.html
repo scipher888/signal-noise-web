@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c1c28">
+  <meta name="description" content="Strange loops: six hands-on experiments with the ideas in Douglas R. Hofstadter’s Gödel, Escher, Bach.">
+  <title>Strange loops · Gödel, Escher, Bach</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="ink.js"></script>
+  <script defer src="experiments.js"></script>
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip" id="skip">Skip to the experiment</a>
+  <div class="page">
+    <header class="mast">
+      <a href="#cover" class="brand" aria-label="Gödel, Escher, Bach — cover">
+        <img src="mark.svg" width="41" height="41" alt=""><span>Gödel, Escher, Bach</span>
+      </a>
+      <nav aria-label="Field guide">
+        <button id="contents" type="button" aria-label="Contents" aria-haspopup="dialog">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></svg><span>Contents</span>
+        </button>
+        <button id="notes" type="button" aria-label="Reading notes" aria-haspopup="dialog">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C10 17 6 17 2 17V4C6 4 10 4 12 7C14 4 18 4 22 4V17C18 17 14 17 12 20V7"/></svg><span>Reading notes</span>
+        </button>
+        <button type="button" class="motion" id="motion" aria-label="Pause motion" title="Pause motion"></button>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialogtitle">
+    <div class="dialog-top"><span class="micro" id="overline"></span><button class="circle" id="close" aria-label="Close dialog" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+    <div id="inside"></div>
+  </dialog>
+  <noscript>This field guide uses JavaScript for its six interactive experiments. Enable JavaScript to begin.</noscript>
+</body>
+</html>

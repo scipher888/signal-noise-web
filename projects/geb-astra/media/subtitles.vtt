@@ -1,0 +1,368 @@
+WEBVTT
+
+00:01.110 --> 00:03.430
+Here's a self-portrait in five words.
+
+00:04.120 --> 00:06.070
+This sentence has five words.
+
+00:07.190 --> 00:09.440
+Now slip in the word, exactly.
+
+00:09.830 --> 00:14.670
+It's false. Editing the portrait changed
+the very thing it was a portrait of.
+
+00:15.260 --> 00:17.470
+A sentence can be about itself.
+
+00:18.280 --> 00:22.740
+Can the same trick, carried far
+enough, turn a brain into a self?
+
+00:23.960 --> 00:27.610
+In nineteen seventy-nine, Douglas
+Hofstadter took a wonderfully long way
+
+00:27.640 --> 00:29.110
+around that question.
+
+00:29.530 --> 00:34.000
+Through mathematical logic, impossible
+pictures, and the music of Bach.
+
+00:35.090 --> 00:38.710
+Start with those five words.
+Give each one a pitch.
+
+00:42.430 --> 00:45.750
+Now let another voice come
+in late, an octave higher.
+
+00:50.590 --> 00:56.050
+Not one pitch is the same. And yet,
+you hear one shape chasing itself.
+
+00:56.080 --> 00:59.650
+The relationships between notes
+survive the change of register.
+
+00:59.800 --> 01:02.480
+That's the idea of an isomorphism.
+
+01:02.510 --> 01:05.360
+A one-to-one match that
+preserves structure.
+
+01:05.950 --> 01:10.160
+In a canon from The Musical Offering,
+Bach does something stranger.
+
+01:10.190 --> 01:13.970
+The end leads straight back to the
+opening, but a whole tone higher.
+
+01:14.000 --> 01:15.990
+Here's a sketch of just the climb.
+
+01:21.270 --> 01:25.140
+Six turns. Back to C minor, an octave up.
+
+01:25.960 --> 01:30.290
+Did we come back, or go up? It
+depends on what you listen for.
+
+01:31.000 --> 01:35.200
+In Escher's lithograph, Drawing Hands,
+there's a different kind of return.
+
+01:35.770 --> 01:38.160
+Let's replace the hands with two pens.
+
+01:38.630 --> 01:40.120
+One draws the other.
+
+01:40.150 --> 01:44.110
+So far, there's a clear hierarchy:
+the maker, and the mark.
+
+01:44.370 --> 01:47.550
+But now the mark reaches
+up, and draws its maker.
+
+01:48.100 --> 01:49.970
+Which pen belongs on top?
+
+01:50.540 --> 01:55.020
+Step outside the picture, and
+it's easy. Escher drew both hands.
+
+01:55.050 --> 01:58.640
+But stay inside, and the distinction
+between levels collapses.
+
+01:59.020 --> 02:02.750
+Climb a hierarchy, and find
+yourself back where you started.
+
+02:03.110 --> 02:05.260
+Hofstadter calls that a strange loop.
+
+02:06.060 --> 02:09.870
+To see what a loop like that can
+do in logic, he gives us a puzzle.
+
+02:10.350 --> 02:14.860
+Start with the letters M I.
+Can you turn them into M U?
+
+02:15.550 --> 02:19.600
+Four moves are legal. If
+you end in I, tack on a U.
+
+02:20.310 --> 02:22.210
+Double everything after the M.
+
+02:22.720 --> 02:25.490
+Replace three consecutive I's with one U.
+
+02:26.000 --> 02:28.130
+Or delete two neighboring U's.
+
+02:28.840 --> 02:32.090
+Let's double twice.
+Trade three I's for a U.
+
+02:32.730 --> 02:35.380
+So close! But is it worth trying again?
+
+02:36.080 --> 02:39.250
+Forget the letters for a
+moment, and count the I's.
+
+02:39.280 --> 02:42.600
+Put that count on a clock
+with just three positions.
+
+02:42.630 --> 02:46.140
+Zero, one, two, then back to zero.
+
+02:46.340 --> 02:50.310
+Removing three takes you all the
+way around, to the same spot.
+
+02:50.340 --> 02:52.530
+The U moves don't change the count.
+
+02:53.050 --> 02:56.400
+And doubling? It just shuttles
+you between one and two.
+
+02:56.780 --> 03:01.360
+You start at one. To reach M
+U, you'd need zero. Impossible.
+
+03:02.050 --> 03:03.820
+Notice what you just did.
+
+03:03.850 --> 03:06.210
+You stopped following
+rules inside a system,
+
+03:06.240 --> 03:08.210
+and proved something about the system.
+
+03:08.760 --> 03:10.150
+Those are different levels.
+
+03:10.850 --> 03:15.750
+In nineteen thirty-one, Kurt Gödel found
+a way to fold those levels together.
+
+03:15.780 --> 03:18.330
+Arithmetic can talk about its own rules.
+
+03:18.780 --> 03:23.480
+Here's a toy version of his code.
+Give each symbol two digits.
+
+03:23.510 --> 03:27.900
+A string of marks becomes a single,
+rather ordinary, whole number.
+
+03:28.370 --> 03:32.560
+Give entire proofs numbers too.
+A proof is a list of steps.
+
+03:32.590 --> 03:35.870
+Checking whether each step
+follows the rules is mechanical.
+
+03:35.900 --> 03:37.150
+It's a calculation.
+
+03:37.540 --> 03:41.150
+So one piece of arithmetic
+can have two readings.
+
+03:41.180 --> 03:44.360
+On one level, a relation
+between two numbers.
+
+03:44.390 --> 03:47.240
+On another, this is a
+proof of that sentence.
+
+03:47.880 --> 03:50.750
+But how can a sentence
+refer to its own number?
+
+03:50.780 --> 03:55.100
+Write the number in, and, just like
+adding exactly, you've changed it.
+
+03:55.470 --> 03:59.640
+Here's the trick. Imagine a
+little machine called Self.
+
+03:59.670 --> 04:02.330
+Feed it the code of a
+sentence with a blank.
+
+04:02.360 --> 04:04.790
+The machine writes
+that code in the blank,
+
+04:04.820 --> 04:07.450
+then returns the code of
+the finished sentence.
+
+04:08.040 --> 04:10.740
+Now make a very particular template.
+
+04:11.240 --> 04:15.520
+The sentence numbered Self of
+blank has no proof in this system.
+
+04:15.770 --> 04:18.080
+Call the template's code, K.
+
+04:18.850 --> 04:20.620
+Feed K to the machine.
+
+04:20.990 --> 04:23.790
+Out comes Self of K. But look!
+
+04:23.820 --> 04:26.650
+That's the very number the
+finished sentence is talking about.
+
+04:27.180 --> 04:29.980
+Translated: I have no
+proof in this system.
+
+04:30.580 --> 04:32.360
+Not, I am false.
+
+04:32.770 --> 04:34.700
+I am unprovable, here.
+
+04:35.200 --> 04:39.830
+Take a consistent system, with
+mechanical rules and enough arithmetic.
+
+04:39.860 --> 04:42.180
+Suppose it did prove this sentence.
+
+04:42.210 --> 04:44.660
+Then it could also check
+the proof, by number,
+
+04:44.690 --> 04:47.180
+and so prove that a proof exists.
+
+04:47.650 --> 04:50.940
+That's a contradiction.
+So there's no proof here.
+
+04:51.370 --> 04:53.750
+Which is exactly what the sentence says.
+
+04:53.780 --> 04:57.690
+True about the whole numbers, but
+beyond the reach of these rules.
+
+04:58.260 --> 05:03.540
+Make it a new axiom? Fine. But now the
+word here means a different system.
+
+05:03.570 --> 05:05.720
+And the trick works all over again.
+
+05:06.410 --> 05:09.380
+Gödel proved a theorem
+about formal systems.
+
+05:09.410 --> 05:11.620
+He didn't prove a theorem about minds.
+
+05:11.980 --> 05:14.170
+That's where Hofstadter makes a bet.
+
+05:14.800 --> 05:18.750
+In one of the book's dialogues, an
+anteater chats with an ant colony called
+
+05:18.780 --> 05:19.820
+Aunt Hillary.
+
+05:20.330 --> 05:24.200
+Not one ant understands a
+word. So who's answering?
+
+05:24.770 --> 05:29.360
+The colony. It's the arrangement of
+activity that carries the conversation.
+
+05:29.390 --> 05:32.090
+Think of the way these little
+strokes, taken together,
+
+05:32.120 --> 05:34.490
+can say something none could say alone.
+
+05:35.130 --> 05:39.080
+For Hofstadter, patterns of firing
+neurons can work like symbols.
+
+05:39.110 --> 05:41.670
+We build models of things
+out there in the world.
+
+05:41.700 --> 05:44.250
+And one of the things out
+there is the model builder.
+
+05:45.000 --> 05:47.110
+Now the picture can change the sitter.
+
+05:47.740 --> 05:51.970
+If I think, I always rush that last
+note, that thought can make me...
+
+05:53.470 --> 05:54.380
+wait.
+
+05:55.170 --> 05:58.530
+The brain makes a portrait.
+The portrait guides the brain.
+
+05:59.040 --> 06:02.330
+Perhaps what we call I,
+is the loop between them.
+
+06:03.610 --> 06:04.990
+Listen once more.
+
+06:10.280 --> 06:12.040
+Did you catch yourself waiting?
