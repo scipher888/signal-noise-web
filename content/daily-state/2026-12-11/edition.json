@@ -41,7 +41,9 @@
     "sources_sha256": "ddbadfa883823a2925984d4d19c22f1e5da2b55e36f6c54e8ace1ed8f2825045",
     "neon_run_sha256": "aa03bb389af7036f46c4ce5b74db697be3de96f21ea36441f05bb8af46dbfa60",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "a5324f73c52046385125a674dc7ad4354184fd30a1323aacd56cb1c188809337",
+    "audit_short_sha256": "f5d4d1e602acc419b3dd36a2e7b6ffc00940ee105a9210b608a5f815eb0ca0da"
   },
   "headline": "Anthropic Delays Training as AI Outruns Internal Safety Tests"
 }
