@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-12",
+ "bundle_sha256": "c9b3df08c1595185655a72de8ff00aed51fc1c83ce223a04e608b3c497b98bca",
+ "sources": {
+  "primary-gpt-6-3-astra-launch-and-reliability": {
+   "file": "primary-gpt-6-3-astra-launch-and-reliability.txt",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "title": "Introducing GPT-6.3 Astra",
+   "kind": "primary",
+   "sha256": "9bcd42ac98f3f4ecfd0cb30ca0bc1399572cfb199b4fc96d8b2be9abc1bddc2e"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2131466959531442389",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "d7086b7869d3c53c60a063f7f0f7cdb834ea10849332563187f9c5029d0e45fe"
+  },
+  "x-sama": {
+   "file": "x-sama.txt",
+   "url": "https://x.com/sama/status/2131470192236515461",
+   "title": "X post by @sama (Sam Altman)",
+   "kind": "x_post",
+   "sha256": "9313838cbeb3bb53fb17230934e2e2fe6831af77545f690dc579537ac7ad5575"
+  },
+  "x-random_walker": {
+   "file": "x-random_walker.txt",
+   "url": "https://x.com/random_walker/status/2131508106660303136",
+   "title": "X post by @random_walker (Arvind Narayanan)",
+   "kind": "x_post",
+   "sha256": "b0450b33a54c5e5b14c38cafcf3938e3307f016fc306569901f408535632bfc5"
+  },
+  "x-theaidesk_": {
+   "file": "x-theaidesk_.txt",
+   "url": "https://x.com/theaidesk_/status/2131554659508891892",
+   "title": "X post by @theaidesk_ (AI Desk)",
+   "kind": "x_post",
+   "sha256": "2ee612416e215255d1fdc5c8ad9c4560e0584a3f959adfbd30a4bd7c4546a48b"
+  },
+  "primary-gpt-6-3-astra-benchmarks-and-cost-tradeo": {
+   "file": "primary-gpt-6-3-astra-benchmarks-and-cost-tradeo.txt",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+   "kind": "primary",
+   "sha256": "ffe65aced5b309d580f2526e7da1ea2a96e86cc748e876b39df1717f73c19c6b"
+  },
+  "x-artificialanlys": {
+   "file": "x-artificialanlys.txt",
+   "url": "https://x.com/ArtificialAnlys/status/2131467789378683090",
+   "title": "X post by @ArtificialAnlys (Artificial Analysis)",
+   "kind": "x_post",
+   "sha256": "1cfc81ad43dbb2aa3e18a9cb4c41a97275817629a5079b9cba7020fdfc2fdae2"
+  },
+  "x-arena": {
+   "file": "x-arena.txt",
+   "url": "https://x.com/arena/status/2131473765905363080",
+   "title": "X post by @arena (Arena.ai)",
+   "kind": "x_post",
+   "sha256": "7eb348c4cf5de7af6e39728277e5681a3f32d8a5cceef9d452b43b176dbcb8ff"
+  },
+  "x-pawelhuryn": {
+   "file": "x-pawelhuryn.txt",
+   "url": "https://x.com/PawelHuryn/status/2131505229463961958",
+   "title": "X post by @PawelHuryn (Pawe\u0142 Huryn)",
+   "kind": "x_post",
+   "sha256": "a6bc32a23c767946399f4b3f96315adb360c14d39de3d8d34451ad16a7e30939"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2131466531229818944",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "0edb6afe8cbf9fc6ca8f25e2ee3f98c26fb8cc814e9bf284c40969f568875f59"
+  },
+  "primary-metr-agents-vs-adversaries-speed": {
+   "file": "primary-metr-agents-vs-adversaries-speed.txt",
+   "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries",
+   "title": "How do AI agents behave when facing human and AI adversaries?",
+   "kind": "primary",
+   "sha256": "1d0911c6a62f3e9e44c632cbd215e642d7ffa416ea915b80f65b16451d8b782f"
+  },
+  "x-lklrai": {
+   "file": "x-lklrai.txt",
+   "url": "https://x.com/LKLrai/status/2131685059597943164",
+   "title": "X post by @LKLrai (LKL)",
+   "kind": "x_post",
+   "sha256": "358afe9d4e012abe42f333618523df2bf412f5f49fd19d367d559529ebac3495"
+  },
+  "x-tynric_carter": {
+   "file": "x-tynric_carter.txt",
+   "url": "https://x.com/Tynric_carter/status/2131721445898363152",
+   "title": "X post by @Tynric_carter (Tintycke)",
+   "kind": "x_post",
+   "sha256": "26aa3a7813e5233761b83bb57b0bd782db6345db16dbdaf0445513a38a0db456"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-12/audit/sources/2026-12-12/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "6e4b2334461017b0e2dbbb53ce73b8230ef18abbdde2841a8e75ef6d615c73cc"
+  },
+  "primary-openai-persistent-reasoning": {
+   "file": "primary-openai-persistent-reasoning.txt",
+   "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+   "title": "Persistent reasoning",
+   "kind": "primary",
+   "sha256": "f99a5f2b994859381151b0e75c275dbc51919a5dfeab035b75cb8550e957ef0f"
+  },
+  "primary-theverge-gpt-6-3-astra": {
+   "file": "primary-theverge-gpt-6-3-astra.txt",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "kind": "primary",
+   "sha256": "4126c17730083b4f2d63d7c7bd3912e81766e1fddc3297aaf85bb92512780fdf"
+  }
+ }
+}

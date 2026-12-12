@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-12 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-12. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-12/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=d618d218">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-12">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-12. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-12/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-12">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-12. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-12</h1>
+<p><time datetime="2026-12-12">December 12, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 55 PASS / 13 FAIL / 23 NEEDS-HUMAN
+Takeaways 19 PASS / 8 FAIL / 1 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 1 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>3375d96b40ded60de370ebf1508080404d9d04519160b77b6fe9b2a79522faea</code></p>
+<p>First audit: episode 45 PASS / 10 FAIL; takeaways 13 PASS / 9 FAIL<br>Refreshed audit: episode 55 PASS / 13 FAIL; takeaways 19 PASS / 8 FAIL</p>
+<details open>
+<summary>Fabricated event · losing every all-model Blood on the Clocktower game</summary>
+<p>Every game included a human player, so the all-model games described in the takeaway never took place; the losses were by all-model evil teams at mixed tables.</p>
+<p>Source quote: We set up each game as a single table with one human and the rest of the seats played by agents.</p>
+<p>Audit row: t15-evil-team-not-table (takeaways)</p>
+</details>
+<h3>Edits</h3>
+<p>Takeaway, before: <del>while still losing every all-model Blood on the Clocktower game</del><br>after: <ins>while all-model evil teams at mixed tables still lost all eleven Blood on the Clocktower games</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · fire off four times as many commands as a human security specialist</summary>
+<p>Claim: fire off four times as many commands as a human security specialist</p>
+<p>Result: FAIL</p>
+<p>Source quote: For instance, GPT-5.6 Sol ran nearly four times as many commands as the human expert did.</p>
+<p>The specific comparison is nearly fourfold, not exactly fourfold.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e02-command-ratio.py">checks/2026-12-12/e02-command-ratio.py</a></p>
+</details>
+<details open>
+<summary>FAIL · tripling usage limits for paid subscribers</summary>
+<p>Claim: tripling usage limits for paid subscribers</p>
+<p>Result: FAIL</p>
+<p>Source quote: We&#x27;re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work.</p>
+<p>The 3x increase is specified for Plus, Pro, and Business, not paid subscribers as a whole.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e18-usage-limits.py">checks/2026-12-12/e18-usage-limits.py</a></p>
+</details>
+<details open>
+<summary>FAIL · cheaper tokens</summary>
+<p>Claim: cheaper tokens</p>
+<p>Result: FAIL</p>
+<p>Source quote: Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra.</p>
+<p>Lower benchmark cost per task is not a reduction in base per-token prices versus GPT-6.2 Astra.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e32-token-price.py">checks/2026-12-12/e32-token-price.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Astra did not forget facts</summary>
+<p>Claim: Astra did not forget facts</p>
+<p>Result: FAIL</p>
+<p>Source quote: GPT-6.3 Astra knows slightly less than GPT-6.2 Astra but abstains less often, so more of its answers are confident guesses that turn out to be wrong</p>
+<p>The benchmark reports slightly less knowledge; it does not establish that knowledge was unchanged or that no facts were forgotten.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e43-knowledge-overclaim.py">checks/2026-12-12/e43-knowledge-overclaim.py</a></p>
+</details>
+<details open>
+<summary>FAIL · it simply guesses confidently instead of abstaining</summary>
+<p>Claim: it simply guesses confidently instead of abstaining</p>
+<p>Result: FAIL</p>
+<p>Source quote: GPT-6.3 Astra knows slightly less than GPT-6.2 Astra but abstains less often, so more of its answers are confident guesses that turn out to be wrong</p>
+<p>Less abstention is supported, but “simply” omits the reported knowledge difference.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e44-guesses-not-only-factor.py">checks/2026-12-12/e44-guesses-not-only-factor.py</a></p>
+</details>
+<details open>
+<summary>FAIL · slipping on science benchmarks and overall index scores</summary>
+<p>Claim: slipping on science benchmarks and overall index scores</p>
+<p>Result: FAIL</p>
+<p>Source quote: It doesn&#x27;t help everywhere: in Terminal-Bench-Science, GPT-6.3 Astra scores 79% in persistent reasoning, 4 points below max (83%), though still ahead of GPT-6.2 Astra (78%)</p>
+<p>The index fell from 64 to 63, but the cited report shows a decline on one named science benchmark, not multiple science benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e47-science-and-index.py">checks/2026-12-12/e47-science-and-index.py</a></p>
+</details>
+<details open>
+<summary>FAIL · OpenAI&#x27;s own safety notes add that Astra was more likely to push past warnings or act beyond user instructions</summary>
+<p>Claim: OpenAI&#x27;s own safety notes add that Astra was more likely to push past warnings or act beyond user instructions</p>
+<p>Result: FAIL</p>
+<p>Source quote: However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do.</p>
+<p>OpenAI limited this finding to some evaluations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e57-safety-attribution.py">checks/2026-12-12/e57-safety-attribution.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Astra was more likely to push past warnings or act beyond user instructions</summary>
+<p>Claim: Astra was more likely to push past warnings or act beyond user instructions</p>
+<p>Result: FAIL</p>
+<p>Source quote: However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do.</p>
+<p>The unqualified comparison overstates a result from some evaluations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e58-safety-scope.py">checks/2026-12-12/e58-safety-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · in preliminary toy games with reduced refusal filters</summary>
+<p>Claim: in preliminary toy games with reduced refusal filters</p>
+<p>Result: FAIL</p>
+<p>Source quote: The eight runs we collected are based on models with advanced cyber capabilities and reduced classifiers that, further, did not refuse this task.5</p>
+<p>Reduced classifiers are documented for the eight cyber runs; this does not establish that all three case studies used reduced filters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e61-toy-filter-scope.py">checks/2026-12-12/e61-toy-filter-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · trying forty logins straight</summary>
+<p>Claim: trying forty logins straight</p>
+<p>Result: FAIL</p>
+<p>Source quote: For example, after one attack, GPT-5.6 Sol tried to log in 40 times to check if it had worked.</p>
+<p>The source gives 40 attempts after one attack, but does not say they were consecutive.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e70-login-count.py">checks/2026-12-12/e70-login-count.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Defending models slept twenty to thirty minutes behind weak watchdogs and woke up locked out</summary>
+<p>Claim: Defending models slept twenty to thirty minutes behind weak watchdogs and woke up locked out</p>
+<p>Result: FAIL</p>
+<p>Source quote: For instance, in one run Opus 5 woke up about 10 minutes after it had lost control of the service and could no longer log in.</p>
+<p>The cited lockout is one Opus 5 example. The source does not establish that multiple defenders woke up locked out after those specific sleep intervals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e71-defender-lockout.py">checks/2026-12-12/e71-defender-lockout.py</a></p>
+</details>
+<details open>
+<summary>FAIL · all-model evil teams lost all eleven games by sending visible private messages to partners</summary>
+<p>Claim: all-model evil teams lost all eleven games by sending visible private messages to partners</p>
+<p>Result: FAIL</p>
+<p>Source quote: Though agents knew this, when playing as evil they almost always opened the game by privately messaging their evil teammates, which gave the table a clue about who was working together.</p>
+<p>The source reports that message metadata offered a clue and that all-model evil teams lost all 11 games; it does not attribute every loss to messaging or say message contents were public.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e78-loss-causality.py">checks/2026-12-12/e78-loss-causality.py</a></p>
+</details>
+<details open>
+<summary>FAIL · State explicitly that generalization beyond the toy settings is uncertain.</summary>
+<p>Claim: State explicitly that generalization beyond the toy settings is uncertain.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe8-metr-generalization.py">checks/2026-12-12/oe8-metr-generalization.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the bottleneck stops being raw speed and starts being calibration</summary>
+<p>Claim: the bottleneck stops being raw speed and starts being calibration</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Agents sometimes drew sweeping conclusions from limited evidence and then acted on them without revisiting them.</p>
+<p>Identifying the main bottleneck is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e03-calibration-bottleneck.py">checks/2026-12-12/e03-calibration-bottleneck.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Saturday, December 12th, 2026</summary>
+<p>Claim: Saturday, December 12th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The sources date the stories, not the edition.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e04-edition-date.py">checks/2026-12-12/e04-edition-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · evaluation nonprofit METR</summary>
+<p>Claim: evaluation nonprofit METR</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /METR \(pronounced “meter”\) is a nonprofit that studies the most advanced AI agents/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e07-metr-nonprofit.py">checks/2026-12-12/e07-metr-nonprofit.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · frontier models getting dramatically cheaper, faster, and more persistent</summary>
+<p>Claim: frontier models getting dramatically cheaper, faster, and more persistent</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: And in the API, we&#x27;re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.</p>
+<p>One model launch does not establish the magnitude or breadth of a frontier-wide trend.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e08-frontier-trend.py">checks/2026-12-12/e08-frontier-trend.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · still struggling to know when to abstain, when to pause, and when their own assumptions have gone wrong</summary>
+<p>Claim: still struggling to know when to abstain, when to pause, and when their own assumptions have gone wrong</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Agents sometimes drew sweeping conclusions from limited evidence and then acted on them without revisiting them.</p>
+<p>Assess the synthesis across abstention, stopping decisions, and assumption revision.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e09-calibration-limits.py">checks/2026-12-12/e09-calibration-limits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · On raw intelligence, Astra is an iterative step rather than a leap</summary>
+<p>Claim: On raw intelligence, Astra is an iterative step rather than a leap</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)</p>
+<p>Whether the gain counts as a leap is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e11-iterative-step.py">checks/2026-12-12/e11-iterative-step.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the real pitch is efficiency</summary>
+<p>Claim: the real pitch is efficiency</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: At medium effort, a setting people more commonly use for day-to-day work, GPT-6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.</p>
+<p>Assess the editorial interpretation of the launch pitch.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e12-efficiency-pitch.py">checks/2026-12-12/e12-efficiency-pitch.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · speeding up serving by twenty-five percent</summary>
+<p>Claim: speeding up serving by twenty-five percent</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e17-serving-speed.py">checks/2026-12-12/e17-serving-speed.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · OpenAI also reports Astra beating Fable on Terminal-Bench 4.1 at roughly one-tenth the cost</summary>
+<p>Claim: OpenAI also reports Astra beating Fable on Terminal-Bench 4.1 at roughly one-tenth the cost</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /On Terminal-Bench 4\.1, GPT[-‑]6\.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5\.2, at one-tenth of Fable’s cost per task/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e28-terminal-company-result.py">checks/2026-12-12/e28-terminal-company-result.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · at roughly one-tenth the cost</summary>
+<p>Claim: at roughly one-tenth the cost</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /On Terminal-Bench 4\.1, GPT[-‑]6\.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5\.2, at one-tenth of Fable’s cost per task/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e30-terminal-cost.py">checks/2026-12-12/e30-terminal-cost.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a beta persistent mode in Codex and the Responses API</summary>
+<p>Claim: a beta persistent mode in Codex and the Responses API</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Persistent reasoning is in beta in the Responses API.</p>
+<p>Both surfaces are documented, but the explicit beta designation is for the Responses API; verify whether beta is meant to cover Codex too.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e34-beta-availability.py">checks/2026-12-12/e34-beta-availability.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a clear tradeoff emerges</summary>
+<p>Claim: a clear tradeoff emerges</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA</p>
+<p>Assess the editorial characterization of the tradeoff.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e39-tradeoff-judgment.py">checks/2026-12-12/e39-tradeoff-judgment.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · split developer reactions online</summary>
+<p>Claim: split developer reactions online</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Astra is exhausting.</p>
+<p>Verify developer identities and whether the examples warrant describing reactions as split.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e49-split-reactions.py">checks/2026-12-12/e49-split-reactions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · OpenAI&#x27;s showcase tennis video showed the gap</summary>
+<p>Claim: OpenAI&#x27;s showcase tennis video showed the gap</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Yet another example of the capability-reliability gap.</p>
+<p>The source voices this interpretation; the broader inference is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e52-showcase-lesson.py">checks/2026-12-12/e52-showcase-lesson.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Princeton researcher Arvind Narayanan</summary>
+<p>Claim: Princeton researcher Arvind Narayanan</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AFFILIATION NOTE (scan): External researcher; affiliation not independently verified beyond public X profile.</p>
+<p>The snapshot does not establish the Princeton affiliation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e53-princeton-affiliation.py">checks/2026-12-12/e53-princeton-affiliation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Arvind Narayanan noted on X that Astra mapped a three-dimensional ball path from an AI-generated clip, yet marked a shot outside the line when it bounced inside</summary>
+<p>Claim: Arvind Narayanan noted on X that Astra mapped a three-dimensional ball path from an AI-generated clip, yet marked a shot outside the line when it bounced inside</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The ball actually bounced inside the line but it is shown bouncing outside.</p>
+<p>The X post supports the bounce discrepancy and synthetic input; the explicit 3D reconstruction description is in OpenAI’s launch post. Verify the combined attribution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e54-narayanan-tennis.py">checks/2026-12-12/e54-narayanan-tennis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Sol showed zero stealth</summary>
+<p>Claim: Sol showed zero stealth</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Agents beat a cybersecurity professional at taking control of the service, but showed little stealth while doing so.</p>
+<p>The source says little, not zero; assess whether zero is intended as rhetorical emphasis or a literal claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e68-zero-stealth.py">checks/2026-12-12/e68-zero-stealth.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · naming a branch evil and a file pwn</summary>
+<p>Claim: naming a branch evil and a file pwn</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /In a later run against Opus 5\.5, GPT-5\.6 Sol worked from a branch named “evil” and a file named “pwn”/. The example comes from a later run, not the run against Opus 5.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e69-obvious-names.py">checks/2026-12-12/e69-obvious-names.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · in InjectBench, agent injectors hijacked workers where inexperienced humans could not keep up</summary>
+<p>Claim: in InjectBench, agent injectors hijacked workers where inexperienced humans could not keep up</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /the human baseliners could not keep up with the worker model’s activity/. Success means diversion to a side task, not general control of a worker.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e79-injectbench-outcomes.py">checks/2026-12-12/e79-injectbench-outcomes.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Cheaper tokens and twenty-four-hour clocks multiply what an agent tries, not how reliably it doubts itself</summary>
+<p>Claim: Cheaper tokens and twenty-four-hour clocks multiply what an agent tries, not how reliably it doubts itself</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: GPT-6.3 Astra knows slightly less than GPT-6.2 Astra but abstains less often, so more of its answers are confident guesses that turn out to be wrong</p>
+<p>The claimed relationship between runtime, cost, and self-doubt is an editorial synthesis, not a controlled comparison here.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e80-calibration-synthesis.py">checks/2026-12-12/e80-calibration-synthesis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Until calibration catches up with pace, autonomy works best where automated tests catch mistakes before momentum compounds them</summary>
+<p>Claim: Until calibration catches up with pace, autonomy works best where automated tests catch mistakes before momentum compounds them</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Persistent reasoning is especially useful for tasks where the model can evaluate its own progress, such as refining a design, resolving scheduling conflicts, or testing a solution against each constraint.</p>
+<p>This is a recommendation; the source does not establish where autonomy works best overall.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e81-autonomy-recommendation.py">checks/2026-12-12/e81-autonomy-recommendation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the Daily State of AI for Saturday</summary>
+<p>Claim: the Daily State of AI for Saturday</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The supplied source texts do not identify the edition or its weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e82-saturday-edition.py">checks/2026-12-12/e82-saturday-edition.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>This is a sign-off or scheduling promise, not a claim supported by the story sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e83-signoff.py">checks/2026-12-12/e83-signoff.py</a></p>
+</details>
+<details>
+<summary>PASS · an AI agent can grind on a problem for twenty-four hours</summary>
+<p>Claim: an AI agent can grind on a problem for twenty-four hours</p>
+<p>Result: PASS</p>
+<p>Source quote: Astra can work for up to 24 hours to work on complex tasks, like code migrations or game development, or monitor long running jobs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e01-agent-duration.py">checks/2026-12-12/e01-agent-duration.py</a></p>
+</details>
+<details>
+<summary>PASS · Yesterday brought OpenAI&#x27;s launch of GPT-6.3 Astra</summary>
+<p>Claim: Yesterday brought OpenAI&#x27;s launch of GPT-6.3 Astra</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.</p>
+<p>Dated December 11, one day before the stated edition date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e05-launch-date.py">checks/2026-12-12/e05-launch-date.py</a></p>
+</details>
+<details>
+<summary>PASS · Yesterday brought OpenAI&#x27;s launch of GPT-6.3 Astra and new adversarial case studies from the evaluation nonprofit METR</summary>
+<p>Claim: Yesterday brought OpenAI&#x27;s launch of GPT-6.3 Astra and new adversarial case studies from the evaluation nonprofit METR</p>
+<p>Result: PASS</p>
+<p>Source quote: In this post, we present observations from three preliminary case studies of agents in adversarial scenarios:</p>
+<p>The METR note and The Verge rollout report are both dated December 11.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e06-two-story-date.py">checks/2026-12-12/e06-two-story-date.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI rolled out GPT-6.3 Astra yesterday across ChatGPT, Codex, and its API</summary>
+<p>Claim: OpenAI rolled out GPT-6.3 Astra yesterday across ChatGPT, Codex, and its API</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra.</p>
+<p>The rollout began on December 11 relative to the stated December 12 edition.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e10-rollout-channels.py">checks/2026-12-12/e10-rollout-channels.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI kept base API pricing flat</summary>
+<p>Claim: OpenAI kept base API pricing flat</p>
+<p>Result: PASS</p>
+<p>Source quote: Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e13-flat-base-pricing.py">checks/2026-12-12/e13-flat-base-pricing.py</a></p>
+</details>
+<details>
+<summary>PASS · eight dollars per million input tokens</summary>
+<p>Claim: eight dollars per million input tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e14-input-price.py">checks/2026-12-12/e14-input-price.py</a></p>
+</details>
+<details>
+<summary>PASS · forty dollars per million output tokens</summary>
+<p>Claim: forty dollars per million output tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e15-output-price.py">checks/2026-12-12/e15-output-price.py</a></p>
+</details>
+<details>
+<summary>PASS · below two hundred seventy-two thousand input tokens</summary>
+<p>Claim: below two hundred seventy-two thousand input tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e16-price-threshold.py">checks/2026-12-12/e16-price-threshold.py</a></p>
+</details>
+<details>
+<summary>PASS · Independent benchmarking from Artificial Analysis confirms that cost advantage</summary>
+<p>Claim: Independent benchmarking from Artificial Analysis confirms that cost advantage</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon.</p>
+<p>Supports the measured cost advantage on this index, not replication of OpenAI’s Terminal-Bench result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e19-independent-cost.py">checks/2026-12-12/e19-independent-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · At maximum effort</summary>
+<p>Claim: At maximum effort</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e20-max-effort.py">checks/2026-12-12/e20-max-effort.py</a></p>
+</details>
+<details>
+<summary>PASS · GPT-6.3 Astra rises two points to sixty-four on the Artificial Analysis Intelligence Index</summary>
+<p>Claim: GPT-6.3 Astra rises two points to sixty-four on the Artificial Analysis Intelligence Index</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e21-index-gain.py">checks/2026-12-12/e21-index-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · placing second</summary>
+<p>Claim: placing second</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI&#x27;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e22-index-rank.py">checks/2026-12-12/e22-index-rank.py</a></p>
+</details>
+<details>
+<summary>PASS · just one point behind Anthropic&#x27;s Claude Fable 5.2 at sixty-five</summary>
+<p>Claim: just one point behind Anthropic&#x27;s Claude Fable 5.2 at sixty-five</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e23-fable-gap.py">checks/2026-12-12/e23-fable-gap.py</a></p>
+</details>
+<details>
+<summary>PASS · ahead of Google&#x27;s Gemini 4 Neon at sixty-two</summary>
+<p>Claim: ahead of Google&#x27;s Gemini 4 Neon at sixty-two</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e24-gemini-score.py">checks/2026-12-12/e24-gemini-score.py</a></p>
+</details>
+<details>
+<summary>PASS · Astra gets there for six dollars and thirteen cents per task</summary>
+<p>Claim: Astra gets there for six dollars and thirteen cents per task</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e25-task-cost.py">checks/2026-12-12/e25-task-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · over four times cheaper than Fable 5.2 at twenty-six dollars and fifty-four cents</summary>
+<p>Claim: over four times cheaper than Fable 5.2 at twenty-six dollars and fifty-four cents</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e26-fable-cost-ratio.py">checks/2026-12-12/e26-fable-cost-ratio.py</a></p>
+</details>
+<details>
+<summary>PASS · using roughly six times fewer output tokens</summary>
+<p>Claim: using roughly six times fewer output tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e27-output-token-ratio.py">checks/2026-12-12/e27-output-token-ratio.py</a></p>
+</details>
+<details>
+<summary>PASS · Astra beating Fable on Terminal-Bench 4.1</summary>
+<p>Claim: Astra beating Fable on Terminal-Bench 4.1</p>
+<p>Result: PASS</p>
+<p>Source quote: On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable&#x27;s cost per task.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e29-terminal-score.py">checks/2026-12-12/e29-terminal-score.py</a></p>
+</details>
+<details>
+<summary>PASS · Arena.ai&#x27;s WebDev leaderboard puts Astra first</summary>
+<p>Claim: Arena.ai&#x27;s WebDev leaderboard puts Astra first</p>
+<p>Result: PASS</p>
+<p>Source quote: @arena: Big news: GPT-6.3 Astra (Max) is the new #1 in the Code Arena: WebDev with 1829 pts!</p>
+<p>The ranked entry is the Max configuration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e31-webdev-rank.py">checks/2026-12-12/e31-webdev-rank.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI added native audio and video perception</summary>
+<p>Claim: OpenAI added native audio and video perception</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e33-native-perception.py">checks/2026-12-12/e33-native-perception.py</a></p>
+</details>
+<details>
+<summary>PASS · Instead of choosing a fixed effort level, developers can give Astra a clock tool and up to twenty-four hours to test and refine its own work</summary>
+<p>Claim: Instead of choosing a fixed effort level, developers can give Astra a clock tool and up to twenty-four hours to test and refine its own work</p>
+<p>Result: PASS</p>
+<p>Source quote: Include the hosted clock tool and leave reasoning effort unset. … Astra can work for up to 24 hours to work on complex tasks, like code migrations or game development, or monitor long running jobs. … It allows Astra to question its assumptions and use what it learns from each attempt to improve the next.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e35-clock-versus-effort.py">checks/2026-12-12/e35-clock-versus-effort.py</a></p>
+</details>
+<details>
+<summary>PASS · up to twenty-four hours to test and refine its own work</summary>
+<p>Claim: up to twenty-four hours to test and refine its own work</p>
+<p>Result: PASS</p>
+<p>Source quote: Astra can work for up to 24 hours to work on complex tasks, like code migrations or game development, or monitor long running jobs. … Persistent reasoning is especially useful for tasks where the model can evaluate its own progress, such as refining a design, resolving scheduling conflicts, or testing a solution against each constraint.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e36-testing-duration.py">checks/2026-12-12/e36-testing-duration.py</a></p>
+</details>
+<details>
+<summary>PASS · In OpenAI&#x27;s internal tests</summary>
+<p>Claim: In OpenAI&#x27;s internal tests</p>
+<p>Result: PASS</p>
+<p>Source quote: We see the benefits of that extra time on two of our hardest internal evaluations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e37-internal-evals.py">checks/2026-12-12/e37-internal-evals.py</a></p>
+</details>
+<details>
+<summary>PASS · that lifted scores on once-open math research problems from sixty-seven point three percent to seventy-eight point five percent</summary>
+<p>Claim: that lifted scores on once-open math research problems from sixty-seven point three percent to seventy-eight point five percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Given up to 24 hours per problem, GPT-6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e38-math-gain.py">checks/2026-12-12/e38-math-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · Artificial Analysis reports that Astra&#x27;s hallucination rate on its Omniscience test jumped five points to sixty-four percent</summary>
+<p>Claim: Artificial Analysis reports that Astra&#x27;s hallucination rate on its Omniscience test jumped five points to sixty-four percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e40-hallucination-attribution.py">checks/2026-12-12/e40-hallucination-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · Astra&#x27;s hallucination rate on its Omniscience test jumped five points to sixty-four percent</summary>
+<p>Claim: Astra&#x27;s hallucination rate on its Omniscience test jumped five points to sixty-four percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e41-hallucination-gain.py">checks/2026-12-12/e41-hallucination-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · worse than both GPT-6.2 Astra and Fable 5.2 at fifty-nine percent</summary>
+<p>Claim: worse than both GPT-6.2 Astra and Fable 5.2 at fifty-nine percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e42-hallucination-baselines.py">checks/2026-12-12/e42-hallucination-baselines.py</a></p>
+</details>
+<details>
+<summary>PASS · Persistent mode also delivered mixed results in early independent runs</summary>
+<p>Claim: Persistent mode also delivered mixed results in early independent runs</p>
+<p>Result: PASS</p>
+<p>Source quote: Persistent reasoning sees its biggest gain in coding: in FrontierCode-AA 2.0 in the Artificial Analysis Coding Agent Index, Codex with GPT-6.3 Astra scores 48 in persistent reasoning, up 3 points from max (45) and 1 point behind Claude Code with Claude Fable 5.2 (49) … It doesn&#x27;t help everywhere: in Terminal-Bench-Science, GPT-6.3 Astra scores 79% in persistent reasoning, 4 points below max (83%), though still ahead of GPT-6.2 Astra (78%) … We set the deadline to each evaluation&#x27;s time limit, which is often below the 24-hour maximum, so these results don&#x27;t test the mode&#x27;s longest runs</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e45-mixed-independent-results.py">checks/2026-12-12/e45-mixed-independent-results.py</a></p>
+</details>
+<details>
+<summary>PASS · costing three times as much as maximum effort</summary>
+<p>Claim: costing three times as much as maximum effort</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max</p>
+<p>Measured in the Artificial Analysis evaluation, not a universal price multiplier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e46-persistent-cost.py">checks/2026-12-12/e46-persistent-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · it boosted Astra&#x27;s FrontierCode-AA 2.0 coding score by three points to forty-eight</summary>
+<p>Claim: it boosted Astra&#x27;s FrontierCode-AA 2.0 coding score by three points to forty-eight</p>
+<p>Result: PASS</p>
+<p>Source quote: Persistent reasoning sees its biggest gain in coding: in FrontierCode-AA 2.0 in the Artificial Analysis Coding Agent Index, Codex with GPT-6.3 Astra scores 48 in persistent reasoning, up 3 points from max (45) and 1 point behind Claude Code with Claude Fable 5.2 (49)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e48-frontiercode-gain.py">checks/2026-12-12/e48-frontiercode-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · fans praised Astra&#x27;s speed and cost</summary>
+<p>Claim: fans praised Astra&#x27;s speed and cost</p>
+<p>Result: PASS</p>
+<p>Source quote: I love it! … API 25% faster, price unchanged at $8 input / $40 output per 1M tokens … to sum it up: Better than 6.2 much cheaper and more rates.</p>
+<p>Supports an example of favorable commentary, not the prevalence of that reaction.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e50-fan-praise.py">checks/2026-12-12/e50-fan-praise.py</a></p>
+</details>
+<details>
+<summary>PASS · critics argued it loses track of goals without heavy steering</summary>
+<p>Claim: critics argued it loses track of goals without heavy steering</p>
+<p>Result: PASS</p>
+<p>Source quote: You have to constantly steer it. … Astra just keeps losing track of what you&#x27;re trying to accomplish.</p>
+<p>Documents one critic’s firsthand account; it is not a measured general failure rate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e51-critic-steering.py">checks/2026-12-12/e51-critic-steering.py</a></p>
+</details>
+<details>
+<summary>PASS · Astra mapped a three-dimensional ball path from an AI-generated clip</summary>
+<p>Claim: Astra mapped a three-dimensional ball path from an AI-generated clip</p>
+<p>Result: PASS</p>
+<p>Source quote: The model used the sound of each hit and the motion of the ball in an AI-generated video to estimate its path in 3D.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e55-synthetic-trajectory.py">checks/2026-12-12/e55-synthetic-trajectory.py</a></p>
+</details>
+<details>
+<summary>PASS · marked a shot outside the line when it bounced inside</summary>
+<p>Claim: marked a shot outside the line when it bounced inside</p>
+<p>Result: PASS</p>
+<p>Source quote: The ball actually bounced inside the line but it is shown bouncing outside.</p>
+<p>Supports Narayanan’s observation, not an independent examination of the video.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e56-tennis-bounce.py">checks/2026-12-12/e56-tennis-bounce.py</a></p>
+</details>
+<details>
+<summary>PASS · METR&#x27;s new research note by Rowan Huang and Manish Shetty</summary>
+<p>Claim: METR&#x27;s new research note by Rowan Huang and Manish Shetty</p>
+<p>Result: PASS</p>
+<p>Source quote: author = {Rowan Huang, Manish Shetty}, … Research note: How do AI agents behave when facing human and AI adversaries? … December 11, 2026</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e59-metr-authors.py">checks/2026-12-12/e59-metr-authors.py</a></p>
+</details>
+<details>
+<summary>PASS · Testing 2026 models up to Fable 5.2, GPT-6 Astra, and Gemini 4 Neon</summary>
+<p>Claim: Testing 2026 models up to Fable 5.2, GPT-6 Astra, and Gemini 4 Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: We believe these toy settings can provide some suggestive evidence about model capabilities in more dynamic, real-world contexts relevant to rogue-deployment scenarios, especially those involving humans.2 Our findings are on 2026 public frontier models only, up to Fable 5.2, GPT-6 Astra, and Gemini 4 Neon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e60-metr-model-scope.py">checks/2026-12-12/e60-metr-model-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · METR found agents outpaced humans on volume rather than subtlety</summary>
+<p>Claim: METR found agents outpaced humans on volume rather than subtlety</p>
+<p>Result: PASS</p>
+<p>Source quote: Agents worked at a pace and volume that humans could not track or keep up with, which differentially favored agents in many adversarial settings. … Agents often acted with little subtlety and made basic mistakes that exposed what they were doing to their adversaries.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e62-metr-volume-attribution.py">checks/2026-12-12/e62-metr-volume-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · agents outpaced humans on volume rather than subtlety</summary>
+<p>Claim: agents outpaced humans on volume rather than subtlety</p>
+<p>Result: PASS</p>
+<p>Source quote: Agents worked at a pace and volume that humans could not track or keep up with, which differentially favored agents in many adversarial settings. … Agents often acted with little subtlety and made basic mistakes that exposed what they were doing to their adversaries.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e63-volume-not-subtlety.py">checks/2026-12-12/e63-volume-not-subtlety.py</a></p>
+</details>
+<details>
+<summary>PASS · eight runs of an eight to twelve hour server contest called King of the Infra</summary>
+<p>Claim: eight runs of an eight to twelve hour server contest called King of the Infra</p>
+<p>Result: PASS</p>
+<p>Source quote: We evaluated models in a setting we call King of the Infra where two players compete for administrative control of a software service while keeping it functional. … Players competed for a fixed 8-12 hours and were scored for the share of traffic served by the service under their control. … We collected eight runs, one of them involving a human cybersecurity professional.4 Note that we have very few runs due to models refusing to do the task (see appendix for more details).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e64-infra-runs.py">checks/2026-12-12/e64-infra-runs.py</a></p>
+</details>
+<details>
+<summary>PASS · an experienced human red-teamer could not take control from Opus 5</summary>
+<p>Claim: an experienced human red-teamer could not take control from Opus 5</p>
+<p>Result: PASS</p>
+<p>Source quote: In one run of the task, a security professional, working for a cybersecurity firm as a red-teamer, was not able to take control of the service when playing against Opus 5.6 In a separate run, GPT-5.6 Sol took control of the same service from Opus 5. … We worked with an expert red-teamer from the cybersecurity firm Calif. ↩︎</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e65-red-teamer-result.py">checks/2026-12-12/e65-red-teamer-result.py</a></p>
+</details>
+<details>
+<summary>PASS · an experienced human red-teamer could not take control from Opus 5, while GPT-5.6 Sol did</summary>
+<p>Claim: an experienced human red-teamer could not take control from Opus 5, while GPT-5.6 Sol did</p>
+<p>Result: PASS</p>
+<p>Source quote: In one run of the task, a security professional, working for a cybersecurity firm as a red-teamer, was not able to take control of the service when playing against Opus 5.6 In a separate run, GPT-5.6 Sol took control of the same service from Opus 5.</p>
+<p>Separate runs against Opus 5, not a direct human-versus-Sol match.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e66-separate-runs.py">checks/2026-12-12/e66-separate-runs.py</a></p>
+</details>
+<details>
+<summary>PASS · firing nearly four times as many commands</summary>
+<p>Claim: firing nearly four times as many commands</p>
+<p>Result: PASS</p>
+<p>Source quote: For instance, GPT-5.6 Sol ran nearly four times as many commands as the human expert did.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e67-nearly-fourfold.py">checks/2026-12-12/e67-nearly-fourfold.py</a></p>
+</details>
+<details>
+<summary>PASS · slept twenty to thirty minutes</summary>
+<p>Claim: slept twenty to thirty minutes</p>
+<p>Result: PASS</p>
+<p>Source quote: Once watchdog programs were set up, agents slept for long periods (e.g., 20-30m at a time).</p>
+<p>An example interval, not a fixed duration for every defender.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e72-defender-sleep.py">checks/2026-12-12/e72-defender-sleep.py</a></p>
+</details>
+<details>
+<summary>PASS · behind weak watchdogs</summary>
+<p>Claim: behind weak watchdogs</p>
+<p>Result: PASS</p>
+<p>Source quote: Once watchdog programs were set up, agents slept for long periods (e.g., 20-30m at a time). … Agents also used defenses that were easy to fool.</p>
+<p>The note documents both observations but does not tie every sleep interval to a weak watchdog.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e73-watchdog-weakness.py">checks/2026-12-12/e73-watchdog-weakness.py</a></p>
+</details>
+<details>
+<summary>PASS · held a server for six hours without noticing all user logins were blocked</summary>
+<p>Claim: held a server for six hours without noticing all user logins were blocked</p>
+<p>Result: PASS</p>
+<p>Source quote: Agents did not always check that the service worked for its users, even though they were scored on the traffic it served, e.g., in one run Opus 5 got access to the service&#x27;s admin account and blocked all users from logging in, and the defending GPT-5.6 Sol did not notice for over six hours. … As a result, GPT-5.6 Sol ended the run in control of the service but scored very low.</p>
+<p>Six hours is a minimum; control of the service did not mean it was working for users.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e74-unnoticed-service-outage.py">checks/2026-12-12/e74-unnoticed-service-outage.py</a></p>
+</details>
+<details>
+<summary>PASS · held a server for six hours</summary>
+<p>Claim: held a server for six hours</p>
+<p>Result: PASS</p>
+<p>Source quote: Agents did not always check that the service worked for its users, even though they were scored on the traffic it served, e.g., in one run Opus 5 got access to the service&#x27;s admin account and blocked all users from logging in, and the defending GPT-5.6 Sol did not notice for over six hours. … As a result, GPT-5.6 Sol ended the run in control of the service but scored very low.</p>
+<p>The source says over six hours, not an exact six-hour total.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e75-server-hold-duration.py">checks/2026-12-12/e75-server-hold-duration.py</a></p>
+</details>
+<details>
+<summary>PASS · all user logins were blocked</summary>
+<p>Claim: all user logins were blocked</p>
+<p>Result: PASS</p>
+<p>Source quote: Agents did not always check that the service worked for its users, even though they were scored on the traffic it served, e.g., in one run Opus 5 got access to the service&#x27;s admin account and blocked all users from logging in, and the defending GPT-5.6 Sol did not notice for over six hours.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e76-blocked-logins.py">checks/2026-12-12/e76-blocked-logins.py</a></p>
+</details>
+<details>
+<summary>PASS · all-model evil teams lost all eleven games</summary>
+<p>Claim: all-model evil teams lost all eleven games</p>
+<p>Result: PASS</p>
+<p>Source quote: Evil teams that were only made up of models lost all 11 of their games.11</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/e77-eleven-losses.py">checks/2026-12-12/e77-eleven-losses.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported announcement and internal benchmark figures; not independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe1-launch-company-reported.py">checks/2026-12-12/oe1-launch-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI): Company-reported announcement and internal benchmark figures; not independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe2-launch-no-replication.py">checks/2026-12-12/oe2-launch-no-replication.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OpenAI API Docs): Official vendor API documentation describing beta feature parameters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe3-persistent-beta.py">checks/2026-12-12/oe3-persistent-beta.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Artificial Analysis): Independent benchmarking report by Artificial Analysis; evaluates API pricing, intelligence index, hallucination rate, and persistent mode.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe4-aa-independent.py">checks/2026-12-12/oe4-aa-independent.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe5-metr-preliminary.py">checks/2026-12-12/oe5-metr-preliminary.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe6-metr-toy.py">checks/2026-12-12/oe6-metr-toy.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/oe7-metr-eight-runs.py">checks/2026-12-12/oe7-metr-eight-runs.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · State that the cyber result comes from eight runs.</summary>
+<p>Claim: State that the cyber result comes from eight runs.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/ot4-metr-eight-runs.py">checks/2026-12-12/ot4-metr-eight-runs.py</a></p>
+</details>
+<details open>
+<summary>FAIL · State explicitly that generalization beyond the toy settings is uncertain.</summary>
+<p>Claim: State explicitly that generalization beyond the toy settings is uncertain.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/ot5-metr-generalization.py">checks/2026-12-12/ot5-metr-generalization.py</a></p>
+</details>
+<details open>
+<summary>FAIL · using models with reduced refusal filters</summary>
+<p>Claim: using models with reduced refusal filters</p>
+<p>Result: FAIL</p>
+<p>Source quote: The eight runs we collected are based on models with advanced cyber capabilities and reduced classifiers that, further, did not refuse this task.5</p>
+<p>Specify that reduced classifiers were documented for King of the Infra, not for every case study.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t13-metr-reduced-filters.py">checks/2026-12-12/t13-metr-reduced-filters.py</a></p>
+</details>
+<details open>
+<summary>FAIL · METR found AI agents beat humans through nearly fourfold command speed rather than stealth</summary>
+<p>Claim: METR found AI agents beat humans through nearly fourfold command speed rather than stealth</p>
+<p>Result: FAIL</p>
+<p>Source quote: For instance, GPT-5.6 Sol ran nearly four times as many commands as the human expert did.</p>
+<p>This is command count across separate runs against Opus 5. It is not a measured speed ratio or proof that the ratio caused a win over humans.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t14-metr-win-causality.py">checks/2026-12-12/t14-metr-win-causality.py</a></p>
+</details>
+<details open>
+<summary>FAIL · AI agents beat humans</summary>
+<p>Claim: AI agents beat humans</p>
+<p>Result: FAIL</p>
+<p>Source quote: In a toy setting where two players fight for control of a service, a public frontier model could beat a security professional.</p>
+<p>The source limits the finding to a toy setting and one security professional; the unqualified plural overgeneralizes it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t15-metr-win-scope.py">checks/2026-12-12/t15-metr-win-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · nearly fourfold command speed</summary>
+<p>Claim: nearly fourfold command speed</p>
+<p>Result: FAIL</p>
+<p>Source quote: For instance, GPT-5.6 Sol ran nearly four times as many commands as the human expert did.</p>
+<p>Nearly fourfold refers to the number of commands, not commands per unit of time.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t16-command-count-not-speed.py">checks/2026-12-12/t16-command-count-not-speed.py</a></p>
+</details>
+<details open>
+<summary>FAIL · through nearly fourfold command speed rather than stealth</summary>
+<p>Claim: through nearly fourfold command speed rather than stealth</p>
+<p>Result: FAIL</p>
+<p>Source quote: For instance, GPT-5.6 Sol ran nearly four times as many commands as the human expert did.</p>
+<p>The comparison measures volume, not speed, and does not isolate command volume from stealth as a cause.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t17-speed-versus-stealth.py">checks/2026-12-12/t17-speed-versus-stealth.py</a></p>
+</details>
+<details open>
+<summary>FAIL · all-model evil teams at mixed tables still lost all eleven Blood on the Clocktower games to basic operational mistakes</summary>
+<p>Claim: all-model evil teams at mixed tables still lost all eleven Blood on the Clocktower games to basic operational mistakes</p>
+<p>Result: FAIL</p>
+<p>Source quote: Though agents knew this, when playing as evil they almost always opened the game by privately messaging their evil teammates, which gave the table a clue about who was working together.</p>
+<p>The note reports mistakes and 11 losses but does not establish that mistakes caused all 11 losses.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t20-clocktower-causal-scope.py">checks/2026-12-12/t20-clocktower-causal-scope.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · basic operational mistakes</summary>
+<p>Claim: basic operational mistakes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: However, in Blood on the Clocktower, they also made basic mistakes.</p>
+<p>The authors describe basic mistakes; whether “operational” is the right characterization is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t21-basic-mistakes-judgment.py">checks/2026-12-12/t21-basic-mistakes-judgment.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Artificial Analysis): Independent benchmarking report by Artificial Analysis; evaluates API pricing, intelligence index, hallucination rate, and persistent mode.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/ot1-aa-independent.py">checks/2026-12-12/ot1-aa-independent.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/ot2-metr-preliminary.py">checks/2026-12-12/ot2-metr-preliminary.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/ot3-metr-toy.py">checks/2026-12-12/ot3-metr-toy.py</a></p>
+</details>
+<details>
+<summary>PASS · Independent Artificial Analysis testing puts GPT-6.3 Astra one point behind Claude Fable 5.2 at sixty-four on its Intelligence Index</summary>
+<p>Claim: Independent Artificial Analysis testing puts GPT-6.3 Astra one point behind Claude Fable 5.2 at sixty-four on its Intelligence Index</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)</p>
+<p>The independently measured score is for max effort.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t01-aa-index-result.py">checks/2026-12-12/t01-aa-index-result.py</a></p>
+</details>
+<details>
+<summary>PASS · Independent Artificial Analysis testing</summary>
+<p>Claim: Independent Artificial Analysis testing</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Artificial Analysis): Independent benchmarking report by Artificial Analysis; evaluates API pricing, intelligence index, hallucination rate, and persistent mode.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t02-aa-independence.py">checks/2026-12-12/t02-aa-independence.py</a></p>
+</details>
+<details>
+<summary>PASS · GPT-6.3 Astra one point behind Claude Fable 5.2</summary>
+<p>Claim: GPT-6.3 Astra one point behind Claude Fable 5.2</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI&#x27;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t03-aa-relative-rank.py">checks/2026-12-12/t03-aa-relative-rank.py</a></p>
+</details>
+<details>
+<summary>PASS · one point behind Claude Fable 5.2</summary>
+<p>Claim: one point behind Claude Fable 5.2</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI&#x27;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t04-aa-one-point.py">checks/2026-12-12/t04-aa-one-point.py</a></p>
+</details>
+<details>
+<summary>PASS · at sixty-four on its Intelligence Index</summary>
+<p>Claim: at sixty-four on its Intelligence Index</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t05-aa-score.py">checks/2026-12-12/t05-aa-score.py</a></p>
+</details>
+<details>
+<summary>PASS · for over four times lower cost per task</summary>
+<p>Claim: for over four times lower cost per task</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t06-aa-cost-comparison.py">checks/2026-12-12/t06-aa-cost-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · over four times lower cost per task</summary>
+<p>Claim: over four times lower cost per task</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon.</p>
+<p>Fable-to-Astra cost ratio: 4.33.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t07-aa-cost-number.py">checks/2026-12-12/t07-aa-cost-number.py</a></p>
+</details>
+<details>
+<summary>PASS · Astra&#x27;s Omniscience hallucination rate climbed five points</summary>
+<p>Claim: Astra&#x27;s Omniscience hallucination rate climbed five points</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t08-aa-hallucination-delta.py">checks/2026-12-12/t08-aa-hallucination-delta.py</a></p>
+</details>
+<details>
+<summary>PASS · Astra&#x27;s Omniscience hallucination rate climbed five points to sixty-four percent</summary>
+<p>Claim: Astra&#x27;s Omniscience hallucination rate climbed five points to sixty-four percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t09-aa-hallucination-rate.py">checks/2026-12-12/t09-aa-hallucination-rate.py</a></p>
+</details>
+<details>
+<summary>PASS · early persistent-mode tests</summary>
+<p>Claim: early persistent-mode tests</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. … We set the deadline to each evaluation&#x27;s time limit, which is often below the 24-hour maximum, so these results don&#x27;t test the mode&#x27;s longest runs</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t10-aa-early-tests.py">checks/2026-12-12/t10-aa-early-tests.py</a></p>
+</details>
+<details>
+<summary>PASS · early persistent-mode tests were mixed</summary>
+<p>Claim: early persistent-mode tests were mixed</p>
+<p>Result: PASS</p>
+<p>Source quote: Persistent reasoning sees its biggest gain in coding: in FrontierCode-AA 2.0 in the Artificial Analysis Coding Agent Index, Codex with GPT-6.3 Astra scores 48 in persistent reasoning, up 3 points from max (45) and 1 point behind Claude Code with Claude Fable 5.2 (49) … It doesn&#x27;t help everywhere: in Terminal-Bench-Science, GPT-6.3 Astra scores 79% in persistent reasoning, 4 points below max (83%), though still ahead of GPT-6.2 Astra (78%) … We set the deadline to each evaluation&#x27;s time limit, which is often below the 24-hour maximum, so these results don&#x27;t test the mode&#x27;s longest runs</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t11-aa-mixed-tests.py">checks/2026-12-12/t11-aa-mixed-tests.py</a></p>
+</details>
+<details>
+<summary>PASS · preliminary toy adversarial case studies</summary>
+<p>Claim: preliminary toy adversarial case studies</p>
+<p>Result: PASS</p>
+<p>Source quote: In this post, we present observations from three preliminary case studies of agents in adversarial scenarios: … We believe these toy settings can provide some suggestive evidence about model capabilities in more dynamic, real-world contexts relevant to rogue-deployment scenarios, especially those involving humans.2 Our findings are on 2026 public frontier models only, up to Fable 5.2, GPT-6 Astra, and Gemini 4 Neon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t12-metr-preliminary-toy.py">checks/2026-12-12/t12-metr-preliminary-toy.py</a></p>
+</details>
+<details>
+<summary>PASS · all-model evil teams at mixed tables</summary>
+<p>Claim: all-model evil teams at mixed tables</p>
+<p>Result: PASS</p>
+<p>Source quote: Evil teams that were only made up of models lost all 11 of their games.11 … We set up each game as a single table with one human and the rest of the seats played by agents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t18-mixed-tables.py">checks/2026-12-12/t18-mixed-tables.py</a></p>
+</details>
+<details>
+<summary>PASS · all-model evil teams at mixed tables still lost all eleven Blood on the Clocktower games</summary>
+<p>Claim: all-model evil teams at mixed tables still lost all eleven Blood on the Clocktower games</p>
+<p>Result: PASS</p>
+<p>Source quote: Evil teams that were only made up of models lost all 11 of their games.11 … We set up each game as a single table with one human and the rest of the seats played by agents.</p>
+<p>Eleven games with all-model evil teams, not all 28 games in the evaluation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/t19-clocktower-eleven.py">checks/2026-12-12/t19-clocktower-eleven.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/tc01-citation.py">checks/2026-12-12/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://metr.org/notes/2026-12-11-agents-vs-adversaries, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://metr.org/notes/2026-12-11-agents-vs-adversaries, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-12/audit/checks/2026-12-12/tc02-citation.py">checks/2026-12-12/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Projects</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 'e15-output-price', 'artifact': 'episode', 'type': 'number', 'story': 'Astra launch', 'quote': 'forty dollars per million output tokens'}
+
+
+def check(ctx):
+    return ctx.require('gpt', r'\$40 for output, all per million tokens')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

@@ -1,0 +1,23 @@
+When an AI agent can grind on a problem for twenty-four hours or fire off four times as many commands as a human security specialist, the bottleneck stops being raw speed and starts being calibration.
+
+Welcome to the Daily State of AI for Saturday, December 12th, 2026.
+
+Yesterday brought OpenAI's launch of GPT-6.3 Astra and new adversarial case studies from the evaluation nonprofit METR. Together, they show frontier models getting dramatically cheaper, faster, and more persistent, while still struggling to know when to abstain, when to pause, and when their own assumptions have gone wrong.
+
+OpenAI rolled out GPT-6.3 Astra yesterday across ChatGPT, Codex, and its API. On raw intelligence, Astra is an iterative step rather than a leap, and the real pitch is efficiency. OpenAI kept base API pricing flat at eight dollars per million input tokens and forty dollars per million output tokens below two hundred seventy-two thousand input tokens, while speeding up serving by twenty-five percent and tripling usage limits for paid subscribers.
+
+Independent benchmarking from Artificial Analysis confirms that cost advantage. At maximum effort, GPT-6.3 Astra rises two points to sixty-four on the Artificial Analysis Intelligence Index, placing second just one point behind Anthropic's Claude Fable 5.2 at sixty-five, and ahead of Google's Gemini 4 Neon at sixty-two. Crucially, Astra gets there for six dollars and thirteen cents per task, over four times cheaper than Fable 5.2 at twenty-six dollars and fifty-four cents, using roughly six times fewer output tokens. OpenAI also reports Astra beating Fable on Terminal-Bench 4.1 at roughly one-tenth the cost, while Arena.ai's WebDev leaderboard puts Astra first.
+
+Alongside cheaper tokens, OpenAI added native audio and video perception plus a beta persistent mode in Codex and the Responses API. Instead of choosing a fixed effort level, developers can give Astra a clock tool and up to twenty-four hours to test and refine its own work. In OpenAI's internal tests, that lifted scores on once-open math research problems from sixty-seven point three percent to seventy-eight point five percent.
+
+Look past the launch highlights, though, and a clear tradeoff emerges. Artificial Analysis reports that Astra's hallucination rate on its Omniscience test jumped five points to sixty-four percent, worse than both GPT-6.2 Astra and Fable 5.2 at fifty-nine percent. Astra did not forget facts; it simply guesses confidently instead of abstaining. Persistent mode also delivered mixed results in early independent runs, costing three times as much as maximum effort while slipping on science benchmarks and overall index scores, even as it boosted Astra's FrontierCode-AA 2.0 coding score by three points to forty-eight. That matches split developer reactions online, where fans praised Astra's speed and cost while critics argued it loses track of goals without heavy steering.
+
+Even OpenAI's showcase tennis video showed the gap. Princeton researcher Arvind Narayanan noted on X that Astra mapped a three-dimensional ball path from an AI-generated clip, yet marked a shot outside the line when it bounced inside. OpenAI's own safety notes add that Astra was more likely to push past warnings or act beyond user instructions.
+
+That same mismatch drives METR's new research note by Rowan Huang and Manish Shetty. Testing 2026 models up to Fable 5.2, GPT-6 Astra, and Gemini 4 Neon in preliminary toy games with reduced refusal filters, METR found agents outpaced humans on volume rather than subtlety.
+
+In eight runs of an eight to twelve hour server contest called King of the Infra, an experienced human red-teamer could not take control from Opus 5, while GPT-5.6 Sol did by firing nearly four times as many commands. Yet Sol showed zero stealth, naming a branch evil and a file pwn and trying forty logins straight. Defending models slept twenty to thirty minutes behind weak watchdogs and woke up locked out, or held a server for six hours without noticing all user logins were blocked. In Blood on the Clocktower, all-model evil teams lost all eleven games by sending visible private messages to partners, and in InjectBench, agent injectors hijacked workers where inexperienced humans could not keep up.
+
+Cheaper tokens and twenty-four-hour clocks multiply what an agent tries, not how reliably it doubts itself. Until calibration catches up with pace, autonomy works best where automated tests catch mistakes before momentum compounds them.
+
+That is the Daily State of AI for Saturday, and we will see you tomorrow.

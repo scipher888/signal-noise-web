@@ -1,0 +1,17 @@
+@PawelHuryn: So I tested GPT-6.3 Astra on real work. 2 repos, 105 replanted bugs. Find and fix what you can.
+
+It's the new #1. And at max it was 2x faster than GPT-6.2 Astra. The results:
+
+- GPT-6.3 Astra (max): 64.7 for $27.16
+- GPT-6.3 Astra (xhigh): 63.3 for $23.27
+- GPT-6.2 Astra (max): 62.7 for $28.35
+- Gemini 4 Neon (xhigh): 60.4 for $34.13
+- GPT-6.2 Astra (xhigh): 60.2 for $22.82
+- Fable 5.2 (max): 58 for $139.65
+
+More effort levels dropping soon in the thread🧵
+
+AFFILIATION NOTE (scan): Independent external tester; self-reported private benchmark, not peer-reviewed.
+
+REPLIES:
+

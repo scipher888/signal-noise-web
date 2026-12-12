@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "urls": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://x.com/OpenAI/status/2131466959531442389",
+    "https://x.com/sama/status/2131470192236515461",
+    "https://x.com/random_walker/status/2131508106660303136",
+    "https://x.com/theaidesk_/status/2131554659508891892",
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "https://x.com/ArtificialAnlys/status/2131467789378683090",
+    "https://x.com/arena/status/2131473765905363080",
+    "https://x.com/PawelHuryn/status/2131505229463961958",
+    "https://x.com/kimmonismus/status/2131466531229818944",
+    "https://metr.org/notes/2026-12-11-agents-vs-adversaries",
+    "https://x.com/LKLrai/status/2131685059597943164",
+    "https://x.com/Tynric_carter/status/2131721445898363152"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "OpenAI launches GPT-6.3 Astra with 24-hour persistent mode amid reliability critiques",
+      "outlets": [
+        "OpenAI",
+        "OpenAI API Docs",
+        "The Verge",
+        "X"
+      ],
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+        "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "https://x.com/OpenAI/status/2131466959531442389",
+        "https://x.com/sama/status/2131470192236515461",
+        "https://x.com/random_walker/status/2131508106660303136",
+        "https://x.com/theaidesk_/status/2131554659508891892"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Independent benchmarks show GPT-6.3 Astra trails Fable 5.2 by 1 point at ~4x lower cost, while hallucinations rise",
+      "outlets": [
+        "Artificial Analysis",
+        "X"
+      ],
+      "urls": [
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "https://x.com/ArtificialAnlys/status/2131467789378683090",
+        "https://x.com/arena/status/2131473765905363080",
+        "https://x.com/PawelHuryn/status/2131505229463961958",
+        "https://x.com/kimmonismus/status/2131466531229818944"
+      ],
+      "verification_status": "primary_verified"
+    },
+    {
+      "index": 3,
+      "title": "METR study finds AI agents beat human red-teamers on speed and command volume rather than stealth",
+      "outlets": [
+        "METR",
+        "X"
+      ],
+      "urls": [
+        "https://metr.org/notes/2026-12-11-agents-vs-adversaries",
+        "https://x.com/LKLrai/status/2131685059597943164",
+        "https://x.com/Tynric_carter/status/2131721445898363152"
+      ],
+      "verification_status": "preliminary"
+    }
+  ]
+}
