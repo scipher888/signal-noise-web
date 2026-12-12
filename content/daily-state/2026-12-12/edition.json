@@ -41,7 +41,9 @@
     "sources_sha256": "6b000c243e77cecb0af18471a731d616c297577056316cd3fb51b18b459bf5b3",
     "neon_run_sha256": "8b37cc504844504835b4c074b9a233b8a422563926e2e826f463a7d7b11a9e36",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "840e0431aad4b1156324c1e34df255905054b27ae2f439c46726256c3ece04c1",
+    "audit_short_sha256": "724d61d9fabea75f3eac8a46b3393c09d050489974b4aade5b7c48c95f8bd6cd"
   },
   "headline": "GPT-6.3 Astra Cuts Costs While Speed Outruns Calibration"
 }
