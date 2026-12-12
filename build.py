@@ -63,6 +63,7 @@ AUDIO = {
     38: "https://open.spotify.com/episode/5OFFH1zNdvsnvBcVFcC9MT",
     39: "https://open.spotify.com/episode/37FvQ8Ny2wnOAvlza3PJlT",
     40: "https://open.spotify.com/episode/33Zu6rOlctJ5n7jwhRcTba",
+    41: "https://open.spotify.com/episode/0JBlQD4WtGtQ7v9b2Ty75k",
 }
 
 # Machine-row audio companions (Spotify episode pages; issue -> URL). Distinct
@@ -83,6 +84,7 @@ MACHINE_AUDIO = {
     38: "https://open.spotify.com/episode/7dHpfFFhp5RkpHi1R9QKgX",
     39: "https://open.spotify.com/episode/0sh3lw5aSSXznofm7qMNz7",
     40: "https://open.spotify.com/episode/5htAnY5hIDgQVdmTaQ42Xq",
+    41: "https://open.spotify.com/episode/0iCDHApOQVGAxgYjRvq184",
 }
 
 # Video companions (slop core music videos; issue -> public URL). VIDEO is the
@@ -148,6 +150,7 @@ LOCAL_MACHINE = {
     38: "what-intelligence-cant-tell-you-about-your-own-life",
     39: "the-tutor-who-never-sighs",
     40: "the-only-witness",
+    41: "an-education-in-reverse",
 }
 
 # A separate page, written without AI (issue -> slug). Not a second issue and
@@ -166,6 +169,7 @@ UNAIDED = {
     38: "issue-038-source-material",
     39: "issue-039-source-material",
     40: "issue-040-source-material",
+    41: "issue-041-source-material",
 }
 UNAIDED_LEAF = "Written without AI"
 # Issue 37's source mixes the author's own words with Grok Heavy research, so
@@ -174,7 +178,7 @@ UNAIDED_LEAF = "Written without AI"
 # one private link removed), so it keeps Issue 37's "Source material" name.
 # Issue 39's source is all the author's editorial-run input, published verbatim,
 # so it keeps the same "Source material" name.
-UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material", 40: "Source material"}
+UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material", 40: "Source material", 41: "Source material"}
 
 # Snapshot audit records that 404. Omit the audit leaf the same way audio is
 # omitted when there is no episode. Issue 31's record is published.
@@ -238,6 +242,7 @@ MANIFEST = {
     "the-smartest-people-in-the-room-are-the-easiest-to-fool": (38, "drafts/issue-038-web-paste-2026-11-21.html", "2026-11-21", "day"),
     "in-praise-of-the-ai-dilettante": (39, "drafts/issue-039-web-paste-2026-11-29.html", "2026-11-29", "day"),
     "ai-gave-us-a-genie-we-needed-a-fairy-godmother": (40, "drafts/issue-040-web-paste-2026-12-05.html", "2026-12-05", "day"),
+    "the-coming-enlightenment-of-the-undisciplined-mind": (41, "drafts/issue-041-web-paste-2026-12-12.html", "2026-12-12", "day"),
 }
 
 # Pages that belong to an issue but are not its archive row or feed item.
@@ -284,6 +289,10 @@ SIDE_PAGES = {
         40, "machine", "drafts/issue-040-machine-web-paste-2026-12-05.html", "2026-12-05", "day"),
     "issue-040-source-material": (
         40, "unaided", "drafts/issue-040-source-web-paste-2026-12-05.html", "2026-12-05", "day"),
+    "an-education-in-reverse": (
+        41, "machine", "drafts/issue-041-machine-web-paste-2026-12-12.html", "2026-12-12", "day"),
+    "issue-041-source-material": (
+        41, "unaided", "drafts/issue-041-source-web-paste-2026-12-12.html", "2026-12-12", "day"),
 
 }
 
@@ -673,7 +682,7 @@ def companion_navs(issue, here="author"):
         ))
     # Issues 32 through 38: the unaided (or source) page keeps the map it already
     # published (no audio or video leaf, even after an episode or short exists).
-    show_audio = not (issue in (32, 33, 34, 35, 36, 37, 38, 39, 40) and here == "unaided")
+    show_audio = not (issue >= 32 and here == "unaided")
     if issue in VIDEO_SHORT and show_audio:
         author.append(companion_link(
             "Video short", VIDEO_SHORT[issue], VIDEO_SHORT_TITLE.get(issue)))
@@ -791,6 +800,14 @@ MACHINE_QUESTIONS = {
         f'<a href="{AUDIT_BASE}/issue-040/source/metadata/isolation.json">isolation record</a>), '
         "and selected Claude Fable 5.2 verbatim.",
     ),
+    41: (
+        "Historically, understanding complex ideas required high intelligence, strong discipline, and sustained focus over long periods to gradually understand the underlying concepts and their interrelationships. AI is rapidly collapsing that friction and turning dense concepts into interactive, tailored, low-effort explanations on demand. Looking 10 to 20 years out, what will be the primary net effect of this shift on human intellect, creativity, and how society engages with complex ideas? Commit to a clear primary thesis rather than giving a balanced 50/50 hedge, and explain the mechanism behind your prediction.",
+        "This question, in the author&rsquo;s own words, is the sole human input. "
+        "An isolated Gemini subagent (never shown the author&rsquo;s raw notes or drafts) designed an independent essay prompt, "
+        f'ran four models in parallel (<a href="{AUDIT_BASE}/issue-041/development/#machine-question">Full prompt</a>; '
+        f'<a href="{AUDIT_BASE}/issue-041/source/metadata/isolation.json">isolation record</a>), '
+        "and selected GPT-6.3 Astra verbatim.",
+    ),
 }
 
 # Cross-picks shown below the essay body (never above it), recording taste divergence
@@ -805,6 +822,18 @@ CROSS_PICKS = {
             "The human author would have picked Gemini 4 Neon&rsquo;s machine draft (<em>The Trap of Frictionless Repair</em>), "
             "which independently converged on the genie problem without seeing the author&rsquo;s notes "
             f'(<a href="{AUDIT_BASE}/issue-040/development/#machine-neon">read it in the development record</a>).'
+        ),
+    },
+    41: {
+        "author": (
+            "The AI editorial partner would have picked Claude Fable 5.2&rsquo;s draft "
+            "(<em>The Stamina Tax Is About to Be Repealed</em>) from the same four runs "
+            f'(<a href="{AUDIT_BASE}/issue-041/development/#author-fable">read it in the development record</a>).'
+        ),
+        "machine": (
+            "The human author would have picked Gemini 4 Neon&rsquo;s machine draft "
+            "(<em>The Age of Rented Understanding</em>) for its balance of substance and readability on the net-negative case "
+            f'(<a href="{AUDIT_BASE}/issue-041/development/#machine-neon">read it in the development record</a>).'
         ),
     },
 }
@@ -829,6 +858,24 @@ ISSUE_HUBS = {
         ),
         "author_audio_duration": "6:31",
         "machine_audio_duration": "6:18",
+    },
+    41: {
+        "raw_notes_words": 277,
+        "raw_notes_excerpt": (
+            "AI will crush the friction barrier currently hiding complexity from all but the "
+            "very brightest *and* disciplined outliers. (Even Terence Tao studied relentlessly.) "
+            "In short, instead of making us all dumber, AI will usher in a new enlightenment."
+        ),
+        "collision_html": (
+            "Both essays land on a <em>net-positive</em> verdict&mdash;even though three of the four "
+            "isolated machine models argued net-negative&mdash;but via completely different mechanisms. "
+            "The author&rsquo;s essay locates the unlock in <em>medium and entry friction</em>: playable AI "
+            "explainers let fascination precede discipline. The machine&rsquo;s essay locates it in "
+            "<em>life-stage timing</em>: reaching problem-rich adults after graduation, where colleagues "
+            "and real-world stakes supply the friction."
+        ),
+        "author_audio_duration": "8:01",
+        "machine_audio_duration": "6:06",
     },
 }
 
