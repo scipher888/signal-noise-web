@@ -1,0 +1,13 @@
+STORY: OpenAI launches GPT-6.3 Astra with 24-hour persistent mode amid reliability critiques
+verification_status: company_reported
+framing (OpenAI): Company-reported announcement and internal benchmark figures; not independent replication.
+framing (OpenAI API Docs): Official vendor API documentation describing beta feature parameters.
+framing (The Verge): Independent tech news coverage citing OpenAI press briefing and safety disclosures.
+
+STORY: Independent benchmarks show GPT-6.3 Astra trails Fable 5.2 by 1 point at ~4x lower cost, while hallucinations rise
+verification_status: primary_verified
+framing (Artificial Analysis): Independent benchmarking report by Artificial Analysis; evaluates API pricing, intelligence index, hallucination rate, and persistent mode.
+
+STORY: METR study finds AI agents beat human red-teamers on speed and command volume rather than stealth
+verification_status: preliminary
+framing (METR): Preliminary research note by METR; toy adversarial settings with eight cyber runs and explicit generalization caveats.

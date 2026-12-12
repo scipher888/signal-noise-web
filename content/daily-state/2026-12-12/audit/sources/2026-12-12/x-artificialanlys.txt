@@ -1,0 +1,26 @@
+@ArtificialAnlys: OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task
+
+Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request
+
+Key takeaways:
+
+➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)
+
+➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens
+
+➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model.
+
+➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index.
+
+➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low
+
+➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA.
+
+➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max.
+
+Congratulations to @OpenAI and @sama on the release!
+
+AFFILIATION NOTE (scan): Independent benchmarking organization; public report published separately.
+
+REPLIES:
+

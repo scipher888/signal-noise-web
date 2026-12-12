@@ -1,0 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 'e83-signoff', 'artifact': 'episode', 'type': 'attribution', 'story': 'Daily State of AI', 'quote': 'we will see you tomorrow'}
+
+
+def check(ctx):
+    return ctx.need(None, None, 'This is a sign-off or scheduling promise, not a claim supported by the story sources.')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

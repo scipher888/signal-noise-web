@@ -1,0 +1,14 @@
+@arena: Big news: GPT-6.3 Astra (Max) is the new #1 in the Code Arena: WebDev with 1829 pts!
+
+@OpenAI returns as the #1 lab in the Code Arena: Webdev, +12 pts ahead of Anthropic.
+
+GPT-6.3 Astra is a +57 pt improvement over GPT-6.2 Astra (1772 pts) and +64 pts above GPT-6 Astra (1765 pts).
+
+Median cost per task for the Code Arena: WebDev, and GPT-6.3 Astra’s Agent Arena score are coming soon. Stay tuned.
+
+Congrats to the team at @OpenAI on this exciting release!
+
+AFFILIATION NOTE (scan): Independent leaderboard organization; affiliation not otherwise verified.
+
+REPLIES:
+

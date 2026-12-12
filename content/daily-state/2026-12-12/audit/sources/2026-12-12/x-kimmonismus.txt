@@ -1,0 +1,28 @@
+@kimmonismus: OpenAI just released GPT-6.3 Astra. According to OpenAI, it beats Claude Fable 5.2 on agentic coding at 1/10 of the cost.
+
+And "increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business"
+
+I love it!
+
+tl;dr (everything relevant)
+
+- Terminal-Bench 4.1: 67.3% for Astra, 65.8% for Claude Fable 5.2 and Opus 5.5, 61.2% for Gemini 4 Neon
+
+- Cost per task on Terminal-Bench 4.1: $4.40 for Astra, $49.98 for Fable
+
+- Code Migration: 89.6% vs 85.8% for Fable
+
+- New persistent mode: Astra works on one task for hours, sometimes more than a day. With 24 hours per problem it scored 78.5% on math research problems that were unsolved when first posed (67.3% at max effort)
+
+- 3x usage limits for Plus, Pro and Business. API 25% faster, price unchanged at $8 input / $40 output per 1M tokens
+
+to sum it up: Better than 6.2 much cheaper and more rates.
+
+lfg
+
+Anthropic: your turn.
+
+AFFILIATION NOTE (scan): External commentator; affiliation not independently verified.
+
+REPLIES:
+

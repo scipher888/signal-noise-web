@@ -1,0 +1,6 @@
+@random_walker: OpenAI put out this video to show 6.3 Astra's visual & audio capabilities. The funny thing is the model seems to have made a mistake at the critical moment. The ball actually bounced inside the line but it is shown bouncing outside. Yet another example of the capability-reliability gap. The capability is clearly very impressive but if you deploy this on a livestream and the trail misrepresents the outcome of the point even 1% of the time it will be extremely confusing to viewers. Unless benchmarks start measuring capability and reliability separately, we will keep mistaking advances in capability for advances in usefulness and readiness for deployment. Also, it's amusing but unsurprising that no one at OpenAI caught this before it went out — or didn't care! Finally, the input video itself is AI-generated, so who knows how well any of this generalizes to real videos. https://t.co/Vzpb2xxWDW
+
+AFFILIATION NOTE (scan): External researcher; affiliation not independently verified beyond public X profile.
+
+REPLIES:
+

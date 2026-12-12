@@ -1,0 +1,60 @@
+@theaidesk_: After testing GPT-6.3 Astra, I can confidently say that OpenAI is fucked.
+
+Of course they gave early access to some of the most insufferable people in the AI space (Theo, Matt Shumer, etc.). At this point I genuinely think this is just part of the culture at OpenAI.
+
+This model is NOT AGI. There's nothing particularly special about it. If you've used the latest Claude or Google models, you'll understand exactly what I mean when I say GPT-6.3 Astra is a good 2025 model.
+
+Anthropic and Google won the general intelligence race a long time ago. OpenAI is still burning obscene amounts of compute trying to get their models absolutely cracked at one specific thing. First it was math, now it's 3D (and a bit of audio).
+
+They keep coming up with these weird little tricks to squeeze out better results, only for everyone else to replicate them almost immediately. Looping comes to mind. Still think that's incredibly stupid btw.
+
+My suspicion is that their models struggle to generalize because they're fundamentally behind in pretraining. Astra is a one-trick pony that makes for some really impressive Twitter demos. That's about it.
+
+Also, what the hell is that system card? Anthropic at least has some taste. They'll tell you some genuinely interesting stories and seemingly have zero reservations about sharing their darkest secrets with the entire world. OpenAI gives you a handful of numbers and tells you absolutely NOTHING.
+
+There's something off about this model. I don't really know how to describe it other than that Sonnet 5.6 feels effortless to use. Astra is exhausting.
+
+You have to constantly steer it. With Claude you'll occasionally get the whole "that's copyrighted so I'll build you something else" nonsense. Astra just keeps losing track of what you're trying to accomplish.
+
+I'm pretty convinced that's why they added persistent mode to the harness. Otherwise it'll just stop halfway through and leave you with something that looks terrible.
+
+Meanwhile, you can have pretty much any model in the Claude 5.6 family coordinate a seemingly infinite number of subagents and Astra struggles to keep three of them busy.
+
+Holy shit. Sonnet 5.6 is better than this.
+
+And before anyone calls me an Anthropic fanboy, I can't stand Dario either.
+
+If you're considering buying a subscription for Astra, DON'T. The mog is going to be generational. Please don't hype this thing.
+
+Can't wait for it to get nerfed in two days. And for another billing mistake.
+
+I used to think there was no moat in AI. And there probably isn't. I'm starting to think OpenAI is just that incompetent.
+
+Congratulations, OpenAI. I feel physically ill knowing I paid you $200.
+
+I wouldn't be surprised if the average IQ at OpenAI was a full standard deviation below Anthropic or GDM at this point. The talent left.
+
+And what's particularly funny is that even with all the benchmaxxing, they apparently still managed to lose to good old Fable, which is supposedly FOUR generations behind Anthropic's frontier.
+
+From the numbers I've seen, Astra barely moved the needle on ECI.
+
+GPT-6.3 Astra: ~171  
+Fable 5.2: 173  
+Anthropic's rumored best internal model: 186.3
+
+Astra isn't enough. It really isn't.
+
+OpenAI is fucked.
+
+Also, I swear OpenAI loves torturing its own models.
+
+And to the reviewers who spent the entire early access period hyping this thing up, how am I supposed to take any of you seriously anymore?
+
+"Benchmarks don't mean shit."
+
+Thanks, Theo. Apparently neither do your reviews.
+
+AFFILIATION NOTE (scan): External commentator; affiliation not independently verified.
+
+REPLIES:
+

@@ -1,0 +1,18 @@
+{
+ "gpt": "primary-gpt-6-3-astra-launch-and-reliability",
+ "openai": "x-openai",
+ "sama": "x-sama",
+ "random_walker": "x-random_walker",
+ "theaidesk_": "x-theaidesk_",
+ "gpt2": "primary-gpt-6-3-astra-benchmarks-and-cost-tradeo",
+ "artificialanlys": "x-artificialanlys",
+ "arena": "x-arena",
+ "pawelhuryn": "x-pawelhuryn",
+ "kimmonismus": "x-kimmonismus",
+ "metr": "primary-metr-agents-vs-adversaries-speed",
+ "lklrai": "x-lklrai",
+ "tynric_carter": "x-tynric_carter",
+ "framing": "scan-framing",
+ "openai2": "primary-openai-persistent-reasoning",
+ "theverge": "primary-theverge-gpt-6-3-astra"
+}

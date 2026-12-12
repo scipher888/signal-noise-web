@@ -1,0 +1,6 @@
+@LKLrai: RESULTS: METR — a frontier model beat a human red-teamer fighting for control of a service, running nearly 4x as many commands. Speed, not stealth, is the agent edge. Source: https://t.co/Zb2QjtAUHO https://t.co/2SkBrixQLC
+
+AFFILIATION NOTE (scan): External commentator sharing METR note; affiliation not independently verified.
+
+REPLIES:
+
