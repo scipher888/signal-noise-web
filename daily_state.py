@@ -197,10 +197,12 @@ ROOT_AUDIT_HASH_KEYS = frozenset({
     "script_sha256", "sources_sha256", "neon_run_sha256", "episode_sha256", "short_sha256",
 })
 ROOT_AUDIT_RECEIPT = {"gate": False, "attach": "after_publish"}
-# From 2026-11-22 (Synthia, 2026-11-21) a daily audit edition links the
-# Spotify episode like the pre-audit editions and publishes no episode.mp3.
-# Dates up to this one keep the self-hosted player they were published with.
+# From 2026-11-22 (Synthia, 2026-11-21) through 2026-12-13 a daily audit edition
+# linked the Spotify episode and published no episode.mp3.
+# From 2026-12-14 onward, daily audit editions self-host episode.mp3 on the site
+# (matching Daily State of LA Sports) and omit Spotify.
 SELF_HOSTED_AUDIO_LAST_DATE = "2026-11-21"
+SELF_HOSTED_AUDIO_RESUME_DATE = "2026-12-14"
 ROOT_AUDIT_SPOTIFY_KEYS = frozenset({"episode_id", "episode_url", "verified_at", "verification"})
 ROOT_NEON_PIPELINE = "neon"
 NEON_MODEL = "google/gemini-4-neon"
@@ -2198,7 +2200,10 @@ def assert_audit_edition_page(html_text, edition, prompt, *, shorts=None, cartoo
         if "<audio" in html_text:
             raise Hold("hard stop: audio: a Spotify edition must not self-host episode.mp3")
     else:
-        audio = f'<audio controls src="{html.escape(edition["audio_url"], quote=True)}"></audio>'
+        if edition.get("variant") is None and is_real_date(edition["date"]) and edition["date"] >= SELF_HOSTED_AUDIO_RESUME_DATE:
+            audio = f'<audio controls preload="metadata" src="{html.escape(edition["audio_url"], quote=True)}"></audio>'
+        else:
+            audio = f'<audio controls src="{html.escape(edition["audio_url"], quote=True)}"></audio>'
         if html_text.count(audio) != 1:
             raise Hold("hard stop: audio: missing or broken audio reference")
         if "open.spotify.com" in html_text or "Audio on Spotify" in html_text:
@@ -2232,6 +2237,16 @@ def assert_audit_edition_page(html_text, edition, prompt, *, shorts=None, cartoo
     if "semantic_qa" in html_text or "qa.json" in html_text:
         raise Hold("audit edition must not carry a QA receipt")
 
+
+AUDIO_STYLE = (
+    "<style>"
+    ".ds-audio{margin:1.2rem 0 1.4rem;padding:0.9rem 1.1rem;border:1px solid var(--line);"
+    "border-radius:8px;background:var(--paper-bright)}"
+    ".ds-audio-label{font-family:var(--sans);font-size:0.78rem;letter-spacing:0.08em;"
+    "text-transform:uppercase;font-weight:600;color:var(--muted);margin:0 0 0.55rem}"
+    ".ds-audio audio{display:block;width:100%}"
+    "</style>\n"
+)
 
 SHORTS_STYLE = (
     "<style>"
@@ -2371,7 +2386,7 @@ def load_hosted_shorts(directory, iso_date, edition, files, raw, spotify):
             if poster in files:
                 raise Hold(f"{poster} is set without {mp4}")
             continue
-        if not spotify:
+        if not spotify and not (is_real_date(iso_date) and iso_date >= SELF_HOSTED_AUDIO_RESUME_DATE):
             raise Hold(f"{mp4} needs a Spotify-linked edition")
         if hashes.get(key) != sha256_bytes(raw[mp4]):
             raise Hold(f"{key} does not match the frozen bytes")
@@ -2438,8 +2453,21 @@ def render_audit_short_block(edition, shorts):
     )
 
 
+def render_audio_block(edition):
+    """Self-hosted audio player card for editions without Spotify (from 2026-12-14)."""
+    if root_audit_uses_spotify(edition) or not edition.get("audio_url"):
+        return ""
+    return (
+        AUDIO_STYLE
+        + '<figure class="ds-audio">\n'
+        + '<figcaption class="kicker ds-audio-label">Audio episode</figcaption>\n'
+        + f'<audio controls preload="metadata" src="{html.escape(edition["audio_url"], quote=True)}"></audio>\n'
+        + "</figure>\n"
+    )
+
+
 def render_shorts_links(edition, shorts, base):
-    """One row: Spotify, audit, then X links for any short not hosted.
+    """One row: Spotify (when linked), audit, then X links for any short not hosted.
 
     The listing (base is the edition path) leads with a Written report link;
     the edition page does not, since the report sits right below.
@@ -2447,10 +2475,11 @@ def render_shorts_links(edition, shorts, base):
     parts = []
     if base:
         parts.append(f'<a href="{html.escape(base + "#report", quote=True)}">Written report</a>')
-    parts += [
-        f'<a href="{html.escape(edition["episode_url"], quote=True)}">Audio on Spotify</a>',
-        f'<a href="{html.escape(base + "audit/", quote=True)}">Audit</a>',
-    ]
+    if root_audit_uses_spotify(edition):
+        parts.append(
+            f'<a href="{html.escape(edition["episode_url"], quote=True)}">Audio on Spotify</a>'
+        )
+    parts.append(f'<a href="{html.escape(base + "audit/", quote=True)}">Audit</a>')
     if "daily" not in shorts and edition.get("video_url"):
         parts.append(f'<a href="{html.escape(edition["video_url"], quote=True)}">Short</a>')
     if "audit" not in shorts and edition.get("audit_short_url"):
@@ -2461,12 +2490,19 @@ def render_shorts_links(edition, shorts, base):
 
 
 def assert_shorts_first(html_text, edition, shorts):
-    """Shorts first, then the link row, then the label, then the written report."""
-    spotify = f'<a href="{html.escape(edition["episode_url"], quote=True)}">Audio on Spotify</a>'
-    if html_text.count(spotify) != 1:
-        raise Hold("hard stop: audio: missing or broken Spotify episode link")
-    if "<audio" in html_text:
-        raise Hold("hard stop: audio: a Spotify edition must not self-host episode.mp3")
+    """Audio (when self-hosted), shorts, then the link row, then the label, then the written report."""
+    if root_audit_uses_spotify(edition):
+        spotify = f'<a href="{html.escape(edition["episode_url"], quote=True)}">Audio on Spotify</a>'
+        if html_text.count(spotify) != 1:
+            raise Hold("hard stop: audio: missing or broken Spotify episode link")
+        if "<audio" in html_text:
+            raise Hold("hard stop: audio: a Spotify edition must not self-host episode.mp3")
+    else:
+        audio = f'<audio controls preload="metadata" src="{html.escape(edition["audio_url"], quote=True)}"></audio>'
+        if html_text.count(audio) != 1:
+            raise Hold("hard stop: audio: missing or broken audio reference")
+        if "open.spotify.com" in html_text or "Audio on Spotify" in html_text:
+            raise Hold("audit edition must not link Spotify")
     if html_text.count('<a href="audit/">Audit</a>') != 1:
         raise Hold("hard stop: label: missing Audit link")
     row = render_shorts_links(edition, shorts, "").rstrip("\n")
@@ -2536,12 +2572,14 @@ def render_audit_edition_html(edition, paragraphs, sources, prompt, variant, *, 
             f"<a href=\"{html.escape(edition['episode_url'], quote=True)}\">Audio on Spotify</a>"
         )
     if shorts:
+        audio_block = render_audio_block(edition)
         main = (
             "<article>\n"
             "<p class=\"kicker\">Daily State of AI</p>\n"
             f"<h1>{html.escape(edition['title'], quote=True)}</h1>\n"
             f"{headline_block(edition)}"
             f"<p><time datetime=\"{edition['date']}\">{html.escape(shown)}</time></p>\n"
+            f"{audio_block}"
             f"{render_shorts_block(edition, shorts)}"
             f"{render_shorts_links(edition, shorts, '')}"
             f'<p class="disclaimer">{AI_LABEL_EXACT}</p>\n'
@@ -2564,14 +2602,17 @@ def render_audit_edition_html(edition, paragraphs, sources, prompt, variant, *, 
             edition["title"], description_from_paragraphs(paragraphs), "../../",
             main, f"/daily-state/{edition['date']}/", "article",
         )
-    player = None
+    player_block = ""
     primary_parts = []
     if spotify_link and not root_audit_keeps_player(edition, edition["date"]):
         primary_parts.append(spotify_link)
+    elif variant is None and not spotify_link and is_real_date(edition["date"]) and edition["date"] >= SELF_HOSTED_AUDIO_RESUME_DATE:
+        player_block = render_audio_block(edition)
     else:
         player = (
             f"<audio controls src=\"{html.escape(edition['audio_url'], quote=True)}\"></audio>"
         )
+        player_block = f"<p>{player}</p>\n"
         if spotify_link:
             # 2026-11-21: Spotify sits under the self-hosted player, with Short when present.
             primary_parts.append(spotify_link)
@@ -2579,7 +2620,6 @@ def render_audit_edition_html(edition, paragraphs, sources, prompt, variant, *, 
         primary_parts.append(
             f"<a href=\"{html.escape(edition['video_url'], quote=True)}\">Short</a>"
         )
-    player_block = f"<p>{player}</p>\n" if player else ""
     primary = ("<p>" + " · ".join(primary_parts) + "</p>\n") if primary_parts else ""
     audit_nav = render_audit_nav(edition)
     disclaimer = f'<p class="disclaimer">{AI_LABEL_EXACT}</p>'
@@ -2927,6 +2967,14 @@ def directory_declares_root_audit(directory):
     return type(edition) is dict and edition.get("mode") == "audit" and edition.get("variant") is None
 
 
+def root_audit_allows_self_hosted_audio(iso_date):
+    """True for dates allowed to self-host episode.mp3 without Spotify."""
+    return is_real_date(iso_date) and (
+        iso_date <= SELF_HOSTED_AUDIO_LAST_DATE
+        or iso_date >= SELF_HOSTED_AUDIO_RESUME_DATE
+    )
+
+
 def root_audit_uses_spotify(edition):
     """True for the Spotify-linked daily audit edition (from 2026-11-22)."""
     return type(edition) is dict and any(key in edition for key in ROOT_AUDIT_SPOTIFY_KEYS)
@@ -2988,7 +3036,7 @@ def validate_root_audit_edition(edition, iso_date, has_short):
         raise Hold("edition reasoning effort is missing")
     if spotify:
         validate_root_audit_audio(edition, iso_date)
-    elif not is_real_date(iso_date) or iso_date > SELF_HOSTED_AUDIO_LAST_DATE:
+    elif not root_audit_allows_self_hosted_audio(iso_date):
         raise Hold("hard stop: audio: the Spotify episode url is missing")
     elif edition["audio_url"] != variant_asset_url(iso_date, None, "episode.mp3"):
         raise Hold("edition audio url does not match")
@@ -3268,13 +3316,24 @@ def commit_home_teaser(repo, loaded, write):
 
 
 def latest_hosted_shorts(editions):
-    """Newest parent edition with site-hosted shorts, or None."""
-    hosted = [item for item in editions if not item.get("variant") and item.get("shorts")]
+    """Newest parent edition with site-hosted shorts or resumed self-hosted audio, or None."""
+    hosted = [
+        item for item in editions
+        if not item.get("variant") and (
+            item.get("shorts")
+            or (
+                is_real_date(item["date"])
+                and item["date"] >= SELF_HOSTED_AUDIO_RESUME_DATE
+                and item["edition"].get("audio_url")
+                and not root_audit_uses_spotify(item["edition"])
+            )
+        )
+    ]
     return sorted(hosted, key=_listing_key)[0] if hosted else None
 
 
 def render_latest_shorts(editions):
-    """Listing top: the newest hosted daily short, its audit short, then its link row."""
+    """Listing top: the newest self-hosted audio (when present), hosted shorts, then its link row."""
     item = latest_hosted_shorts(editions)
     if item is None:
         return ""
@@ -3283,13 +3342,15 @@ def render_latest_shorts(editions):
     shown = build.display_date(iso_date, "day")
     href = f"{iso_date}/"
     title = edition_headline(document) or shown
+    shorts = item.get("shorts") or {}
     return (
         '<section class="ds-latest">\n'
         '<p class="kicker">Latest</p>\n'
         f'<p class="row"><a href="{href}">{html.escape(title, quote=True)}</a> '
         f'<span class="meta"><time datetime="{iso_date}">{html.escape(shown)}</time></span></p>\n'
-        f"{render_shorts_block(document, item['shorts'])}"
-        f"{render_shorts_links(document, item['shorts'], href)}"
+        f"{render_audio_block(document)}"
+        f"{render_shorts_block(document, shorts)}"
+        f"{render_shorts_links(document, shorts, href)}"
         "</section>\n"
     )
 
