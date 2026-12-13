@@ -1,0 +1,219 @@
+GitHub - openai/math · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+openai
+math
+Repository navigation
+Code
+Pull requestsOnly collaborators can create PRs
+Actions
+Security and quality
+Insights
+More items
+mathPublic
+NotificationsYou must be signed in to change notification settings
+Fork2.2k (2.2k)
+Star19.8k (19.8k)You must be signed in to star a repository
+About
+No description, website, or topics provided.
+Resources
+Readme
+Apache-2.0 license
+Activity
+Custom properties
+Stars
+19.8k stars
+Watchers
+607 watching
+Forks
+2.2k forks
+Report repository
+main
+BranchesTags
+Go to fileCode
+Open more actions menu
+Latest commit
+History17 Commits
+17 Commits
+Folders and files
+NameName
+Last commit message
+Last commit date
+.github/workflows
+.github/workflows
+lean
+lean
+preprints
+preprints
+reasoning_traces
+reasoning_traces
+CONTENTS.md
+CONTENTS.md
+LICENSE
+LICENSE
+README.md
+README.md
+history.md
+history.md
+overview.pdf
+overview.pdf
+overview.tex
+overview.tex
+View all files
+Repository files navigation
+README
+Apache-2.0 license
+More items
+Readme
+This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model.
+As part of model development, we evaluate our models on open research problems. We expanded these evaluations after performance on our existing mathematical evaluations saturated. Some outputs build upon earlier results produced by the models.
+This collection includes results at different stages of verification. Not all have accompanying Lean formalizations. We will continue to update this repository with Lean formalizations as we obtain them.
+Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly.
+We are also exploring community-hosted repositories for these materials.
+In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers. We defer to the math community completely on matters of credit, precedence, and concurrent work.
+Navigating the collection
+The current catalogue contains 748 manuscripts organized into 379 families. A family groups related papers, which may include a principal result, companion arguments, consequences, or alternative proofs. Each family is classified by mathematical discipline.
+Start with the overview for descriptions of the families.
+Use the manuscript map to find individual papers and their supporting materials.
+The preprints/ directory contains PDFs, source files, and manuscript-specific citation and build instructions.
+The Lean library and formalization catalogue describe the available formal proofs, their associated papers, and verification configurations. See the Comparator instructions for additional checking instructions. The repository has ~42% top-line results formalized.
+Updates to the repo are described in the history.
+Reasoning summaries
+We are also releasing abridged summaries of the model's reasoning, covering the following results:
+Family
+Subject
+007
+Ordinary two-point correlations of multiplicative functions
+017
+The irrationality exponent of π
+087
+Symmetric and general Mahler conjectures
+102
+Ordinary NP-hardness at the basic semidefinite threshold
+159
+Quasipolynomial bounds for arithmetic progressions
+197
+Kaplansky's direct-finiteness conjecture in characteristic two
+221
+The Mézard–Parisi formula for diluted spin glasses
+271
+Spontaneous magnetization in the quantum Heisenberg ferromagnet
+287
+Isomorphism of free group factors
+362
+The three-dimensional relativistic Vlasov–Maxwell system
+How the results were produced
+The vast majority of results were obtained with the same procedure using an unreleased internal OpenAI model. On average, each result used three hours of ChatGPT Pro thinking compute with that model. Over the course of the evaluation, the model was posed approximately 4,000 problems. Aggregating the output into result families and manuscripts and requiring an appropriate level of significance led to the catalog outlined above.
+Exceptions to this fixed procedure include work on a zero-free region for the Riemann zeta function and proof of the Hodge Conjecture for CM abelian varieties. Additionally, the writeup for the Re(s) > 11/12 zero-free region for the Riemann zeta function was human edited for readability.
+Versions and citations
+We will preserve the public release history of this collection. Corrections and revisions will be recorded as new versions, with previously released versions remaining accessible.
+To cite the individual manuscript, use the BibTeX block in its directory.
+About
+No description, website, or topics provided.
+Resources
+Readme
+Apache-2.0 license
+Activity
+Custom properties
+Stars
+19.8k stars
+Watchers
+607 watching
+Forks
+2.2k forks
+Report repository
+Releases
+Packages
+Used by
+Contributors
+Languages
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

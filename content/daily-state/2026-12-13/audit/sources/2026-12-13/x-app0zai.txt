@@ -1,0 +1,10 @@
+@App0zai: OpenAI and Levent Alpöge (+ Claude) both proved Riemann Hypothesis taking completely different mathematical routes:
+
+- Alpöge + Claude (Nov 20): proved RH/GRH using a chain of theta lifts
+
+- OpenAI (Dec 12): generalises Stepanov's method and Bombieri's finite-field curve proof to number fields, replacing a single Vandermonde determinant with placed tensors, geometric tensor functionals, and Dwork's splitting function
+
+AFFILIATION NOTE (scan): External commentator summarizing public posts; mathematical claims not independently verified.
+
+REPLIES:
+

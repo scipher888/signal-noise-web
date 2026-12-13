@@ -1,0 +1,14 @@
+{
+ "openai": "primary-openai-math-github-proofs",
+ "luminabench": "x-luminabench",
+ "harshit_io777": "x-harshit_io777",
+ "app0zai": "x-app0zai",
+ "open": "primary-open-weights-trace-act-local-ai",
+ "gladstein": "x-gladstein",
+ "benjaminnorton": "x-benjaminnorton",
+ "natolambert": "x-natolambert",
+ "framing": "scan-framing",
+ "openai2": "primary-openai-math-github",
+ "hn": "primary-hn-abc-conjecture",
+ "impidev": "primary-impidev-trace-act"
+}

@@ -1,0 +1,12 @@
+@LuminaBench: 🚨 BREAKING: OpenAI just silently dropped full proofs and Lean 4 files for the Riemann Hypothesis and the abc conjecture publicly on GitHub
+
+5 days ago an Anthropic researcher announced Claude had solved those problems, but only released the problem statements without the actual proofs. OpenAI just uploaded all 12 full manuscripts and over 260 Lean 4 proof files in one commit
+
+The drop covers the Extended Riemann Hypothesis, the 167 year old million dollar Millennium Prize problem, alongside the abc conjecture, Vojta's conjecture, and Schanuel's conjecture
+
+OpenAI says their unreleased internal model took its own November computer science paper on matrix multiplication and turned it into a new theory called arithmetic tensor geometry. It then used that bridge to attack 12 of the biggest unsolved problems in maths at once. The full PDFs and Lean 4 files are now live on GitHub for mathematicians to check
+
+AFFILIATION NOTE (scan): External commentator; affiliation not independently verified.
+
+REPLIES:
+
