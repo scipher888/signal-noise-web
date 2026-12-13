@@ -41,7 +41,9 @@
     "sources_sha256": "34efeaaa3ba9a1b176e81a5276d1c1a5893d8346c37891ce48bf338b6dd79989",
     "neon_run_sha256": "815a1c5853f8073eab9aef11773c5919c958f79d731595bc740ab02d9a85dedf",
     "episode_sha256": null,
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "78054b3752ac34f60525d9c4bf9a21b5632535e5fab7a8d6d2879d317bb4a33d",
+    "audit_short_sha256": "7807bfe7a46e8266b2215bf180497b939c434bc0ef3ba926d9bb45951a385724"
   },
   "headline": "Math Floods GitHub While Offline Laptops Outrun Model Registries"
 }
