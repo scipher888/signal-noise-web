@@ -210,16 +210,27 @@ def build(args):
     for name in ("script.txt", "sources.json"):
         if not os.path.isfile(os.path.join(src, name)):
             return fail(f"missing {name}")
-    episode_url = resolve_episode_url(args, src, run)
-    if not episode_url:
-        return fail("hard stop: audio: the Spotify episode url is missing")
-    try:
-        episode_id = daily_state.episode_id_from_url(episode_url)
-        verified_at, verification = record_verification(args, date, episode_url)
-    except daily_state.Hold as exc:
-        return fail(f"hard stop: audio: {exc}")
-    except Exception as exc:  # noqa: BLE001  network or parse failure holds
-        return fail(f"hard stop: audio: Spotify verification failed ({type(exc).__name__})")
+    use_self_hosted_audio = (
+        date >= daily_state.SELF_HOSTED_AUDIO_RESUME_DATE and not args.episode_url
+    )
+    episode_url = None
+    episode_id = None
+    verified_at = None
+    verification = None
+    if use_self_hosted_audio:
+        if not os.path.isfile(os.path.join(src, "episode.mp3")):
+            return fail("hard stop: audio: episode.mp3 is missing")
+    else:
+        episode_url = resolve_episode_url(args, src, run)
+        if not episode_url:
+            return fail("hard stop: audio: the Spotify episode url is missing")
+        try:
+            episode_id = daily_state.episode_id_from_url(episode_url)
+            verified_at, verification = record_verification(args, date, episode_url)
+        except daily_state.Hold as exc:
+            return fail(f"hard stop: audio: {exc}")
+        except Exception as exc:  # noqa: BLE001  network or parse failure holds
+            return fail(f"hard stop: audio: Spotify verification failed ({type(exc).__name__})")
     script_sha = sha256_file(os.path.join(src, "script.txt"))
     if run.get("script_sha256") != script_sha:
         return fail("script.txt does not match the neon run")
@@ -262,6 +273,8 @@ def build(args):
         headline_src = os.path.join(src, "headline.txt")
         if os.path.isfile(headline_src):
             shutil.copyfile(headline_src, os.path.join(dest, "headline.txt"))
+        if use_self_hosted_audio:
+            shutil.copyfile(os.path.join(src, "episode.mp3"), os.path.join(dest, "episode.mp3"))
         if has_short:
             shutil.copyfile(args.short, os.path.join(dest, "short.mp4"))
         run_bytes = (json.dumps(neon_run, indent=1, ensure_ascii=False) + "\n").encode("utf-8")
@@ -276,11 +289,10 @@ def build(args):
             "canonical_url": daily_state.audit_page_url(date, None),
             "model": run["model"],
             "reasoning_effort": run["reasoning_effort"],
-            "audio_url": None,
-            "episode_id": episode_id,
-            "episode_url": episode_url,
-            "verified_at": verified_at,
-            "verification": verification,
+            "audio_url": (
+                daily_state.variant_asset_url(date, None, "episode.mp3")
+                if use_self_hosted_audio else None
+            ),
             "video_url": daily_state.variant_asset_url(date, None, "short.mp4") if has_short else None,
             "sources_url": daily_state.sources_page_url(date, None),
             "audit": dict(daily_state.ROOT_AUDIT_RECEIPT),
@@ -288,10 +300,20 @@ def build(args):
                 "script_sha256": script_sha,
                 "sources_sha256": sha256_file(os.path.join(dest, "sources.json")),
                 "neon_run_sha256": hashlib.sha256(run_bytes).hexdigest(),
-                "episode_sha256": None,
+                "episode_sha256": (
+                    sha256_file(os.path.join(dest, "episode.mp3"))
+                    if use_self_hosted_audio else None
+                ),
                 "short_sha256": sha256_file(os.path.join(dest, "short.mp4")) if has_short else None,
             },
         }
+        if not use_self_hosted_audio:
+            edition.update({
+                "episode_id": episode_id,
+                "episode_url": episode_url,
+                "verified_at": verified_at,
+                "verification": verification,
+            })
         with open(os.path.join(dest, "edition.json"), "w", encoding="utf-8") as handle:
             handle.write(json.dumps(edition, indent=2, ensure_ascii=False) + "\n")
         daily_state.load_edition(REPO, date)

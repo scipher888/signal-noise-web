@@ -692,5 +692,85 @@ class DailyNeonEditionTest(unittest.TestCase):
         self.assertTrue((self.repo.edition_dir() / "headline.txt").is_file())
 
 
+class SelfHostedAudioResumeTest(unittest.TestCase):
+    DATE = "2026-12-14"
+
+    def setUp(self):
+        self.repo = Repo()
+        (self.repo.mirror / "takeaways.json").unlink()
+        sources_path = self.repo.mirror / "sources.json"
+        sources = json.loads(sources_path.read_text(encoding="utf-8"))
+        sources["date"] = self.DATE
+        sources_path.write_text(json.dumps(sources), encoding="utf-8")
+
+    def tearDown(self):
+        self.repo.close()
+
+    def edition_dir(self):
+        return self.repo.root / "content" / "daily-state" / self.DATE
+
+    def _build(self):
+        run = mini_run(date=self.DATE, model="antigravity/gemini-4-neon")
+        (self.repo.mirror / "run.json").write_text(json.dumps(run), encoding="utf-8")
+        argv = ["build", "--date", self.DATE, "--episode-dir", str(self.repo.mirror)]
+        def no_network(url):
+            raise AssertionError("must not call Spotify for self-hosted editions")
+        with mock.patch.object(neon_edition, "REPO", str(self.repo.root)), \
+             mock.patch.object(neon_edition, "spotify_fetch", no_network):
+            return neon_edition.main(argv)
+
+    def test_build_self_hosts_audio_without_spotify_from_2026_12_14(self):
+        self.assertEqual(self._build(), 0)
+        edition_dir = self.edition_dir()
+        self.assertEqual((edition_dir / "episode.mp3").read_bytes(), MP3)
+        edition = json.loads((edition_dir / "edition.json").read_text())
+        self.assertEqual(edition["audio_url"], f"/content/daily-state/{self.DATE}/episode.mp3")
+        self.assertEqual(edition["hashes"]["episode_sha256"], sha(MP3))
+        for key in ("episode_id", "episode_url", "verified_at", "verification"):
+            self.assertNotIn(key, edition)
+        loaded = daily_state.load_edition(str(self.repo.root), self.DATE)
+        page = loaded["html"]
+        audio_tag = f'<audio controls preload="metadata" src="/content/daily-state/{self.DATE}/episode.mp3"></audio>'
+        self.assertEqual(page.count(audio_tag), 1)
+        self.assertNotIn("open.spotify.com", page)
+        self.assertNotIn("Audio on Spotify", page)
+        listing = daily_state.render_listing_html([loaded])
+        self.assertIn('<section class="ds-latest">', listing)
+        self.assertEqual(listing.count(audio_tag), 1)
+        self.assertNotIn("open.spotify.com", listing)
+
+    def test_missing_episode_mp3_refuses_self_hosted_build(self):
+        (self.repo.mirror / "episode.mp3").unlink()
+        self.assertEqual(self._build(), 1)
+        self.assertFalse(self.edition_dir().exists())
+
+    def test_self_hosted_audio_works_with_hosted_shorts(self):
+        self.assertEqual(self._build(), 0)
+        daily_mp4 = self.repo.root / "daily.mp4"
+        daily_mp4.write_bytes(MP4)
+        audit_mp4 = self.repo.root / "audit.mp4"
+        audit_mp4.write_bytes(MP4 + b"audit")
+        with mock.patch.object(neon_edition, "REPO", str(self.repo.root)):
+            self.assertEqual(neon_edition.main([
+                "set-short-url", "--date", self.DATE, "--mp4", str(daily_mp4),
+            ]), 0)
+            self.assertEqual(neon_edition.main([
+                "set-audit-short-url", "--date", self.DATE, "--mp4", str(audit_mp4),
+            ]), 0)
+        page = (self.repo.root / "daily-state" / self.DATE / "index.html").read_text(encoding="utf-8")
+        listing = (self.repo.root / "daily-state" / "index.html").read_text(encoding="utf-8")
+        audio_tag = f'<audio controls preload="metadata" src="/content/daily-state/{self.DATE}/episode.mp3"></audio>'
+        for html_doc in (page, listing):
+            self.assertEqual(html_doc.count(audio_tag), 1)
+            self.assertLess(html_doc.index(audio_tag), html_doc.index("daily-short.mp4"))
+            self.assertNotIn("open.spotify.com", html_doc)
+            self.assertNotIn("Audio on Spotify", html_doc)
+        self.assertIn('<p class="ds-links"><a href="audit/">Audit</a></p>', page)
+        self.assertIn(
+            f'<p class="ds-links"><a href="{self.DATE}/#report">Written report</a> · <a href="{self.DATE}/audit/">Audit</a></p>',
+            listing,
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
