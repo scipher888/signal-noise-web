@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-13",
+ "bundle_sha256": "a412f52eb1e461ad76880731d4943e32382052ad976907daba8d7d390f173688",
+ "sources": {
+  "primary-openai-math-github-proofs": {
+   "file": "primary-openai-math-github-proofs.txt",
+   "url": "https://news.ycombinator.com/item?id=50869920",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf] \u2014 Hacker News discussion (120 pts, 77 comments)",
+   "kind": "primary",
+   "sha256": "91ad4ea4604de44fe3265d999c257e19a87e26ae4eefe937128f759714932352"
+  },
+  "x-luminabench": {
+   "file": "x-luminabench.txt",
+   "url": "https://x.com/LuminaBench/status/2131805168446349472",
+   "title": "X post by @LuminaBench (Lumina)",
+   "kind": "x_post",
+   "sha256": "659fe4515665b13d23d9146b42f1c5e3a2f1c5a82a40d558179d17092a6b8d33"
+  },
+  "x-harshit_io777": {
+   "file": "x-harshit_io777.txt",
+   "url": "https://x.com/Harshit_io777/status/2131810967055151110",
+   "title": "X post by @Harshit_io777 (Harshit)",
+   "kind": "x_post",
+   "sha256": "261244bce8d09a650fcd6d98f4a44a9bff1cb89380bb5151ed35dffc8b3698a2"
+  },
+  "x-app0zai": {
+   "file": "x-app0zai.txt",
+   "url": "https://x.com/App0zai/status/2131841391533957497",
+   "title": "X post by @App0zai (Appozai)",
+   "kind": "x_post",
+   "sha256": "f5682b8e45086f807c7582711c55e373603a92ce55307f55087edcb88bab5bf7"
+  },
+  "primary-open-weights-trace-act-local-ai": {
+   "file": "primary-open-weights-trace-act-local-ai.txt",
+   "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+   "title": "A 1.1-trillion-parameter AI on a $499 laptop, completely offline",
+   "kind": "primary",
+   "sha256": "48053e853ee462fcdfd4790091a269e34c611a9d776529aae1b092174bb9ac73"
+  },
+  "x-gladstein": {
+   "file": "x-gladstein.txt",
+   "url": "https://x.com/gladstein/status/2131871279842255286",
+   "title": "X post by @gladstein (Alex Gladstein \ud83c\udf0b \u26a1)",
+   "kind": "x_post",
+   "sha256": "c458dc8808c4473425c342f744211d1964d0bad08157f987290c592da19180e8"
+  },
+  "x-benjaminnorton": {
+   "file": "x-benjaminnorton.txt",
+   "url": "https://x.com/BenjaminNorton/status/2131913947045573096",
+   "title": "X post by @BenjaminNorton (Ben Norton)",
+   "kind": "x_post",
+   "sha256": "692f9f70907d1252633d5aa5e55cbf9857ea4c2f29af8b7a1d6d7520be617420"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2131822602456834290",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "5ea2e77f83f65090ae921cca5b19bc8c83b06785c765522b2117b83e61575969"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-13/audit/sources/2026-12-13/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "cfd70050db399ab617b357be4a4bd16aa5ed41fd35ad7023541bb3c5cf7b625e"
+  },
+  "primary-openai-math-github": {
+   "file": "primary-openai-math-github.txt",
+   "url": "https://github.com/openai/math",
+   "title": "openai/math repository",
+   "kind": "primary",
+   "sha256": "fa74d2b47a67cf708f28064a873717f3bf92b687dc458e43c0cec3a450d0fc3b"
+  },
+  "primary-hn-abc-conjecture": {
+   "file": "primary-hn-abc-conjecture.txt",
+   "url": "https://news.ycombinator.com/item?id=50867875",
+   "title": "The abc conjecture [pdf] \u2014 Hacker News discussion (576 pts, 534 comments)",
+   "kind": "primary",
+   "sha256": "f28b26e4ad01468de4129c8a5f28d2d0256edcbd6c6e0549a2af68d348fab358"
+  },
+  "primary-impidev-trace-act": {
+   "file": "primary-impidev-trace-act.txt",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.",
+   "kind": "primary",
+   "sha256": "6bcb8d9ce265e28786906bb574999dad1c93f479f3a474086d6a69b60dd94fd9"
+  }
+ }
+}

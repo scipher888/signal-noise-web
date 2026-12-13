@@ -1,0 +1,10 @@
+STORY: OpenAI publishes 748 math manuscripts and partial Lean 4 proofs on GitHub, sparking legibility and verification debate
+verification_status: company_reported
+framing (OpenAI (GitHub)): Self-published raw research manuscripts and partial Lean formalizations from an unnamed internal OpenAI model; not peer-reviewed or independently verified by the mathematics community.
+framing (Hacker News): Public developer and mathematics community discussion thread; individual comments reflect unverified participant assessments.
+framing (Hacker News): Public community discussion thread weighing machine-generated proofs against mathematical understanding; individual comments are not peer review.
+
+STORY: Open-weight advocates push back on TRACE Act registration rules as a 1.1T model runs offline on a $499 laptop
+verification_status: author_reported
+framing (Artem (Substack)): Author-reported investigative analysis citing FEC campaign filings, Hugging Face reports, and the Dec 9 TRACE Act draft; policy motives remain contested commentary.
+framing (The Burritt Center): Author-reported engineering brief using a proprietary streaming inference engine; measured locally on consumer hardware, not independently replicated.

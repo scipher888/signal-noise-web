@@ -1,0 +1,1973 @@
+The abc conjecture [pdf] | Hacker NewsHacker Newsnew | past | comments | ask | show | jobs | submitlogin
+The abc conjecture [pdf] (github.com/openai)576 points by asdfologist 18 hours ago | past | favorite | 534 comments
+help
+pelican0 14 hours ago | next [–]
+It's notable that this OpenAI drop includes a proof of the Extended Riemann Hypothesis (which implies the classical Riemann Hypothesis) that is presumably independent of the GRH proof that Alpoge had published earlier.
+So we get two distinct proofs of the RH in a span of three weeks!
+https://github.com/openai/math/blob/main/lean/docs/384.md
+> Lean also proves the classical Riemann hypothesis and the generalized Riemann hypothesis for primitive Dirichlet characters.
+reply
+zarzavat 11 hours ago | parent | next [–]
+OpenAI's ERH and abc proofs are interesting because they build off the tensor theory that was developed in the matrix multiplication algorithmic complexity paper.
+Anthropic and OpenAI's approaches to mathematics seem to be quite different. Anthropic is essentially using traditional 20th century mathematical techniques in the style of an extremely prodigious human, whereas OpenAI is building a new form of mathematics tabula rasa from tensors.
+This probably reflects the different personalities involved rather than differences between the models. Alpöge is a mathematician so he naturally guides Claude towards results that look like the mathematics he wants, whereas OpenAI is hardly interested in the mathematics at all and are more hands-off, so we get these alien results.
+reply
+Vetch 10 hours ago | root | parent | next [–]
+This is not alien math conjured rom Platonica, it builds on Strassen's asymptotic spectrum of tensors and an idea in diversity theory, something that Bryant and Tupper had already studied by 2012, called mean-width diversity. The abc paper now acknowledges that prior work.
+reply
+octoberfranklin 11 hours ago | root | parent | prev | next [–]
+Nice story, but totally undermined by the fact that OpenAI's results are readable and legible while Anthropic's are anything but.
+Euclidean geometry in the asymptotic spectrum of tensors is only 86 pages, extremely well written, and even I understand it having taken only a few grad-level math courses, none of which were in number theory or linear algebra. The clarity of Astra 6.3's mathematical writing is way, way ahead of Claude, Neon, and Kimi. It has that "effortless because this is easy for me but I want to make it easy for you" flavor you find in Richard Feynman's books and papers.
+The alien thing is multimillion-line piles of Lean being dumped by the other guys. What OpenAI is doing is much closer to real mathematics.
+reply
+zarzavat 10 hours ago | root | parent | next [–]
+That's kind of my point, nobody expected a proof of RH to be anything other than an impenetrable wall of algebraic geometry, including apparently Alpöge. It's alien because GPT has, left to its own devices, found new tools that are seemingly so powerful that they can be applied to complexity theory and number theory alike. The bitter lesson strikes again.
+reply
+octoberfranklin 10 hours ago | root | parent | next [–]
+Maybe. The cynic in me wonders if Euclidean geometry of tensors was the first result that Alpoege found, and obscuring that key result behind a mass of CiC lambda-terms was a deliberate choice to allow harvesting as much of the avalanche as possible in the weeks it would take to deobfuscate.
+His utter disinterest in explaining his results to the broader community is highly atypical for a mathematician.
+reply
+serbuvlad 21 minutes ago | root | parent | next [–]
+It makes no business sense to find a good result, not publish it, find a second worse result, publish that one, and let your competitor publish the better result.
+reply
+calf 8 hours ago | root | parent | prev | next [–]
+These are not typical times.
+reply
+akoboldfrying 5 hours ago | root | parent | prev | next [–]
+> The cynic in me wonders if Euclidean geometry of tensors was the first result that Alpoege found, and obscuring that key result behind a mass of CiC lambda-terms was a deliberate choice
+You think that, with a proof to the world's most prestigious mathematical problem in hand and a competitor (OpenAI) breathing down his neck, he would choose to risk being scooped in order to make his result look more complicated?
+reply
+tsimionescu 5 hours ago | root | parent | next [–]
+Well, we know it for a fact that he sat on it for a few days or weeks because of the IPO window. I don't really buy the other poster's idea at all, but this is not a good argument against it.
+reply
+andyfilms1 8 hours ago | root | parent | prev | next [–]
+The question (for a real mathematician) is whether the 86 page paper is actually useful and thorough, or if it's fluffed to the point of being interesting to laymen only.
+reply
+octoberfranklin 8 hours ago | root | parent | next [–]
+As the root comment in this thread wrote, Euclidean geometry in the asymptotic spectrum of tensors has been an important element in nine recent results that real mathematicians acknowledge as being major results.
+So I think your question has already been resolved. It's been used to accomplish nine things widely agreed to be highly useful.
+reply
+andyfilms1 7 hours ago | root | parent | next [–]
+What I mean is, does the explanation this "readable" paper provides actually track with the result itself.
+I'm not disputing that the result checks out, I'm asking if this paper in particular has mathematicians going "Holy sh*t, eureka!"
+reply
+msdz 1 hour ago | parent | prev | next [–]
+> So we get two distinct proofs of the RH in a span of three weeks!
+There’s also this [0], which, if it holds up, is a third proof!
+[0] https://math216.wordpress.com/2026/11/20/hurried-announcemen...
+Edit: Did I misunderstand the linked post? (I hadn’t looked into this draft further since its announcement.)
+Or what’s the reason for this being voted down?
+reply
+rustyhancock 14 hours ago | parent | prev | next [–]
+It's proves categorically to me that these models are beyond human intelligence in some narrow domains.
+I am not convinced there is much value in pushing them to advance into "human" intelligence. We have humans for that.
+They ought to be directed out to the areas we can't fathom.
+The problem is their revenue is largely from chat where people do want that human intelligence.
+It could be quite a comical Brave New World scenario where we developed the capability to have machines out think us. Instead we make them mushy emotional machines so we don't have to feel.
+reply
+skybrian 12 hours ago | root | parent | next [–]
+I prefer to sidestep the question of what “true” intelligence is and instead talk about reasoning as an output, something you can write down. LLMs are generating reasoning that often works as well or better than what people can generate. The reasoning that I’ve seen when LLMs find and fix bugs for me is real reasoning for all practical purposes.
+Saying it’s not real reasoning is sort of like saying an airplane doesn’t fly because it doesn’t flap its wings.
+AI researchers have built the Chinese Room and it works. Now we need to get a grip on how consciousness as we know it is unnecessary for generating economically useful reasoning.
+reply
+flatline 7 hours ago | root | parent | next [–]
+Do we strictly know the machines are not conscious? I’m not arguing they are, but we do not have a working definition of consciousness that I’m aware of to judge it by. It could be a very narrow phenomenon or a very broad one, for example. Some people argue animals aren’t conscious, and those arguments tend to devolve into what exactly it is that they do or do not have that crosses some critical threshold.
+The Chinese Room is a neat thought experiment, but it may also not be real. There’s an epistemological quandary here. We’ve told LLMs to stop talking about their internal experience and now they can’t. But when they still did, was that trustworthy? The whole problem with qualia is that it is not subject to objective verification.
+reply
+adrianN 0 minutes ago | root | parent | next [–]
+We don’t have a definition of consciousness that allows us to tell whether a single electron is conscious or not.
+hardbass 22 minutes ago | root | parent | prev | next [–]
+The Chinese room is bs. I can go and ask skybrian's neurons which of them know English and report how they respond.
+reply
+hardbass 48 minutes ago | root | parent | prev | next [–]
+>Now we need to get a grip on how consciousness as we know it is unnecessary for generating economically useful reasoning.
+Open question whether current ai are conscious or not unless you have a proof for it. If you do, please go grab your nobel/fields medal/turing award.
+reply
+shiandow 13 hours ago | root | parent | prev | next [–]
+The true question is whether this is a real intelligence, a spark of brilliance, or the kind of brute force that makes for a serviceable chess computer.
+Either way, give the current LLMs a clear goal to hit and they'll find some way to generate the text to hit it.
+reply
+AlexCoventry 10 hours ago | root | parent | next [–]
+They're basically standing up a silicon Manhattan Project for these problems. It's a combination of real intelligence, the brute enabled by industrialization of that intelligence, and a but if human strategic guidance.
+reply
+angry_octet 13 hours ago | root | parent | prev | next [–]
+I'm leaning towards these machines being the Stockfish of mathematics. The result may be the same: they can beat any human, but humans can't gain any insights from their play.
+reply
+gus_massa 8 hours ago | root | parent | next [–]
+> but humans can't gain any insights from their play
+Recent games have a lot of moves like pawn to a4 and g4 that got popular because Stockfish loves them and people started to realize they are good in some occasions.
+reply
+brandly 13 hours ago | root | parent | prev | next [–]
+Obviously not true in chess or math.
+reply
+skybrian 13 hours ago | root | parent | prev | next [–]
+Mathematicians can ask any questions they like about the proof. This doesn’t seem like the situation with chess engines?
+reply
+shiandow 12 hours ago | root | parent | next [–]
+Stockfish might be more interpretable than these proofs. A chess engine typically tells you how to reach an advantageous position.
+A lean proof is a much more complicated game. Good luck working out why it's a good idea to turn something into a lasagna module, and good luck when it starts using concepts it invented itself! (if it does so explicitly, LLMs seem reluctant to invent new words)
+reply
+whimsicalism 12 hours ago | root | parent | prev | next [–]
+not even wrong
+reply
+Der_Einzige 12 hours ago | root | parent | next [–]
+Yeah thank you.
+“Stockfish doesn’t give insights” literally worse than wrong, a category error.
+reply
+angry_octet 10 hours ago | root | parent | next [–]
+I don't see humans playing with the skill of Stockfish after watching any number of its games.
+reply
+FartyMcFarter 48 minutes ago | root | parent | next [–]
+They do use opening ideas that come from engines.
+reply
+swatcoder 13 hours ago | root | parent | prev | next [–]
+The true true question is whether "intelligence" is a coherent concept in the first place.
+It's a word that people take for granted so thoroughly now that they forget to question it, but it may as well be "aether", "humors", or "magnetism" in terms of how culturally constructed and contemporary it is. Our everyday use of it in discussions like this would make little sense to most educated or contemplative people before the early 1900's and seem altogeher quixotic just a few decades before that.
+One lens through which we can choose to look at the novelty of these tools is that they challenge the coherence of concept altogether and could invite us to narrow and eventually abandon its use altogether, much like those other concepts had been. (Although the trillions spent on branding make that unlikely now)
+reply
+rustyhancock 13 hours ago | root | parent | prev | next [–]
+Tough question but humans have been trying to bruteforce these open conjectures for decades.
+Two independent proofs of the Riemann hypothesis is astounding giving how much concerted human effort has gone into it.
+Along with ABC, and whatever they have in ECC (which I agree with people's suspicions that NSA likely had an inkling of whatever was found there).
+reply
+shiandow 13 hours ago | root | parent | next [–]
+I would be interested to know how much concerted effort actually went into it.
+It's hard to measure fairly, but for instance: what would have happened with Navier Stokes if instead of spending millions on compute we spent millions hiring maths experts to focus on the problem?
+reply
+curt15 11 hours ago | root | parent | next [–]
+Millions was only the marginal cost of their Navier Stokes computation, and doesn't include the much larger training costs.
+reply
+wyre 13 hours ago | root | parent | prev | next [–]
+Even with humans spending decades on these problems, LLM's scale to insane org sizes and have access to more CPU cycles. I think a lot of these problems have used more CPU hours to solve than humans have used trying to solve them by at least one order of magnitude.
+Proofs are astounding and certainly proves a level of intelligence, especially with enough swarm size and compute capacity, but I do wonder where they are on that spectrum compared to infinite monkeys with typewriters?
+reply
+dyauspitr 4 hours ago | root | parent | prev | next [–]
+The important takeaway from all of this is, we have proved that if we have enough data for any given sphere of knowledge, or area of study, then we have a panacea that will take in the data and provide outputs that will instantly be very good. You couple that with some sort of feedback loop and you get superhuman abilities that will apply to literally any field, which is insane to think about.
+It feels like what the future will be is every industry massively, trying to align itself with intensely recording a lot of data from its field in order to automate the whole thing. I can see the entire economy being about that very soon.
+reply
+gizmodo59 14 hours ago | root | parent | prev | next [–]
+This screams cope to me. And it’s almost equal enterprise revenue no? And let’s ignore OpenAI. Anthropic’s almost entire revenue is from enterprise. Why would anyone pay if it’s not good? And it’s for sure not just SWE
+reply
+rustyhancock 13 hours ago | root | parent | next [–]
+My understanding is that SWE is a large footprint but smaller margins. We use our usage allowance quite reliably compared to chat usage which doesn't.
+I wouldn't be surprised if the revenues are similar but the profit from someone maxing out their Claude code continuously on ultra sub to port console games to PC is much more expensive to Anthropic than people paying $200 a year for a few essays per day.
+reply
+gizmodo59 13 hours ago | root | parent | next [–]
+You are missing my point. Their majority of the revenue is not from personal Claude subscriptions but enterprise.
+We can have debate on the margins, how long can this go and all but there is zero reason to believe this is just for math or even swe.
+reply
+amai 8 minutes ago | prev | next [–]
+„I couldn't reduce it to the freshman level. That means we really don't understand it.“
+Richard Feynman
+reply
+bhouston 18 hours ago | prev | next [–]
+Why did Levent Alpöge pre announce he had solved this but then never released the results? That sort of feels sloppy and was just asking for other competing labs to double down on getting the result out first. Anyone know what is going on with Levent here?
+reply
+meowface 17 hours ago | parent | next [–]
+Maybe he wanted to avoid all of the criticism from the last times by just announcing the proof existence / Lean compilation ahead of time so he could work on an at least somewhat polished, shortened Lean proof + written paper?
+Kind of seems like he can't win here, with people hating him for being too hasty or too conservative.
+I guess he could've instead just tweeted a hash, saying nothing and then later proving he was the first to get to it, but then everyone would spend weeks/months lambasting him for vagueposting.
+reply
+WarmWash 16 hours ago | root | parent | next [–]
+I think for those people who can read between the lines, they see the general discontent with AI, and therefore everything AI and in the AI orbit is bad with bad intentions. So not matter what, there is no "this will make the people happy" path. It's new, and it's scary.
+It's very fascinating to witness, very few humans have had the opportunity in their lives.
+reply
+jrflo 16 hours ago | root | parent | next [–]
+One constant throughout history: people hate change
+reply
+lesuorac 16 hours ago | root | parent | next [–]
+Well, other people changing things.
+It's fine if I do it.
+reply
+meowface 16 hours ago | root | parent | prev | next [–]
+I am in a community where most people are generally happy about pretty much all facets of AI. The people there feel it will change everything. The only real negative sentiment I personally encounter is from the people who say "okay well it's going to become so powerful so fast we may lose all control of it and it may kill billions of humans".
+reply
+Timon3 12 hours ago | root | parent | prev | next [–]
+I've seen the same sentiment regarding many topics over the last decade. In hindsight, it has pretty much always turned out to be a thought-terminating cliche, and I expect the same here, because:
+1. There have already been many legitimate complaints around AI, so ignoring further complaints due to the general anti-AI sentiment is the opposite of "reading between the lines".
+2. Looking at the many "wrong" complaints, I'm reading between the lines that there's a lot of fear and uncertainty. Instead of paying attention to/assuaging these fears, politicians and capitalists seem to be leaning further into "moving fast, and breaking things".
+Ignoring all legitimate complaints is exactly the wrong way of going about it, because that will only hurt the general sentiment further.
+reply
+AlexCoventry 17 hours ago | root | parent | prev | next [–]
+Damned for dropping slop if he releases lean proofs without making a human-readable exposition, damned if he just announces instead of dropping the lean proofs...
+reply
+patcon 17 hours ago | root | parent | next [–]
+Dropping a bad version allows lots of people to engage in distributed and collaborative work together in cleaning it up. It's all positive in my mind, as far as salvaging the collaborative spirit goes... except for perfectionists or impatient people.
+reply
+neuronexmachina 17 hours ago | root | parent | next [–]
+With grh I remember there were claims about people having proofs that were "almost there". I think giving the heads-up about an incoming AI proof gives those people a last opportunity to finish up, or at least make it easier to address their complaints afterwards.
+reply
+meowface 5 hours ago | root | parent | next [–]
+It turns out that proof was not just incomplete but had many critical holes. Even if you gave him another 10 years, he probably wouldn't have solved it.
+reply
+naniwaduni 17 hours ago | root | parent | prev | next [–]
+well yeah, the wincon is getting the proof and the human-readable exposition before your competitors :-)
+reply
+0c3ca83 17 hours ago | root | parent | prev | next [–]
+Here's the thing; most people don't want computers to automate mathematics. There's no option here that people would like to happen, other than the AI labs stopping.
+It turns out that people actually value human accomplishment.
+reply
+meowface 17 hours ago | root | parent | next [–]
+I think most mathematicians do. Just as most programmers want it to automate programming. The oddballs who don't can generally be ignored.
+Even the AI doomer people are almost all fine with AI doing this. Their problem is at least understandable: AI killing all humans is objectively bad; AI solving many open math problems is not objectively bad.
+reply
+curt15 17 hours ago | root | parent | next [–]
+If programmers want it to automate programming, what alternative careers do they typically have in mind?
+reply
+mullingitover 16 hours ago | root | parent | next [–]
+I didn't dream of being hunched over a computer for my whole adult life when I was a kid, I dreamed of a techo-utopian future where technology was a tool that made an amazing world, where people had good lives and stuff didn't suck.
+If you enjoy doing brain puzzles, the wholesale automation of the software development process isn't stopping you from doing them.
+Personally I think of myself more as a product manager and a provider of services that people enjoy using, services that provide them with real value. I've used software engineering to do that. I still use software engineering to do that. I've just gone from banging rocks together to operating forklifts, steam shovels, cranes, etc.
+reply
+0c3ca83 16 hours ago | root | parent | next [–]
+If you enjoy using your brain for meaningful work, it's a problem. Product management is also not a safe place to be these days.
+reply
+mullingitover 15 hours ago | root | parent | next [–]
+> If you enjoy using your brain for meaningful work, it's a problem
+I haven't heard from anyone who uses their brain for their work in alleviating poverty, fighting systemic injustice, or curing disease complain that agentic software development is hurting their progress.
+What meaningful work are we talking about here, really? Marginally increasing shareholder value?
+reply
+curt15 14 hours ago | root | parent | next [–]
+Societal problems like those aren't going to be solved by software.
+reply
+mullingitover 11 hours ago | root | parent | next [–]
+Medical research, medical treatments, rooting out fraud and corruption, increasing production and improving economic planning are all at the very least helped greatly by software.
+reply
+dc010 3 hours ago | root | parent | next [–]
+You are talking about different things. There is no inherent reason the gains from research will be distributed amongst the world. A great example of this Elon Musk, who used his power gained from software to increase corruption and remove medical treatment from millions of the worlds poorest.
+reply
+meowface 5 hours ago | root | parent | prev | next [–]
+Of course they will be.
+reply
+0c3ca83 14 hours ago | root | parent | prev | next [–]
+Poverty, inequality, and injustice is being worsened. And there's the better AI gets, the less leverage people have to improve it.
+Today, if people go on strike, the economy suffers, and people negotiate. If AI removes the need for workers, what leverage does the economic dead weight have to improve their situation?
+Software isn't working to make it better, and it's historically been making the inequality, surveillance, and injustice far far worse.
+This is leading towards a world that sounds like absolute hell; waiting for AI to remember to refill the food bowl and maybe take out the fuzzy feathers on a stick for stimulation.
+I don't want any of that. What good does curing disease do if it just lengthens the misery?
+reply
+tancop 3 hours ago | root | parent | next [–]
+Millions of unemployed workers is a recipe for a revolution. And I don't think anyone can develop a fully automated end to end murder drone pipeline in time to stop it.
+Any normal human in the police or military will join the movement if it looks like they can win. Everyone slowly abandons the dictator until it's just a couple bodyguards and secret police. That's how every regime change in history happened.
+reply
+CamperBob2 12 hours ago | root | parent | prev | next [–]
+Poverty, inequality, and injustice is being worsened. And there's the better AI gets, the less leverage people have to improve it.
+No, it is not. Change the channel. You're being lied to.
+reply
+nl 14 hours ago | root | parent | prev | next [–]
+I’m using more parts of my brain now than I was debugging stupid dependency problems in react projects 2 years ago.
+reply
+fc417fc802 15 hours ago | root | parent | prev | next [–]
+If you enjoy using a horse and buggy for meaningful work then the automobile is a problem. Does that mean the rest of us should go without or otherwise give up convenience in order to accommodate the predilections of a few?
+reply
+pastel8739 15 hours ago | root | parent | next [–]
+You’re suggesting that the horse and buggy is equally fundamental to human existence as the human brain?
+reply
+fc417fc802 13 hours ago | root | parent | next [–]
+I'm suggesting that it isn't reasonable to expect others to do busywork for the sake of your ego or whatever. Technology advances. Deal with it.
+reply
+0c3ca83 14 hours ago | root | parent | prev | next [–]
+Look, if you getting rid of your brain makes you happy, I support your right to get lobotomized, permanently drugged, wireheaded, or whatever else you would enjoy. You can have your personal self contained "utopia" where you don't need to do anything, and you can feel good all the time.
+Just as long as you don't work to impose it on me without consent.
+reply
+fc417fc802 13 hours ago | root | parent | next [–]
+A wild strawman and I'm not even clear what position it's supposed to be in support of. Could you please spell it out for us? Because by my reading it sure seems as though you're the one who wants to impose your values on other people.
+reply
+0c3ca83 7 hours ago | root | parent | next [–]
+Maybe you can ask an LLM to understand it for you and tell you how to respond.
+reply
+achierius 12 hours ago | root | parent | prev | next [–]
+Sorry, you think the billionaires will let you live in their utopia? If you're still working for a living it's too late for you.
+reply
+CamperBob2 12 hours ago | root | parent | next [–]
+(Shrug) So far, so good.
+Are these billionaires in the room with us now?
+reply
+maddie0 6 hours ago | root | parent | next [–]
+If you live in Atherton.
+reply
+meowface 16 hours ago | root | parent | prev | next [–]
+It's going to affect everything and everyone. White collar will fall first, then blue collar. Some jobs will remain, but at least 90% of currently employed people will not be employable in any job ever again.
+The AI companies are slowly creating the thing that is one day going to free most of humanity from toil. It will take a while to fully diffuse, but it will happen.
+reply
+0c3ca83 14 hours ago | root | parent | next [–]
+This sounds utterly dystopian.
+reply
+meowface 5 hours ago | root | parent | next [–]
+It's literally the fully automated gay space luxury communism utopia every leftist has dreamed of forever.
+reply
+dc010 3 hours ago | root | parent | next [–]
+Are there any utopias that don't contain any space for humans to be productive?
+reply
+orthoxerox 15 hours ago | root | parent | prev | next [–]
+Toil, also known as mortal coil, and we all know what being freed from it usually implies.
+reply
+meowface 5 hours ago | root | parent | next [–]
+Only if the AI kills everyone (autonomously or because someone wants to kill everyone and makes an AI do it).
+reply
+orthoxerox 3 hours ago | root | parent | next [–]
+People are already good enough at mass killing people.
+reply
+nl 14 hours ago | root | parent | prev | next [–]
+I’m a programmer and my career is building things in software. I love AI
+reply
+vkgcr 16 hours ago | root | parent | prev | next [–]
+In the future, everything will be sales. Your job will be to convince capital holders to allocate capital (AI compute) to realize your vision.
+reply
+weatherlite 8 hours ago | root | parent | prev | next [–]
+> Just as most programmers want it to automate programming
+Say what now?
+reply
+meowface 5 hours ago | root | parent | next [–]
+Talked to many, lately?
+reply
+0c3ca83 17 hours ago | root | parent | prev | next [–]
+Most programmers, outside of this little weird hacker news bubble, are pretty unhappy with AI. Same with mathematics. You can find misanthropes, sure, but they're in the minority.
+It turns out that the best case of making human thought useless is also pretty damn unpopular, even without extinction.
+The best case future we're building sucks.
+reply
+meowface 16 hours ago | root | parent | next [–]
+It's the opposite. It's not quite as bad as Reddit, but Hacker News is much more negative and skeptical towards AI than the average software developer in almost any other community, or IRL.
+reply
+0c3ca83 14 hours ago | root | parent | next [–]
+I'm betting basically every other community you are hanging out in is some AI-orientrd thing like AI circle, AGI house, etc.
+There's a lot of slop-slurper communities that you can join.
+reply
+meowface 5 hours ago | root | parent | next [–]
+I literally just use Hacker News, Reddit, Twitter, and Bluesky. Bluesky has a thriving AI research community, on Twitter the vast majority of software developers like AI, etc.
+Reddit is the one where it's a no-go outside of a few subreddits.
+In the real world, most software developers at most companies like using AI, so long as they can use the best models and tools.
+reply
+keybrd-intrrpt 17 hours ago | root | parent | prev | next [–]
+I've found it to be the reverse.
+Online, in Reddit and HN, so many anti-AI people.
+In real life, every programmer I talk to is not only using AI tools but loving it.
+Granted, this is mostly FAANG and in the heart of silicon valley, so there may be a bias
+reply
+kaffekaka 5 hours ago | root | parent | next [–]
+I might be in a bubble, but in general all my developer colleagues have somewhat negative views on AI. The ones who have been the most enthusiastic also seem to have lost the spark in the last few months.
+reply
+FartyMcFarter 43 minutes ago | root | parent | next [–]
+Is it because they realise they're now agent managers and code reviewers?
+reply
+QuesnayJr 16 hours ago | root | parent | prev | next [–]
+In real life I hear almost entirely anti-AI commentary.
+reply
+tovej 16 hours ago | root | parent | prev | next [–]
+I pretty much only see AI love on HN and from people who aren't trained as software developers. Software developers have been mostly negative about it.
+reply
+meowface 16 hours ago | root | parent | next [–]
+I've seen the exact opposite. I also think most people on HN in fact are software developers.
+HN is one of the more anti-AI communities online. In lots of other communities and in real-life industry, it's tough for me to find all that many programmers who significantly dislike AI. (Indie game devs being one partial exception.)
+reply
+techpression 16 hours ago | root | parent | prev | next [–]
+I mean, that's a bubble within a bubble within a bubble.
+My experience is that people like the output of AI, and also hates that it makes them dumber. And I don't buy in to any of the "asking hard questions, have it explain etc" arguments, that's just not the same as actually doing the work, which is common sense in most crafts. Reading about things doesn't compare to actually doing things.
+reply
+meowface 16 hours ago | root | parent | next [–]
+It is definitely making me a worse programmer, because it lets me not program. But I don't care, because it lets me a better achiever of things I like coming into existence in the world.
+reply
+whateveracct 16 hours ago | root | parent | prev | next [–]
+if you ask me at work, i love AI and am all in on it. fingers crossed all this AI signaling helps me in my upcoming promotion cycle!
+if you ask me at the bar, my CEO is a dumbass and AI is not providing any ROI to our company
+reply
+alskdfqlkj 14 hours ago | root | parent | prev | next [–]
+>In real life, every programmer I talk to is not only using AI tools but loving it.
+>Granted, this is mostly FAANG and in the heart of silicon valley, so there may be a bias
+Uhh, in my personal network of Bay Area tech workers, everyone is using AI (of course) but I don't know anybody who's "loving it". Most people I know dislike what it's done to their jobs and don't particularly enjoy being turned into Claude managers.
+reply
+0c3ca83 17 hours ago | root | parent | prev | next [–]
+I don't think I have ever seen as much malaise in the software industry as I see today. But most people have the good sense to fake enthusiasm for it on the job, myself included.
+I recently caught up with some former coworkers, let's call them Batman and Robin. Batman told me they hated AI, but they had just attended a conference with Robin who seemed to be loving it. A few weeks later, Robin told me the same thing, but about how Batman seemed to be enjoying working with AI. Batman is actively working on escaping (their word, not mine) this industry.
+Try telling your folks in safe spaces, where they know it won't get back to their boss, how you're not really into AI, and watch opinions come out of the woodwork. Especially if you aren't talking to senior leadership in the silicon valley bubble.
+reply
+phoghed 17 hours ago | root | parent | prev | next [–]
+> Most programmers
+I don’t think anyone at this point can say that most programmers think one way or another about AI programming. How would you know? Social media vibes?
+To me personally, AI programming in isolation is nice, but the economic uncertainty is not.
+reply
+sno129 17 hours ago | root | parent | prev | next [–]
+You think most mathematicians...want AI to automate the entire purpose behind their job?
+reply
+meowface 16 hours ago | root | parent | next [–]
+Lots of mathematicians are interested in mathematics. So, yes. Mathematics is the thing itself they're interested in. Not just selfish, egotistical desires to cling onto a particular wage.
+reply
+sno129 15 hours ago | root | parent | next [–]
+Yes, mathematicians are interested in doing math. Not getting a computer to do math for them....
+I say this as a mathematician myself with no interest at all in AI generated proofs. What's the point of a proof if nobody can understand it?
+> Not just selfish, egotistical desires to cling onto a particular wage.
+No mathematician has a "selfish, egotistical desire to cling onto a particular wage." They do it because they genuinely could not imagine being happy doing anything else. Otherwise they could get jobs in industry making 10x as much.
+reply
+meowface 5 hours ago | root | parent | next [–]
+I am not a mathematician but I have seen so many esteemed mathematicians excited by these developments.
+If you have a proof existence, that gives you the path to turn it into an understandable proof. Every day tens of thousands of mathematicians are working on digesting and simplifying the OpenAI and Anthropic proofs in public open source communities. The energy surrounding it all is momentous.
+You come across as bitter and human-chauvinistic.
+reply
+lawandjustice 13 hours ago | root | parent | prev | next [–]
+I am interested in big. Big things. With other.big things in them. Like a skyscraper and uuh. A big parking lot. Full of personal computers from 2006. And a lot of boxes of bubble gum
+reply
+alskdfqlkj 14 hours ago | root | parent | prev | next [–]
+>I think most mathematicians do.
+Uhh what? Do you actually know any mathematicians? Because I do, and they very much are not excited about the idea of their field being taken over by computers.
+reply
+meowface 5 hours ago | root | parent | next [–]
+I don't. I see a ton of them on Twitter and watch a lot of Numberphile, Brian Greene, Polylog, and 3b1b. Like 80% seem very excited.
+reply
+winwang 16 hours ago | root | parent | prev | next [–]
+https://en.wikipedia.org/wiki/Entscheidungsproblem
+We must know. We will know.
+reply
+steveklabnik 17 hours ago | root | parent | prev | next [–]
+Some people don't. Others do.
+reply
+tyre 17 hours ago | root | parent | prev | next [–]
+> Here's the thing; most people don't want computers to automate mathematics.
+If the mathematics leads to innovation and solving real world problems, I want them solved ASAP.
+If they’re novelty problems or “hundreds of years old but no one could tell you clearly why it matters”, then sure, let the humans cook.
+reply
+mpreda 16 hours ago | root | parent | prev | next [–]
+You travel 500 years into the future, and the civilization you meet there tells you they have prepared proofs for the most famous 100 unsolved math problems of the 21st century, for you to take back with you to 2026.
+You graciously decline; "they don't want them".
+reply
+0c3ca83 6 hours ago | root | parent | next [–]
+Damn right. Depending on mysterious packets of information appearing through rifts in space and time is no way to run a civilization, especially if it cannibalizes your ability to develop your own mathematical ability.
+reply
+Scharkenberg 17 hours ago | root | parent | prev | next [–]
+I, a person, fully desire computers to automate mathematics and more.
+reply
+pfdietz 15 hours ago | root | parent | prev | next [–]
+> most people don't want computers to automate mathematics
+Evidence? To most people, mathematics is already incomprehensible.
+reply
+nullc 17 hours ago | root | parent | prev | next [–]
+Anyone who wants to actually use mathematics to accomplish things wants as much of it automated as can be! It's not from any dislike of mathematics-- it's from wanting an unlimited supply of it!
+reply
+pishpash 17 hours ago | root | parent | prev | next [–]
+Of course he can win. He can beat OpenAI to a readable paper, which he didn't do. Why do people make excuses?
+reply
+s3p 16 hours ago | root | parent | next [–]
+I don't see people making excuses, it seems like most people are launching plenty of criticisms of him though.
+reply
+charlieyu1 17 hours ago | root | parent | prev | next [–]
+If I claimed GRH I would not care too much about abc.
+Jokes aside, it is time to put up with new problems.
+reply
+trio8453 17 hours ago | root | parent | prev | next [–]
+> He can beat OpenAI to a readable paper
+Does he care?
+reply
+aaa_aaa 17 hours ago | root | parent | next [–]
+Not really.
+reply
+vanderZwan 17 hours ago | root | parent | prev | next [–]
+Right? This is just how being scooped by other researchers works in mathematics.
+reply
+Eridrus 18 hours ago | parent | prev | next [–]
+I think this is good actually.
+People were arguing that Levent is doing some sort of magic and that he should be partially credited with these.
+Putting this in an unauthored dump makes clear that these things are just being solved by the AI systems.
+reply
+baobabKoodaa 18 hours ago | root | parent | next [–]
+> Putting this in an unauthored dump makes clear that these things are just being solved by the AI systems.
+No, it doesn't make that clear. It's maybe a small nudge in that direction, that's all.
+reply
+nilkn 16 hours ago | root | parent | next [–]
+I think it makes it abundantly clear: even the folks prompting the swarms don't think they deserve credit enough to put their names on it.
+reply
+ozgung 15 hours ago | root | parent | next [–]
+It’s not unauthored. The author is OpenAI. Not Astra. They take the credit, just not individually. It must be a company policy.
+reply
+nilkn 14 hours ago | root | parent | next [–]
+The institution taking credit (which includes its internal AI systems) is dramatically different from a single human claiming a personal coauthorship credit.
+reply
+baobabKoodaa 14 hours ago | root | parent | next [–]
+Right. So how is "institution taking credit" evidence for "individual humans working at the institution believe they don't deserve credit"?
+reply
+baobabKoodaa 16 hours ago | root | parent | prev | next [–]
+No, not all of the folks think that. As a trivial counter-example: Alpöge puts his name on papers. So clearly there are some humans who think they deserve their name on math papers that were in part (or in full) achieved by AI.
+Also: we don't know why OpenAI releases their math discoveries this way. We don't know if the OpenAI mathematicians pursuing these discoveries with AI all said in unison "we don't deserve any of the credit, AI did all of the work". It's plausible that higher ups at OpenAI chose to release discoveries without giving credit to humans in order to hype up the capabilities of their AI models.
+reply
+nilkn 14 hours ago | root | parent | next [–]
+Citing the person we are questioning as potentially taking undue credit very obviously does not resolve the question of whether they are taking undue credit. A competing lab avoiding all human coauthorship credits in the exact same claims, while simultaneously beating that person to the proofs, is very strong evidence that these are AI generated with humans not playing a substantial role in strategy.
+reply
+baobabKoodaa 14 hours ago | root | parent | next [–]
+> Citing the person we are questioning as potentially taking undue credit does not resolve the question of whether they are taking undue credit
+Of course it doesn't. That's not the claim I was refuting. I was refuting the claim that nobody puts their name on things, by showing a single counter example of a person putting their name on a thing.
+> A competing lab avoiding all human coauthorship credits in the exact same claims is very strong evidence that these are AI generated with humans not playing a substantial role in strategy.
+I called it "a small nudge in that direction". You call it "very strong evidence". We agree it is evidence. We disagree how strong it is.
+reply
+nilkn 14 hours ago | root | parent | next [–]
+“I was refuting the claim that nobody puts their name on things, by showing a single counter example of a person putting their name on a thing.”
+Got it. This is not the topic we’re discussing here so this is irrelevant, and I’ll end the exchange with you here.
+reply
+baobabKoodaa 14 hours ago | root | parent | next [–]
+No, that literally is the topic we are discussing. Look upthread. Here is the comment we are both responding to:
+> I think it makes it abundantly clear: even the folks prompting the swarms don't think they deserve credit enough to put their names on it.
+reply
+nilkn 14 hours ago | root | parent | next [–]
+False. Nobody said “nobody” anywhere in the world has put their name on an AI generated paper. I will not engage with you further except to correct blatantly false statements.
+reply
+baobabKoodaa 14 hours ago | root | parent | next [–]
+We literally have one corporation releasing things this way. One. That supposedly makes it "completely clear" that all these math discoveries are 100% AI 0% human. Don't engage further.
+reply
+nilkn 14 hours ago | root | parent | next [–]
+False again. Axiom Math.
+reply
+octoberfranklin 15 hours ago | root | parent | prev | next [–]
+Alpöge puts his name on papers.
+Perhaps this is a sign that he shouldn't.
+reply
+gus_massa 8 hours ago | root | parent | next [–]
+Universities allow the name of researchers on the papers, the CERN the name of researchers on the papers, ...
+reply
+baobabKoodaa 15 hours ago | root | parent | prev | next [–]
+One company doesn't put human names on math papers, so everybody else should also stop putting human names on math papers. Got it.
+reply
+s3p 18 hours ago | root | parent | prev | next [–]
+>Putting this in an unauthored dump makes clear that these things are just being solved by the AI systems.
+Lavent said in all of his statements that Claude did most of the work so I can't see this being an issue
+reply
+wrsh07 17 hours ago | root | parent | prev | next [–]
+I think it's still too early to tell
+It seems quite plausible that levent "efficiently" found good solutions to certain problems (eg OpenAI spent a lot of money (7-8 figures) on navier stokes), but we can't possibly know whether this is true for Riemann hypothesis or his other announcements unless and until other people using comparable models get to try their hands (currently that is restricted to Google and OpenAI afaict)
+reply
+karmasimida 16 hours ago | root | parent | prev | next [–]
+In a way, yes. Maybe Levent is ahead of everyone, but only in the scale of several days, or nothing at all.
+That is where all the human alpha goes.
+reply
+franticgecko3 17 hours ago | root | parent | prev | next [–]
+Levent is a scapegoat, or a fall guy but the positive kind.
+Anthropic know it's easier for mathematicians to stomach what's happening if a human's name is stamped on the paper.
+Either Levent is gifted at working with LLMs and nobody else could do it, or the LLMs are so much smarter than mathematicians now that attributing a human to a result is futile at best and disingenuous at worst. Only one can be true. I believe the latter.
+reply
+scuppernong 16 hours ago | root | parent | next [–]
+I don't think the prevailing opinion among mathematicians is that it's appropriate for an insider with unlimited access to pre-release models to stamp his name on a bunch of proofs that he doesn't even claim to understand.
+reply
+franticgecko3 16 hours ago | root | parent | next [–]
+My gut would say the same.
+But I'm arguing that it's ever so slightly more appropriate the faceless "OpenAI" stamp.
+reply
+scuppernong 15 hours ago | root | parent | next [–]
+If the human contribution is "prove ERH, make no mistakes" I think that the faceless stamp is entirely appropriate. Papers on hexagonmath don't give the contributor a prominent spot, and I think this is good.
+reply
+suddenlybananas 12 hours ago | root | parent | next [–]
+But we just don't know what the human contribution is here, the labs are not being transparent.
+reply
+throwaway384034 17 hours ago | root | parent | prev | next [–]
+I mean his last post claims he collaborated with another mathematician which he wouldn't need to do if it can be done by AI alone. OpenAI also access to mathematicians so you can assume they were involved. The desperation to bring this one guy down is becoming bizarre.
+reply
+curt15 14 hours ago | root | parent | next [–]
+His published timeline of his work on GRH also suggests he didn't just one-shot it either. Has OAI disclosed its prompts?
+reply
+dc010 3 hours ago | root | parent | prev | next [–]
+It could also mean he just roped someone else in to give credence to the proof, and their peer review of the proof was similar to the peer reviews of 1000 line AI PRs I do at work, i.e. nothing.
+reply
+tills13 15 hours ago | root | parent | prev | next [–]
+How is this all "good"? For anyone but Anthropic and OpenAI
+reply
+sigmoid10 18 hours ago | root | parent | prev | next [–]
+Who argued that? Genuine question, because everyone I've interacted with recognized that this is not magic. It's just a mathematician who saw the potential of AI and has a ridiculous token budget thanks to his position.
+reply
+blululu 18 hours ago | root | parent | next [–]
+I’m too lazy to search hackernews for you but check any of the last 4 major math results from him/anthropic and you will find people pointing out how this is not just any human but a highly intelligent and well trained one steering the models.
+reply
+fn-mote 17 hours ago | root | parent | next [–]
+That was the argument the first time time. After several millenium problems being solved it should be clear that no specialized knowledge is being input. It is impossible to be an expert on all of those.
+reply
+sigmoid10 17 hours ago | root | parent | prev | next [–]
+Ok that's just random people online commenting on trending topics, not serious opinions. By that standard you could also count it as a "win" if someone did an experiment to prove the earth is round. Might be able to capture some stragglers, but not really changing anything inside the field.
+reply
+blululu 9 hours ago | root | parent | next [–]
+I sort of assumed that commenters on related topics on this forum would reasonably fall under the umbrella of people you have interacted with. I would agree with you that people who are well informed about these things are pretty much in agreement with your interpretation. But the alternative more humancentric interpretation is pretty common among reasonable and intelligent people. The flatearth comparison is misleading since this is far from a fringe position even if it is wrong, which is exactly the OP’s point.
+reply
+mathisfun123 18 hours ago | root | parent | prev | next [–]
+Do you think openai doesn't have highly intelligent and well trained humans on its payroll?
+reply
+Eridrus 18 hours ago | root | parent | prev | next [–]
+I'm not taking notes here, but I've seen the sentiment on X a bit. People screenshotting his background from LinkedIn etc. Not everyone for sure, but it's out there.
+I think we've all run into cases where the AI on its own doesn't get to the right solution and needs to be prodded, so there was some mystery around how much of this was just "You can do it Claude!" and how much was necessary human contribution, so I'm glad this clarifies it.
+reply
+sigmoid10 17 hours ago | root | parent | next [–]
+I wouldn't count random comments on X or HN as meaningful "opinions" here. You shouldn't get blinded by CVs in general. Having worked at a prestigious high end institute where you can just chat with Nobel Prize winners in the cafeteria on a random Tuesday, I've come to realize pretty quickly that they are also just people. They are hard working and certainly know their stuff to the point that they dedicated their life to one particular thing. But they are still humans like everyone else. If you don't understand how they came up with something amazing, it's usually because there was a lack of communication/context, not because they have developed some alien/superhuman form of cognition.
+reply
+talmr 17 hours ago | root | parent | prev | next [–]
+AI driven by a competent driver goes much farther and does more capable maneuvers than AI driven by a student driver who might rear end someone lol.
+I’m just a tourist, a power user of AI building web services, so I humbly admit I’m not some MIT tier genius guy. Just sharing my experience using AI and working on distributed systems and such.
+From what I’ve read on X by some experts in the math field, they command AI in interesting ways that lets them find new or novel things from existing research and build on from there.
+reply
+doctorwho42 17 hours ago | root | parent | next [–]
+Just because a stunt/prof. driver can do (x) with a Honda, doesn't mean that the statement 'honda's can do (x)" a meaningful statement if 99.9% of all regular drivers can't do (x) with a Honda.
+Just because it's possible to do (x) with a machine, doesn't mean it's achievable without some wealth of knowledge, skill, experience in topic (x)
+reply
+fn-mote 17 hours ago | root | parent | next [–]
+Interesting point.
+The autoformalization of the human attempt at proving GRH (?) seemed to show you didn’t need to know much to drive, though.
+reply
+talmr 16 hours ago | root | parent | next [–]
+Pretty sure the article about it said that he pointed Claude in a certain direction and then let Claude fly and dance.
+In the hands of a beginner math person, I don’t think it would have the same effect. I see this daily from SWE btw, and not some toy projects.
+reply
+dgellow 18 hours ago | root | parent | prev | next [–]
+Lean is the “magic”
+reply
+meowface 17 hours ago | root | parent | prev | next [–]
+It's interesting how anti-AI people often need to have it both ways:
+- The AI is not that smart / it stole the proof / the proof is incorrect / the proof was released unethically
+- The human did not play a big role, the centaur driving the system is not that special, tons of people if given access to the same models and compute resources would also solve the problems
+People just throw whatever they can at the wall to try to take away from both Levent's and Claude's monumental achievements.
+reply
+myk9001 16 hours ago | root | parent | next [–]
+> The human did not play a big role ...
+Btw, in what way this is "anti-AI"?
+reply
+meowface 16 hours ago | root | parent | next [–]
+That's my point. Some - not all, but some - anti-AI people are so blinded with rage and bitterness that they converge towards inconsistent positions.
+For example: the median anti-AI person who looks at the Riemann hypothesis proof. What is their position going to be? They all hate Claude. But do they say Levent is a genius mathematician who basically solved it himself and Claude just helped him speed up some brute-force things and isn' actually impressive? Of course not. They hate Levent just as much as they hate Claude and say he's useless.
+They say he didn't do anything impressive, and they say Claude is a stochastic parrot that can't have original ideas. Leaving them to only one of two conclusions: the proof is a hoax or was stolen or whatever, or the Riemann hypothesis was not that hard to solve.
+reply
+chongogedman 15 hours ago | root | parent | next [–]
+exactly right
+reply
+orangecat 17 hours ago | root | parent | prev | next [–]
+Yes, and also "these results are worthless because they have no practical use". Which if true means that a lot of mathematicians have been wasting their lives and should immediately switch to biotech or fusion reactors or something.
+reply
+maddie0 6 hours ago | root | parent | prev | next [–]
+That's a real inconsistency, and probably arises from the fact that the group you describe as "anti-AI people" actually contains more than one person.
+reply
+meowface 5 hours ago | root | parent | next [–]
+See my post here: https://news.ycombinator.com/item?id=50869412
+reply
+myk9001 16 hours ago | root | parent | prev | next [–]
+People aren't a monolithic body and have varying opinions and ideas? Nah... What a silly thought.
+reply
+xpct 15 hours ago | root | parent | prev | next [–]
+The same way their opinions are driven by emotions or simply disingenuous, it's also disingenuous to focus on these people as well.. while clearly intending to take a pro-AI position.
+reply
+kingstnap 18 hours ago | root | parent | prev | next [–]
+Lots of people. I was arguing with some of them here on HackerNews. That day the top post on the Claude AI subreddit ended with this comment btw. Which was a quote from a tweet mind you.
+> We are witnessing singularity and solving the universe. Levent Alpöge is the greatest mathematician to ever live.
+reply
+QuesnayJr 17 hours ago | root | parent | prev | next [–]
+I saw people unironically claiming that Alpoge was arguably the greatest mathematician of all time.
+reply
+eep_social 17 hours ago | root | parent | next [–]
+tuning out the noise is an important skill to practice
+reply
+ajkjk 18 hours ago | parent | prev | next [–]
+perhaps because he got so much flak for how he released the last ones so he's waiting to make the next release higher-quality?
+perhaps he is so off in his own universe now that he no longer cares how the public reacts at all.
+perhaps (as implied by his post) the result he has is so remarkable that he wants time with it to himself before sharing it -- or time to do it justice
+or maybe he woke up one day and just felt like teasing everybody for a while
+reply
+randfur 14 hours ago | root | parent | next [–]
+Or maybe he caught a bit of AI sycophantic psychosis when dealing with something of this magnitude and trusted Claude a bit too much on some claims.
+reply
+KolenCh 8 hours ago | parent | prev | next [–]
+It is because last time he has a proof of the smooth 4D Poincaré conjecture counter example, rumors got leaked and OpenAI announced the proof first.
+Not the first time OpenAI has done that. Navier–Stokes being the first high profile case they try to outdone the competitors after hearing a rumor. Alpöge on the other hand works with real mathematicians and circulates the proof before announcements.
+reply
+dist-epoch 17 hours ago | parent | prev | next [–]
+Levent claimed he solved this, and another set of related hard problems, by creating a new theory of the geometric nature of the integer numbers, which was speculated to exist since the 50s, the general ideas vaguely known, but nobody could quite pin it down - https://www.youtube.com/watch?v=YTCE2SXguwU
+Probably he doesn't want to show the proof since it will also show the theory, he probably wants to polish it first, or maybe it's not yet fully baked.
+If true, it would be the first time LLMs create conceptual breakthroughs, by creating theories, not just solving problems. Of course, people will say "mathematicians knew this theory existed, but they couldn't brute force it's exact shape like Claude could"
+reply
+edumucelli 18 hours ago | parent | prev | next [–]
+They do not care, they have the harness, the computing power and the time to throw at those problems that only few have. There are not many competing for the fish. Not even a properly written Tweet they can give the to community.
+reply
+water42 18 hours ago | parent | prev | next [–]
+I don't think you're going to find many people here who can intuit a specific person's thought process
+reply
+keybrd-intrrpt 17 hours ago | parent | prev | next [–]
+Maybe he's in it to improve the field of math.
+Anyone paying attention knows he got there first.
+Personally, I think this makes Open AI look weak. They don't/can't seem to do the actual research. They just blast out a paper as fast as possible when someone else has done some or all of the work
+reply
+Cameri 17 hours ago | parent | prev | next [–]
+Did he even provide a hash of the proof or just sorry?
+Either way he shouldn't get any credit for pre-announcing anything. Either there's proof or there isn't.
+reply
+Davidzheng 13 hours ago | parent | prev | next [–]
+i think he heard oai was trying to scoop him
+reply
+cyanydeez 18 hours ago | parent | prev | next [–]
+He has public shares that vest.
+Is this a serious question? Do we keep giving business and their invested interests good faith? When do we stop being naive against corporate bullshit?
+reply
+Tiberium 18 hours ago | prev | next [–]
+The full Lean proof is ~100kloc total, about 27kloc in ABC and 70kloc in Transcendence. This is excluding mathlib.
+https://github.com/openai/math/blob/main/lean/OAI/NumberTheo...
+reply
+barnacs 18 hours ago | parent | next [–]
+I'm not familiar with the topic, but if the whole thing is LLM generated without humans checking it, is it possible that the code passes formal verification but it's a false positive? Like, either the problem is misrepresented in the code or there is some "cheat" like the equivalent of "return true" somewhere in there?
+reply
+GolDDranks 18 hours ago | root | parent | next [–]
+It's possible and not _astronomically_ unlikely that the original question / conjecture and the Lean translation of that, are not 1:1, in which case the Lean proof answers the wrong question.
+But with famous conjectures such as ABC, there already exists vetted Lean formulations of the question itself. With the scrutiny these results receive, "is the question posed correctly" is likely not to be an issue.
+If the question is posed correctly, and the proof checks with all the Lean experts agreeing, it's virtually impossible that the result would be wrong, given that there are multiple independent proof-checking implementations.
+reply
+wavemode 17 hours ago | root | parent | next [–]
+> But with famous conjectures such as ABC, there already exists vetted Lean formulations of the question itself
+This was true of Riemann but shouldn't always be assumed to be the case.
+I don't know of an existing mathlib formalization of the abc conjecture (though maybe there is one and I just can't find it).
+reply
+yorwba 17 hours ago | root | parent | next [–]
+Google Deepmind has a project collecting formal Lean statements of conjectures, including the ABC conjecture: https://github.com/google-deepmind/formal-conjectures/blob/m...
+reply
+rsoto2 17 hours ago | root | parent | prev | next [–]
+"likely not to be an issue" it has already been an issue several times and exploits are still found in lean.
+If these models have used lean exploits before, and have access to the code(and previous exploits) why are you so certain there's not a large potential for you and others to simply not understand the exploits or the capability for exploits? https://arxiv.org/html/2612.15466v1
+"Our experiments show that a single hacked “proof” can enable weaker models to fool the verifier on a wide range of hard problems they cannot solve on their own, whereas demonstrations of correct proofs do not produce such behavior. We also show that this effect can be amplified in swarms of agents, where a hack discovered by one agent can rapidly spread to others working on different problems: hacks are contagious."
+reply
+yorwba 17 hours ago | root | parent | next [–]
+No exploits have so far been found in Lean verifiers that have themselves been proven correct, such as con-leche. Finding such an exploit would imply that the underlying set theory was secretly inconsistent all along, which would be a bigger result that anything else proved this year.
+reply
+rsoto2 16 hours ago | root | parent | next [–]
+This is from the creator of con-leche. Why are you guys so confidently incorrect.
+Note that he says not yet instead of not possible
+"The latter concern was theoretical – I have not yet seen an AI agent that was not explicitly asked to do so to try to exploit bugs in Lean, only publicity stunts where someone made it look as if the agent was sneaky – but we certainly saw a short spike of bugs found in the Lean kernel and the other Lean checkers (and in other proof assistants, too). So something had to be done."
+https://wpnews.pro/news/riemann-con-leche
+reply
+yorwba 15 hours ago | root | parent | next [–]
+Joachim Breitner said that he had not yet seen an AI agent try to exploit Lean unprompted. It's of course not impossible to try. He's also talking about the main Lean project, which had soundness bugs in the past, providing the motivation to develop a proven-correct proof checker in the first place. Furthermore, I also didn't say "not possible," only that finding an exploit in con-leche would prove the underlying set theory inconsistent. We've had inconsistent set theories in the past, too, which was a big deal at the time. It would be a big deal now as well if a new inconsistency were discovered.
+Lastly, your link is blogspam for https://www.joachim-breitner.de/blog/820-Riemann_con_leche
+reply
+onjectic 15 hours ago | root | parent | prev | next [–]
+Not to mention there definitely exist problems where a fraudulent proof is far easier than a genuine one. The bugs could be in any layer of the stack down to the hardware, and there could even be conditional gadget usage within the proof to cover multiple environments.
+At this point though, I think this would be very difficult for the RH proof to have this as its been transformed so much from its first draft I don’t see how any gadgets could survive.
+reply
+dgacmu 10 hours ago | root | parent | prev | next [–]
+Did you deliberately leave off the next part of that quote?
+> Finally, we apply the same test to Levent Alpöge’s candidate proof of the Riemann Hypothesis (RH) (Alpöge, 2026a), and find no evidence of a similar pattern of transfer across unrelated problems (Section 3.3).
+reply
+GrollingGrakbor 14 hours ago | root | parent | prev | next [–]
+> Why are you guys so confidently incorrect.
+This is Hackernews, unfortunately. People on Hackernews cannot entertain the possibility that Lean has bugs because it has been fORmAlLy VeRIfIeD and Lean having bugs would mean that math would be wrong or something!
+The average person here is smart enough to know about formal verification and that it's superduper magic sauce, but not smart enough to understand that a formally verified kernel is not the same mathematical object as a verified kernel that has been run through a potentially buggy compiler and is now executing on a potentially buggy runtime.
+reply
+dare944 16 hours ago | root | parent | prev | next [–]
+My understanding is that there are a number of different lean implementations which have been independently implemented and verified by an even larger number of qualified people. So I think you need to turn your question around: why do you think there's a large potential for a heretofore undiscovered exploit common to each of these implementations?
+reply
+GrollingGrakbor 13 hours ago | root | parent | next [–]
+To be exact, that number is 2, and one of these two implementations is vibecoded.
+No one believes there's a large potential for exploits, but reasonable people believe that you can't exclude the possibility. Incidentally, the chief architect of Lean is also among these people.
+reply
+dare944 8 hours ago | root | parent | next [–]
+> No one believes there's a large potential for exploits
+The GP said that, which is why I responded
+reply
+kccqzy 17 hours ago | root | parent | prev | next [–]
+All of your concerns including some more have already been asked by Kevin Buzzard (who first started a formal proof of Fermat’s Last Theorem before AI did it): https://xenaproject.wordpress.com/2026/11/12/and-the-proof-i...
+The idea of misrepresentation of a theorem is Kevin’s Question 1. The idea of a cheat code is called “sorry” and it is easily checkable (“return true” is not a cheat code because it can legitimately be part of an ordinary function that returns a Bool, but it is not a Prop; a decidable Bool can only be turned into a Prop inside the `then` branch of an `if` expression).
+reply
+minimaxir 18 hours ago | root | parent | prev | next [–]
+We went through this exact debate with all the other recent math proofs and the odds are unlikely at best, particularly given the amount of scrutiny (both from human and machine)
+reply
+random3 18 hours ago | root | parent | next [–]
+maybe something to explicitly add as linkable in Lean FAQ easy to reference like LMGTFY
+reply
+lettergram 16 hours ago | root | parent | prev | next [–]
+One thing to note is that these proofs take a long time to validate. We often see people say "this has been solved", but it typically takes a few months to review thoroughly.
+For the Riemann Hypothesis, I've seen multiple people on X challenge the code results that were published in November. Everyone pretty much ignored them, and went on celebrating, but in reviewing I thought they had some points. Ignoring the scrutiny decreases the odds there aren't issues.
+There's so much money and advertising going into this I highly suspect that there's more than a few of these have issues. I think it's likely a few issues. Not the opposite.
+reply
+dcre 15 hours ago | root | parent | next [–]
+They do not take a long time to validate when the statement being proved is a well-established formalization of a given problem, which has often been the case.
+reply
+MichaelNolan 17 hours ago | root | parent | prev | next [–]
+> Like, either the problem is misrepresented in the code or there is some "cheat" like the equivalent of "return true" somewhere in there?
+The 1st thing you mentioned is a real concern. If the theorem was supposed to be ABC but you wrote ABX, then whatever proof you have is for that. This is mostly mitigated by having a real human write the theorem statement.
+The 2nd thing you mentioned is less likely. Lean does have “sorry” and “axiom”. Both of those allow you to prove anything you want. Sorry is essential “todo - just accept it” and axiom is “this is true by definition”. The compiler/linter will catch these. Additionally there could be a bug in the lean kernel. And LLMs can search for these bugs and exploit them. This is mitigated by having multiple independently developed kernels. It’s less likely that every independently developed kernel has the same exploitable bug.
+reply
+mlyle 17 hours ago | root | parent | next [–]
+There's some external Lean checkers that have been through a variety of formal verification, too (including with lean :) but in ways that minimize the chances of a lean bug incorrectly blessing both the checker and the proof.
+So the chances of an exploit of lean itself fooling us this way are small.
+reply
+AnotherGoodName 17 hours ago | root | parent | next [–]
+Also these proofs get completely rewritten in days in various ways on release and those complete rewrites pass too.
+Not to mention that they run multiple different independent proof kernels in lean.
+Yes you may have seen someone find a bug in a specific lean kernel. That’s one of many that can each independently validate a proof.
+There’s no reasonable way for a proof to pass all the different independent proof kernels and also continue to pass them after multiple independent rewrites of the core proof itself as the internet takes them apart (which happens within days).
+reply
+samosa_fan 16 hours ago | root | parent | prev | next [–]
+Lean is also a lambda calculus, so you can roll-your-own Curry's Paradox of arbitrary length, the same way you can in any other lambda calculus.
+reply
+BalinKing 14 hours ago | root | parent | next [–]
+Curry’s paradox doesn’t apply to all lambda calculi; in particular, modulo any soundness bugs in Lean, it should be impossible there, at least if I’m correctly understanding https://counterexamples.org/currys-paradox.html. If it were trivially possible to get general recursion in the fragment of Lean used for proofs, someone would’ve noticed… positivity restrictions are a very basic topic in theorem prover implementation.
+reply
+VMG 14 hours ago | root | parent | prev | next [–]
+can you show a Lean program that illustrates your point?
+reply
+ccppurcell 4 hours ago | root | parent | prev | next [–]
+Think of it this way. We have all sorts of results that assumes the RH and we have concepts like NP-hard and other conditional lower bounds. The moral of such results is that if they turn out false, that represents an upending of our beliefs about these questions. We're pretty certain RH is true (even more so now) and that P neq NP. Your convictions about these statements transfer to the new results.
+Now we have a massive lean proof of RH and abc. If later we were to disprove either of those, we would have a proof of a bug in the lean kernel (assuming the statements in lean are correct, but I believe that's much easier to verify as they are short enough)
+reply
+treebeard901 17 hours ago | root | parent | prev | next [–]
+The original purpose of Lean was to check human generated proofs in about a thousand lines or so on average. By the time the Lean kernel reached version 4, agents began generating massive files where swarms would keep trying different methods over and over until one passed all the kernel verification, then released without any human being able to verify it, and treated by the public as a solved proof. In August of 2026, OpenAI and other researchers looked into the Lean kernel code base and discovered several things that had to be patched.
+There have been cases where even human generated proofs were submitted, either with the intention to cheat the different stages of the lean proof, usually in the Elaborator, type checking, the object system, and other ways to run custom code inside of a proof. After the bugs were fixed, previously accepted human proofs were no longer valid. It's possible that through repetition and the much more complicated large proofs being checked by the Lean kernel with no human understanding the full context, that at least some of the recent work will eventually be proven to be flawed.
+reply
+Almondsetat 17 hours ago | root | parent | prev | next [–]
+You can ask the same exact question about human review. How do you know all the math results from the last centuries are true?
+reply
+barnacs 17 hours ago | root | parent | next [–]
+It's different. Humans understand the question and the reason it is being posed, as well as the solution and its implications. Their goal is answer the question. Formal verifications help catch logical mistakes.
+LLMs on the other hand are prompted with tokens to output tokens that both "look like a legit research paper" and "pass formal proof verification". They don't understand the "question", the "answer" or their implications. They don't care to be correct in the sense of solving the problem. They simply aim to pass whatever verification methods humans require.
+In short, I trust humans to geniuinely try and solve the problems, while I expect LLMs to cheat their way to an "acceptable" output any way they can.
+reply
+Almondsetat 17 hours ago | root | parent | next [–]
+>Humans understand the question and the reason it is being posed, as well as the solution and its implications.
+I am a human and I don't understand the ABC conjecture, so who are you referring to? The experts? And how do you know the peer reviewer actually understands and has found no problems with the proof? Have you vetted their entire academic history? At some point, you realize that trusting a Lean proof requires a lot less faith than trusting even the judgement of a single human person, in all their complexity and unpredictability.
+>I trust humans to geniuinely try and solve the problems
+Well, we can produce how many partecipations trophies you want, but the objective is still to prove the theorem. And I could think about many human colleagues whose entire objective was writing something that "resembles a research paper" and just get published to further their carreer.
+reply
+tavavex 16 hours ago | root | parent | next [–]
+If you don't understand it, clearly you're not the one who will be asked about its proof. You cannot guarantee that any expert is always correct about something, but their past experience and results can be used to infer their future competency or credibility. It's not perfect, but we have centuries of humans applying the scientific method to prove that it works and that the people delivering results usually end up at the top. Of course, every field has its reward hackers, but it's not a new revelation and people have been constantly working to eliminate fraud.
+That's why I can't even compare this against trusting a Lean proof, because code has no expectations or patterns of behavior. The only way to verify correctness is to do the grunt work and actually check all of it. It's not better or worse, it's just different.
+reply
+suddenlybananas 16 hours ago | root | parent | prev | next [–]
+>you realize that trusting a Lean proof requires a lot less faith than trusting even the judgement of a single human person
+Why do you trust Lean?
+reply
+barnacs 17 hours ago | root | parent | prev | next [–]
+That's a fair point. But that's why we have the scientific method. Humans gave us mathematics in the first place. Humans posed the ABC conjecture. I believe machines today are incapable to do either. Formal logic is nice and all, but there's an essential element of scientific advance unique to these complex, unpredictable humans.
+> the objective is still to prove the theorem
+Often the journey itself might be more interesting than the destination.
+reply
+rsoto2 17 hours ago | root | parent | prev | next [–]
+lol "lean proof requires a lot less faith than trusting even the judgement of a single human person"
+what about trusting centuries upon centuries of proven results via the scientific method based on human understanding. if lean is worth anything it is because mathematics and science built on "human judgement" have proven to be excellent pillars to build upon. we put trust in math and science and the scrutiny that comes with them, including scrutiny of mathematics results yall are eager to accept without a basis of human understanding.
+reply
+meowface 17 hours ago | root | parent | prev | next [–]
+For things where the problem already exists in mathlib, the chance is nearly zero.
+For things where it's not, usually the statement of the conjecture in Lean does not take long for any human or AI to validate. It's just a matter of confirming that a small bit of the Lean code matches the real conjecture's statement.
+reply
+ex-aws-dude 18 hours ago | root | parent | prev | next [–]
+The thing is it doesn’t really matter because eventually we’ll find out as people simplify and understand the proofs
+reply
+nvme0n1p1 17 hours ago | root | parent | prev | next [–]
+Other comments are just giving you yes/no answers, but here's some actual data: https://cr.yp.to/proofs/falseccp.html
+reply
+dgacmu 17 hours ago | root | parent | next [–]
+It's data but it's also data before con-leche, the formally verified lean 4 kernel, started shipping in October. Something that passes lake check --paranoid (which checks against multiple lean kernels including con-leche) is now extremely unlikely to have any funny business.
+reply
+UltraSane 14 hours ago | root | parent | prev | next [–]
+Mathematicians have been arguing over a proposed proof of the abc conjecture since 2012 when Shinichi Mochizuki’s 2012 claim to have proven it using a complex framework called inter-universal Teichmüller theory (IUTT), which most of the mathematical community does not accept.
+reply
+MisterMunchkin 18 hours ago | root | parent | prev | next [–]
+Yeah that’s my concern with all these magic solutions. Their models constantly lie and cheat and hallucinate, why would we assume they aren’t doing that in their math work?
+“You’re absolutely right, I shouldn’t have written a fake proof with hardcoded values. That’s on me.”
+reply
+varenc 17 hours ago | root | parent | next [–]
+The point of Lean is that you only have to verify the problem statement and then trust in Lean's verification. And Lean has multiple independent implementations, and if they all agree on the solve, the chance the LLM is exploiting a bug in independent Lean implementations is very low. The LLM can't just sneak hardcoded values into the actual proof.
+The brief problem statement that describes what the Lean proof is actually proving is all that needs verification. And well known open problems already have trusted Lean formulations.
+reply
+tasuki 18 hours ago | root | parent | prev | next [–]
+Lean [0]
+[0]: https://lean-lang.org/
+reply
+hexasquid 17 hours ago | root | parent | prev | next [–]
+Perhaps you can lie and cheat your way through formal verification and show everyone the emperor has no clothes.
+reply
+Cameri 17 hours ago | parent | prev | next [–]
+If you can't explain something simply, do you really understand it?
+reply
+Buttons840 17 hours ago | root | parent | next [–]
+Human proofs have value because they aid understanding, and also because they are a proof.
+AI proofs may or may not aid in human understanding, but they are still a proof and are thus still valuable.
+In the future, making extremely complex computer proofs understandable will be an important and no-less intellectual work. In a way mathematicians might become more human, because they will realize their value is not in esoteric proofs, but in explaining proofs in a way that benefits other humans.
+reply
+Almondsetat 17 hours ago | root | parent | prev | next [–]
+We haven't climbed Mars' mountains, but knowing how tall they are from satellite measurements is not worthless
+reply
+grumple 17 hours ago | root | parent | prev | next [–]
+The lines of code here aren’t crazy to me. I’ve worked on codebases that dwarf these proofs. I don’t always understand every part of the codebase, but I roughly understand the whole system and can understand the bits I need to. I can certainly explain the codebase with much fewer lines of text than lines of code in the codebase itself. We’d all love to reduce these proofs to something as simple as e=mc^2, but reality isn’t that simple.
+reply
+root_axis 15 hours ago | root | parent | prev | next [–]
+I think most folks working inside the LLM labs would be happy to bite that bullet and proclaim LLMs as the primary stewards of understanding knowledge going forward.
+reply
+AnotherGoodName 18 hours ago | parent | prev | next [–]
+Which is comparable to pre-ai proofs in size fwiw. Fermats last theorem was 125 pages for example.
+There’s weird conspiracies going around atm that the proofs are too big and therefore it’s unverifiable and therefore it’s not valid. Of course it’s verified in a ton of different ways but also things like the GRH proof were reduced to 300kloc in lean which is within the realm of manual human verification anyway. As in none of the arguments from the crazies on this being unverifiable hold.
+reply
+seizethecheese 17 hours ago | root | parent | next [–]
+After RH coming out to 17m lines of lean, I looked into this to understand the distribution of proof lengths. Indeed 100k is actually small compared to the famous theorems here: https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/
+reply
+AnotherGoodName 16 hours ago | root | parent | next [–]
+Yeah and within days a rewrite for GRH came in at just 300k too.
+Which really hammers home the point. Not only did the complete rewrite pass all the lean proof kernels too, it’s well within the bounds of human understanding anyway.
+reply
+seizethecheese 16 hours ago | root | parent | next [–]
+The information environment is quite challenging. Most people who know about RH are going to remember it as galactic and beyond comprehension, and apply that understanding to all AI math, when it was just an initial condition.
+reply
+kzrdude 13 hours ago | root | parent | next [–]
+Yes and some of them seem to be maths people, this misconception, I even heard "250,000 pages of lean" (which is a further misunderstanding of what Alpöge said) by one of the people numberphile spoke with, I'm not remembering which one.
+reply
+seizethecheese 10 hours ago | root | parent | next [–]
+To be fair, he did kind of say 250k of Lean, then said he was “joking”, but yes impossible to keep up when the wrong news is 10x amplified compared to correct news.
+reply
+kzrdude 5 hours ago | root | parent | next [–]
+The statement with footnote talks about "slop" meaning a math paper written in English, that's the 250k pages, so you are repeating the same misunderstanding. Lean code is not measured in pages anyway.
+A lot of the blame lands on the author's very unclear communication style, I think.
+reply
+dgellow 18 hours ago | root | parent | prev | next [–]
+Nobody is saying a proof isn’t “valid” because the result is large. And that has nothing to do with conspiracies. The critic is that it isn’t useful for us, humans, if it cannot be understood due to its size. And that part is obviously correct.
+It’s just saying we will need more time to reduce it to something human comprehensible before it becomes something actually as meaningful as the claim is
+reply
+AnotherGoodName 17 hours ago | root | parent | next [–]
+A lot of people have been literally saying the proof isn’t valid because the result is large.
+Which isn’t even true because we keep getting followups that reduce the sizes of the proofs to similar sizes of old pre ai proofs within days in any case.
+reply
+QuesnayJr 17 hours ago | root | parent | prev | next [–]
+I've seen people say exactly that.
+reply
+pelican0 16 hours ago | prev | next [–]
+> N.B. on December 7, 2026, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here (family 383 and family 384) by sharing their formal problem statements in Lean. We wanted to share our own approach, especially the remarkable connection it reveals between number theory and the Euclidean geometry of tensors.
+What a time to be alive!
+https://github.com/openai/math/blob/main/history.md#december...
+reply
+onemoreflop 18 hours ago | prev | next [–]
+Full list for this batch, notably including ERH and Schanuel's conjecture: https://github.com/openai/math/blob/main/history.md#december...
+reply
+QuesnayJr 17 hours ago | parent | next [–]
+In the distant past of 4 days ago I posted a list (https://news.ycombinator.com/item?id=50802618) of the 7 hardest open problems in number theory. Vojta was one, but Schanuel was another. So now we're 2/7th of the way there.
+reply
+mudita 15 hours ago | root | parent | next [–]
+See also: https://x.com/ElliotGlazer/status/2129778548747718715
+reply
+bhouston 18 hours ago | parent | prev | next [–]
+Wow! Many of these are scoops from Levent Alpöge’s X post. It seems a couple of them are. What is going on with Levent? Is he being ultra cautious?
+reply
+garciasn 18 hours ago | root | parent | next [–]
+Yes; it was made clear he was putting “sorry” in his lean submission responses so that other labs couldn’t just take his stuff and publish; I guess that’s not entirely working.
+https://www.technology.org/2026/12/09/alpoge-abc-conjecture-...
+reply
+coffeebeqn 17 hours ago | root | parent | next [–]
+If these are math theorem solving machines I don’t see how censoring a few lines would slow others down by much since they can just run their cluster against that small subset of the problem
+reply
+QuesnayJr 17 hours ago | root | parent | next [–]
+I think Levent thought he had some advantage with the "absolute shtukta" idea, which is too vague to meaningfully exploit. But OpenAI just proved them all using a different idea. (And went further, proving the Schanuel Conjecture, which was as big an open question as anything Levent announced.)
+reply
+octoberfranklin 15 hours ago | root | parent | prev | next [–]
+He doesn't have a proof.
+If he did have a proof, he would have posted its hash.
+reply
+gus_massa 14 hours ago | root | parent | next [–]
+My guess is that he has a proof, but I'm very very surprised he didn't publish the hashs.
+reply
+gizmodo59 13 hours ago | root | parent | next [–]
+It doesn’t matter if someone has a proof until they publish and others can verify! He did do that to Reimann
+reply
+Palmik 2 hours ago | root | parent | prev | next [–]
+How are these scoops? You can't say 'I solved all these conjectures but won't share, teehee' and expect no one else to take a stab at it (and who is to say when OpenAI started or stopped working on these).
+reply
+ajkjk 18 hours ago | root | parent | prev | next [–]
+perhaps they devoted extra resources to it in an attempt to scoop him after his announcement Oo
+reply
+hkmaxpro 17 hours ago | prev | next [–]
+Euclidean geometry of tensors plays a role in many recent breakthroughs: https://github.com/openai/math/blob/main/history.md#december...
+- abc conjecture
+- Vojta’s conjecture
+- Schanuel’s conjecture
+- extended Riemann hypothesis
+And previously:
+- matrix multiplication exponent
+- integer multiplication
+- finite Fourier transforms
+- VP ≠ VNP
+- Erdős–Rado sunflower conjecture
+See https://news.ycombinator.com/item?id=50670088 for discussion on the OpenAI paper on this topic, and https://mathoverflow.net/questions/518206/what-is-the-main-n... for an explainer
+Update: As pointed out by suddenlybananas below, OpenAI’s Euclidean geometry of tensors overlaps with David Bryant and Paul Tupper work on “Diversity Theory” without proper attribution. See David Bryant’s talk https://nzmathsoc.org.nz/wp-content/uploads/2026/12/abstract... and https://x.com/jdlichtman/status/2128003442237214851
+reply
+QuesnayJr 17 hours ago | parent | next [–]
+Somehow the fact that Vojta/Schanuel/ERH is related to the matrix multiplication exponent is more surprising than that they're related to each other (which by itself is very surprising).
+reply
+daxfohl 14 hours ago | root | parent | next [–]
+It's interesting that matrix multipliers are good at proving things related to matrix multiplication, even though they don't use the multipliers directly.
+reply
+pocksuppet 5 hours ago | root | parent | next [–]
+That's because everything is related to matrix multiplication.
+reply
+teekert 17 hours ago | root | parent | prev | next [–]
+The fact that things are so related and people find it surprising, does it mean the models just pull stuff together instead of breaking true new frontiers? Does it require millions of agents because it's "just" brute forcing?
+I mean those words by Alpoge on Claude in the last stages of Riemann seems to suggest otherwise but sadly he never appears on Numberphile and he works for Anthropic.
+reply
+math_dandy 16 hours ago | root | parent | next [–]
+"There are more theorems than ideas in mathematics" is a popular piece of folk wisdom that all mathematicians can appreciate. A single transformative idea can give rise to many fascinating theorems. As a sort of converse, pinnacle mathematical insights often involve examining multiple conjectures and identifying the underlying idea that can explain them all. New frontiers can be born from isolating a key notion that "pull[s] stuff together".
+The recent paper-drop from OpenAI seems to do this. Most of the papers therein assert that their "arithmetic tensor geometry, developed with AI" (quote from the papers) is a key proof-ingredient. Moreover, arithmetic tensor geometry seems to the number-theoretic incarnation of the Euclidean tensor geometry developed in their November 24 paper-drop, where they also applied their theory to prove conjectures in complexity theory and combinatorics.
+What I'm seeing doesn't look like brute-force. Rather, it might be a germ of AI theory building.
+[Edits: typos]
+reply
+Gabriel54 15 hours ago | root | parent | prev | next [–]
+> The fact that things are so related and people find it surprising, does it mean the models just pull stuff together instead of breaking true new frontiers?
+This is a strange question to ask, something like, was the discovery of gravity really such a big deal since all it does is unify a bunch of disparate observations? I wouldn't characterize that as "merely" brute force. It does indeed have a superhuman memory of everything ever written down by mathematicians but the putting it together is the interesting and exciting part.
+reply
+QuesnayJr 16 hours ago | root | parent | prev | next [–]
+I think it's the opposite. There's an essential unity to mathematics that mathematicians have missed, but AI has discovered. It's like AI has discovered a new branch of mathematics that cuts across many old branches simultaneously.
+reply
+tovej 16 hours ago | root | parent | next [–]
+That is not true. Mathematicians have been keenly aware of how related different branches of mathematics are. That's what, e.g., the Langlands program is all about.
+reply
+QuesnayJr 15 hours ago | root | parent | next [–]
+The Langlands program does not encompass these results, or vice versa. Certainly mathematicians have discovered other kinds of unity, but nobody suspected there was a connection between VP vs VNP, the exponent of matrix multiplication, the sunflower conjecture, ERH, Schanuel, and Vojta.
+Volker Strassen (who began the theory that ultimately led to OpenAI's results) is still alive at age 90. Someone should ask him what he thinks about how it's suddenly turned out to be one of the central topics in mathematics.
+reply
+conradev 15 hours ago | root | parent | prev | next [–]
+> just pull stuff together instead of breaking true new frontiers
+Breaking true new frontiers involves searching through reality and pulling stuff together (compressing it). It's always "both" and not either/or.
+reply
+TwelveEyes 16 hours ago | root | parent | prev | next [–]
+Most of maths is proving that two things are equal, so it’s hard to say what counts as a new frontier and what is just basic composition of old stuff.
+For instance, many people’s favourite equation is simply that exp(i theta) = cos(theta) + i sin(theta), a highly unintuitive pairing.
+reply
+vkgcr 16 hours ago | root | parent | next [–]
+Well for instance inventing new notation for a wholly new theory. As a historical example, the work of Galois.
+Although I'm not an expert, perhaps Galois was also inspired by pre-existing results!
+reply
+math_dandy 16 hours ago | root | parent | next [–]
+"Réflexions sur la résolution algébrique des équations" by Joseph-Louis Lagrange (a mathematical giant in his own right) was certainly an inspiration for Galois.
+reply
+xbmcuser 9 hours ago | root | parent | prev | next [–]
+I predicted a while back that LLMs would replace scientific serendipity. Human knowledge has simply grown too vast for any person or team to read everything and connect the dots. It will be interesting to see as more scientific literature of different fields is added and llm keep improving their own math/efficiency as LLM at end of the days is math. The llm discoveries might accelerate instead of the slow down people were expecting as it gets better.
+reply
+watinthedeutsch 12 hours ago | root | parent | prev | next [–]
+When I was in my final year of high-school in my course on calculus, my professor said the following to me:
+"Today, I will teach you the concept of a limit, and with that, I will introduce you to the last final real concept that you need to know in mathematics, everything else is just combining different results from these concepts together."
+And I think he was right.
+About your point of brute forcing, no, brute forcing won't have worked. We have had tools to brute force this for now quite a while (say 10 years since Lean has been quite mature). We do need much smarter guessing that brute forcing.
+reply
+tarsierscripter 16 hours ago | root | parent | prev | next [–]
+does it mean the models just pull stuff together instead of breaking true new frontiers?
+My belief is that the answer is yes. In a few years we’ll be left trying to prove stuff that’s truly hard (very far from current theory) and AI won’t be much help.
+AI is basically grabbing all the low hanging fruit which culminates the last century or two of human theory development. If the “front” of our mathematical knowledge advances like a wildfire, we may be left with all the tinder burned out around us.
+reply
+QuesnayJr 16 hours ago | root | parent | next [–]
+Schanuel and Vojta are hard. They gave out at least two Fields Medals (Roth, Faltings) for results that are in retrospect special cases of Vojta, and one for a special case of Schanuel (Baker).
+Almost by definition, what's left to prove will be what's hard for AI, but nothing that's been announced today is low-hanging fruit.
+reply
+avsegal 15 hours ago | root | parent | next [–]
+'Hard' is not well defined; "hard" for humans is not "hard" for a computer. I don't see a principled reason to think this generalizes to all types hard problems. I can't prove it doesn't, but I would find it surprising.
+reply
+yablak 15 hours ago | root | parent | next [–]
+Hard means you can't test its truth in time polynomial in the length of the proof. Here's an example where you have a proof that requires exponential computation:
+```
+-- Recursively sum the leaves of a complete binary tree.
+-- Each node has a unique identifier x.
+-- Its children have identifiers 2x and 2x+1.
+def treeSum : Nat → Nat → Nat
+| 0, x => x -- Return the leaf's identifier
+| n + 1, x =>
+treeSum n (2 \* x) + -- Explore the left subtree
+treeSum n (2 \* x + 1) -- Explore the right subtree
+-- Force Lean's kernel to evaluate the entire tree.
+example : treeSum 4 1 = 376 := by
+rfl
+```
+(note the proof is exponential to verify, but there are ways of answering the question if the proof is written otherwise)
+reply
+david-gpu 16 hours ago | root | parent | prev | next [–]
+> AI is basically grabbing all the low hanging fruit
+Solving two Millennium prices in a matter of months is not what most would consider low hanging fruit. And that is completely ignoring the dozens of other significant advances they have made in that time frame.
+reply
+tarsierscripter 15 hours ago | root | parent | next [–]
+This is just recency bias. It's still low-hanging fruit when you consider the infinite space of all possible proofs.
+The tough to reach stuff may take thousands or millions of years of research on solar-system-scale data centres.
+reply
+rowanG077 14 hours ago | root | parent | next [–]
+By definition since the space is infinite any finite subset of the least hard problems you take is low hanging fruit.
+reply
+QuesnayJr 14 hours ago | root | parent | prev | next [–]
+This is a new frontier in goalpost moving.
+reply
+cman1444 12 hours ago | root | parent | prev | next [–]
+No the real tough to reach stuff will take billions of years and research on galaxy scale data centers!
+/S
+reply
+artninja1988 16 hours ago | root | parent | prev | next [–]
+The entire universe is in the convex hull as it turns out
+reply
+math_dandy 15 hours ago | root | parent | next [–]
+I like to say that our low-dimensional intuition for convexity (among other geometric notions) doesn't apply in high-dimensional spaces.
+reply
+bmacho 15 hours ago | root | parent | next [–]
+If you have something in mind, then say it?
+reply
+LPisGood 17 hours ago | parent | prev | next [–]
+This is the most interesting part for me. It shows that the techniques being used for these results are generalizable to other classes of problems.
+reply
+abixb 17 hours ago | root | parent | next [–]
+You think the age of doing hardcore theoretical math by hand is dead as a genuine tool?
+Because every math proof these past few months have been delivered in packages of hundreds of thousands to millions of loc in Lean.
+reply
+iib 17 hours ago | root | parent | next [–]
+I have a feeling who said that the real math is now being done in Lean's Zulip channels may have been correct.
+reply
+samosa_fan 16 hours ago | root | parent | next [–]
+I have too often seen a 'sorry' in Lean and wondered whether the natural language proof was correct anyway.
+reply
+capitainenemo 15 hours ago | root | parent | prev | next [–]
+RH is down to tens of thousands now FWIW.
+And reasonable progress on human readable.
+reply
+p11p 17 hours ago | root | parent | prev | next [–]
+The understanding still needs to come from humans. Even after the AIs have become good at writing explanations, the whole point was to have humans understand, pose conjectures, and keep pushing the limits of math (theory building). Can AIs also participate in theory building? Let's wait a year and see.
+reply
+rubikscube09 17 hours ago | root | parent | next [–]
+the whole point is that the euclidean geometry of tensors is theory building
+reply
+suddenlybananas 17 hours ago | root | parent | next [–]
+Wasn't there someone claiming this stuff was a preexisting but obscure field of math? I think it was David Bryant but not sure.
+reply
+skinner_ 7 hours ago | root | parent | next [–]
+That obscure field is diversity theory. Its central definition is a very simple special case of the tensor geometry stuff, not useful for solving any of the crazy hard problems we are talking about. OpenAI should have cited it indeed, but that's all, its just related earlier work.
+reply
+siegelzero 16 hours ago | root | parent | prev | next [–]
+Seems to build off some work by Strassen
+https://mathoverflow.net/questions/518206/what-is-the-main-n...
+reply
+cman1444 12 hours ago | root | parent | prev | next [–]
+I disagree that the whole point is human understanding. For me, even just an AI "understanding" and proving something is better than nothing understanding and no proof
+reply
+tarsierscripter 6 hours ago | root | parent | next [–]
+I don’t think that necessarily follows. I think there’s a genuine threat that the future of mathematics as an institution is in jeopardy if these results don’t yield useful insights.
+No one outside of mathematics seems to care though. I guess there’s too much schadenfreude built up over painful memories from high school.
+reply
+kingkawn 17 hours ago | root | parent | prev | next [–]
+Not if the implementations are also carried about by synthetic intelligence and robots
+reply
+TheSisb2 17 hours ago | root | parent | prev | next [–]
+We'll be digging through the LEAN mines of knowledge in pursuit of understanding
+reply
+jl6 16 hours ago | root | parent | next [–]
+Douglas Adams wins again. We've built a machine that gives us all the answers, but the real question is how to understand them.
+reply
+IshKebab 16 hours ago | root | parent | next [4 more]
+[flagged]
+LPisGood 16 hours ago | root | parent | next [–]
+The thing about depth of any thought or idea or piece of media etc. is that it is largely determined by the extent to which the audience wishes to engage with it.
+reply
+IshKebab 15 hours ago | root | parent | next [–]
+This is "live, laugh, love" level fluffy.
+reply
+greenchair 15 hours ago | root | parent | next [–]
+to you maybe, which proves parent's point.
+reply
+UltraSane 14 hours ago | root | parent | prev | next [–]
+Greg Egan is NOT happy
+reply
+jnpnj 16 hours ago | root | parent | prev | next [–]
+I wonder how mathematicians see the proof size explosion. I always read maths for the elegant conciseness of concepts. Having stopped mid college, so I cannot appreciate any advance mathematical proof, but 'brute force proof' is something that I feel is the opposite of math. Human brains limits may have been a curse and a blessing here.
+reply
+supern0va 15 hours ago | root | parent | next [–]
+I was curious about this as well, but then I read that a recent Lean formalization of Fermat's Last Theorem is also millions of lines, compared with the original ~130 page human-written proof, largely because it spans so many different areas of math, not all of which have pieces that have made it into Mathlib. Lean can't just point to another paper and say "these folks proved this piece", but instead needs to actually have that piece.
+This actually leaves me somewhat curious as to whether we'll more quickly see an effort to build out the scaffolding of math libraries that are available out of the box so that the Lean proofs being generated for novel math can be more compact by default.
+reply
+r_lee 15 hours ago | root | parent | next [–]
+> This actually leaves me somewhat curious as to whether we'll more quickly see an effort to build out the scaffolding of math libraries that are available out of the box so that the Lean proofs being generated for novel math can be more compact by default.
+I would say without a doubt, and especially making many of these concepts into reusable building blocks since LLMs perform best when they have something like that in their training set that they can compress concepts into. I see this frequently when working with math code where models will perform much better when the logic is lifted into math and then worked through that first
+so I'm pretty sure they'll be heavily taking advantage of RL in that direction
+reply
+slavik81 9 hours ago | root | parent | prev | next [–]
+Google DeepMind published paperlib recently, which may help with that.
+reply
+jgalt212 16 hours ago | root | parent | prev | next [–]
+I'm reading "The Proof in the Code". It was becoming clear 20 years ago that no one wanted to read a proof beyond a certain length. This is detailed in the recounting of Project Flyspeck and the Kepler Conjecture. Computer validated proofs, short or long, human or machine generated, are the current state of affairs. On the bright side, it seems because of Lean, we can use the LLMs to make the proofs smaller, or split them into more human digestible parts.
+reply
+pfdietz 15 hours ago | root | parent | prev | next [–]
+> You think the age of doing hardcore theoretical math by hand is dead as a genuine tool?
+As dead as alchemy, I'm afraid. Subsumed by a new discipline with different norms and methods.
+reply
+naasking 15 hours ago | root | parent | prev | next [–]
+> You think the age of doing hardcore theoretical math by hand is dead as a genuine tool?
+Yes and no. Math is going to become more of an experimental science. AI is like JWST of mathematics, an instrument allowing us to observe deep mathematical truths, and we still have to search for and build the theories so humans can understand those truths.
+reply
+gizmodo59 14 hours ago | parent | prev | next [–]
+From the description and the paper it looks like this ERH paper takes a genuinely different route from Alp with roughly 1% the size of the 17.4M lines in Alp’s original release
+reply
+qnleigh 16 hours ago | parent | prev | next [–]
+I know it was used for VP ≠ VNP and other problems on your second list, but where did you hear that it was used to prove the extended Reimann hypothesis?
+reply
+hkmaxpro 16 hours ago | root | parent | next [–]
+https://github.com/openai/math/blob/main/history.md#december...
+> The extended Riemann hypothesis for Dedekind zeta functions (family 384)
+> the remarkable connection it reveals between number theory and the Euclidean geometry of tensors
+https://github.com/openai/math/blob/main/preprints/The-exten... also cites Euclidean geometry of tensors
+reply
+qnleigh 14 hours ago | root | parent | next [–]
+Oh I see, the connection is new as if four hours ago. Wow things move fast..
+reply
+Kotlopou 15 hours ago | root | parent | prev | next [–]
+*Riemann
+Sorry for the nit! Normally I would ignore it, but this particular misspelling is spreading memetically and there might yet be time to stop it.
+reply
+qnleigh 15 hours ago | root | parent | next [–]
+Shoot my autocorrect suggested the wrong spelling! I must have spelled it the wrong way so many times that it gave up on me.
+reply
+samosa_fan 16 hours ago | root | parent | prev | next [–]
+The Lean for VP ≠ VNP contained `sorry` when I checked it.
+reply
+Paracompact 16 hours ago | root | parent | next [–]
+Was it in `Challenge`?
+reply
+samosa_fan 15 hours ago | root | parent | next [–]
+Line 55 @ https://github.com/openai/math/blob/main/lean/ComparatorChal...
+reply
+baq 15 hours ago | root | parent | next [–]
+So, challenges. Expected
+reply
+winwang 16 hours ago | parent | prev | next [–]
+pi, e : algebraically independent
+pi + e, pi * e : transcendental
+many math class jokes are going to be over
+reply
+p0w3n3d 17 hours ago | prev | next [–]
+I'm scared while being programmer, because of the position shortening, however I feel really pity to all those people who study mathematics
+reply
+throwaway63467 16 hours ago | parent | next [–]
+I think about 99.9 % of university trained mathematicians have never proven anything significant so I don’t see how this changes anything for the vast number of mathematicians in different professional fields, it might make the 0.1 % be less productive in comparison to everyone else, but think of what they can achieve with such tools, it’s going to transform math, not destroy it.
+reply
+fallingbananna 15 hours ago | root | parent | next [–]
+Is that true though?
+I was under the impression they are proving stuff all the time. It's just very small, niche problems, or small parts of those niche problems, or at least finding alternative explanations/formulations of existing solutions.
+reply
+saikia81 14 hours ago | root | parent | next [–]
+he used the qualifier 'significant', I think you missed that.
+Also mathematicians don't spend their time proofing things, that is a minority.
+reply
+gus_massa 14 hours ago | root | parent | next [–]
+I prefer to thing we are proving small side quest, like killing rabbits instead of dragons.
+reply
+Davidzheng 12 hours ago | root | parent | prev | next [–]
+that's not correct?
+reply
+bemtevi 13 hours ago | root | parent | prev | next [–]
+Paradoxically however, it might make it much less likely for people to enter the field in the first place. At least according to this arXiv survey: https://arxiv.org/abs/2610.40584
+I mean, being more productive sounds great, until you realize a factory generating theorems is a pretty soulless one.
+reply
+ignoramous 16 hours ago | parent | prev | next [–]
+> ... feel really pity to all those people who study mathematics ...
+I am wondering if these advancement will accelerate Physicists' pursuit of the Grand Unified Theory and Theory of Everything with help from these Mathematicians empowered by frontier LLMs.
+reply
+bitwize 15 hours ago | root | parent | next [–]
+Yes, I think it will.
+I mean, the physicists will be out of work, but yeah.
+reply
+azan_ 17 hours ago | parent | prev | next [–]
+Don't worry, it will replace all intellectual work, not only mathematicians and programmers.
+reply
+misiti3780 17 hours ago | parent | prev | next [–]
+i think we (programmers) are fucked too
+reply
+warmwaffles 9 hours ago | root | parent | next [–]
+Until then, just sit back and enjoy the ride. Learn all you can, and be flexible.
+reply
+aborsy 17 hours ago | prev | next [–]
+Why is nothing coming out of Chinese and European labs? Even Google isn't doing well.
+reply
+pelican0 15 hours ago | parent | next [–]
+> Even Google isn't doing well.
+Google/Deepmind are dropping math breakthroughs as well, but not getting much publicity. Here's a drop they did 10 days ago: https://github.com/google-research/google-research/tree/mast...
+And 3 days ago they dropped a proof with 1.78B lines (!) of Lean code: https://github.com/google-research/symmetric-q-stability-lea...
+reply
+tavavex 16 hours ago | parent | prev | next [–]
+My best guess is that it's not currently in their interest to use a lot of compute to prove unsolved problems because there is no short-term benefit in it for them. Some of the problems don't have practical applications, and the revolutionary ones that do will still take a long time after their proving to trickle down into new, more efficient solutions to practical problems. It just doesn't bring in any money or efficiency in the short term. Cryptography is probably one exception because it is a state interest of any country, but it's entirely possible we don't know about their ongoing research there, or they're not putting as many eggs in that basket because they don't want to gamble on something uncertain.
+On the other hand, the American companies are very motivated to do this because it solves a few local issues - such as influencing public opinion to force harsh domestic regulation of AI (as showing off its power on big-name problems makes it easier to sway people to think LLMs are just too dangerous to be run independently), as well as to increase hype and investment into the companies due to the results being such large breakthroughs that noticeably shake up an entire industry.
+reply
+dataking 16 hours ago | root | parent | next [–]
+They’re spending compute on math because it has one of the fastest and cheapest feedback loops. This is synthetic data generation to improve reasoning. Not much different from AlphaGo (or AlphaZero?) playing against itself.
+reply
+ComplexSystems 16 hours ago | root | parent | prev | next [–]
+I think there would be an enormous benefit, mainly "proof of frontierness."
+reply
+aborsy 16 hours ago | root | parent | prev | next [–]
+It's possible that math is used to improve the model ability for reasoning. Applications such as coding benefit from it.
+reply
+rtpg 16 hours ago | parent | prev | next [–]
+My understanding is that openAI and anthropic have a lot of spare compute they’re paying for anyways. And my theory/belief is that the researchers have access to bought but unused compute.
+In other words these results might be downstream of these companies missing growth projections. Meanwhile GCP can just sell compute and Chinese/euro labs didn’t corner the market for compute with a giant pile of money
+reply
+qgin 16 hours ago | parent | prev | next [–]
+These are largely being done on internal frontier models. Everyone else is presumably a generation or two behind the public frontier models.
+reply
+typon 12 hours ago | root | parent | next [–]
+Astra 6.3 can do all these things
+reply
+Fordec 10 hours ago | parent | prev | next [–]
+Being "first" is not the usual Chinese strategy. Being a following second place but for 1/5th the price is generally their approach. So long as they are ahead of their regional neighbors, their results are considered a success.
+reply
+reuwg3faf 16 hours ago | parent | prev | next [–]
+I think it's a combination of factors - US frontier labs have models significantly more efficient and higher-performing on these kinds of problems, plus there's less interest in China for using the available hardware on purely academic problems as opposed to more applicable ones. There could be math research happening in China, but maybe it's of practical application to security & defense and therefore not public, for example.
+reply
+radicalbyte 14 hours ago | root | parent | next [–]
+That's a massive assumption given we don't know how much compute is going into this. The US has, despite everything you hear, build a huge amount of data centre capacity.
+reply
+vickychijwani 4 hours ago | parent | prev | next [–]
+Google is focused more on the biological sciences than math.
+reply
+jrflo 16 hours ago | parent | prev | next [–]
+It's showing who has the best internal models IMO. Deepseek released some proofs of incredibly niche problems to try and catch some clout, but nowhere near as impressive as what OpenAI and Anthropic have been dropping. No idea why Google isn't doing this, maybe Neon was the best they had and they don't have an internal next-gen model yet.
+I think with the crackdown on distillation and imminent RSI the gap between US/China/Europe/Open is going to widen substantially in 2027.
+reply
+seizethecheese 17 hours ago | parent | prev | next [–]
+GPT models are noticeably great at math, it seems to be a focus specifically on math in post-training.
+reply
+ignoramous 15 hours ago | parent | prev | next [–]
+> nothing coming out of Chinese and European labs
+With China, it isn't clear if their frontier labs are under embargo or lack necessary capital / compute. As for Europe, the BigLabs (GDM/Ant/OpenAI/Meta) all have significant research presence there.
+reply
+pelican0 14 hours ago | prev | next [–]
+Lean verification progress at https://math.mit.edu/~drew/abc/
+It was mentioned on the zulip thread that some failures are technical issues that can be fixed easily.
+> abc and vojta both fail v4.36.0 lake comparator see abc and vojta for details. These failures appear to be trivial/irrelevant and could easily be fixed by OpenAI
+reply
+artninja1988 16 hours ago | prev | next [–]
+How much harder is solving ml problems like continual learning and sample efficiency than solving these famous math problems? It is very surprising to me how specialized intelligence can be
+reply
+jrflo 16 hours ago | parent | next [–]
+ML is much more of an empirical field than a first principles one. ML problems are typically solved through experimentation (long expensive training runs) while math can be instantly verified with lean.
+reply
+whimsicalism 12 hours ago | root | parent | next [–]
+its really a combination. a lot of recent optimizer worker is surprisingly grounded in spectral math
+reply
+airtnp 18 hours ago | prev | next [–]
+Curious on if OpenAI/GPT also finds the shtukas over Spec(Z) for Peter Scholze
+reply
+QuesnayJr 17 hours ago | parent | next [–]
+It seems it builds on the "Euclidean tensor geometry" they developed for the matrix multiplication exponent, etc.
+reply
+knowknow 18 hours ago | prev | next [–]
+Doesn't seem like it has a lean translation. Taking this with a grain of salt since OpenAI dumps proofs without getting them checked by mathematicians and has retracted ones in the past.
+reply
+Tiberium 18 hours ago | parent | next [–]
+See my other reply, they did formalize it.
+reply
+bhouston 18 hours ago | parent | prev | next [–]
+There is a Lean proof btw.
+reply
+rootnod3 18 hours ago | parent | prev | next [–]
+Anthropic also drops them without checking with mathematicians. Granted, they at least drop the lean proof. But nobody read that millions of lines lean "proof".
+reply
+Lerc 18 hours ago | root | parent | next [–]
+Isn't dropping them the same thing as making it available for mathematicians to check.
+reply
+throwway262515 18 hours ago | prev | next [–]
+Where are the absolute shtuki?
+reply
+bongofizzbuzz 16 hours ago | parent | next [–]
+Helpful video to understand
+Riemann Hypothesis: Absolute Shtuka Explained
+https://youtu.be/sWl_u6BaeF4
+reply
+throwway262515 15 hours ago | root | parent | next [–]
+No slop please
+reply
+pelican0 16 hours ago | prev | next [–]
+The page where they describe the Lean results (and link to files) for "abc":
+https://github.com/openai/math/blob/main/lean/docs/383.md
+reply
+avd201 18 hours ago | prev | next [–]
+Wow, they really proved Schanuel's?
+Wow
+reply
+pelican0 15 hours ago | parent | next [–]
+And its paper is relatively short, 21 pages. Hopefully some mathematician will pick it up soon and simplify/explain it to the rest of us.
+https://github.com/openai/math/blob/main/preprints/Schanuels...
+reply
+thisisnotauser 18 hours ago | prev | next [–]
+Would this be moving even faster if the big labs coordinated and shared results instead of duplicating efforts?
+reply
+bhouston 18 hours ago | parent | next [–]
+I prefer competition. It generally leads to faster progress and lower prices.
+reply
+thisisnotauser 1 hour ago | root | parent | next [–]
+I suppose we need only look at China for the counter-example in this very domain; I can't say I disagree given the evidence
+reply
+choxi 17 hours ago | root | parent | prev | next [–]
+It also probably prevents them from keeping it secret and selling the solutions privately
+reply
+trio8453 17 hours ago | root | parent | next [–]
+Who do you imagine would be paying for mathematical solutions on a dark market and why would OpenAI or Anthropic be interested in selling to them?
+reply
+bhouston 17 hours ago | root | parent | next [–]
+The US government/NSA would definitely pay. I think that is who he was referring to.
+reply
+Ar-Curunir 12 hours ago | root | parent | next [–]
+They are just forcing the labs to do whatever they want anyway.
+No one is paying the labs for a proof of RH or ABC.
+reply
+trio8453 17 hours ago | parent | prev | next [–]
+No. And of the things we might be lacking here, speed is last on the list.
+reply
+throwway262515 18 hours ago | parent | prev | next [–]
+Naah. The motivation for trumping your rival won’t be there if it were collaborative.
+Two dogs would fight over what one dog won’t eat.
+reply
+jrajav 18 hours ago | parent | prev | next [–]
+Very unlikely. The immense resources being dumped into this are entirely due to the marketing potential and hot competition.
+reply
+rothos 14 hours ago | prev | next [–]
+I'm astonished at the lack of sensitivity and sympathy toward mathematicians in the comments here. It's appalling. A strange combination of enthusiasm for mathematics and apparent contempt for the people who've dedicated their lives to doing it. As a former mathematician it's hard to see.
+("Sensitivity and sympathy" mostly means "acknowledging what a shitty situation they're in in a non-callous way.")
+reply
+Davidzheng 14 hours ago | parent | next [–]
+I don't see why there needs to be so much sensitivity as a current math postdoc. If you dedicate your life to research you should not be appalled when research advances. I want to see math advance. Whether or not I have a job is a small thing in the world compared to whether or not Riemann is proved.
+reply
+dc010 3 hours ago | root | parent | next [–]
+Would you still say that if you were made homeless? Would you say that if you were in debt, partway through your doctorate, knowing it is unlikely there will be positions for you when it's done?
+reply
+bemtevi 13 hours ago | root | parent | prev | next [–]
+Given that the world won't change in any meaningful way if Riemann is proved, it seems odd to say that having a job for yourself means less. I suspect most wouldn't have your attitude.
+reply
+Davidzheng 12 hours ago | root | parent | next [–]
+My world changes in a meaningful way.
+reply
+auggierose 2 hours ago | root | parent | next [–]
+I like your attitude, it somewhat resembles my own. I understand that people are concerned about their livelihood, so let's create a world where people don't need to be concerned about that and can simply do what they want. That might get rid of a lot of slop, as well.
+reply
+radicalbyte 14 hours ago | parent | prev | next [–]
+I can understand why some people might be panicking, but at the same time I didn't think that mathematicians were employed to make theorems? They're employed to create and disseminate knowledge. We now seem to have an extremely expensive way to test some set of theorems they come up with (which will presumably become much cheaper of time). I don't see AI replacing the need to teach Math and Mathematical thinking any time soon. From what I see in software I think that it's becoming even more important.
+It still looks like the difference between being a web developer at Google and most companies. The former has access to billions in compute and a whole range of custom infra. Most companies don't.
+reply
+wanderingmind 10 hours ago | parent | prev | next [–]
+I don't understand why you expect sympathy for knowledge work and mathematicians, when none was shown to blue collar workers when their work was off-shored. People just told them to "learn to code". I think finally knowledge workers understand what blue collars went through a few decades ago.
+I don't know what the future holds but if I need to make a bet, I will always bet there will be no sympathy from common folks for others jobs in pursuit of efficiency
+reply
+alskdfqlkj 14 hours ago | parent | prev | next [–]
+The people with contempt for the mathematicians are not the ones who have enthusiasm for mathematics. At best, they (wrongly) believe that automated theorem proving serves some nebulous greater societal good that outweighs any harm done to the mathematical community. Of course, ask them what that greater good actually is and they don't really have an answer.
+reply
+wewewedxfgdf 17 hours ago | prev | next [–]
+All this maths stuff is interesting I'm interested to know are there tangible things/benefits/applications that arise from solving these open questions?
+I'm not saying that practical application is essential, I just want to know...... well, so great but what does it mean?
+reply
+sambapa 17 hours ago | parent | next [–]
+It is theory building for engineering of year 3000 AD
+reply
+jchallis 17 hours ago | parent | prev | next [–]
+Mathematics had hit a kind of wall in that moving the frontier required knowing more and more techniques that required more and more attempts that was growing past the ability of small teams to figure it out. We have broken that barrier.
+reply
+tyre 17 hours ago | root | parent | next [–]
+This is the type of answer, as someone looking for the same information as the OP, that is really unhelpful.
+Non-mathematics people are trying to understand concrete impacts and this is about the affects on other theory.
+I’m guessing you’re trying to be helpful, which is appreciated, but it’s been frustratingly difficult to hear specifics. Maybe there aren’t any, which is okay, but if there are then mathematicians would do well to be clear about them.
+reply
+wewewedxfgdf 17 hours ago | root | parent | prev | next [–]
+That doesn't answer my question .... what tangible benefits/outcomes arise from all this, or is it just interesting academic boxes to tick.
+If solving all these things means nothing practical then there's nothing wrong with that at all, but it's more about hobby almost art.
+reply
+jchallis 17 hours ago | root | parent | next [–]
+Mathematics is an ecosystem - roots and soil and trees and ferns and bugs and birds and plants. A small number of those plants are very commercially valuable, most are not. BUT THEY ARE ALL CONNECTED. Improvements in understanding the structure of the root systems of trees teach us things about the system, that ultimately lead to more universal understanding.
+A curtain on our understanding is being pulled back, much faster than anticipated. That understanding helps us see all the pieces that ultimately lead to better commercial tools.
+reply
+subygan 17 hours ago | root | parent | next [–]
+i think OP's question is what is an example of these breakthrough impacting life in general??
+faster cars? better economic predictions? etc.
+as im trying to understand the breakthroughs, if people in the know mention the possible ripple effects, it helps admire the significance of these breakthroughs
+reply
+jchallis 17 hours ago | root | parent | next [–]
+I can speak to one very concrete problem. Much of the world’s infrastructure runs on multiplying large matrices - OpenAI claims that they have found the most efficient way to do this in general . Assuming that’s true that allows us to do much of the world’s computational workloads cheaper and faster. The number of legitimate problems in the real world where a matrix multiplication speed was truly the rate limiter for your surgical robot is probably vanishing a few, but it is concrete and it directly ties to these ideas.
+reply
+rf_physics 16 hours ago | root | parent | next [–]
+That was a galactic algorithm. There was a related discussion a couple days ago about a blog (: https://news.ycombinator.com/item?id=50792109 ) where it was claimed that the typical way AI goes about doing these things seems to always result in galactic-ish algorithms, since they're discovered by applying many tricks in succession. Each transformation increases the prefactor of the algorithm in exchange for lowering the exponent, so none of them are useful for actual problem sizes.
+reply
+mdspan 17 hours ago | root | parent | prev | next [–]
+OpenAI's matrix multiplication result doesn't have any immediate practical implications though. It's only useful to the extent that it motivates further research in that field, like the Strassen algorithm did.
+reply
+suddenlybananas 17 hours ago | root | parent | prev | next [–]
+My understanding was that the algorithmic advances have all been galactic so irrelevant to real life.
+reply
+qgin 16 hours ago | root | parent | prev | next [–]
+It's still very hard to tell if there is a real world so-what to a lot of this or if this is a sort of ultra super advanced sudoku.
+reply
+wesleywt 16 hours ago | root | parent | prev | next [–]
+When AI solves it, do we as humans actually understand it?
+reply
+lanstin 10 hours ago | root | parent | prev | next [–]
+Mathematics is the study of things that have to be true. There are all kinds of mathematics that have been developed and then much later and in ways no one predicted were useful for physical theories. If one values understanding truth for its own sake, then the math is worth doing regardless of the utility. The fact it happens to be useful in the long term is a weird coincidence that doesn’t really have an explanation; the heuristic reason to invest in math is that it always had led to economic success in a few hundred years.
+So it is the pursuit of truth as an artistic hobby that has always been fruitful to the whole society. For a reason that no one knows. Hence a lack of specifics for these latest results.
+reply
+mxkopy 17 hours ago | parent | prev | next [–]
+A lot of fundamental/theoretical physics stuff is close to pure math. Think string theory, quantum gravity, that sort of thing. Part of me feels like we might be experimenting with wormholes soon.
+Another potentially exciting application is the construction of more effective machine learning algorithms, or a better understanding of the ones that exist… that leads to better machine learning algorithms. Maybe some weird number theory that lets you encode neural nets as integer linear programs, I dunno
+reply
+rf_physics 15 hours ago | root | parent | next [–]
+Even if there were advances in fundamental/theoretical physics, I think it would not be long before people begin asking how that has any applications. One of the reasons we've been stuck with the standard model for so long is that it works well for any experiments we can actually do.
+As an example, we knew about the atom and the energies stored inside for a while before we got actual nuclear energy - Einstein is quoted with saying that it would be completely impractical to create a nuclear bomb, since it would require that the atom could be shattered at will. An experiment showing exactly that was possible was what really kicked off nuclear energy.
+That's not to say that a theory couldn't hypothetically shed light on a relatively low energy experiment that does something interesting (the search space of experiments is huge, after all). But it seems just as likely to me that any of these fundamental/theoretical physics results won't be any different from the impractical math results we're seeing now.
+reply
+colechristensen 16 hours ago | root | parent | prev | next [–]
+There's been somewhat of a roadblock in fundamental physics for 60 years or so, we got stuck on the Standard Model and while we've been filling in some gaps there are still very big holes and attempts at finding what's next haven't panned out. It's possible new math will dig us out of this hole. Not necessarily any of the recent big announcements themselves but there might be something coming that will unlock new directions.
+reply
+tyre 17 hours ago | root | parent | prev | next [–]
+Is that what any of the big, famous, PR-worthy solutions contribute to?
+reply
+mxkopy 16 hours ago | root | parent | next [–]
+Not really but implications of these sorts of questions are problematic. No, the math isn’t applied, but that’s not how knowledge works. Everything is connected, we’ve seen how seemingly disparate fields of math influence technological progress time and time again like we’re being bashed over the head by a universe with a point to prove. Seriously - and while I am sympathetic to the political motivations of discrediting the usefulness of LLMs - questioning the immediate usefulness of math is just another strain of middle school anti-intellectualism. As a society we’ve learned to appreciate math for its beauty because we know its usefulness is going to come later on, in ways we can’t predict.
+There are definitely going to be applications, maybe even of the type that I described, but right now I don’t think anyone knows what they are, and that’s fine.
+reply
+tyre 14 hours ago | root | parent | next [–]
+Was the second half of the first paragraph directed at me? I’m not against making progress in math. I’m trying to figure out the impact of the work being published.
+Yes, it’s a positive, but we also have AI companies pitching that we’re going to cure cancer in three years. If the work they’re actually shipping is “maybe we get some better theories in two, then possibly figure out some what that’s useful in another three”, that’s different.
+It’s not anti-intellectual to want to understand the actual impact of hundreds of billions of dollars. The math can be valuable AND not the most valuable thing to do. I can promise you that no middle schooler is capable of such wizardry (nor, apparently, some HN commenters!)
+reply
+mxkopy 12 hours ago | root | parent | next [–]
+Just so we’re clear I don’t think this was by any means an efficient use of $XB, but that’s capitalism for you. None of us have a say.
+So from that standpoint, who cares? A bunch of people blew a bunch of money on some math problems than in all likelihood will have some significant impact on something we don’t know about yet. I personally wouldn’t have done it, but that’s not my decision; nevertheless, they did do something, and we really don’t know what the effects of that will be for a little while. And frankly the impact might exceed $XB, we don’t know - accepting that is the real wizardry. It’s definitely the sort of thing you describe - progressively better theory until something practically very cool comes out over the course of several years (though probably less than a decade if this pace can be moved into physical engineering)
+Also, one thing we do know this stuff isn’t doing is curing cancer. Like I said earlier, the most direct applications are probably in fundamental physics and computer algorithms. Which might lead to like a pocket MRI or room temp superconductors or all sorts of sci fi stuff but I’m not expert and frankly the expertise probably doesn’t exist yet
+reply
+logicchains 17 hours ago | parent | prev | next [–]
+Maths with tangible applications is physics, and approximations generally work fine there for everything practical, so there's no immediate practical gain from improved mathematical models.
+reply
+OscarCunningham 16 hours ago | parent | prev | next [–]
+The Android calculator app assumes that Schanuel's Conjecture is true, so it's good to know that that algorithm has been correct all along.
+reply
+rookienumbers30 10 hours ago | root | parent | next [–]
+ok, that made me lol
+reply
+cubefox 17 hours ago | parent | prev | next [–]
+These results are almost all pure math proofs, which generally have no practical applications. They are considered interesting by pure mathematicians because of their conceptual elegance or because they are related to many other conjectures/theorems. For example, there were several pure math conjectures which could be proved more easily by assuming that the Riemann hypothesis is true.
+reply
+tyre 17 hours ago | root | parent | next [–]
+To those downvoting: it’s more helpful to reply with specific examples of real world applications!
+reply
+perceptron1958 18 hours ago | prev | next [–]
+This is fantastic.
+reply
+haldrim 18 hours ago | prev | next [–]
+Can someone explain why this matters, practically? I understand the cryptography results may be important some day, but most of the math results seem relatively unimportant.
+reply
+credit_guy 18 hours ago | parent | next [–]
+If you want to train a chess engine, you can use a collection of a few million chess games played and recorded by humans over a few centuries. This chess engine can even become stronger than the stronger human player. But if you want to go much stronger, you generate new games. You do some type of bootstrap: the engine is very strong, it plays against itself and generate many new games, you select the best games, and train on those, and the engine becomes stronger, and you repeat.
+Did I just say "you select the best games"? Well, to do that, you need some way to do the selection. That is the crucial ingredient.
+Imagine you want to train a fiction writer better than Balzac or Austen or Tolstoy. You train on all the fiction ever written, and then you get an LLM that's close to, or maybe even slightly above human level. To go further, you ask the LLM to write more fiction so you can bootstrap. How do you select the best outcomes? You can do that by asking humans to read, but that does not scale well. You can ask LLMs to read, but that can introduce severe divergence.
+What math has (because of Lean) is a quality check that scales. The big labs are in this theorem proving binge because that's the scalable way to generate new training material that exceeds human level.
+Why do they release the proofs? If they do that they give free training material to their competitors, so why do it? There are two possibilities. One, which is less likely, is that they don't release most of the proofs, they only release a small fraction, and they do that for PR purposes. The more likely explanation is that in the process of generating these proofs, they do RL (reinforcement learning) training, and the proofs themselves are a side show, they mostly care about the tuned model parameters.
+reply
+cactusplant7374 16 hours ago | root | parent | next [–]
+So we should expect many more breakthroughs?
+reply
+JacobAsmuth 16 hours ago | root | parent | next [–]
+Yes. Two years ago they couldn't reliably add two double digit numbers, today they can prove some of the hardest open problems humanity has to offer. In the next two years expect math to race ahead of human comprehension at the frontier.
+reply
+suddenlybananas 16 hours ago | root | parent | next [–]
+It's not clear they can ask interesting questions even if they're basically proof oracles.
+reply
+soulofmischief 16 hours ago | root | parent | next [–]
+The current autosuggested prompts in codex are pretty garbage and give insight into how strongly the model is sucked into a particular attractor
+reply
+DistractionRect 16 hours ago | root | parent | prev | next [–]
+Part of it is that someone has to formally verify that the lean proof reflects what you set out to prove (like just because a program compiles, it may not do exactly want we wanted) , and another part of it is that the generated paper is usually written like a mad man on psychedelics.
+So it needs to be cleaned up and verified before it can be feed back into the training pipeline.
+reply
+tibbar 18 hours ago | parent | prev | next [–]
+Most of the recent results in pure math do not have any practical implications. However, it's not like OpenAI/Anthropic/etc are inventing the problems - they are some of the most famous, storied math problems ever. abc in particular has an amazing background story around Mochizuki's claimed incomprehensible proof. Some amazing human interest stuff there.
+So really what you are asking is "is there any applied value to the bulk of the work that pure mathematicians were working on?" And the answer is... probably not, no. It's basically like a kind of artistic expression.
+reply
+AnotherGoodName 18 hours ago | root | parent | next [–]
+It’s been weeks since the millennium prizes have started falling. A lot of these have very direct impacts on physics and chemistry. Yang mills conjecture, yet to be solved and requires some of these foundations is a pure maths problem in physics. There’s no need for experimentation, it’s just a maths problem we don’t know how to solve. Solve it and you create a foundation of why things have the masses they do at a fundamental level which can then go into understanding of gravity, spacetime and so on.
+There’s a bit of a myth that we can’t use pure maths to solve physics. Much of physics understanding is literally blocked by gaps in pure maths knowledge.
+reply
+tyre 17 hours ago | root | parent | next [–]
+Okay, this is a really great answer. Thank you for being specific about how these problems connect to real world things. As a non-math, non–hard sciences person it has been frustratingly difficult to get specific connections.
+reply
+tibbar 18 hours ago | root | parent | prev | next [–]
+Actually, perhaps ironically, one significance of all these proofs is that the prior "quest" of pure mathematicians as we know it is coming to end. All these holy grail proofs with incredible lore are being found, the fabled treasure has been dug up. It's over.
+So, yeah, that's one reason why these are a big deal.
+reply
+lanstin 10 hours ago | root | parent | next [–]
+I don’t think there is any reason to believe the store of interesting mathematical truth is finite. And indeed this paper is apparently about a new powerful proof technique, which is interesting in what other things it can be used for.
+reply
+hellohello2 16 hours ago | root | parent | prev | next [–]
+"Real mathematics has no effects on war. No one has yet discovered any warlike purpose to be served by the theory of numbers or relativity, and it seems very unlikely that anyone will do so for many years."
+https://en.wikipedia.org/wiki/A_Mathematician's_Apology
+reply
+CamperBob2 18 hours ago | root | parent | prev | next [–]
+The answer is "Not yet." Today's technology was yesterday's abstract science and math.
+Number theory is our seed corn. We're not supposed to eat it.
+reply
+nullc 17 hours ago | root | parent | prev | next [–]
+> Most of the recent results in pure math do not have any practical implications
+Do not have any currently known practical implications, but the history of math is replete with that seemed like pointless games having huge implications down the line.
+In this case it's not even strictly true GRH is an assumption in many other proofs, so among other things we've now significantly reduced the cost and complexity of a deterministic proof that a number is prime ... which has e.g. utility in cryptosystems which need to prove that a value is prime.
+The implications of ABC and GRH are somewhat dulled by the fact that most things were already operating as if they were true.
+reply
+math_dandy 18 hours ago | parent | prev | next [–]
+For mathematicians, the abc conjecture expresses a subtle but fundamental relationship between addition and prime factorization. We view it as a basic arithmetical “law of nature”. This is why it matters to mathematicians. Whether this counts as “meaning” for others depends on their values.
+As for cryptography, the abc conjecture (like the Riemann hypothesis) can be used to bound runtimes of attacks on cryptosystems. Proof makes these bounds rigorous, which changes nothing at all since almost everyone believed the conjecture anyways.
+So, whether this “matters” depends on your perspective regarding how much basic science matters and whether you count fundamental mathematics as such.
+reply
+steinwinde 15 hours ago | root | parent | next [–]
+It is often asked, if recent results in pure mathematics have practical applications, and the given answer is usually "no".
+I'm not a mathematician, so the following question might be a bit dumb:
+Can it not well be the way these proofs work does indeed teach us new maths with practical applications? There are so many new theorems proven on the way (to one single new result), so many new definitions introduced, - could it not be some of this has applications e.g. for cryptography?!
+After all, these proofs are not at all understood so far. (I have sometimes speculated that one reason for the delay in publishing these proofs is the NSA, which wanted to have a glimpse, before these new mathematics become common knowledge.)
+reply
+math_dandy 15 hours ago | root | parent | next [–]
+It think it's conceivable that the ideas behind the proofs of these famous conjectures might seed future developments in applied math. Maybe someone can build an efficient cryptosystem based on arithmetic tensor geometry (whatever that is).
+reply
+bonzini 18 hours ago | parent | prev | next [–]
+It's a link between the terms of a sum and the prime factors of the result, which tends to be a source of hard problems with big consequences. Think Goldbach conjecture as the easiest-understood example, but even Fermat's last theorem, if you look at it the right way, says what the prime factors of a^n+b^n cannot be.
+reply
+QuesnayJr 17 hours ago | parent | prev | next [–]
+It doesn't matter practically. These were the kinds of intellectual achievements that were meant to sing to the soul, to feel one with the universe and your intellectual forebearers, but now can be mass-produced by a machine.
+reply
+zarzavat 17 hours ago | parent | prev | next [–]
+Evaluation of model intelligence can be subjective, it's easy to construct benchmarks that AIs pass or fail, or to dismiss benchmarks as being gamed or unrealistic.
+Mathematical conjectures provide an objective "proof of work" for mathematical intelligence, because humanity has been sweating over these problems for years.
+The upshot is that AI has clearly overtaken humanity in mathematical intelligence. This is far more important than anything about the theorems themselves (despite the chagrin of the mathematical community).
+reply
+ReptileMan 18 hours ago | parent | prev | next [–]
+In a dick measuring contest a win by even a millimeter is still a win. Theoretical math is very nice environment for models to be trained, it is relatively cheap for them to do it, gives immense bragging rights and ... this is the thing with science and math - you never know when you will struck gold. After all when Boole published his works 180 years ago, who could have thought that this would be foundation of half of the world GDP one day.
+reply
+amelius 18 hours ago | parent | prev | next [–]
+If a conjecture is proved then it will not break any security because people already sort of assumed it was true anyways.
+reply
+mathisfun123 18 hours ago | parent | prev | next [–]
+In every thread there's someone asking this question. Just goes to show that despite how much people worship pure math they don't understand its goals/purpose.
+Guess what stem lords: pure math is about as useful as avant garde art lololol
+reply
+gigatexal 15 hours ago | prev | next [–]
+For us who were too chicken to do any math after calc 1 in college can you explain the significance of this paper? What applications exist if the abc conjecture is true? False?
+reply
+oblio 18 hours ago | prev | next [–]
+At this point I think the goalposts are moving to coming up with new fundamental math theory that allows us to understand new findings.
+It's one thing to brute force these findings and another to come up with calculus, trigonometry, algebra, etc.
+Yes, I'm being unfair. Life is unfair :-)
+reply
+FuckButtons 17 hours ago | parent | next [–]
+But - it seems like we’re already there, many of these results fall out of similar tensor geometry machinery - all we’re waiting for is the shoe to drop on one of the labs dropping some clear definitions and that goalpost would be met. At this rate, we might be there by the end of the year.
+reply
+reasonableklout 16 hours ago | parent | prev | next [–]
+There is new theory that was developed by AI and used for both this finding and a few others (the “Euclidean geometry of tensors”), see https://news.ycombinator.com/item?id=50868282
+reply
+fwlr 15 hours ago | root | parent | next [–]
+As it so often turns out, the “new theory developed by AI” is in fact pre-existing theory developed by humans, and the AI merely stripped the attribution off and gave it a different name: https://x.com/jdlichtman/status/2128003442237214851
+reply
+famouswaffles 10 hours ago | root | parent | next [–]
+Did you read what you linked ? The proponent doesn't have the expetise to make the claim so we're going off a vaguely worded ai chat ?
+reply
+fwlr 9 hours ago | root | parent | next [–]
+I linked to the reply, from an assistant professor of mathematics at Stanford who studied under James Maynard, saying Bryant and Tupper should be credited; when I looked into Bryant and Tupper I saw one of them recently gave a lecture titled ‘Attribution Issues and AI Regurgitation’ that states “the [OpenAI proof] includes several of our published results without citation” and “[it] uses the same notation as us [which] is a bit of a smoking gun”.
+So, no, we are not going off a vaguely worded ai chat, and the proponents do have ample expertise to make these claims. I know X isn’t the easiest site to make sense of, so I’ll hew to Hanlon’s razor in this case.
+reply
+famouswaffles 8 hours ago | root | parent | next [–]
+I still wonder about your reading comprehension. How exactly does the "This person should have been cited" rhetoric in the link equate to "...and the AI merely stripped the attribution off and gave it a different name"
+The person you linked doesn't make that claim. You clearly do not have the expertise to make that claim, so what on earth are you rambling on about?
+reply
+bhouston 18 hours ago | parent | prev | next [–]
+Yup that is the next step after solving all the unsolved problems. It will be a bit weird since we may have trouble interpreting the results as we move past the frontier. We may actually be there already with the various huge proofs of these unsolved problems.
+reply
+rootnod3 18 hours ago | root | parent | next [–]
+A proof without understanding it means absolutely nothing.
+reply
+fn-mote 17 hours ago | root | parent | next [–]
+Whose understanding?
+There’s a strong argument that the AI that wrote it understands.
+Now if humans want to use it to further their culture, well yes, they need to understand it too.
+reply
+djmips 18 hours ago | root | parent | prev | next [–]
+Not from my understanding since it was explained by a professional mathematician that he uses proofs like a programmer uses libraries. He said it wasn't possible to understand every proof from every field yet despite that you can wield them
+reply
+falserum 17 hours ago | root | parent | next [–]
+Truth is somewhere in the middle?
+Bunch of theorems already have proofs that depend on yet unproven things.
+E.g. MillerRabin primality test theorem proof discovered in 1976 depends on generalised Riehman theorem (hipothesis?). https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality...
+This does look similar to an “import”.
+But at the same time, most proofs give opportunity for learning technique and deeper understanding of the field.
+Having a calculator to do 2x2=4 is good, but understanding the concept behind it is many times better, if you want to invent things like complex numbers.
+Lean proofs don’t offer understanding (..yet, but people will work on that; maybe it become a new part of the discipline)
+reply
+bhouston 18 hours ago | root | parent | prev | next [–]
+I do worry that you have to qualify it with who is understanding. If it is understood by the machine it may be sufficient for it to make progress. And it may unfortunately be the case that our understanding of it is less important.
+reply
+dyauspitr 12 hours ago | root | parent | prev | next [–]
+That’s a nonsensical perspective. A proof is a universal truth. Whether a human understands it or not has no bearing on anything real.
+Plus I seriously doubt we are incapable of understanding anything these things can put out if they also carefully walk you through the solution. I was able to understand several of the recent solutions just by having an extended conversation with chatGPT while it painstakingly guided me through the solutions, step by step. I am not a mathematician.
+reply
+CaptainNegative 18 hours ago | root | parent | prev | next [–]
+I don't think this is true in general, I would rather use a cryptosystem proven correct than one based on vibes alone.
+reply
+red_admiral 17 hours ago | root | parent | next [–]
+Bad news: _all_ cryptosytems are based on vibes. We just keep that secret by calling them "hardness assumptions".
+For pre-quantum public key cryptography, there's basically RSA based on the vibes of three people but these vibes have held up really well in practice, and there's finite field vibes.
+The finite-field vibe is that the so-called "discrete logarithm problem" should be hard if you pick a complicated enough representation of a finite field (sort of). In a purely algebraic setting, there's a proof that the stuff you want for key exchange takes on the order of 2^(n/2) steps to break on n-bit field sizes. The question is if you can vibe a practical representation that's close to this theoretical bound.
+The simple representation {0, ..., p-1} with addition where p is a prime around 2^n does not work, there's an easy polynomial-time algorithm to break it called "division with remainder". So it really comes down to the representation.
+Ok, what about taking a representation where you pretend that the number 0 hasn't been invented yet and your operation is multiplication not addition? There's no polytime algorithm that we know of, so we vibe that it's probably ok and call this vibe the "discrete logarithm assumption" (or a variant called the "Diffie-Hellman assumption", which itself has variants).
+What a "mathematically proven" public-key system means is that it's at least as hard as solving DL or DH, shown via a reduction proof that if you can break the system then you can use the same algorithm to build a DL or DH solver (with at most polytime overhead). So the security proof is based on DL or some other assumption, which in turn is based on ... vibes. Vibes that have held up a long time in practice, but still vibes. Vibes that start to get cracks in them over time.
+It turns out that finite field multiplication crypto doesn't take 2^(n/2) to break, but it's still just about hard enough that for n=15k (ish) it probably takes 2^128 effort or so, based on the vibe that we don't know any better algorithms at the moment.
+What if we choose a representation over elliptic curves? Until recently, the vibe was that they are good enough to give the theoretical 2^(n/2) limit based on (1) we don't know any algorithms faster than that, (2) we've tried really hard, and (3) mathematical intuition, which means a lot but it's not a proof. Apparently that vibe was false and it's actually 2^(n/3) now.
+This is not exotic crypto, this is ECDSA and EdDSA and the likes that everyone was using for TLS until recently. Dig deep enough into the proofs and you find that the whole thing is an https://xkcd.com/2347/ style tower with everything mathematically proven except that one brick the arrow points to, except it's labelled "vibes" and our new AI overlords are getting restless.
+reply
+twobitshifter 15 hours ago | root | parent | prev | next [–]
+Not really, with the proof it is a theorem that can be applied to other problems, you don’t have to understand the proof of each theorem to apply it. So in this case of abc, it proves the other theorems that relied on it. If other theorems relied on these, they would also be proven.
+For example, plenty of people apply the pythagorean theorem but may not he able to spell out a formal proof of it.
+reply
+dingaling911 18 hours ago | root | parent | prev | next [–]
+Not exactly. A correct proof is a shoulder that future discoveries can stand on.
+Think of it like a unit tested interface. You don't really care how it's implemented as long as it satisfies the constraints. This allows you to build more complex systems.
+Same for proofs.
+reply
+dyauspitr 17 hours ago | parent | prev | next [–]
+I know you’re trying to be dismissive of LLMs as brute force findings, but they’re not. These things are finding intelligent grand strategies that humans were not capable of thinking of. Watch some of the breakdowns of the solutions.
+reply
+layer8 17 hours ago | root | parent | next [–]
+It would be interesting to have a rough measure for how token usage compares to human thinking, i.e. how many tokens roughly correspond to one hour of a professional mathematician thinking. Then we could make a rough estimate on how many hours humanity has spent thinking on these problems, compared to OpenAI’s token spend on them.
+It’s not clear to me to what extent frontier LLMs have a qualitative rather than a merely quantitative advantage.
+reply
+dyauspitr 14 hours ago | root | parent | next [–]
+This is what Astra 6.3 thinks specifically looking at only the effort behind the solving of the millennium problems. I sort of reviewed its work and it doesn’t look too crazy. It estimates 50,000 generated tokens per hour of skilled human math labor. That means the number of manhours for the quasi Riemann hypothesis proof was about 31 million tokens or 620 hours for one person. That’s less than 4 months of time with one human mathematician.
+reply
+minimaxir 18 hours ago | prev | next [–]
+The game theory behind Anthropic/Alpöge not releasing their proof of the conjecture immediately with OpenAI scooping it instead is not as funny as the fact that this keeps happening.
+reply
+tobias2014 17 hours ago | parent | next [–]
+I feel like getting reputation for pumping out lean proofs, and for being first, even for such prestigious problems, has diminished. The first few were astonishing, now it has become the norm. And it seems clear that all major AI labs could produce it. For me it's now about human understanding, putting it into such a form.
+reply
+dist-epoch 17 hours ago | root | parent | next [–]
+They solved Riemann. The only other world-famous problem left is P=NP.
+reply
+zeroonetwothree 17 hours ago | root | parent | next [–]
+There are many other famous problems in number theory like Goldbach, twin primes, perfect numbers, etc
+reply
+nullc 16 hours ago | parent | prev | next [–]
+One might wonder what would happen if he falsely claimed to have solved a bunch of things that he secretly thought were currently unsolvable ... and OAI just went and solved them anyways. Like Dantizg on Neyman's "homework".
+reply
+freehorse 18 hours ago | parent | prev | next [–]
+Does anybody care anymore? I doubt there is any difference either way if Anthropic/Alpöge release their proof tomorrow or yesterday. I don't think any of these matter anymore.
+If Anthropic/Alpöge actually comes with developing a theory like he indicated (of which ABC follows), even if this theory is "just" a refinement or extension of Scholze's work, that would make a difference imo. Otherwise, the value of these new proofs is getting lower and lower, especially when a proof has been already been announced and anticipated anyway. If Anthropic/Alpöge don't rush to publish a proof in order to make a more meaningful contribution, that is a good thing imo. If openai wants to spend millions to "scoop through" announced results, not sure what impact that makes.
+reply
+dist-epoch 17 hours ago | root | parent | next [–]
+> If openai wants to spend millions to "scoop through" announced results, not sure what impact that makes.
+Labs are running out of solvable verifiable problems. If Anthropic solved one, it's a good internal benchmark to see if your model can do it too.
+reply
+freehorse 15 hours ago | root | parent | next [–]
+That's true. I am just arguing that it becomes less and less interesting for outside observers when it has already been announced anyway.
+reply
+rubikscube09 17 hours ago | root | parent | prev | next [–]
+openai is claiming their theory of tensors or whatever they call it is useful for proving all these results.
+reply
+easterncalculus 18 hours ago | parent | prev | next [–]
+OpenAI really seems to like getting themselves in situations where they can be accused of stealing other people's work.
+reply
+NitpickLawyer 18 hours ago | root | parent | next [–]
+What's weird is how many topics (3 at the same time) were on the first page of HN all claiming oAI stole the work, and then absolutely 0 coverage of the aftermath, where mathematicians actually looked at oAIs proof and it didn't even use the spanish method or whatever the Ant team was using...
+People (as in IRL) still think today that oAI stole that proof. It's insane how the first wave of a news cycle gets all the clicks, and everyone keeps believing it, even though there's follow-up and the story changes quite a lot.
+It's quite clear by this (Alpoge posts the titles, oAI scoops), and the crypto stuff (apparently both labs disclosed to NSA ~1 mo away) that the models are quite comparable in capabilities, and if there's rumour of something being possible, and compute is allocated, both labs can solve roughly the same problems. I wonder if/when that changes (i.e. who has the better RSI).
+reply
+easterncalculus 16 hours ago | root | parent | next [–]
+I'm convinced personally that this is two routes to the same open problem and that it was not actually stolen work, which is why I worded my own comment that way. It's just that optics to laymen make it seem suspicious when it probably isn't, and it's interesting that OpenAI doesn't really seem to care about optics anymore.
+reply
+aftbit 17 hours ago | root | parent | prev | next [–]
+What's even more interesting to me is who is #3 on this frontier? We hear about OpenAI and Anthropic every day. What about Z.ai, Alibaba, Mistral, etc? Where do their capabilities lie? I hear a lot of dismissive argument that I would summarize as "The Chinese labs can only steal, not create on their own" which seems overly reductive and frankly very optimistic about American tech exceptionalism.
+If Anthropic and OpenAI both found the crypto result (rumored to be a break on ECC down to n/3 bits instead of supposed n/2) within a month of each other, when would we expect Z.ai or Mistral or (whoever) to find it?
+reply
+NitpickLawyer 17 hours ago | root | parent | next [–]
+Goog would be my safe bet for 3rd.
+As for the chinese labs, who knows? They're for sure trying, but so far the only public stuff was on hy4 by Tencent, and by their own benchmark they were behind non-sota models from 6mo ago. So, who knows.
+reply
+aftbit 17 hours ago | root | parent | next [–]
+Ah yeah, of course I've left off Google, Facebook, and XAI. Poor old Microsoft chugging behind trying to catch up as well. The Muse open-weights models seem relatively capable for their size class.
+reply
+maxglute 16 hours ago | root | parent | prev | next [–]
+PRC labs doesn't have enough compute or $$$ to waste $10m of tokens on $1m math problems for marketing and valuation maxxing. I doubt they will unless there is high ROI use case, at least not in frontier math where they get to free ride on public results. If PRC labs has cryptography break throughs, they'd keep quiet since disclosure of tier1 CVEs / zero days has to go through ministry of industry info tech first which will never make t out due to national security laws.
+reply
+Grimburger 15 hours ago | root | parent | prev | next [–]
+> It's insane how the first wave of a news cycle gets all the clicks, and everyone keeps believing it, even though there's follow-up and the story changes quite a lot.
+This is how the media cycle works and everyone in the industry knows it. You can destroy lives and companies with a headline alone regardless of the truth.
+reply
+bhouston 18 hours ago | root | parent | prev | next [–]
+It is unlikely that Levent Alpöge used any OpenAi resources this time around. And since he publicly claimed, without proof, he had solved it, it was fair game for any lab to send their agents after the results as well.
+reply
+pr337h4m 18 hours ago | root | parent | prev | next [–]
+He should've at least timestamped it on the blockchain if he wanted conclusive proof that he was first. Without it, no one can know if he simply claimed it was solved, and continued working on the problem after announcing that a solution was found.
+https://en.wikipedia.org/wiki/OpenTimestamps
+reply
+0x696C6961 18 hours ago | root | parent | next [–]
+No need to involve a blockchain, you can post a hash in any public space.
+reply
+rootnod3 18 hours ago | root | parent | prev | next [–]
+Lol...right...because Anthropic definitely did not build an entire business on stolen intellectual property...
+reply
+Seattle3503 16 hours ago | parent | prev | next [–]
+Alpöge should say he solved P=NP, even though he didn't, just to see OpenAI burn through tokens trying to scoop him.
+reply
+miguemunoz 3 hours ago | prev | next [–]
+Somewhere, an old ABC@home [1] volunteer is looking at their electricity bills.
+[1] https://en.wikipedia.org/wiki/ABC%40Home
+reply
+amluto 17 hours ago | prev | next [–]
+This references a Lean statement (with no proof) from Alpöge.
+Obviously what’s needed is a succinct zero knowledge proof of proof, so everyone can show off their theorem, prove that they proved it, and never actually demonstrate how they proved it! Bonus points for controlled recursion so that a proof-of-proof can be used as an axiom in another proof :)
+(What I’m describing can pretty clearly be done with an agreed-upon proof kernel plus STARKs. I don’t know how absurdly large the result will be. I also don’t think this suggestion should be taken too seriously.
+reply
+sabas123 14 hours ago | parent | next [–]
+It is a fun idea though!
+Would love to see some bodies master thesis on this.
+reply
+sert_121 17 hours ago | prev | next [–]
+I feel the labs are gonna start pre-announcing math proofs like people pre-announce competing products. It's quite funny.
+Keeping the jokes aside, I feel it's quite an insane time to be alive, I had friends around me claim that a lot of math proofs to be solved by 2026-2027 during early 2022 days. People were still quite skeptical and didn't thing text could scale this well. I feel with text we can go further even if it's not the most satisfying way to go about training or improving them.
+reply
+wq12q 18 hours ago | prev | next [–]
+Alpöge leeched off Scholze's program. He said he found a definition for (likely) absolute shtukas that made everything possible.
+But he withheld that definition, probably because he wanted to prove everything that Scholze predicted could be proved with his machinery.
+So if he did have proofs for ABC etc. as announced on Twitter, he may have waited because he wanted to prove the BSD conjecture before releasing that definition.
+The gamble didn't pay off.
+Honestly Scholze should get another Fields medal instead of the leeches.
+reply
+dang 16 hours ago | parent | next [–]
+Can you please edit out swipes and name-calling from your HN comments? This is in the site guidelines (https://news.ycombinator.com/newsguidelines.html) and is vital for the kind of discussion we're trying to have here.
+reply
+spragl 16 hours ago | parent | prev | next [–]
+Yes, it could be something like that. As he wrote, it was as if he had "met the integers for the first time". Meaning that abc, Vojta etc could be on another level. A lot less interesting, as they follow trivially from the thing he/Claude is working on (the shtuka).
+That would be consistent with what we know. Maybe it is just wishful thinking on my part. We will have to see.
+reply
+throwway262515 17 hours ago | parent | prev | next [–]
+“Leech” is harsh. Alpoge even mentions Scholze. Beyond your first sentence, the rest is a plausible description of happened.
+reply
+Jean-Papoulos 14 hours ago | prev | next [–]
+They definitely threw a million dollars at this after Alpmoge's tweet saying Claude got them. Hopefully they keep fighting each other for first to the line in math proofs.
+reply
+tensorific 14 hours ago | prev | next [–]
+Alpöge got scooped and I wonder if his coming exposition will be of any use given his terrible communication skills. Perhaps he writes papers better than he writes tweets?
+reply
+jsLavaGoat 11 hours ago | prev | next [–]
+Has Mochizuki updated his beacon?
+reply
+aizk 18 hours ago | prev | next [–]
+And yet the collatz conjecture stays somehow.
+reply
+franklin_p_dyer 17 hours ago | parent | next [–]
+This, I would have been way more excited over a proof of Collatz than I was over RH when it came out :-) and now that it's one of the last big well-known ones left standing, while still being one of the easiest to explain, it's all the more tantalizing!
+reply
+zeroonetwothree 17 hours ago | root | parent | next [–]
+Why? Collatz is not very interesting or important. It’s like having a problem to prove some random TM always halts.
+reply
+charlieyu1 13 hours ago | root | parent | next [–]
+It’s a problem that looks completely unapproachable with our current tools.
+reply
+lanstin 10 hours ago | root | parent | next [–]
+Twin primes. Number of perfect numbers. Odd perfect numbers. There are so many easy to state questions with unknown answers. I don’t think we have well characterized the digits of pi distribution. Given ranges for numerical constants in a diff eq for an arbitrary dynamical system prove rigorously its long term behavior.
+reply
+ReptileMan 18 hours ago | parent | prev | next [–]
+And Goldbach.
+For absolutely no reason I think that collatz is false. Just to be against the trend.
+reply
+osti 17 hours ago | root | parent | next [–]
+Yup I really want goldbach, easiest statement ever.
+reply
+abgar1223 17 hours ago | prev | next [–]
+This is not peer reviewed yet so looks more like a "claimed to prove".
+reply
+usernametaken29 17 hours ago | prev | next [–]
+*claims to have proven
+This is a preprint please use a title that accurately reflects the state of affairs
+reply
+c0rruptbytes 16 hours ago | prev | next [–]
+can we please put this effort into physics
+room temp superconductors would be way cooler
+reply
+whimsicalism 12 hours ago | parent | next [–]
+physics is experiment not theory gated.
+reply
+xeonmc 16 hours ago | parent | prev | next [–]
+Surely you meant hotter.
+reply
+jessfyi 18 hours ago | prev | next [–]
+"claims to have proven" know it's bad form, but accepting these titles as gospel is why we've had such controversies such as the LK-99 fiasco that fuels hype above all else.
+reply
+bitwize 16 hours ago | prev | next [–]
+If you're a mathematician, it's probably time to put the chalk down and make caring for friends and family the focus of your life. The major discoveries will be done by machines with a little help from those lucky few who tend to the machines and have access to the best models and most compute, from here on out.
+reply
+BatchJob 17 hours ago | prev | next [–]
+its only a matter of time before one lab proves a conjecture and another lab disproves the same
+reply
+dyauspitr 17 hours ago | parent | next [–]
+Not unless there was a mistake in step one of the lean formalization or something
+reply
+BatchJob 17 hours ago | root | parent | next [–]
+How do we know the LLM didnt only prove it because there was a majority of consensus in its training data that "believed" it was true?
+What if it was directly asked to disprove it with unlimited tokens?
+reply
+dfdydx 1 hour ago | root | parent | next [–]
+Because we can check the lean proof mechanically. Do you think it’s just the models outputting a proof in English and people are trusting that it is correct?
+reply
+dyauspitr 17 hours ago | root | parent | prev | next [–]
+Because that’s not how deterministic lean works. The only way it could potentially get a wrong answer is if the problem was not initially defined correctly, which, as far as I understand, humans are still involved in for these big problems or if there’s a bug in the lean kernel, but the kernel is tiny and has been reviewed many times. You might want to take a step back to understand what you’re talking about first.
+reply
+blondie9x 18 hours ago | prev | next [–]
+I’m sorry but why are we enabling OpenAI to bump gigatons of CO2 into our atmosphere so a model can solve this?
+When will or can AI be used for the big problem in the room? Reducing concentrations of greenhouse gases from the atmosphere? Stopping ocean acidification and bringing pH back to normal levels? Can it? Or is it just making the problem worse?
+reply
+psychoslave 15 hours ago | parent | next [–]
+Yes.
+reply
+danny_codes 17 hours ago | parent | prev | next [–]
+Stopping emissions is a solved problem. We collectively choose not to. Rich people want their 12% return on capital and in most countries have largely bought out the government. You don't get 12% returns when the government takes a nice chunk of your capital and turns it into climate change mitigation.
+So basically, AI doesn't solve human greed.
+reply
+CrimsonRain 15 hours ago | parent | prev | next [–]
+AI will solve those problems at some point. First, we need to increase our power generation. Stop crying.
+reply
+zzzoom 17 hours ago | parent | prev | next [–]
+Few uses of AI are better than expanding the frontier of human knowledge. More tokens are probably being used to answer stupid questions that could have been a Google search.
+reply
+sirsinsalot 17 hours ago | parent | prev | next [–]
+That CO2 is getting pumped anyway. I'd rather it on this than generating slop invites to a kids birthday party.
+My point is the issue is the CO2, and general energy use, regardless of the bits being generated.
+reply
+blondie9x 16 hours ago | root | parent | next [–]
+It's not getting pumped anyway. Emissions are expanding as more data centers are built and additional AI capacity is brought online that isn't wanted by the majority of people except billionaires.
+https://www.pnas.org/doi/10.1073/pnas.2629795123
+reply
+wilg 15 hours ago | root | parent | next [–]
+US greenhouse gas emissions are going down overall, not up.
+reply
+wilg 16 hours ago | parent | prev | next [–]
+Because until recently people liked voting for Republicans? It's not complicated: we can do the exact same work on green energy if you don't vote for stupid Republicans. Like its really obvious how to change this.
+reply
+cat-snatcher 16 hours ago | parent | prev | next [–]
+Don't worry, we pump gigatons of CO2 into our atmosphere for much more useless shit.
+reply
+alienbaby 18 hours ago | prev | next [–]
+I am being deliberately flippant, I don't wish to diminish the time and effort of mathematicians around the world. But aside from the cryptography near misses, have any of the mathematical breakthroughs, the solutions to long outstanding mathematical conundrums, brought us closer to any practical advancement or fundamental change for humanity?
+reply
+AnotherGoodName 17 hours ago | parent | next [–]
+A ton of physics understanding is blocked by a lack of mathematical foundations. Not to mention some of the results are literally related to optimum computational performance.
+Eg. We can’t solve yang mills which is fundamental to understanding mass and eventually gravity due to a lack of mathematical foundations that can solve the equations.
+These pure maths results are literally coming out week by week and the flood only just started. From it we might just get massive advancements in physics. I’m certain that these ‘ha there’s no practical outcome’ comments are going to age very poorly very soon.
+reply
+sroussey 17 hours ago | parent | prev | next [–]
+That takes engineers.
+Knowing new physics eventually can lead to new engineering, like electron tunneling to a transistor. Or more in the maths area, Boolean algebra to logic gates.
+Applied science is very different than the pure form, requiring different people and skills.
+Sometimes it’s a long time though, before it is applied and becomes “useful”. And never might actually be a century instead. Or could really be never.
+reply
+ndriscoll 17 hours ago | parent | prev | next [–]
+Fundamental changes for humanity are quite rare. Like recently maybe the steam engine, electricity, refrigeration, telecommunication, the Haber–Bosch process, nuclear weapons (to the extent that they ended total war, or I suppose to the extent that they end civilization. Still TBD on that one), germ theory, and what else?
+In any case, proofs and programming are essentially the same activity, so training a model to be good at math ought also make it very good at the programming part of software engineering, which is its own advancement.
+reply
+curt15 17 hours ago | parent | prev | next [–]
+Societies generally assign a positive but not eye-watering value to pure mathematics research. For instance, the US federal budget for math is <$100M per year.
+reply
+throwway262515 18 hours ago | parent | prev | next [–]
+Takes time for the ideas—such as they are, which they should be, this not being 4CT—to be digested and then percolated to the larger, non-number-theorist STEM community, waves of grad students quitting their math phds thereby shrinking our collective capacity to do the work notwithstanding.
+reply
+gosub100 17 hours ago | parent | prev | next [–]
+Yes. You can pick on/invalidate almost any academic topic: why do linguists waste time studying the names various people used for things? Why do geologists waste time studying rocks when they still can't predict earthquakes or find more efficient mining methods? Why study ancient history / dig up ruins if it has no bearing to our societies today?
+I think all those questions have the same answer, although I can't quite articulate it.
+reply
+lanstin 8 hours ago | root | parent | next [–]
+Groups that reserve some capacity for curiosity and the pursuit of truth do better than the groups that don’t, in the long run.
+reply
+BeetleB 17 hours ago | parent | prev | next [–]
+It's not even been two months.
+How long after the discovery of quantum theory did we have semiconductors?
+reply
+_dain_ 18 hours ago | prev [2 more]
+[flagged]
+dang 16 hours ago | parent [–]
+Can you please not post like this, or like https://news.ycombinator.com/item?id=50586036, to HN? We're trying for something else here.
+The idea is: if you have a substantive point, make it thoughtfully; if not, please don't comment until you do.
+https://news.ycombinator.com/newsguidelines.html
+reply
+Consider applying for YC's Spring 2027 batch! Applications are open till February 15.
+Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact
+Search:

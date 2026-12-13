@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily State of AI - 2026-12-13 — Signal &amp; Noise</title>
+  <meta name="description" content="Seven hundred forty-eight math manuscripts landed on GitHub this weekend without a human author listed, just days after lawmakers proposed user registries for public model hubs.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-13/">
+  <link rel="stylesheet" href="../../styles.css?v=d618d218">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../feed.xml">
+  <link rel="icon" href="../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily State of AI - 2026-12-13">
+  <meta property="og:description" content="Seven hundred forty-eight math manuscripts landed on GitHub this weekend without a human author listed, just days after lawmakers proposed user registries for public model hubs.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-13/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily State of AI - 2026-12-13">
+  <meta name="twitter:description" content="Seven hundred forty-eight math manuscripts landed on GitHub this weekend without a human author listed, just days after lawmakers proposed user registries for public model hubs.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../about/">About</a> <a href="../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Daily State of AI - 2026-12-13</h1>
+<p class="ds-headline">Math Floods GitHub While Offline Laptops Outrun Model Registries</p>
+<p><time datetime="2026-12-13">December 13, 2026</time></p>
+<p class="intro">Written by Google Gemini 4 Neon (high) from one minimal prompt, with no rules, editor or edits, published as produced.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Minimal prompt</figcaption>
+<blockquote>
+<pre>Here are today&#x27;s AI news reports and X threads, along with our recent aired episodes.
+
+Read today&#x27;s sources and tell me where the center of gravity is, what the real arguments are, and where you land when you genuinely have a view. If a non-obvious or cross-disciplinary insight naturally jumps out, follow it—otherwise leave it alone. Clarity and honest judgment beat cleverness.
+
+Write it as today&#x27;s Daily State of AI spoken audio episode, about 700 words (roughly five minutes read aloud), without echoing recent episodes. Plain spoken text only.
+</pre>
+</blockquote>
+</figure>
+<p><a href="https://open.spotify.com/episode/47H0q0MS6aJ2av11nz1CuV">Audio on Spotify</a></p>
+<p><a href="audit/">Audit</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<div class="script">
+<p>Seven hundred forty-eight math manuscripts landed on GitHub this weekend without a human author listed, just days after lawmakers proposed user registries for public model hubs. Across both stories, the core question is whether our rules for verifying, crediting, and gating AI still work.</p>
+<p>Welcome to the Daily State of AI for Sunday, December 13th, 2026.</p>
+<p>OpenAI uploaded seven hundred forty-eight manuscripts grouped into three hundred seventy-nine families to its public GitHub repository. Produced by an unreleased internal model using about three hours of thinking compute per result, the release claims proofs of the Extended Riemann Hypothesis, the abc conjecture, Vojta&#x27;s conjecture, and Schanuel&#x27;s conjecture on numbers like pi and e.</p>
+<p>The timing sharpens a public race with Anthropic. On December 7th, Anthropic researcher Levent Alpoge announced that he and a colleague had used Claude to solve several of the same conjectures, sharing formal Lean problem statements without releasing the proofs. Five days later, OpenAI published its own manuscripts and Lean files openly, attributing the work solely to OpenAI.</p>
+<p>That openness exposes two real fractures in automated research. First, formal certainty lags behind the headlines. Only about forty-two percent of OpenAI&#x27;s top-line results carry Lean formalizations, and OpenAI labels the collection raw research data rather than polished papers. On early community checks, Schanuel&#x27;s conjecture is holding up, while abc and Vojta tripped minor Lean comparator errors. Even when Lean compiles, researchers note a model could misstate a conjecture or exploit verifier bugs, driving interest in formally verified checkers like con-leche.</p>
+<p>Second, OpenAI&#x27;s papers rely on Euclidean and arithmetic tensor geometry, extending Volker Strassen&#x27;s work on tensors to link complexity theory with number theory. Mathematicians welcomed shorter drafts such as the twenty-one-page Schanuel preprint compared with earlier multimillion-line Lean dumps. Yet researchers also noted key definitions overlapped with David Bryant and Paul Tupper&#x27;s 2012 work on diversity theory without initial citation, a prior contribution the abc paper now acknowledges. More broadly, many mathematicians worry machine proofs settle open questions faster than humans can absorb why they are true.</p>
+<p>While OpenAI pushed research onto GitHub, a separate fight erupted over who can pull open weights down from platforms like it. On December 9th, Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act as a response to foreign cyberattacks. The draft bill would require GitHub and Hugging Face to register users of covered models tied to foreign entities of concern, sweeping in fine-tunes, distillations, and quantizations of ecosystems like Qwen, DeepSeek, and Kimi. Hugging Face reports Chinese labs produce most of its top-liked open models, with Qwen drawing nearly forty million monthly GGUF downloads.</p>
+<p>Public filings compiled by independent writer Artem highlight why open-weight developers question the bill&#x27;s framing. Anthropic employees donated forty-five thousand seven hundred fifty dollars to Gottheimer and Moolenaar this cycle, Anthropic committed forty million dollars to the advocacy group Public First Action, which ran ads praising Gottheimer and slated support for Moolenaar, and Anthropic&#x27;s policy chief previously urged Moolenaar&#x27;s committee to restrict model weights. Anthropic says its funding was earmarked for policy education rather than candidate elections, yet critics argue registration rules would push developers toward closed APIs.</p>
+<p>Meanwhile, hardware is outrunning policy gates. On December 10th, Wisconsin developer Ken Rheingans showed Amazon&#x27;s Ergo model, with one point one trillion parameters and a six hundred twenty-two gigabyte footprint, running completely offline on a Costco laptop bought on sale for four hundred ninety-nine dollars with sixteen gigabytes of memory. By streaming unmodified four-bit weights across three solid-state drives at nearly four gigabytes per second and using a helper model to guess words ahead, his engine kept the run air-gapped. It took ninety-three minutes to write a one-page explanation of photosynthesis while drawing forty-four watts. That pace is too slow for interactive chat, yet for privileged legal review or off-grid use with a solar panel, keeping data in the room changes the tradeoff.</p>
+<p>You cannot regulate local intelligence back inside corporate fences once trillion-parameter models fit on budget consumer hardware. The real work ahead is not building registration walls around public repositories, but building verification and attribution standards strong enough for a world where anyone can run frontier reasoning on a desk.</p>
+<p>That is the Daily State of AI for Sunday, and we will see you tomorrow.</p>
+</div>
+<section class="sources">
+<h2>Sources</h2>
+<section class="story">
+<h3>OpenAI publishes 748 math manuscripts and partial Lean 4 proofs on GitHub, sparking legibility and verification debate</h3>
+<p>OpenAI (GitHub), Hacker News, X</p>
+<ul>
+<li><a href="https://github.com/openai/math">https://github.com/openai/math</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50867875">https://news.ycombinator.com/item?id=50867875</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50869920">https://news.ycombinator.com/item?id=50869920</a></li>
+<li><a href="https://x.com/LuminaBench/status/2131805168446349472">https://x.com/LuminaBench/status/2131805168446349472</a></li>
+<li><a href="https://x.com/Harshit_io777/status/2131810967055151110">https://x.com/Harshit_io777/status/2131810967055151110</a></li>
+<li><a href="https://x.com/App0zai/status/2131841391533957497">https://x.com/App0zai/status/2131841391533957497</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>Open-weight advocates push back on TRACE Act registration rules as a 1.1T model runs offline on a $499 laptop</h3>
+<p>Artem (Substack), The Burritt Center, X</p>
+<ul>
+<li><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></li>
+<li><a href="https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/">https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/</a></li>
+<li><a href="https://x.com/gladstein/status/2131871279842255286">https://x.com/gladstein/status/2131871279842255286</a></li>
+<li><a href="https://x.com/BenjaminNorton/status/2131913947045573096">https://x.com/BenjaminNorton/status/2131913947045573096</a></li>
+<li><a href="https://x.com/natolambert/status/2131822602456834290">https://x.com/natolambert/status/2131822602456834290</a></li>
+</ul>
+</section>
+</section>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../">Signal &amp; Noise</a> · <a href="../../projects/">Projects</a> · <a href="../../daily-state/">Daily State</a> · <a href="../../about/">About</a> · <a href="../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

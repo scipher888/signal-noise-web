@@ -1,0 +1,14 @@
+@Harshit_io777: 🚨 Holy shit, OpenAI is back. They just posted 12 math papers on GitHub and are claiming to have proved a stronger version of the Riemann Hypothesis, the abc conjecture, and a proof that no polynomial equation with integer coefficients can relate π and e.
+
+This is a direct, massive escalation. Just five days ago, an Anthropic researcher announced similar results with Claude, but only posted the problem statements. OpenAI’s response was to drop their own full papers and machine-verifiable Lean files for the entire community to check.
+
+But the craziest part isn't just the problems they solved—it's how they did it. OpenAI's unreleased internal model took a concept originally built for matrix multiplication and turned it into an entirely new mathematical theory called arithmetic tensor geometry. They then used this new framework as a bridge to attack all these massive problems at once.
+
+Proving that π and e are algebraically independent is something mathematicians have failed to do for decades, and the Extended Riemann Hypothesis is a stronger version of the $1 million Millennium Prize problem.
+
+The full PDFs and Lean 4 proof files are live on GitHub right now. AI isn't just calculating anymore—it is literally rewriting the mathematical rulebook.
+
+AFFILIATION NOTE (scan): External commentator; affiliation not independently verified.
+
+REPLIES:
+
