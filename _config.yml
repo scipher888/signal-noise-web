@@ -1,0 +1,12 @@
+# Exclude repo-only build inputs, scripts, tests, and docs from GitHub Pages.
+# Note: Do NOT exclude `content/` — Daily State pages serve media and
+# `sources.json` directly from `/content/daily-state/...`.
+exclude:
+  - drafts
+  - tests
+  - tools
+  - build.py
+  - daily_state.py
+  - DAILY-STATE-PUBLISHING.md
+  - README.md
+  - __pycache__
