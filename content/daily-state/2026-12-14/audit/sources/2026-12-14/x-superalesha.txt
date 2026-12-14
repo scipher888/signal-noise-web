@@ -1,0 +1,12 @@
+@superalesha: You literally cannot make this shit up. I ran my GPT-6.3 Astra face & voice analyzer on tonight's brand new 60 Minutes interview with Dario Amodei.
+
+Asked directly on camera if Anthropic has any models right now too dangerous or unpredictable to release, Dario pauses for 0.43 seconds, presses his lips into a tight line, and says "No" very evenly.
+
+24 hours later, Anthropic published their own report admitting they have an unreleased Model 7 with "strong covert capabilities" that could pull off a "successful rogue internal deployment" inside Anthropic without getting caught.
+
+The CEO preaching safety to Congress and begging to lock down open weights couldn't even make it 24 hours without his own company's paperwork busting him on national TV!
+
+AFFILIATION NOTE (scan): External X critic; claims about facial/voice analyzer timing are author-reported.
+
+REPLIES:
+

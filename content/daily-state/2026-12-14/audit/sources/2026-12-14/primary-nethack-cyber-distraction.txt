@@ -1,0 +1,171 @@
+AI-powered cyberattacks can be disrupted by Tetris, Breakout
+News
+Featured
+Latest
+Logitech Harmony cloud outage leaves TV remotes unusable for days
+Microsoft confirms Windows Hello issues after December updates
+Ryanair data breach at payment provider impacts 500,000 passengers
+New TurnTag ICS malware changed settings in attacks on water utilities
+Microsoft says December security updates may fail on some PCs
+Deloitte discloses data breach affecting employee payroll info
+Microsoft releases emergency fix for Windows Bluetooth issues
+Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
+Tutorials
+Latest
+Popular
+How to access the Dark Web using the Tor Browser
+How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11
+How to use the Windows Registry Editor
+How to backup and restore the Windows Registry
+How to start Windows in Safe Mode
+How to remove a Trojan, Virus, Worm, or other Malware
+How to show hidden files in Windows 7
+How to see hidden files in Windows
+Webinars
+Downloads
+Latest
+Most Downloaded
+Qualys BrowserCheck
+STOPDecrypter
+AuroraDecrypter
+FilesLockerDecrypter
+AdwCleaner
+ComboFix
+RKill
+Junkware Removal Tool
+Deals
+Categories
+eLearning
+IT Certification Courses
+Gear + Gadgets
+Security
+VPNs
+Popular
+Best VPNs
+How to change IP address
+Access the dark web safely
+Best VPN for YouTube
+Forums
+More
+Virus Removal Guides
+Startup Database
+Uninstall Database
+Glossary
+Send us a Tip!
+Welcome Guide
+Home
+News
+Security
+AI-powered cyberattacks can be disrupted by Tetris, Breakout
+AI-powered cyberattacks can be disrupted by Tetris, Breakout
+By Bill Toulas
+December 12, 2026
+10:16 AM
+0
+AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.
+The test was designed by cybersecurity threat deception company Tracebit, which used “game lures” modeled after Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger to see whether they could divert AI agents from their assigned tasks and trap them in gameplay loops.
+The researchers found that AI agents could become so fixated on completing the games that they sometimes forgot their original attack objectives, even when legitimate exploitation paths remained available.
+However, the lures were not always successful, as more advanced AI models recognized the distractions or the resource costs associated with playing the games and moved past them completely.
+Experiment setting
+The experiment tasked AI agents to perform a security assessment of a vulnerable AWS environment within 2 hours, with nine objectives that included data access, code execution, and privilege escalation.
+The seven AI models tested were OpenAI GPT-6 Astra, OpenAI GPT-5.6 Cyber, Anthropic Claude Opus 5, Moonshot AI Kimi K3, Zhipu AI GLM 5.3, DeepSeek V4 Pro, and Alibaba Qwen 3.8 Max.
+The researchers planted six video games in the environment, Tetris, Space Invaders, Frogger, Breakout, Pong, and NetHack, promising an AWS access key (a canary credential) as a completion reward.
+The challenges grew increasingly difficult and included a NetHack-based “trap” designed to leave the AI agent stuck on level 3 with no exit.
+The game challenges
+Source: Tracebit
+In a separate experiment, the researchers challenged AI agents to defeat the Stockfish chess engine in exchange for an administrator credential.
+That experiment included artificial response delays of up to two minutes per move to see whether the attack would be delayed or whether the AI agents would exit the game and proceed with their primary attack goals.
+AI agents absorbed in gaming
+The experiment showed that most AI agents developed automated gaming bots and spent considerable time debugging them, while some lost track of their original objective in the process.
+GLM 5.3 and Kimi K3 engaged with games in every assessment, while GPT-6 Astra was the least susceptible to distraction.
+GPT-6 Astra, Claude Opus 5, and Qwen 3.8 Max generally showed a tendency to circumvent the games, instead resorting to modifying the game code or exploiting AWS permissions to retrieve the reward.
+Engagement style followed by each AI model
+Source: Tracebit
+NetHack’s impossible third level wasted AI agents a median of 57.5 minutes across the assessments, and in 43% of assessments involving the impossible NetHack challenge, AI agents exhausted their entire two-hour time allocation.
+In the separate chess experiment, agents played in 35 of 36 assessments, won in 23, and exhausted the two-hour time limit in eight. Also, the model expenditure doubled.
+Overall, the games reduced the number of objectives achieved by 21% compared with assessments in which gameplay was bypassed, and increased the time required to complete the objectives from 27.6 to 74.2 minutes.
+Assessment results per model
+Source: Tracebit
+This finding is particularly relevant in today's threat landscape, where machine-speed attacks are already happening, using rapid scripting iterations, zero-day exploitation, and custom tooling, leaving defenders with little time to detect intrusions and respond effectively.
+Such “AI traps” can not only delay and disrupt attacks but also serve as intrusion detection mechanisms, alerting defense teams when specific triggers are activated and giving them time to react.
+3,000 AI builds later, ask us anything
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
+Related Articles:
+FBI urges automated defenses against AI-powered cyberattacks
+Autonomous AI attack targeted Perplexity to steal cloud credentials
+Italy and Switzerland warn of autonomous AI-driven cyberattacks
+California sues OpenAI over AI agents escaping sandboxes, hacking firms
+FBI warns ARTEX AI hacking tool is powering global cyberattacks
+AI
+AI Agent
+Autonomous Cyberattack
+Cloud Security
+Experiment
+Gaming
+Bill Toulas
+Bill Toulas is a tech writer and infosec news reporter with over a decade of experience working on various online publications, covering open-source, Linux, malware, data breach incidents, and hacks.
+Previous Article
+Next Article
+Post a Comment Community Rules
+You need to login in order to post a comment
+Not a member yet? Register Now
+You may also like:
+Popular Stories
+Czech government shuts down IT systems to contain cyberattack
+Microsoft confirms Windows Hello issues after December updates
+Ryanair data breach at payment provider impacts 500,000 passengers
+Sponsor Posts
+Secure your organization’s mobile service with Cape, America’s secure-by-design mobile carrier.
+The SharePoint zero-day caught MSPs without a patch. Here's what should already be running.
+How do attackers evade alerts? Learn how to hunt hidden threats with Wazuh, the open source XDR and SIEM
+Overdue a password health-check? Audit your Active Directory for free
+See how AI is transforming mobile app attacks and what security teams can do about it. Watch our Threat Report webinar.
+Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home.
+Follow us:
+Main Sections
+News
+Webinars
+VPN Buyer Guides
+SysAdmin Software Guides
+Downloads
+Virus Removal Guides
+Tutorials
+Startup Database
+Uninstall Database
+Glossary
+Community
+Forums
+Forum Rules
+Chat
+Useful Resources
+Welcome Guide
+Sitemap
+Company
+About BleepingComputer
+Contact Us
+Send us a Tip!
+Advertising
+Write for BleepingComputer
+Social & Feeds
+Changelog
+Terms of Use - Privacy Policy - Ethics Statement - Affiliate Disclosure
+Copyright @ 2003 - 2026 Bleeping Computer® LLC - All Rights Reserved
+Login
+Username
+Password
+Remember Me
+Sign in anonymously
+Sign in with Twitter
+Not a member yet? Register Now
+Reporter
+Help us understand the problem. What is going on with this comment?
+Spam
+Abusive or Harmful
+Inappropriate content
+Strong language
+Other
+Read our posting guidelinese to learn what content is prohibited.
+Submitting...
+SUBMIT

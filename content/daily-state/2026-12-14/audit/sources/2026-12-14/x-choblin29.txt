@@ -1,0 +1,20 @@
+@choblin29: 🚨ITS HAPPENING: Dario Amodei just revealed on 60 Minutes that Anthropic is sitting on a "flurry" of unpublished groundbreaking biological discoveries, all found by having Claude scan raw DNA.
+
+Just a year ago, AI models weren't strong enough to move the needle in biology. Today, Anthropic has a 50–100 person team and an in-house wet lab, with Claude analyzing human and ancestral genomes.
+
+Even before physical lab validation, Claude internal models are uncovering:
+
+>Potential new mechanisms for gene editing and gene repair
+>Novel drug targets
+>New modalities for cell-based therapies
+
+Anthropic is now testing whether Claude can find treatments for EVERY neglected rare genetic disease, even those affecting just 200 people worldwide that Pharma has little economic incentive to treat.
+
+Dario’s question: "What if Claude has the expertise?". AI could completely rewrite the economics of medicine.
+
+What we've witnessed in mathematics is about to happen in biology.
+
+AFFILIATION NOTE (scan): External X commentator; not affiliated with Anthropic.
+
+REPLIES:
+

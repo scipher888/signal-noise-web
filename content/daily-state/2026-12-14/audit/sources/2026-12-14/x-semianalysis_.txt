@@ -1,0 +1,9 @@
+@SemiAnalysis_: OpenAI said GPT-6.3 Astra comes with 3x the usage of earlier Astra models. We measured it, and it's 3x.
+
+ChatGPT Pro 200's usage limit is now worth $10,474 a month of GPT-6.3 Astra at API prices, 52x the price. On GPT-6.2 Astra it was $3,538. That puts it level with Google AI Ultra on Gemini 4 Neon ($10,436), and close to Claude Ultra on Opus 5.5 ($11,726). 
+https://t.co/SSvdN11lSW
+
+AFFILIATION NOTE (scan): Independent semiconductor/AI research firm; external to OpenAI.
+
+REPLIES:
+

@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-14",
+  "urls": [
+    "https://tracebit.com/blog/agents-play-games",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "https://x.com/choblin29/status/2132141110076084282",
+    "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://x.com/choblin29/status/2132315022751658149",
+    "https://x.com/superalesha/status/2132280286738301118",
+    "https://x.com/emollick/status/2132211833134325855",
+    "https://x.com/TheZvi/status/2132107167616360511",
+    "https://officechai.com/ai/steven-strogatz-says-openai-and-anthropics-riemann-hypothesis-work-could-point-to-a-grand-unifying-synthesis-in-math/",
+    "https://arxiv.org/abs/2612.17398",
+    "https://x.com/MTSlive/status/2132295130392723831",
+    "https://x.com/deanwball/status/2132164605195510032",
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://x.com/SemiAnalysis_/status/2132309660434571639",
+    "https://x.com/emollick/status/2132220571727618099",
+    "https://x.com/simonw/status/2132238660703842669",
+    "https://x.com/m4lkxx/status/2132148668354441530"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Video game lures stall autonomous AI cyberattackers in AWS tests",
+      "outlets": [
+        "Tracebit",
+        "BleepingComputer",
+        "X"
+      ],
+      "urls": [
+        "https://tracebit.com/blog/agents-play-games",
+        "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "https://x.com/choblin29/status/2132141110076084282"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Dario Amodei's 60 Minutes claims collide with Anthropic's Model 7 risk disclosures",
+      "outlets": [
+        "CBS News (60 Minutes)",
+        "Anthropic",
+        "X"
+      ],
+      "urls": [
+        "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://x.com/choblin29/status/2132315022751658149",
+        "https://x.com/superalesha/status/2132280286738301118",
+        "https://x.com/emollick/status/2132211833134325855",
+        "https://x.com/TheZvi/status/2132107167616360511"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "Steven Strogatz asks whether AI math claims point to a 'grand unifying synthesis'",
+      "outlets": [
+        "OfficeChai",
+        "arXiv",
+        "X"
+      ],
+      "urls": [
+        "https://officechai.com/ai/steven-strogatz-says-openai-and-anthropics-riemann-hypothesis-work-could-point-to-a-grand-unifying-synthesis-in-math/",
+        "https://arxiv.org/abs/2612.17398",
+        "https://x.com/MTSlive/status/2132295130392723831",
+        "https://x.com/deanwball/status/2132164605195510032"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 4,
+      "title": "GPT-6.3 Astra's 3x usage boost fuels hands-on 3D, video, and industry-mapping workflows",
+      "outlets": [
+        "Simon Willison's Weblog",
+        "OpenAI",
+        "X"
+      ],
+      "urls": [
+        "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://x.com/SemiAnalysis_/status/2132309660434571639",
+        "https://x.com/emollick/status/2132220571727618099",
+        "https://x.com/simonw/status/2132238660703842669",
+        "https://x.com/m4lkxx/status/2132148668354441530"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}
