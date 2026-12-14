@@ -19,7 +19,9 @@
     "sources_sha256": "87b031287ff39ac3b830078db595933dae99c29f99b6dade037671dd5e6126a4",
     "neon_run_sha256": "31b19f74a3ada1ce5620bc724b6ed154f23e5947d7804e3744245708ff25e177",
     "episode_sha256": "02a3a772f180cd709b32d3331f57ecb1a7934bd6a49794b4438edd06b7845388",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "e34a73b6f6b38fd22f19477583c5bf4be9f49ba1102a2c29e2dbc41428d450f7",
+    "audit_short_sha256": "fd38013fe32336bbe72c6fc0e2db15d83922e363d5126d5d7d0cb56a658536b0"
   },
   "headline": "Game Lures Stall AI Hackers While Amodei Defends Anthropic"
 }
