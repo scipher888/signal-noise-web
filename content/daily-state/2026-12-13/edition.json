@@ -43,7 +43,12 @@
     "episode_sha256": null,
     "short_sha256": null,
     "daily_short_sha256": "78054b3752ac34f60525d9c4bf9a21b5632535e5fab7a8d6d2879d317bb4a33d",
-    "audit_short_sha256": "7807bfe7a46e8266b2215bf180497b939c434bc0ef3ba926d9bb45951a385724"
+    "audit_short_sha256": "7807bfe7a46e8266b2215bf180497b939c434bc0ef3ba926d9bb45951a385724",
+    "cartoon_sha256": "58f89bd406328a3811c2f1a76acebd6daa78319943222d5a4f6b94c534f92e7b"
   },
-  "headline": "Math Floods GitHub While Offline Laptops Outrun Model Registries"
+  "headline": "Math Floods GitHub While Offline Laptops Outrun Model Registries",
+  "cartoon": {
+    "file": "cartoon.jpg",
+    "caption": "Frontier AI, safely under lock and key."
+  }
 }
