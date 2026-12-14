@@ -1,0 +1,19 @@
+STORY: Video game lures stall autonomous AI cyberattackers in AWS tests
+verification_status: company_reported
+framing (Tracebit): Security vendor research experiment; no independent third-party replication.
+framing (BleepingComputer): Trade press report summarizing Tracebit's published experiment.
+
+STORY: Dario Amodei's 60 Minutes claims collide with Anthropic's Model 7 risk disclosures
+verification_status: company_reported
+framing (CBS News (60 Minutes)): Broadcast interview transcript; statements by Amodei are company-reported.
+framing (Anthropic): Company-reported risk assessment; not independent replication.
+
+STORY: Steven Strogatz asks whether AI math claims point to a 'grand unifying synthesis'
+verification_status: preliminary
+framing (OfficeChai): Secondary summary of Steven Strogatz's commentary; underlying AI proof claims have not completed traditional peer review.
+framing (arXiv): Preliminary arXiv preprint; author-supervised cross-model audit rather than independent human replication.
+
+STORY: GPT-6.3 Astra's 3x usage boost fuels hands-on 3D, video, and industry-mapping workflows
+verification_status: company_reported
+framing (Simon Willison's Weblog): Author-reported hands-on testing by independent developer Simon Willison.
+framing (OpenAI): Company-reported release announcement and internal benchmarks; not independent replication.

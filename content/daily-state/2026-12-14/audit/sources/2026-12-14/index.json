@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-14",
+ "bundle_sha256": "ea403d32ef6727f30f72adbba484768b6fe7866717fec0c6eab6c1ff861aeea8",
+ "sources": {
+  "primary-nethack-cyber-distraction": {
+   "file": "primary-nethack-cyber-distraction.txt",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "kind": "primary",
+   "sha256": "0019bad71f6c4d45b2b8ecd1b4c41e7a260b6e28630e5bb525426e4f4decdc54"
+  },
+  "x-choblin29": {
+   "file": "x-choblin29.txt",
+   "url": "https://x.com/choblin29/status/2132315022751658149",
+   "title": "X post by @choblin29 (Choblin)",
+   "kind": "x_post",
+   "sha256": "0462d84bbcf4d894cd4b82ed6222266bd8be585bc49c982d2e15b2c90e9669f7"
+  },
+  "primary-amodei-60-minutes-model7": {
+   "file": "primary-amodei-60-minutes-model7.txt",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "kind": "primary",
+   "sha256": "f644730ee53e0a73dc3135ac43c07c41fa609d8a18044cf6b43f4bb86bef744f"
+  },
+  "x-superalesha": {
+   "file": "x-superalesha.txt",
+   "url": "https://x.com/superalesha/status/2132280286738301118",
+   "title": "X post by @superalesha (Alexey Fateev)",
+   "kind": "x_post",
+   "sha256": "a61728e6aa4cd4bbc5bbfe496910fd3b70df171575143c6fe05e27df1ad2d8a3"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2132220571727618099",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "06f27d55f6ba329819320da94a3e804081b27b15aa23b72ddd105919457e29e7"
+  },
+  "x-thezvi": {
+   "file": "x-thezvi.txt",
+   "url": "https://x.com/TheZvi/status/2132107167616360511",
+   "title": "X post by @TheZvi (Zvi Mowshowitz)",
+   "kind": "x_post",
+   "sha256": "a83f6fa92ccfba9444e08dfc16338d0cf940893ab23ee23603c48e2f08e135ca"
+  },
+  "primary-ai-math-unifying-synthesis": {
+   "file": "primary-ai-math-unifying-synthesis.txt",
+   "url": "https://arxiv.org/abs/2612.17398",
+   "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+   "kind": "primary",
+   "sha256": "bd5bf38a0dd4fd056113b5cd5d59ed3ebc72154f2ea5d001ab7caa35088c872a"
+  },
+  "x-mtslive": {
+   "file": "x-mtslive.txt",
+   "url": "https://x.com/MTSlive/status/2132295130392723831",
+   "title": "X post by @MTSlive (MTS)",
+   "kind": "x_post",
+   "sha256": "5c86866311bcf03332765e79888be8b60e5ed88062541340836794ef77020019"
+  },
+  "x-deanwball": {
+   "file": "x-deanwball.txt",
+   "url": "https://x.com/deanwball/status/2132164605195510032",
+   "title": "X post by @deanwball (Dean W. Ball)",
+   "kind": "x_post",
+   "sha256": "2fec4b525d29ecb615ce54a1a7ee886799ac4e8287c775305fab0421e1a6d787"
+  },
+  "primary-gpt63-astra-usage-3d-workflows": {
+   "file": "primary-gpt63-astra-usage-3d-workflows.txt",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "title": "Introducing GPT-6.3 Astra",
+   "kind": "primary",
+   "sha256": "9bcd42ac98f3f4ecfd0cb30ca0bc1399572cfb199b4fc96d8b2be9abc1bddc2e"
+  },
+  "x-semianalysis_": {
+   "file": "x-semianalysis_.txt",
+   "url": "https://x.com/SemiAnalysis_/status/2132309660434571639",
+   "title": "X post by @SemiAnalysis_ (SemiAnalysis)",
+   "kind": "x_post",
+   "sha256": "a603cbcfcf725a4b40e9c17e2e2552508e63e68d25e7fb02be7d72e61ad26bc1"
+  },
+  "x-simonw": {
+   "file": "x-simonw.txt",
+   "url": "https://x.com/simonw/status/2132238660703842669",
+   "title": "X post by @simonw (Simon Willison)",
+   "kind": "x_post",
+   "sha256": "6606757558ca8b468ba5940375ac849ad15d2087ea06194dfcf405d27c009eed"
+  },
+  "x-m4lkxx": {
+   "file": "x-m4lkxx.txt",
+   "url": "https://x.com/m4lkxx/status/2132148668354441530",
+   "title": "X post by @m4lkxx (m4lka)",
+   "kind": "x_post",
+   "sha256": "1e048c909e57f48d53da6a93fd4c22c5bacd43e519407509ed7c857fd04fa753"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-14/audit/sources/2026-12-14/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "39db87f7be57edd8a983ed5252fc04e437a29d29850d85157afd95c6f199febc"
+  }
+ }
+}
