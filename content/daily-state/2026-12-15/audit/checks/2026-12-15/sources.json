@@ -1,0 +1,14 @@
+{
+ "openai": "primary-openai-skydive-computer-control",
+ "openai2": "x-openai",
+ "danshipper": "x-danshipper",
+ "gdb": "x-gdb",
+ "silent": "primary-silent-earth-gemini-neon-autonomy",
+ "demishassabis": "x-demishassabis",
+ "openai22": "primary-openai-preserving-human-understanding",
+ "kimmonismus": "x-kimmonismus",
+ "deepseek": "primary-deepseek-v41-flash-1214-release",
+ "pawelhuryn": "x-pawelhuryn",
+ "0xdierich": "x-0xdierich",
+ "framing": "scan-framing"
+}

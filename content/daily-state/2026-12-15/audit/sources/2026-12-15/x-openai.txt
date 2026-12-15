@@ -1,0 +1,12 @@
+@OpenAI: Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.
+
+We’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’ work easier to understand and evaluate, maintain human accountability, and keep research under human direction.
+
+Important questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development. We welcome broader discussion as we work through them and will continue to share how our thinking evolves.
+
+https://t.co/k7du0cqdyh
+
+AFFILIATION NOTE (scan): Official OpenAI corporate policy announcement.
+
+REPLIES:
+
