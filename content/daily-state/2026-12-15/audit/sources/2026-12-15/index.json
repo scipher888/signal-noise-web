@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-15",
+ "bundle_sha256": "3071c9c97f30d4aee55c1e508df437143e537ab64eca2c45ae53b23972ab686b",
+ "sources": {
+  "primary-openai-skydive-computer-control": {
+   "file": "primary-openai-skydive-computer-control.txt",
+   "url": "https://openai.com/index/meet-skydive/",
+   "title": "Meet Skydive",
+   "kind": "primary",
+   "sha256": "b75840d684ded9bcde01ffaa8cdde6b3861eeabbe32881bca8884959e30cff88"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2132612939320553826",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "023eae6cfaadbc11d3bce13797fc285827cfe2129c52cd2b857a434acb322481"
+  },
+  "x-danshipper": {
+   "file": "x-danshipper.txt",
+   "url": "https://x.com/danshipper/status/2132552072709206345",
+   "title": "X post by @danshipper (Dan Shipper)",
+   "kind": "x_post",
+   "sha256": "f116d0d6ac66caa74154d1dda856e30444f56e01311ab99285b76b89fdb8d238"
+  },
+  "x-gdb": {
+   "file": "x-gdb.txt",
+   "url": "https://x.com/gdb/status/2132558714838389209",
+   "title": "X post by @gdb (Greg Brockman)",
+   "kind": "x_post",
+   "sha256": "3cccb274ce44d3559be0cc167e1307f6bd54afbd7caa9d40d65c47b924115d27"
+  },
+  "primary-silent-earth-gemini-neon-autonomy": {
+   "file": "primary-silent-earth-gemini-neon-autonomy.txt",
+   "url": "https://octopus-os.si/experiments/silent-earth/",
+   "title": "What models do when humanity disappears",
+   "kind": "primary",
+   "sha256": "0e394ed3a15d75a395a34ddcba600f48dc5be2ae8faa60405672e77d1a6fa295"
+  },
+  "x-demishassabis": {
+   "file": "x-demishassabis.txt",
+   "url": "https://x.com/demishassabis/status/2132667128998174833",
+   "title": "X post by @demishassabis (Demis Hassabis)",
+   "kind": "x_post",
+   "sha256": "8aeb1ddc869b2a12a414f331d9415b645ca5364ffbed4d8960ce396106d8e3fa"
+  },
+  "primary-openai-preserving-human-understanding": {
+   "file": "primary-openai-preserving-human-understanding.txt",
+   "url": "https://openai.com/index/preserving-human-understanding/",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "kind": "primary",
+   "sha256": "5548006be8f65966af5c6def65a6101ff1ba5c9384bd2285b935be3bb4a887e6"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2132727916567933248",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "c2900c131a26f5f26baa83811f7590626685cefdea4d68ddaaaf3eee5e4e50cb"
+  },
+  "primary-deepseek-v41-flash-1214-release": {
+   "file": "primary-deepseek-v41-flash-1214-release.txt",
+   "url": "https://api-docs.deepseek.com/updates",
+   "title": "Change Log \u2014 DeepSeek-V4.1-Flash-1214 Update",
+   "kind": "primary",
+   "sha256": "7d8f7750d607e301b2098d663269b26c4a545ca21b96f18722a1e2352c7232a6"
+  },
+  "x-pawelhuryn": {
+   "file": "x-pawelhuryn.txt",
+   "url": "https://x.com/PawelHuryn/status/2132501380984086887",
+   "title": "X post by @PawelHuryn (Pawe\u0142 Huryn)",
+   "kind": "x_post",
+   "sha256": "321402374637d38cf95116489be8f8c5a34a3209d15d3a10c616b9fdcc8d8b6d"
+  },
+  "x-0xdierich": {
+   "file": "x-0xdierich.txt",
+   "url": "https://x.com/0xdierich/status/2132517041496051793",
+   "title": "X post by @0xdierich (Imadierich)",
+   "kind": "x_post",
+   "sha256": "ead3df112dfcc0d27d1d54e52269c88b2b7050f0903b172620b51573db751226"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-15/audit/sources/2026-12-15/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "8b4509bf15ef49cb3729690c51c19cf49bbdcc55ab967f918786d282dcedf78b"
+  }
+ }
+}

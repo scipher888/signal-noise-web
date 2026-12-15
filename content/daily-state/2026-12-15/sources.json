@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-15",
+  "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "https://openai.com/index/meet-skydive/",
+    "https://x.com/OpenAI/status/2132557293476823050",
+    "https://x.com/danshipper/status/2132552072709206345",
+    "https://x.com/OpenAI/status/2132580140375040288",
+    "https://x.com/gdb/status/2132558714838389209",
+    "https://octopus-os.si/experiments/silent-earth/",
+    "https://x.com/demishassabis/status/2132667128998174833",
+    "https://openai.com/index/preserving-human-understanding/",
+    "https://x.com/OpenAI/status/2132612939320553826",
+    "https://x.com/kimmonismus/status/2132727916567933248",
+    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "https://api-docs.deepseek.com/updates",
+    "https://x.com/PawelHuryn/status/2132501380984086887",
+    "https://x.com/0xdierich/status/2132517041496051793"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "OpenAI rolls out Skydive real-time voice-and-video computer control in ChatGPT for macOS",
+      "outlets": [
+        "The Verge",
+        "OpenAI",
+        "X"
+      ],
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "https://openai.com/index/meet-skydive/",
+        "https://x.com/OpenAI/status/2132557293476823050",
+        "https://x.com/danshipper/status/2132552072709206345",
+        "https://x.com/OpenAI/status/2132580140375040288",
+        "https://x.com/gdb/status/2132558714838389209"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Demis Hassabis spotlights 'Silent Earth' post-human simulation where only Gemini 4 Neon organizes survivor watches",
+      "outlets": [
+        "Octopus OS",
+        "X"
+      ],
+      "urls": [
+        "https://octopus-os.si/experiments/silent-earth/",
+        "https://x.com/demishassabis/status/2132667128998174833"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 3,
+      "title": "OpenAI rejects closed-loop recursive self-improvement in 'Preserving human understanding' alignment framework",
+      "outlets": [
+        "OpenAI",
+        "X"
+      ],
+      "urls": [
+        "https://openai.com/index/preserving-human-understanding/",
+        "https://x.com/OpenAI/status/2132612939320553826",
+        "https://x.com/kimmonismus/status/2132727916567933248"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "DeepSeek ships open-weights V4.1-Flash-1214 trained across Nvidia and Ascend 950DT as builders test $3.25 bug-fixing",
+      "outlets": [
+        "OpenRouter",
+        "DeepSeek API Docs",
+        "X"
+      ],
+      "urls": [
+        "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+        "https://api-docs.deepseek.com/updates",
+        "https://x.com/PawelHuryn/status/2132501380984086887",
+        "https://x.com/0xdierich/status/2132517041496051793"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

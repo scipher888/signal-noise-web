@@ -1,0 +1,19 @@
+@PawelHuryn: So I tested DeepSeek V4.1 Flash 1214 on real work. 2 repos, 105 replanted bugs. Find and fix what you can.
+
+A big jump from 1017. At max it scores 49 for $3.25, ties GPT-6.2 Sol (xhigh) and Fable 5.2 (xhigh). It's now the best open-weights model I've tested. The results:
+
+- GPT-6.3 Astra (max): 64.7 for $27.16
+- Fable 5.2 (xhigh): 49 for $61.01
+- GPT-6.2 Sol (xhigh): 49 for $3.89
+- DeepSeek V4.1 Flash 1214 (max): 49 for $3.25 🟣
+- DeepSeek V4.1 Flash 1214 (high): 47.3 for $2.44 🟣
+- Opus 5.5 (max): 41.7 for $58.53
+
+Open weights, already on Hugging Face.
+
+Low effort and more data in the thread 🧵
+
+AFFILIATION NOTE (scan): Independent developer and benchmark author; no DeepSeek affiliation.
+
+REPLIES:
+

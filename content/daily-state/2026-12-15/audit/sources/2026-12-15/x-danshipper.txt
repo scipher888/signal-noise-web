@@ -1,0 +1,33 @@
+@danshipper: BREAKING:
+
+@OpenAI just launched Skydive and I may not ever use a computer the same way again.
+
+It's a persistent agent controlled by voice that can use your computer for you FASTER than you can.
+
+We've had early access at @every for a couple of weeks. Here's our vibe check:
+
+- It's insanely fast. As you talk its starts using your computer across complex tasks—browsing, spreadsheets, emails—even video games. And it can do it faster than you can.
+- It's all voice activated. You can  forget about touching your keyboard, all you have to do is talk and Skydive does the rest.
+- It's really good at understanding context. You can say things like “help me set this up” or “circle that” and it'll figure out what you're talking about from what's on your screen.
+- It's expensive to run. Even when it's just listening it counts against your usage limits. An hour a day, 5 days a week will eat up your entire Pro 100 allowance according to OpenAI.
+
+Every 3-6 months there's an underlying model advance that changes the form factor you should use AI inside of.
+
+We went from ChatGPT to the terminal in the early Claude Code days, back to desktop apps around GPT-5.3 and 5.4, and recently we've seen the rise of persistent agents like Dot and Duet.
+
+Skydive is the next iteration of that. Your persistent agent actually lives on your computer and uses it for you.
+
+It reminds me a lot of what it's like to drive a Tesla. You put in your destination and sit back and every once in a while you tap the accelerator to give it a little extra push when you need to.
+
+What's particularly interesting about this release is tthat OpenAI here is innovating on the human-in-the-loop experience, instead of long asynchronous runs. What is it like to actually work with an AI on your computer when the AI can use your computer faster than you can?
+
+OpenAI now has a dual threat of a persistent agent that can work with you in real time AND a frontier model like Astra 6.3 that can go off for long periods and produce incredible work.
+
+See a Skydive demo below from @baynkr! 
+
+Full written vibe check on @every coming ASAP...
+
+AFFILIATION NOTE (scan): External early-access tester (Every CEO); independent of OpenAI employment.
+
+REPLIES:
+

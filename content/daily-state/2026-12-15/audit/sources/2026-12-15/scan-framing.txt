@@ -1,0 +1,17 @@
+STORY: OpenAI rolls out Skydive real-time voice-and-video computer control in ChatGPT for macOS
+verification_status: company_reported
+framing (The Verge): Tech press coverage summarizing OpenAI's Skydive launch, overlays, and safeguard retention policies.
+framing (OpenAI): Company-reported product release and internal OSWorld 2.1 benchmark measurements; not independent replication.
+
+STORY: Demis Hassabis spotlights 'Silent Earth' post-human simulation where only Gemini 4 Neon organizes survivor watches
+verification_status: author_reported
+framing (Octopus OS): Author-reported 21-run sandbox experiment by Octopus OS creator vechen (@miu21590) with published transcripts and proxy logs; small sample size (n=3 per condition) in a custom runtime.
+
+STORY: OpenAI rejects closed-loop recursive self-improvement in 'Preserving human understanding' alignment framework
+verification_status: company_reported
+framing (OpenAI): Company-reported alignment policy essay by Head of Alignment Kai Chen and OpenAI; concrete pause thresholds remain open questions.
+
+STORY: DeepSeek ships open-weights V4.1-Flash-1214 trained across Nvidia and Ascend 950DT as builders test $3.25 bug-fixing
+verification_status: company_reported
+framing (OpenRouter): Marketplace model listing reporting context length, modalities, and live provider pricing.
+framing (DeepSeek API Docs): Company-reported release changelog and benchmark scores; coding agent scores used the Claude Code harness.
