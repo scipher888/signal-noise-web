@@ -19,7 +19,9 @@
     "sources_sha256": "33fb53a3463197466ae76c1a8ae8faf2824107c5b1b634722bb7bfcab1c790fd",
     "neon_run_sha256": "5df8c79856a88cf3d0262cd2e2cba52f497fe977e4795950c6196c843110fc17",
     "episode_sha256": "90687ebc73295306f82606d64ca5bcec2330b8c4f443515e6e7144504678029d",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "39af8314f835e3301eb6e35f96f47a1ad7fe2af8a7b35aa02ffb8e2025f24498",
+    "audit_short_sha256": "6f1701cc0c056bfbf0d78ae8c49f0b37e609c16194090298db2f11f343e53099"
   },
   "headline": "Skydive Speeds Desktop Control While Silent Earth Tests Autonomy"
 }
