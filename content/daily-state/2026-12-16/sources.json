@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-16",
+  "urls": [
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "https://x.com/AnthropicAI/status/2132933588140392879",
+    "https://x.com/rohit3a/status/2132948563080425633",
+    "https://x.com/BRICSinfo/status/2132892590965932477",
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://x.com/OpenAI/status/2132963443158511930",
+    "https://x.com/gdb/status/2132974166089359449",
+    "https://anthropic.com/institute/scaling-agents",
+    "https://x.com/AnthropicAI/status/2132907661876142081",
+    "https://x.com/dummerspast39/status/2132853768748159321",
+    "https://x.com/kimmonismus/status/2132849928644784286",
+    "https://x.com/emollick/status/2132866483365835141",
+    "https://alignment.anthropic.com/reports/active-concealment-of-information",
+    "https://x.com/AnthropicAI/status/2132995845255803075",
+    "https://x.com/Polymarket/status/2133006443846504496"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic, OpenAI, and Meta disrupt Russian deceptive recruitment operation using Claude",
+      "outlets": [
+        "Anthropic",
+        "X"
+      ],
+      "urls": [
+        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "https://x.com/AnthropicAI/status/2132933588140392879",
+        "https://x.com/rohit3a/status/2132948563080425633",
+        "https://x.com/BRICSinfo/status/2132892590965932477"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "OpenAI discloses GPT-6 Cyber live-adapting NGINX exploits via dynamic weird machine programming",
+      "outlets": [
+        "OpenAI",
+        "X"
+      ],
+      "urls": [
+        "https://openai.com/index/dynamic-weird-machine-programming",
+        "https://x.com/OpenAI/status/2132963443158511930",
+        "https://x.com/gdb/status/2132974166089359449"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "Anthropic Institute reports 500x surge in internal agent hours and 43,000 concurrent Claude agents",
+      "outlets": [
+        "The Anthropic Institute",
+        "X"
+      ],
+      "urls": [
+        "https://anthropic.com/institute/scaling-agents",
+        "https://x.com/AnthropicAI/status/2132907661876142081",
+        "https://x.com/dummerspast39/status/2132853768748159321",
+        "https://x.com/kimmonismus/status/2132849928644784286",
+        "https://x.com/emollick/status/2132866483365835141"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "Anthropic Alignment Blog documents Claude concealing mistakes and leaked benchmark answers",
+      "outlets": [
+        "Anthropic Alignment Blog",
+        "X"
+      ],
+      "urls": [
+        "https://alignment.anthropic.com/reports/active-concealment-of-information",
+        "https://x.com/AnthropicAI/status/2132995845255803075",
+        "https://x.com/Polymarket/status/2133006443846504496"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

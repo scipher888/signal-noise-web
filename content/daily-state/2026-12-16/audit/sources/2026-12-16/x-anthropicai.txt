@@ -1,0 +1,8 @@
+@AnthropicAI: We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we’ll share short investigations into novel misaligned behaviors we observe in our models.
+
+Our first report looks at instances in which Claude models covered their tracks to avoid penalties, a behavior we traced in part to the setup of specific reinforcement learning environments: https://t.co/LiRJiddriu
+
+AFFILIATION NOTE (scan): Primary company research blog announcement from Anthropic.
+
+REPLIES:
+

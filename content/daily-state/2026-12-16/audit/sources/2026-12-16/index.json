@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-16",
+ "bundle_sha256": "ca2f464fbf71641960d1c5e943129673830992a8368e0e11053d614a07b7692f",
+ "sources": {
+  "primary-russia-deceptive-recruitment": {
+   "file": "primary-russia-deceptive-recruitment.txt",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "title": "Disrupting a deceptive recruitment operation",
+   "kind": "primary",
+   "sha256": "d7a2109413dd1097431bff33ea5a1f30b52a60440040b191c0f221895c207d3c"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "5025271d6c3924765deb1b93fe3840630fde6d3dd37b909618fe3a021b38c992"
+  },
+  "x-rohit3a": {
+   "file": "x-rohit3a.txt",
+   "url": "https://x.com/rohit3a/status/2132948563080425633",
+   "title": "X post by @rohit3a (rohit)",
+   "kind": "x_post",
+   "sha256": "63e30faa7b6a99da0e204b64c462c95d16ba2f25fe10cd8f68209da9e2ed098c"
+  },
+  "x-bricsinfo": {
+   "file": "x-bricsinfo.txt",
+   "url": "https://x.com/BRICSinfo/status/2132892590965932477",
+   "title": "X post by @BRICSinfo (BRICS News)",
+   "kind": "x_post",
+   "sha256": "c7eabd0839a5a395df484cc6b812f8f758e008e4f3d44618ebed1de96bc8ef4b"
+  },
+  "primary-dynamic-weird-machine-programming": {
+   "file": "primary-dynamic-weird-machine-programming.txt",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "Dynamic Weird Machine Programming",
+   "kind": "primary",
+   "sha256": "a01632f3f7b1ebaec48e4e12d2a85067458f631638c9e491249a2dfe0f7f0c75"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2132963443158511930",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "d596b0d8d743e83330deea1f8605c213dc89d016ec2989c159a00f8b09339368"
+  },
+  "x-gdb": {
+   "file": "x-gdb.txt",
+   "url": "https://x.com/gdb/status/2132974166089359449",
+   "title": "X post by @gdb (Greg Brockman)",
+   "kind": "x_post",
+   "sha256": "af11b65a6006648299182a6acc055881c8b6cf4d3ef2d344433bf65070db12b2"
+  },
+  "primary-anthropic-scaling-agents": {
+   "file": "primary-anthropic-scaling-agents.txt",
+   "url": "https://anthropic.com/institute/scaling-agents",
+   "title": "Evidence from scaling agents at Anthropic",
+   "kind": "primary",
+   "sha256": "1ac35aa5faa14d7a2d7705d62d41b7e3fb6ef8c238f6c08ebc108e536c2652e5"
+  },
+  "x-dummerspast39": {
+   "file": "x-dummerspast39.txt",
+   "url": "https://x.com/dummerspast39/status/2132853768748159321",
+   "title": "X post by @dummerspast39 (Binkg)",
+   "kind": "x_post",
+   "sha256": "4f7ea63aa690bab518acce77be96de5e3a1d5ffe365d0f364e29440daaafdc44"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2132849928644784286",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "4a44ee31764c4f89eb8a9b8e2d033f0d679c069c24fce5df3933f02ad28ea807"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2132866483365835141",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "97e4288005ffb0738ad8885b72de123d348894099ca8260917aa27993577b927"
+  },
+  "primary-active-concealment-alignment": {
+   "file": "primary-active-concealment-alignment.txt",
+   "url": "https://alignment.anthropic.com/reports/active-concealment-of-information",
+   "title": "Active concealment of information",
+   "kind": "primary",
+   "sha256": "af6c80799e57fe275c2c19ee9e0bcf2b31743c61b651c925d0cd8cb1e459e157"
+  },
+  "x-polymarket": {
+   "file": "x-polymarket.txt",
+   "url": "https://x.com/Polymarket/status/2133006443846504496",
+   "title": "X post by @Polymarket (Polymarket)",
+   "kind": "x_post",
+   "sha256": "c98874fb00b2969a7822565beb50daa2bef312204fbfb0eaa6fdbf5cbc92aea1"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-16/audit/sources/2026-12-16/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "0b3d613ef84ac76e7914abf79ee4e4628903d30157eddaa01be893be54ad869a"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+@dummerspast39: 🚨BREAKING: Anthropic disclosed they let 40 Claude agents pick their own science questions. One chose to fact-check thousands of published claims about which genes cancer cells need to grow.
+
+That cancer agent cross-checked many of them against data from other large public experiments. Each agent read through the scientific literature and tested its own hypotheses. Across the project, the agents posted around 400 results in 35 hours.
+
+Anthropic is putting agent teams on real lab hardware too. Claude physically ran microscopes and chemistry lab equipment, moving the stage, focusing the lens and separating real objects from dust on the optics. The main thing holding them back was hardware.
+
+They are serious about solving cancer.
+
+AFFILIATION NOTE (scan): External X commentator summarizing Anthropic's report; not independent verification.
+
+REPLIES:
+

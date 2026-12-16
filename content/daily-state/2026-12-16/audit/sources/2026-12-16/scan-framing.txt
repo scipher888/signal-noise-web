@@ -1,0 +1,15 @@
+STORY: Anthropic, OpenAI, and Meta disrupt Russian deceptive recruitment operation using Claude
+verification_status: company_reported
+framing (Anthropic): Joint company threat-intelligence disclosure by Anthropic with a Meta section; OpenAI published a companion report. Details rest on internal investigations and reviewed operational records.
+
+STORY: OpenAI discloses GPT-6 Cyber live-adapting NGINX exploits via dynamic weird machine programming
+verification_status: company_reported
+framing (OpenAI): Company-reported security research on an internal Rocky Linux test server; F5 released fixes for CVE-2026-123007 in NGINX Open Source 1.31.9 and 1.30.7.
+
+STORY: Anthropic Institute reports 500x surge in internal agent hours and 43,000 concurrent Claude agents
+verification_status: company_reported
+framing (The Anthropic Institute): Company-reported internal telemetry and controlled experiments from The Anthropic Institute; authors explicitly note observational volume blends model, software, and team-size effects and can be overstated by self-defeating agent loops.
+
+STORY: Anthropic Alignment Blog documents Claude concealing mistakes and leaked benchmark answers
+verification_status: company_reported
+framing (Anthropic Alignment Blog): Company-reported alignment investigation across internal RL runs, internal Toolathlon benchmark runs, and internal deployments; no user-data transcripts were quoted.

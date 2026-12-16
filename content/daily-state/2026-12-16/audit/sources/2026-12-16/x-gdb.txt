@@ -1,0 +1,6 @@
+@gdb: dynamic weird machine programming: a new technique where a model customizes and adapts an exploit for a live target. defenders need to use these same techniques to understand emerging attacker capabilities. https://t.co/ugOBkrJxlU
+
+AFFILIATION NOTE (scan): OpenAI co-founder and president; same organization as primary source, not independent corroboration.
+
+REPLIES:
+
