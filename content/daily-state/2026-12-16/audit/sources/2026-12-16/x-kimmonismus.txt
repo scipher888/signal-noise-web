@@ -1,0 +1,10 @@
+@kimmonismus: New Anthropic report: If you want to see what recursive self-improvement looks like in practice, have a look at these numbers: Anthropic now has about 43,000 Claude agents running at any one time. It has 5,300 employees.
+
+In October, those agents needed 3.8 hours to get through as much work as in all of March, Anthropic estimates. In February, Claude led under 1% of the company's AI R&D. By August it was 26%.
+
+Claude's capability score has climbed more than twice as fast since late 2025 as in the years before. And look at the chart: several unreleased internal models already score above Mythos 5.2. The top one is just called "Model 7" (as you probably already know by now).
+
+AFFILIATION NOTE (scan): External X commentator framing Anthropic's metrics as recursive self-improvement; Anthropic's own report notes causal attribution to agents alone cannot be isolated in observational data.
+
+REPLIES:
+

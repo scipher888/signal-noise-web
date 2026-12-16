@@ -1,0 +1,14 @@
+@OpenAI: GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.
+
+We describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.
+
+Knowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.
+
+If AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.
+
+We outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt
+
+AFFILIATION NOTE (scan): Primary announcement from OpenAI; company-reported test results.
+
+REPLIES:
+

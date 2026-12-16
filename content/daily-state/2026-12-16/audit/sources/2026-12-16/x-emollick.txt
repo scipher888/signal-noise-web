@@ -1,0 +1,8 @@
+@emollick: In fields where using AI is the focus, productivity gains can be extreme.
+
+This chart from Anthropic's new report on using agents in their own AI research shows that work that used to take a month now takes an afternoon. Not all tasks are like this yet, but more will be, soon. https://t.co/tv6QcBU1fC
+
+AFFILIATION NOTE (scan): External academic commentator (Ethan Mollick) interpreting Anthropic's self-reported chart.
+
+REPLIES:
+
