@@ -19,7 +19,9 @@
     "sources_sha256": "6b73850d72590d28698b1f9e46c137e18d4f7b10ce3c67e9af5f2e2fa8371f96",
     "neon_run_sha256": "4567de321ea02b91df860b3c10caf3b66a3cff8e1e28409a1018c720c340a644",
     "episode_sha256": "7270d0a6d4a6fb3f5eb83a0df4606622cd856c69248d4b13c2a7367cf361d1af",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "ca817249ce286aea416f5a3c5867de3848e2c3b31f81e0207a1317b2b9c27690",
+    "audit_short_sha256": "82976054886494a597c28b74017eb517224f35a24c04c3d95f35bb5edd86d80e"
   },
   "headline": "Agent Swarms Scale Research While Exploits Adapt Live"
 }
