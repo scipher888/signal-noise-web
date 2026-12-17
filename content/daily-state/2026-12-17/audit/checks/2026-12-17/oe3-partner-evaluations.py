@@ -1,0 +1,15 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 'oe3-partner-evaluations', 'artifact': 'episode', 'type': 'objection', 'story': 'Gemini Titanium', 'quote': None}
+
+
+def check(ctx):
+    q = ctx.find('framing', r'internal Google/Mandiant/Wiz partner evaluations')
+    return ctx.ok('framing', q) if ctx.art_has(r'internal (?:Google|partner) (?:tests|evaluations)|(?:benchmark and range|benchmark and test.range).*company[- ]reported') else ctx.fail('framing', q, 'Identify the range and partner evaluations as internal or company-reported.')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

@@ -1,0 +1,8 @@
+@RequestyAI: The new DeepSeek v4.1 Flash outperformed many leading frontier models on our internal coding benchmark, beating Gemini 4 Neon and every OpenAI model tested, including 6.3 Astra and 6.2 Sol.
+
+129 real tasks from our Go backend, graded against hidden tests the models never see. https://t.co/rUqRiyoJaw
+
+AFFILIATION NOTE (scan): Vendor-published internal benchmark from AI gateway Requesty; single-run results on Requesty's own Go codebase rather than an independent standardized benchmark.
+
+REPLIES:
+

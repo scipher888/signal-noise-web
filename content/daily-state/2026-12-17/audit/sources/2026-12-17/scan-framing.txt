@@ -1,0 +1,16 @@
+STORY: Google DeepMind launches Gemini Titanium frontier cybersecurity model with gated Fairwind Beacon access
+verification_status: company_reported
+framing (Google DeepMind): Company-reported benchmark results, internal Google/Mandiant/Wiz partner evaluations, and an early 48-hour researcher testing disclosure; not independent third-party replication.
+
+STORY: Four U.S. states sue OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese labs in federal court to pause high-risk AI
+verification_status: preliminary
+framing (PBS NewsHour / Associated Press): Independent wire/news reporting on the federal complaint filed December 16, 2026 in Rhode Island; filing exists and demands are verified, while underlying safety and misconduct allegations remain unproven legal claims.
+framing (CyberScoop): Independent cybersecurity reporting on the Rhode Island federal complaint and state AG press remarks; allegations regarding model escapes and hacking incidents reflect plaintiffs' complaint.
+
+STORY: Jeff Dean, Yann LeCun, Andrew Ng, and 1,700+ sign open-models letter opposing Congress's TRACE Act (H.R. 11301)
+verification_status: author_reported
+framing (The Open Intelligence Foundation): Advocacy open letter and public petition published by The Open Intelligence Foundation; characterizes H.R. 11301's provisions and First Amendment arguments from the signatories' perspective rather than an independent legal ruling.
+
+STORY: Requesty internal Go coding benchmark puts DeepSeek v4.1 Flash 1214 ahead of Gemini 4 Neon and GPT-6.3 Astra at $0.13 per solved task
+verification_status: author_reported
+framing (Requesty): Single-run vendor benchmark on Requesty's own Go backend repository; author discloses one run per model, different run dates across leaderboard entries, and 4 flagged possible git-history answer leaks on 1214.

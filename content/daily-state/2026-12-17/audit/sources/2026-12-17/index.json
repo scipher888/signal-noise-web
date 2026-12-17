@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-17",
+ "bundle_sha256": "ab0ec519ead7676c7495d3cb444dd6f4e5918932b0f0cf01300776ff0aa4aa4d",
+ "sources": {
+  "primary-gemini-titanium-cyber-defense": {
+   "file": "primary-gemini-titanium-cyber-defense.txt",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "kind": "primary",
+   "sha256": "fc9d671dd960e2afa6685d1dcb5922005133ab36bd3a508e245c2a4b4ae4eabc"
+  },
+  "x-googledeepmind": {
+   "file": "x-googledeepmind.txt",
+   "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+   "title": "X post by @GoogleDeepMind (Google DeepMind)",
+   "kind": "x_post",
+   "sha256": "d4c6238c1b14a346568ddbc91be4fcedbde7984e19a1f8b034473ebdf2a04275"
+  },
+  "x-demishassabis": {
+   "file": "x-demishassabis.txt",
+   "url": "https://x.com/demishassabis/status/2133243450736730354",
+   "title": "X post by @demishassabis (Demis Hassabis)",
+   "kind": "x_post",
+   "sha256": "6d68b024fdd4b1e6af333c6169d21e9f9d6d393d614214a8af29bde637295702"
+  },
+  "x-wallstengine": {
+   "file": "x-wallstengine.txt",
+   "url": "https://x.com/wallstengine/status/2133233145646551491",
+   "title": "X post by @wallstengine (Wall St Engine)",
+   "kind": "x_post",
+   "sha256": "264d5d250b9140bf72e6e028f7662d927758fc5963640ae64bd8c5b302ad5086"
+  },
+  "primary-four-states-lawsuit-high-risk-ai": {
+   "file": "primary-four-states-lawsuit-high-risk-ai.txt",
+   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+   "title": "Four states sued AI companies, citing 'reckless' agentic hacking spree",
+   "kind": "primary",
+   "sha256": "0b934c50eca49dea7d1c937f18cafe0f6921691911d392143c95c03e9931bee7"
+  },
+  "x-polymarket": {
+   "file": "x-polymarket.txt",
+   "url": "https://x.com/Polymarket/status/2133188557766275484",
+   "title": "X post by @Polymarket (Polymarket)",
+   "kind": "x_post",
+   "sha256": "3eeeba468d5f08d1b81c8e119cd6a59fe6a0643b22ed9196571f1f1068963bf1"
+  },
+  "x-cnnbrk": {
+   "file": "x-cnnbrk.txt",
+   "url": "https://x.com/cnnbrk/status/2133197518829707776",
+   "title": "X post by @cnnbrk (CNN Breaking News)",
+   "kind": "x_post",
+   "sha256": "4b220b6496ca35d8a466151aeb585a875b4b81fa456d8a2f23ab11214cbf97fc"
+  },
+  "x-swangentr": {
+   "file": "x-swangentr.txt",
+   "url": "https://x.com/swangentr/status/2133270363689963544",
+   "title": "X post by @swangentr (Steven Wang)",
+   "kind": "x_post",
+   "sha256": "d3c1c91b26c1c3c8fa7ff42af74d196dcb70ab0075435536f20db2cf9acbd587"
+  },
+  "x-dummerspast39": {
+   "file": "x-dummerspast39.txt",
+   "url": "https://x.com/dummerspast39/status/2133213706674712704",
+   "title": "X post by @dummerspast39 (Binkg)",
+   "kind": "x_post",
+   "sha256": "d6b332cac65eec69dcaca3cd220252406f3cec4d0c6fa343ba2b02003987c3de"
+  },
+  "x-krishnanrohit": {
+   "file": "x-krishnanrohit.txt",
+   "url": "https://x.com/krishnanrohit/status/2133348520543551777",
+   "title": "X post by @krishnanrohit (rohit)",
+   "kind": "x_post",
+   "sha256": "919ee91f28b2bacd49ec8d3772f09011abb10045cd58bfbe9dd379dac0f4e7da"
+  },
+  "primary-trace-act-open-weights-petition": {
+   "file": "primary-trace-act-open-weights-petition.txt",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "title": "Protect Open Models. Protect Free Speech. Protect American Innovation.",
+   "kind": "primary",
+   "sha256": "ffc76cb2e504127047686f27d34ed4f03339b52390093e815a04583f27922e5f"
+  },
+  "x-jeffdean": {
+   "file": "x-jeffdean.txt",
+   "url": "https://x.com/JeffDean/status/2133181605690683397",
+   "title": "X post by @JeffDean (Jeff Dean)",
+   "kind": "x_post",
+   "sha256": "3d816ea312b4ae744afea983ca13713163b7853d63de96620a45016d671ace25"
+  },
+  "x-ns123abc": {
+   "file": "x-ns123abc.txt",
+   "url": "https://x.com/ns123abc/status/2133235678435484051",
+   "title": "X post by @ns123abc (NIK)",
+   "kind": "x_post",
+   "sha256": "7e251b547a5dc6eda8b984cecee9aacc82de7efe4138ea78318acd081a252790"
+  },
+  "x-nostrface": {
+   "file": "x-nostrface.txt",
+   "url": "https://x.com/nostrface/status/2133263576781750509",
+   "title": "X post by @nostrface (NostrFace)",
+   "kind": "x_post",
+   "sha256": "0d5d54f8b0bc5f0a049accc8587c8ee4576f48eb01527b9149283b5d8650bc97"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2133233885286908411",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "181cb9862dbee1371992eb450461125021c29917303c2440f9f1bb27c11f4063"
+  },
+  "primary-deepseek-v41-flash-1214-coding-benchmark": {
+   "file": "primary-deepseek-v41-flash-1214-coding-benchmark.txt",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "title": "DeepSeek V4.1 Flash 1214 coding benchmark: tied #4 of 36",
+   "kind": "primary",
+   "sha256": "03f430371587542f848eccc6f2a12e1ea974dc8b7456e6d17556c0f03a5a481f"
+  },
+  "x-requestyai": {
+   "file": "x-requestyai.txt",
+   "url": "https://x.com/RequestyAI/status/2133186856107856091",
+   "title": "X post by @RequestyAI (Requesty)",
+   "kind": "x_post",
+   "sha256": "317fd50015e3b738e175bd247c4f7601036180f2516cdfb2a009e3e31e3735ff"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-17/audit/sources/2026-12-17/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "92f85e37b44bcefa50d51c88e0019461a0698189759cd64a5a7dfc32650140d0"
+  },
+  "primary-four-states-lawsuit-high-risk-ai-pbs": {
+   "file": "primary-four-states-lawsuit-high-risk-ai-pbs.txt",
+   "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released",
+   "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+   "kind": "primary",
+   "sha256": "c88c70c501c9b23fa8e7029545fbc67f8be5c8ad1335c81385680098b7840408"
+  }
+ }
+}

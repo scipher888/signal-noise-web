@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-17",
+  "urls": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://x.com/GoogleDeepMind/status/2133231054593167371",
+    "https://x.com/demishassabis/status/2133243450736730354",
+    "https://x.com/wallstengine/status/2133233145646551491",
+    "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released",
+    "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+    "https://x.com/Polymarket/status/2133188557766275484",
+    "https://x.com/cnnbrk/status/2133197518829707776",
+    "https://x.com/swangentr/status/2133270363689963544",
+    "https://x.com/dummerspast39/status/2133213706674712704",
+    "https://x.com/krishnanrohit/status/2133348520543551777",
+    "https://openintelligence.foundation/protect-open-models/",
+    "https://x.com/JeffDean/status/2133181605690683397",
+    "https://x.com/ns123abc/status/2133235678435484051",
+    "https://x.com/nostrface/status/2133263576781750509",
+    "https://x.com/ramez/status/2133233885286908411",
+    "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "https://x.com/RequestyAI/status/2133186856107856091"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Google DeepMind launches Gemini Titanium frontier cybersecurity model with gated Fairwind Beacon access",
+      "outlets": [
+        "Google DeepMind",
+        "X"
+      ],
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://x.com/GoogleDeepMind/status/2133231054593167371",
+        "https://x.com/demishassabis/status/2133243450736730354",
+        "https://x.com/wallstengine/status/2133233145646551491"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Four U.S. states sue OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese labs in federal court to pause high-risk AI",
+      "outlets": [
+        "PBS NewsHour / Associated Press",
+        "CyberScoop",
+        "X"
+      ],
+      "urls": [
+        "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released",
+        "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+        "https://x.com/Polymarket/status/2133188557766275484",
+        "https://x.com/cnnbrk/status/2133197518829707776",
+        "https://x.com/swangentr/status/2133270363689963544",
+        "https://x.com/dummerspast39/status/2133213706674712704",
+        "https://x.com/krishnanrohit/status/2133348520543551777"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 3,
+      "title": "Jeff Dean, Yann LeCun, Andrew Ng, and 1,700+ sign open-models letter opposing Congress's TRACE Act (H.R. 11301)",
+      "outlets": [
+        "The Open Intelligence Foundation",
+        "X"
+      ],
+      "urls": [
+        "https://openintelligence.foundation/protect-open-models/",
+        "https://x.com/JeffDean/status/2133181605690683397",
+        "https://x.com/ns123abc/status/2133235678435484051",
+        "https://x.com/nostrface/status/2133263576781750509",
+        "https://x.com/ramez/status/2133233885286908411"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 4,
+      "title": "Requesty internal Go coding benchmark puts DeepSeek v4.1 Flash 1214 ahead of Gemini 4 Neon and GPT-6.3 Astra at $0.13 per solved task",
+      "outlets": [
+        "Requesty",
+        "X"
+      ],
+      "urls": [
+        "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "https://x.com/RequestyAI/status/2133186856107856091"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}
