@@ -19,7 +19,9 @@
     "sources_sha256": "04556907fa3ff9740578a9b5ef38beca6ac13fa24720c56ecec0136b86feb884",
     "neon_run_sha256": "bf2e1a110c53042f8cc427dd071bd0c05f47319a448b394f546cad54206d3978",
     "episode_sha256": "35901c60df9e97ed3d641390423fa3676aaeace866ed17472f29c1d848427faa",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "f780c204df9de4e875b0096d25709984134f58a7569fe4876bc9e704c8d192aa",
+    "audit_short_sha256": "f9f7feb65819502853474b5bf0704f1bef907343a0558a1e55ab69e09665f0d1"
   },
   "headline": "Four States Sue AI Labs While Titanium Gates Defense"
 }
