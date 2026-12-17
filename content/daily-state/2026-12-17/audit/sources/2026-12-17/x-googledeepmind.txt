@@ -1,0 +1,8 @@
+@GoogleDeepMind: Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.
+
+It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. https://t.co/z1HuKxakms
+
+AFFILIATION NOTE (scan): Primary company announcement from Google DeepMind; company-reported benchmarks rather than independent replication.
+
+REPLIES:
+

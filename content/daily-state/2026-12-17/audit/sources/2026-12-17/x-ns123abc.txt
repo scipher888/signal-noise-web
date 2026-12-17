@@ -1,0 +1,18 @@
+@ns123abc: 🚨 BREAKING: Open-weights vs. closed-lab civil war has officially begun
+
+Jeff Dean, Yann LeCun, Andrew Ng, a16z, Hugging Face, Unsloth, DHH, George Hotz, NVIDIA VPs & 1,719 academic gods just went to war with Congress over the TRACE Act (H.R. 11301) to protect open models. 
+
+Congress introduced the TRACE Act, a bipartisan House bill that would force KYC to download foreign open-weight models AND any US fine-tune derived from them.
+
+Your name, affiliation, verified email, phone number & IP logging would be required even over CLI and API (plus government ID to upload). 
+
+$50k fine per violation for platforms and $10k for fake user information. 
+
+OpenAI & Anthropic are completely silent, while the entire open-source ecosystem fights back:
+
+“We must not surrender those freedoms in the name of protecting them.”
+
+AFFILIATION NOTE (scan): External X commentator amplifying the signatory list; signatory count and affiliations cited by poster.
+
+REPLIES:
+

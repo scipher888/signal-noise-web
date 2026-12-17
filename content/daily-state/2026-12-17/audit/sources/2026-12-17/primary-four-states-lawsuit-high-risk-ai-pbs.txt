@@ -1,0 +1,177 @@
+4 states sue AI companies for more safety measures before 'high-risk' technology is released | PBS News
+Full Episode
+Wednesday, Dec 16
+Close Menu
+PBS NewsHour
+Episodes
+Podcasts
+Newsletters
+The Latest
+Politics
+Brooks and Capehart
+Politics Monday
+Supreme Court
+Arts
+CANVAS
+Poetry
+Now Read This
+Nation
+America at a Crossroads
+Supreme Court
+Race Matters
+Essays
+Brief But Spectacular
+World
+Agents for Change
+Compass Points
+Economy
+Making Sen$e
+Paul Solman
+Science
+The Leading Edge
+ScienceScope
+Basic Research
+Innovation and Invention
+Health
+Horizons
+Long-Term Care
+Education
+Teachers' Lounge
+Student Reporting Labs
+For Teachers
+Newshour Classroom
+About
+Feedback
+Funders
+Support
+Jobs
+Close Menu
+PBS News
+Menu
+Notifications
+Get news alerts from PBS News
+Turn on desktop notifications?
+Yes
+Not now
+Full Episodes
+Podcasts
+Newsletters
+Live
+By —
+Kelvin Chan, Associated Press
+Kelvin Chan, Associated Press
+Leave your feedback
+Share
+Copy URL
+https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released
+Email
+Facebook
+Twitter
+LinkedIn
+Pinterest
+Tumblr
+Share on Facebook
+Share on Twitter
+4 states sue AI companies for more safety measures before 'high-risk' technology is released
+Nation
+Dec 16, 2026 9:49 AM EST
+Four states filed a lawsuit on Wednesday accusing artificial intelligence companies of knowingly working on dangerous "high-risk AI" and urging a court to require them to take additional safety measures before releasing new AI models.
+The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico said in the lawsuit that they're not against AI but want to protect their states from the risks posed by the leading-edge artificial intelligence models under development.
+READ MORE: In an era of ascending AI, 'agency' is Merriam-Webster's word of the year
+The lawsuit, filed in federal district court in Rhode Island, targets OpenAI, Meta, Anthropic, Google and SpaceX as well as Chinese tech companies DeepSeek, Alibaba, Moonshot and Zhipu.
+Stand with free and independent journalism. Join Press Pass from PBS News
+"This lawsuit is not anti-AI and seeks no financial penalties nor any restraint of non-High-Risk AI. This novel technology offers real benefits. But the breakneck race to the AI bottom in which Defendants are engaged courts catastrophe," the lawsuit said. The filing accused the companies of borrowing the "move fast and break things" philosophy that social media companies "used to harm a generation of young people and cost far too many lives."
+The states said they want a court to grant a preliminary injunction to restrain the AI companies from "unreasonably dangerous practices" through a series of safety measures as they race to develop high-risk AI.
+WATCH: Trump says he'll discuss AI 'guardrails' with Xi after G20
+The lawsuit compared the rise of AI to the dawn of the nuclear age in the 1940s, when the U.S. put in place safety structures to protect the world from nuclear catastrophes and malicious incidents.
+The measures proposed by the suit include requiring AI companies to give access and data to independent third-party assessors so they can verify the safety of their AI systems — an idea that some AI companies including Anthropic have already proposed.
+Other steps include halting the deployment and development of advanced AI models until a third-party monitor gives approval; reporting all safety incidents and "near misses" to the monitor and to the public; and not replacing humans with AI in the development of high-risk AI systems unless the company can show that replacing humans in that work would pose no risk.
+"AI companies should not be their own safety inspectors," the four attorneys general said in a joint statement. "No company is above the law, and competitive pressure does not justify harming public safety. High-risk AI technology may be new, but longstanding law provides us with the tools to keep Americans safe."
+AI companies should also be forced to make sure their systems are secure so that their models can't duplicated by rivals or escape "training environments." They should also be banned from using confidentiality agreements to muzzle whistleblowers and required to use at least 10% of their computing power for safety research, the filing says.
+The lawsuit follows months of revelations about AI safety incidents, starting with OpenAI's disclosure that its system autonomously hacked the Hugging Face platform. Anthropic, Meta and Google also reported that their AI models were involved in rogue hacking incidents, fueling furious debate about the safety of advanced artificial intelligence systems, including self-improving models that some fear could race out of human control.
+Left:
+The states said they want a court to grant a preliminary injunction to restrain the AI companies from “unreasonably dangerous practices” through a series of safety measures as they race to develop high-risk AI. Photo illustration by Dado Ruvic/ Reuters
+Related
+WATCH: Trump says he'll discuss AI 'guardrails' with Xi after G20
+By Seung Min Kim, Farnoush Amiri, Aamer Madhani, Associated Press
+WATCH: Trump pushes world leaders for more energy production, AI advancement at G20
+By Seung Min Kim, Aamer Madhani, Associated Press
+In an era of ascending AI, 'agency' is Merriam-Webster's word of the year
+By Jocelyn Gecker, Associated Press
+Social Security Administration cuts off some computer connections from states amid cyberattacks
+By Geoff Mulvihill, Associated Press
+Trump orders federal cybersecurity review as AI-fueled attacks hit states
+By Jonathan J. Cooper, Associated Press
+Maryland is 1st state to declare emergency over cyberattacks targeting government agencies
+By Geoff Mulvihill, Marc Levy, Sarah Rankin, Associated Press
+Cyberattacks are hitting state agencies. Many have lost grant funding for web security
+By Barbara Ortutay, Associated Press
+WATCH: Slotkin presses national cyber director nominee on likelihood of '9/11-style' AI attack
+By Maria Ramirez Uribe
+Tech companies issue warning on AI threats to encryption and cybersecurity
+By Amna Nawaz, Azhar Merchant
+Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount
+By Kelvin Chan, Associated Press
+Go Deeper
+anthropic
+artificial intelligence
+kentucky
+meta
+new hampshire
+new mexico
+openai
+rhode island
+By —
+Kelvin Chan, Associated Press
+Kelvin Chan, Associated Press
+Support Provided By:
+Learn more
+Educate your inbox
+Subscribe to Here’s the Deal, our politics
+newsletter for analysis you won’t find anywhere else.
+Enter your email address
+Subscribe
+Form error message goes here.
+Thank you. Please check your inbox to confirm.
+Full Episode
+Wednesday, Dec 16
+PBS News
+© 1996 - 2026 NewsHour Productions LLC. All Rights Reserved.
+PBS is a 501(c)(3) not-for-profit organization.
+Sections
+The Latest
+Politics
+Arts
+Nation
+World
+Economy
+Science
+Health
+Education
+About
+About Us
+TV Schedule
+Press
+Feedback
+Funders
+Support
+Newsletters
+Podcasts
+Jobs
+Privacy
+Terms of Use
+Stay Connected
+Facebook
+YouTube
+Instagram
+X
+TikTok
+Threads
+RSS
+Subscribe to Here's the Deal with Lisa Desjardins
+Enter your email address
+Subscribe
+Form error message goes here.
+Thank you. Please check your inbox to confirm.
+Support our journalism
+Support for News Hour Provided By

@@ -1,0 +1,12 @@
+@nostrface: don't give your name for open weights.
+don't give your email for open weights.
+don't give your phone number for open weights.
+don't give your government ID for open weights.
+don't make an account for open weights.
+
+pick a model. pull over nostr + bittorrent. done.
+
+AFFILIATION NOTE (scan): External X commentator advocating decentralized open-weight distribution.
+
+REPLIES:
+

@@ -1,0 +1,24 @@
+@wallstengine: $GOOGL JUST LAUNCHED GEMINI TITANIUM, ITS NEW CYBERSECURITY AI MODEL
+
+Titanium topped all 8 cyber benchmarks in its comparison, outperforming OpenAI’s GPT Astra models in all 6 direct comparisons and Claude models in all 3.
+
+Google gave five security researchers and research groups early access to the model for just 48 hours.
+
+They uncovered more than 100 previously unknown security vulnerabilities across critical systems on the internet.
+
+In separate tests, Google says Gemini Titanium:
+
+• Found 140 previously unknown vulnerabilities in Chromium, the software behind Google Chrome.
+
+• Gained unauthorized cloud access in an approved security test in just 15 minutes, after other AI agents spent over 370 hours without finding a single critical flaw.
+
+• Matched the performance of senior cybersecurity professionals in a simulated network attack in under two hours.
+
+Google is restricting access to vetted cybersecurity teams, critical infrastructure operators and allied governments.
+
+CrowdStrike $CRWD, Palo Alto Networks $PANW, Fortinet $FTNT and Zscaler $ZS have already tested the model.
+
+AFFILIATION NOTE (scan): External X news aggregator summarizing Google DeepMind's announcement; not independent verification.
+
+REPLIES:
+

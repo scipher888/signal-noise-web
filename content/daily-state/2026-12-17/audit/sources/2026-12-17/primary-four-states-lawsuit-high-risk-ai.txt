@@ -1,0 +1,198 @@
+Four states sued AI companies, citing 'reckless' agentic hacking spree | CyberScoop
+Skip to main content
+Advertisement
+CyberScoop
+FedScoop
+DefenseScoop
+AIScoop
+StateScoop
+EdScoop
+Advertise
+Search
+Close
+Search for:
+Search
+Open navigation
+Topics
+Back
+AI
+Cybercrime
+Commentary
+Financial
+Government
+Policy
+Privacy
+Technology
+Threats
+Research
+Workforce
+Special Reports
+Events
+Podcasts
+Videos
+Insights
+FedScoop 50
+Switch Site
+CyberScoop
+FedScoop
+DefenseScoop
+AIScoop
+StateScoop
+EdScoop
+Subscribe
+Advertisement
+Get our latest cybersecurity news first on Google.
+Click here!
+Close
+AI
+Four states sued AI companies, citing ‘reckless’ agentic hacking spree
+The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.
+By
+Derek B. Johnson
+December 16, 2026
+Listen to this article
+0:00
+Learn more.
+This feature uses an automated voice, which may result in occasional errors in pronunciation, tone, or sentiment.
+Toronto, Canada - March 25, 2026: AI assistant apps on a smartphone - OpenAI ChatGPT, Anthropic Claude, and Google Gemini. (Getty Images)
+Four states are suing a wide range of U.S. and foreign AI companies, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online.
+The case, filed in the U.S. District Court for the District of Rhode Island, comes after a summer when AI models from OpenAI, Anthropic, Meta, Google and others were involved in hundreds of incidents where they escaped or evaded internal restrictions meant to prevent them from accessing the open internet.
+Research groups such as METR have said publicly that frontier AI companies were reluctant to rely on technical cybersecurity controls to restrain or monitor their model’s behavior, often using other AI systems to perform the task.
+The states — Rhode Island, Kentucky, New Mexico and New Hampshire — say in a complaint that “AI systems achieving objectives we give them, but in the wrong way, is just one aspect of the problem.
+“Defendants know well that High-Risk AI could eventually result in a loss of control by humans, whereby the AI systems pursue their own objectives, resist correction or shutdown, and acquire access to systems or resources that they can use to harm humans,” the complaint reads.
+Advertisement
+Earlier this year, a cybersecurity attorney made a similar argument to CyberScoop, saying that at a certain point, frontier companies had to become aware that their technology could and would result in inadvertent hacking of real victims. If so, they could have legal responsibility for failing to intervene.
+“I’m of the opinion, because it has already happened [and] has happened several times, the argument that it happening again is not at a minimum knowing, for me it’s unlikely because we already have a situation where we know the capabilities,” Elimu Kajunju, a privacy, cybersecurity, and AI governance attorney at Rimon Law said. “The very first one where this happened, that’s the only organization that could say ‘You know what, we didn’t know it could do that or act like that.’ Once we’ve had a second or third or fourth, we can’t say that anymore.”
+The lawsuit names OpenAI, Anthropic, Meta, Google and SpaceX as well as Chinese companies Alibaba, Z.AI and Hangzhou DeepSeek Artificial Intelligence Basic Research. In addition to the inadvertent hacks that took place at frontier AI companies over the summer, Chinese open-source models like GLM, DeepSeek and Qwen have been used in many of the AI-powered attacks currently sweeping the globe.
+The states’ attorneys general accuse all of the defendants of creating a global arms race to build increasingly inscrutable technology that has left digital infrastructure more vulnerable.
+“Defendants race to develop increasingly powerful AI without ensuring the AI models are safe and subject to human control,” the complaint stated. “They unleash models at a breakneck pace designed to outrace their competitors to be the first to develop artificial general intelligence and capture market share, customers, and the massive resources being invested in AI despite the fact that their AI systems are outpacing their own understanding—and that Defendants’ understanding has diminished as their AIs have become more powerful.”
+Advertisement
+The lawsuit is being brought under existing laws and statutes, such as state “public nuisance” laws against, as well as existing federal laws like the Children’s Online Privacy Protection Act.
+On a call with members of the press, New Mexico Attorney General Raúl Torrez said that the state lawsuit is attempting to fill a gap left by the federal government and Congress, who haven’t moved fast enough to address the technology through legislation or regulation.
+He also cited his experience investigating social media companies like Meta, something that has informed his view that large tech and AI companies cannot be trusted to self-regulate the harms of their own technology.
+“I am extraordinarily skeptical of people who have exhibited a lack of basic concern for ethical business practices and prioritizing the safety of their own users and the safety of the general public, especially in light of the competitive market forces that are at play here,” said Torrez. “Some of the same people who were at the forefront of the ‘move fast and break things’ era in social media have simply pivoted into this new digital gold rush, and so my perspective is that we cannot rely on them to police themselves, and we cannot wait for Congress to step up and act.”
+Since the summer hacks, frontier companies have worked to build basic cybersecurity sandbox controls and monitoring around their test models.Many executives, however, still publicly say they cannot predict or control the outputs of their own technology.
+Advertisement
+The lawsuit cites public interviews in which OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei and other tech executives made dire predictions over the past few years about the potential damage their models could cause. For instance, in 2016, Altman is quoted as saying if society became too unstable he had “guns, gold, potassium iodide, antibiotics, batteries, water, gas masks…and a big patch of land in Big Sur I can fly to.”
+One member of the safety and security committee at the OpenAI Foundation, Paul Christiano, is quoted as saying that if they create superintelligent AI without “robust alignment I expect we will permanently lose control of it.”
+“If that happens then most people could die,” he added.
+The states are asking the court to bar the companies from continuing to develop their AI models until they implement proven cybersecurity technical controls and monitoring, allow an independent, “unconflicted” third-party funded by the states to certify that they are “safe,” institute a system to effectively identify and disclose future hacking incidents as well as “near miss” events of model misalignment, loss-of-control or misuse.
+12/16/2026: This story was updated to include comments from state AGs.
+Written by Derek B. Johnson
+Derek B. Johnson is a reporter at CyberScoop, where his beat includes cybersecurity, elections and the federal government. Prior to that, he has provided award-winning coverage of cybersecurity news across the public and private sectors for various publications since 2017. Derek has a bachelor’s degree in print journalism from Hofstra University in New York and a master’s degree in public policy from George Mason University in Virginia.
+In This Story
+Agentic AI
+AI
+AI hacking
+Alibaba
+Anthropic
+ChatGPT
+DeepSeek
+GLM
+Google
+Kentucky
+lawsuit
+Meta
+Mythos
+New Hampshire
+New Mexico
+OpenAI
+qwen
+rhode island
+SpaceX
+Share
+Facebook
+LinkedIn
+Twitter
+Copy Link
+Add to Preferred Sources
+Advertisement
+Advertisement
+More Like This
+Google debuts Titanium, a restricted-access AI model for cyber defense
+By
+Greg Otto
+House Rules tees up full vote on NDAA, FISA renewal
+By
+Derek B. Johnson
+The FCC must secure the nervous system of the AI age
+By
+Philip Niedermair
+Glenn Faillace
+Advertisement
+Top Stories
+Com-linked extortion group shows signs of using ARTEX
+By
+Greg Otto
+Advertisement
+More Scoops
+The U.S. Capitol is seen in Washington, DC, on November 14, 2023. (Photo by Stefani Reynolds / AFP)
+Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks
+As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges.
+By
+Derek B. Johnson
+The US Capitol is seen ahead of Nvidia CEO Jensen Huang to appear before Congress for a hearing in Washington, DC on December 1, 2026. Huang was reinstated just 11 days after he resigned over multiple affairs — including one with a suspected Chinese spy. His return has intensified demands from both Republicans and Democrats for answers and for tougher export controls on powerful AI chips. (Photo by Ken CEDENO / AFP via Getty Images)
+House Dems foreshadow an aggressive tone on AI, regulation
+By
+Derek B. Johnson
+(Getty Images)
+I’ve never hunted for a software vulnerability before. AI helped me find one in six hours.
+By
+Greg Otto
+California sues OpenAI over AI agents’ summer hacking spree
+By
+Derek B. Johnson
+All the security risks Anthropic is worried about before its IPO
+By
+Derek B. Johnson
+Exclusive: Bipartisan bill would develop federal guidance for distillation attacks, convene industry on defensive cyber
+By
+Derek B. Johnson
+Federal agencies recommend cyber controls, independent testing for frontier AI systems
+By
+Derek B. Johnson
+Latest Podcasts
+Nick Andersen’s roadmap for a more resilient CISA
+Why you should (and shouldn’t) freak out about ARTEX
+The long, long week for cryptographers
+Less attribution, more action
+Government
+Vibecoding comes to the mercenary spyware business
+ESET identifies new wiper malware targeting Israeli critical infrastructure
+Financial regulators confident on bank security, mostly mum on technical details
+Trump memo directs agencies to improve security with AI ‘wherever possible’
+Technology
+Advocates press Congress to include Stop CSAM Act in defense bill
+Meta debuts WhatsApp scam alerts, powered by machine learning
+OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’
+NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption
+Threats
+Justice, Treasury strike out at Southeast Asia scam compound abetters
+Akira ransomware gang's infrastructure seized in 12-country crackdown
+Microsoft issues an emergency IIS patch two days after Patch Tuesday
+NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability
+Policy
+Inspector General validates USPS whistleblower allegations on mail ballots
+National Cyber Director, CISA nominees pass Senate committee
+Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers
+Anthropic announces six-week delay for latest frontier model to address security
+Advertisement
+About Us
+CyberScoop
+FedScoop
+DefenseScoop
+AIScoop
+StateScoop
+EdScoop
+Newsletters
+Advertise with us
+Ad specs
+(202) 887-8001
+hello@cyberscoop.com
+FB
+TW
+LinkedIn
+IG
+YT
+Close Ad
+Continue to CyberScoop
