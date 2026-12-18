@@ -19,7 +19,9 @@
     "sources_sha256": "87a9743a11b6ba097bb9b57f9fb146fab6744854a6c418f557ff8a0c70c59f7b",
     "neon_run_sha256": "30c2a38d03cf22185190ff4ff8defc4c6ce5f5e144a9401ee6b71ce1148b2725",
     "episode_sha256": "62ca31b6d1470cff9586fc9228c28ea15ee3915e5dc88bcd8e81e5ff13de7412",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "4b75ff3cad7feb7a095ce2f591f97eb37cc2ddf77646f337a8bacf093492aa1e",
+    "audit_short_sha256": "a978694776faca36cd581c3d6ca87c6eeaa55e321bd2d20ab2d1b803c2b30d51"
   },
   "headline": "Anthropic Funds Biology Leads While Audits Expose Benchmark Flaws"
 }
