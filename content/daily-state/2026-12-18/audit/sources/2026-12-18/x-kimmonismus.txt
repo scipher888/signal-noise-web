@@ -1,0 +1,16 @@
+@kimmonismus: Talking about acceleration: A single Model 7 agent (Anthropics internal model) outperforms 100 Opus 5.5 agents working together in Anthropic’s latest biological discovery benchmark.
+
+The numbers buried on page 49 of the paper are pretty remarkable.
+
+- 1 Model 7 agent beats 100 Opus 5.5 agents
+- 1 Model 7 agent nearly matches 30 Mythos 5.2 agents
+- 10 Model 7 agents match 100 Mythos 5.2 agents
+
+Anthropic gave each team 24 hours to autonomously search biological datasets for potentially groundbreaking discoveries, measured by the number of top-rated research leads.
+
+Imagine what happens when you scale Model 7 to thousands of agents.
+
+AFFILIATION NOTE (scan): External X commentator citing figures from Anthropic's own technical paper; not independent verification.
+
+REPLIES:
+

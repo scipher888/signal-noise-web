@@ -1,0 +1,40 @@
+@ArtificialAnlys: Mistral 5 Flash and Mistral 5 Nano are now available in preview, and Mistral 5 Flash is the leading open weights model developed outside China
+
+@MistralAI has released previews of two new open weights models: Mistral 5 Flash (422B total, 24B active parameters) and Mistral 5 Nano (95B total, 7B active).
+
+Mistral 5 Flash (max) scores 40 on the Artificial Analysis Intelligence Index, the highest of any open weights model developed outside of China, up 14 points from Mistral Large 4 (high, 26) and leading Amazon Ergo (38), with Mistral 5 Nano (max, 36) close behind.
+
+Key takeaways:
+
+➤ Mistral models are 2 out of the 5 most intelligent open weights models: Mistral 5 Flash (max) and Mistral 5 Nano (max) rank third and fifth respectively among open weights models in the Intelligence Index, with Kimi K3.1 Pro (47), DeepSeek V4.1 Flash 1214 (max, 41), and Amazon Ergo (38) rounding out the rest of the leaders
+
+➤ Cost per Task: Mistral 5 Nano (max) costs $0.48 per Intelligence Index task, ~4x less than Claude Haiku 5.5 (max, $1.87) at a similar Index score, though Muse Ember 1.1 (max) scores higher (41) at $0.08, about a sixth of Nano's Cost per Task. Mistral 5 Flash (max) costs $0.83, slightly less than DeepSeek V4.1 Flash 1214 (max, $0.86) and half the cost of Amazon Ergo ($1.67)
+
+➤ Intelligence vs. Active Parameters: Mistral 5 Nano (7B active) sits on the open weights Pareto frontier, scoring slightly above Tencent Hy4 with ~7x fewer active parameters (50B). Mistral 5 Flash (max, 24B active) scores above Amazon Ergo with less than half its active parameters (55B)
+
+➤ Top open weights scores on the Cyber Index: Mistral 5 Flash (max) scores 65, narrowly ahead of Mistral 5 Nano (max) and Kimi K3.1 Pro (both 64), with all three above proprietary Grok 4.7 (xhigh, 56). Both Mistral models sit on the Pareto frontier for Cyber Index vs. Cost per Task
+
+➤ Modest gains on coding agent performance: in Mistral Vibe, Mistral 5 Flash (max) scores 43 on the Artificial Analysis Coding Agent Index. This is a 2-point increase from Mistral Large 4 (high, 41) at about half the Cost per Task ($0.67 vs. $1.34). Mistral 5 Nano (max) scores 31, comparable to Claude Haiku 5.5 (max, 30) at about a sixth of the Cost per Task ($0.35 vs. $2.25)
+
+Key model details:
+
+➤ Size: Mistral 5 Flash has 422B total / 24B active parameters, and Mistral 5 Nano has 95B total / 7B active
+
+➤ Effort levels: Low, high and max; defaults to high
+
+➤ Context window: 1M tokens
+
+➤ Multimodality: Text and image input, text output
+
+➤ Pricing: Mistral 5 Flash $0.21/$0.60 per 1M input/output tokens ($0.025 per 1M cached input tokens); Mistral 5 Nano $0.105/$0.30 ($0.0125 cached)
+
+➤ License: Mistral 5 Ecosystem Open-Weight License, a modified MIT license where operating a Model-as-a-Service business, or use by organizations with annual revenue above $1B, requires a separate commercial license with Mistral
+
+➤ Availability: Mistral API, OpenRouter and Mistral Vibe (paid plans)
+
+Congratulations to the team at @MistralAI on the release!
+
+AFFILIATION NOTE (scan): Third-party AI benchmarking and evaluation organization; benchmark scores reflect Artificial Analysis testing.
+
+REPLIES:
+

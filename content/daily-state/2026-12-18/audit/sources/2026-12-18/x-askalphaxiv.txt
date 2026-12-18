@@ -1,0 +1,12 @@
+@askalphaxiv: BREAKING: Anthropic just released 270 AI-generated biology conjectures from autonomous Claude swarms, and put up $100M in grants for wet labs to test them
+
+Reading 600B bases of raw DNA with no specialist tools, Claude found a candidate 23rd amino acid (first since 2002), genetic codes read 8 or 16 letters at a time instead of 3, and ~60 candidate gene editors.
+
+Anthropic already verified 4 in its own lab including a new family of RNA-guided DNA cutters (FRIDGE), the first self-splicing proteins in animals, and a 50-year-old E. coli mystery.
+
+https://t.co/sCoatVrUFC
+
+AFFILIATION NOTE (scan): External X paper-sharing account summarizing Anthropic's preprint; not independent wet-lab replication.
+
+REPLIES:
+

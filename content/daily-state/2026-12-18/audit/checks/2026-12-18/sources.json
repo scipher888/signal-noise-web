@@ -1,0 +1,21 @@
+{
+ "claude": "primary-claude-conjectures-biology-grants",
+ "anthropicai": "x-anthropicai",
+ "darioamodei": "x-darioamodei",
+ "askalphaxiv": "x-askalphaxiv",
+ "kimmonismus": "x-kimmonismus",
+ "mistral": "primary-mistral-5-nemochonk-open-weights",
+ "mistralai": "x-mistralai",
+ "artificialanlys": "x-artificialanlys",
+ "natolambert": "x-natolambert",
+ "sadalbert10": "x-sadalbert10",
+ "spac89": "x-spac89",
+ "gpt63": "primary-gpt63-astra-vending-bench-audit",
+ "luminabench": "x-luminabench",
+ "hamelhusain": "x-hamelhusain",
+ "embeddinggemma": "primary-embeddinggemma-for-biomedicine",
+ "googledeepmind": "x-googledeepmind",
+ "framing": "scan-framing",
+ "claude2": "primary-claude-conjectures-biology-grants-2",
+ "mistral2": "primary-mistral-5-nemochonk-open-weights-2"
+}

@@ -1,0 +1,21 @@
+@SadAlbert10: OpenAI is literally getting pushback from Wall Street banks while burning $45 billion, Google is locking its new model behind vetted governments, and Anthropic is getting sued by 4 states while accidentally banning paying Ultra users.
+
+Meanwhile Mistral just woke up in Paris and pulled the MOST UNHINGED drop of 2026.
+
+No blog post. No countdown timer. No benchmarks. No cringe 40-minute livestream from a living room. Yesterday co-founder Guillaume Lample literally just posted a fat orange clownfish-cat with zero caption. Today they walked onto X and dropped two raw BitTorrent magnet links on opentrackr like a pirated GTA installer:
+
+NemoChonk.2026.Flash.422BA24B.MXFP4-MiSTRAL (258 GB 422B total, 24B active)
+NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL (63 GB 95B total, 7B active)
+
+They even put a .nfo file inside the torrent like a 2009 piracy scene release. I am not even joking.
+
+And here is the crazy part. Exactly 16 minutes before those magnet links hit X, mistral-5-0-flash (1M token context, image input, tool calling) and mistral-5-0-nano quietly showed up in Mistral's API. Mistral hasn't even bothered confirming they are the same weights because they literally dumped 321 GB of models into a torrent tracker and logged off.
+
+Wait until people realize what 63 GB (95B / 7B active) in native MXFP4 actually means. Every major flash model lately bloated past 500B+ where normal people cannot run it, and the tiny 30B MoEs still feel dumb. The last time Mistral dropped a raw torrent with zero explanation, Mixtral broke the entire open-weights race overnight.
+
+Every US lab is out here acting like they're running the Pentagon. The French just said "here's NemoChonk, go seed it yourself" and went back to lunch. Open weights are SO fucking back.
+
+AFFILIATION NOTE (scan): External X commentator; informal reaction.
+
+REPLIES:
+

@@ -1,0 +1,52 @@
+Scaling agentic discovery reveals anomalous biological phenomena | alphaXiv
+BlogSend Feedback?
+Published 17 Dec 2026
+Scaling agentic discovery reveals anomalous biological phenomena
+#2 on Trending
+Anthropic
+PHPeter H. Yoon
+JKJonah Kallenbach
+TPTianyi Peng
+RSRaul S. Molina
+CCChew Chai
+ACAnqi Chen
+ALAlex LorenzJanuka S. Athukoralage
+PYPeter Yin
+JAJacob A. Blum
+BRBenjamin R. Doughty
+EBEthan B. Richman
+ELEli L. Moss
+MLMorgan L. Maeder
+JHJonathan Hsu
+KGKatherine Grue
+ARAmmar Rizvi
+EKEric Kauderer-Abrams
+MGMatthew G. Durrant
+NTNicholas T. Perry+12 moreShow less
+AI Overview
+Anthropic researchers used teams of Claude agents to search public biological datasets for overlooked patterns. They report experimental support for four predictions, including a possible answer to a 50-year-old question about what an E. coli enzyme breaks down. They also found protein segments in animal genomes that could splice themselves out in laboratory tests.Show more
+Read on Anthropic
+28
+Save
+Grant Applications
+Cite
+Similar papers
+Discussion
+Comment
+Paper info
+Request community noteRequest video
+Grant Applications
+2k views
+BibTeX
+Copy
+@misc{yoon2026scaling,
+title={Scaling agentic discovery reveals anomalous biological phenomena},
+author={Peter H. Yoon and Jonah Kallenbach and Tianyi Peng and Raul S. Molina and Chew Chai and Anqi Chen and Alex Lorenz and Januka S. Athukoralage and Peter Yin and Jacob A. Blum and Benjamin R. Doughty and Ethan B. Richman and Eli L. Moss and Morgan L. Maeder and Jonathan Hsu and Katherine Grue and Ammar Rizvi and Eric Kauderer-Abrams and Matthew G. Durrant and Nicholas T. Perry},
+year={2026},
+howpublished={Anthropic blog},
+url={https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena},
+}
+Related papers
+Sign in
+Assistant
+Sign in to save

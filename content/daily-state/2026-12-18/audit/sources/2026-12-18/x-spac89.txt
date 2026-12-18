@@ -1,0 +1,10 @@
+@SPAC89: 🚨 Mistral 5 Flash just beat Claude Fable 5.2, Opus 5.5 and Sonnet 5.5 on GDP.pdf, a benchmark that tests how well AI can reason through complex professional documents. All three Claude models were running at maximum reasoning effort 👀
+
+with just 24.1B active parameters, Flash scored 27% against Opus at 26.2%, Sonnet at 25.8% and Fable at 24.2%. It also outscored Opus on AutomationBench and beat the latest DeepSeek V4.1 Flash 1214 by 11.5 percentage points on research level physics problems, while coming within 0.2 points of its overall Artificial Analysis Intelligence Index score
+
+but Nano might actually be the more interesting release here. Just 6.7B active parameters, a 1M context window, vision support and it runs on a single H100. It even outscored Opus 5.5 on AutomationBench and Qwen4 35B across every benchmark in Mistral’s Intelligence Index comparison. Both models were jointly pretrained with NVIDIA and released with open weights
+
+AFFILIATION NOTE (scan): External X commentator citing vendor-published benchmark figures.
+
+REPLIES:
+
