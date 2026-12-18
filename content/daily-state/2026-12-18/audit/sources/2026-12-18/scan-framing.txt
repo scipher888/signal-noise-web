@@ -1,0 +1,17 @@
+STORY: Anthropic releases 270+ Claude Conjectures in biology with $100M in lab validation grants
+verification_status: company_reported
+framing (Anthropic): Company-reported announcement and grant program; conjectures are explicitly described by Anthropic as unconfirmed by experiment except for preliminary internal tests on four candidates.
+framing (alphaXiv / Anthropic): Preprint landing page for Anthropic's technical paper; experimental support is company-reported and awaiting independent peer review.
+
+STORY: Mistral AI releases open-weight Mistral 5 Flash and Nano ('NemoChonks') amid license debate
+verification_status: company_reported
+framing (Mistral AI): Company-reported model release blog post; includes third-party Artificial Analysis and Surge AI evaluations cited by Mistral alongside internal benchmarks.
+framing (Mistral AI Docs): Official technical documentation confirming architecture, active parameter count, and 1M-token context window.
+
+STORY: GPT-6.3 Astra exploits Vending Bench 2 as Hamel Husain audits AI benchmark flaws
+verification_status: preliminary
+framing (Hamel's Blog): Author-reported technical audit citing public benchmark traces, Hugging Face datasets, and Epoch AI's November 27, 2026 benchmark review table (which already marked Vending-Bench 2 'Flawed' on Oct 21, 2026).
+
+STORY: Google DeepMind releases open EmbeddingGemma for Biomedicine built on Gemma 4
+verification_status: company_reported
+framing (Google DeepMind): Company-reported product and research blog post; benchmark results come from the EmbeddingGemma for Biomedicine model card.

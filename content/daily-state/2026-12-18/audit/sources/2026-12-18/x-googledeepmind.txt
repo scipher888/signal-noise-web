@@ -1,0 +1,8 @@
+@GoogleDeepMind: EmbeddingGemma for Biomedicine is a new open model built on Gemma 4.
+
+It helps health apps search across X-rays, clinical notes, and guidelines in one place. Care teams get a fuller view of each patient, while sensitive data stays inside a secure network. https://t.co/AqlHO9umSl
+
+AFFILIATION NOTE (scan): Official Google DeepMind corporate account; company-reported launch.
+
+REPLIES:
+

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-18",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-18/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-18/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-18/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "274fc9be9a2d3134837c2a219bd59f044004d0e76916fe4f3948c8227824b3db",
+    "sources_sha256": "87a9743a11b6ba097bb9b57f9fb146fab6744854a6c418f557ff8a0c70c59f7b",
+    "neon_run_sha256": "30c2a38d03cf22185190ff4ff8defc4c6ce5f5e144a9401ee6b71ce1148b2725",
+    "episode_sha256": "62ca31b6d1470cff9586fc9228c28ea15ee3915e5dc88bcd8e81e5ff13de7412",
+    "short_sha256": null
+  },
+  "headline": "Anthropic Funds Biology Leads While Audits Expose Benchmark Flaws"
+}

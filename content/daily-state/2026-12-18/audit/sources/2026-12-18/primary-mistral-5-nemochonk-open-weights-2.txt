@@ -1,0 +1,184 @@
+Mistral 5 Flash | Mistral documentation
+mistralM
+Mistral Docs
+searchmenuLines
+sun
+searchclose
+Getting Started
+Getting StartedchevronRight
+Vibe
+VibechevronRight
+Studio
+StudiochevronRight
+Inference & Models
+Inference & ModelschevronRight
+Resources
+ResourceschevronRight
+Admin
+AdminchevronRight
+API
+APIchevronRight
+sunmail
+Reach out
+Try StudiochevronRight
+search
+⌘K
+Models & inference
+Overview
+Get started
+QuickstartschevronRight
+Overview
+Send your first API request
+Call your own functions
+Get structured output
+Analyze an image
+Find the closest text with embeddings
+Run a batch job
+Models
+Compare models
+Generate
+ConversationschevronRight
+Conversations
+Chat CompletionschevronRight
+Overview
+Prompting
+Responses API
+Vision
+Reasoning
+Function Calling
+Structured OutputschevronRight
+Overview
+Custom
+JSON Mode
+Citations & References
+EmbeddingschevronRight
+Overview
+Text Embeddings
+Code Embeddings
+Prompting
+Sampling
+Output marking
+Optimize cost and latency
+Batch Processing
+Prompt caching
+Predicted outputs
+Priority Tier
+Platform
+Regional inference
+Pricing
+Model lifecycle policy
+Labs
+API reference
+All GA models
+Clipstral
+Codestral Embed
+Crashstral
+GLM 5.3
+GLM 5.3 Flash
+GLM-5.4
+Magistral Medium
+Magistral Small
+Ministral 3
+Ministral 3 (14B)
+Ministral 3 (3B)
+Ministral 3 (8B)
+Mistral 7B
+Mistral Embed
+Mistral Large 4
+Mistral Moderation 2
+Mistral Small 4
+OCR 3
+OCR 4.1
+Timestral
+Timestral 1.0 123M
+Timestral 1.0 209M
+Timestral 1.0 28M
+Timestral 1.0 5M
+Voxtral Small
+sideBar
+Models
+Mistral 5 Flash
+Try in PlaygroundarrowUpRight
+Read blogarrowUpRight
+See on Hugging FacearrowUpRight
+Mistral 5 Flash
+Mistral Ecosystem Open-WeightPublic Preview
+Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combines frontier reasoning with high serving efficiency and a 1M-token context window.
+v5.0mistral-5-flashclonemistral-5-0-flashclone
+info
+Input
+chatimagemicrophonefile
+Output
+chatimagemicrophonefilelightbulbcalculatorsquareDashedclockcomputer
+context
+Context window
+1M
+Max input
+1M
+Max output
+256K
+Features and weights
+Features
+link
+Weights
+link
+chat
+Chat Completions
+chat
+Function Calling
+chat
+Structured Outputs
+chat
+Agents & Conversations
+chat
+Built-In Tools (Connectors)
+chat
+Prefix
+computer
+Batching
+weights
+licence
+parameters (B)
+active (B)
+≈ GPU RAM at bf16 - fp4 (GB)
+vision encoder
+context size (tokens)
+WeightsarrowUpRightMistral Ecosystem Open Weight LicensearrowUpRight
+422.1
+24.1
+N/Ai
+1.6
+1M
+Why Mistral
+About us
+Our Customers
+Careers
+Contact us
+Explore
+AI Solutions
+Partners
+Research
+Documentation
+Documentation
+FAQ
+Ambassadors
+Cookbooks
+Build
+Studio
+Vibe
+Compute
+Try the API
+Legal
+Terms of service
+Privacy policy
+Legal notice
+Privacy Choices
+Brand
+Community
+DiscordarrowUpRight
+XarrowUpRight
+GithubarrowUpRight
+LinkedInarrowUpRight
+© 2026 Mistral AI
+Select Language
+EnglishchevronDown

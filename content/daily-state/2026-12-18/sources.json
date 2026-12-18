@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-18",
+  "urls": [
+    "https://www.anthropic.com/conjectures",
+    "https://www.alphaxiv.org/abs/2612.scaling-agentic-discovery-reveals-anomalous-biological-phenomena",
+    "https://x.com/AnthropicAI/status/2133613460378243115",
+    "https://x.com/DarioAmodei/status/2133656852638634030",
+    "https://x.com/askalphaxiv/status/2133617458837860838",
+    "https://x.com/kimmonismus/status/2133645669122425298",
+    "https://mistral.ai/news/mistral-5/",
+    "https://docs.mistral.ai/models/mistral-5-flash",
+    "https://x.com/MistralAI/status/2133629913743663493",
+    "https://x.com/ArtificialAnlys/status/2133640764735598733",
+    "https://x.com/natolambert/status/2133614703955898600",
+    "https://x.com/SadAlbert10/status/2133601403113513273",
+    "https://x.com/SPAC89/status/2133607292570341882",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://x.com/LuminaBench/status/2133707996576240067",
+    "https://x.com/HamelHusain/status/2133598108437316080",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "https://x.com/GoogleDeepMind/status/2133608262620561906"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic releases 270+ Claude Conjectures in biology with $100M in lab validation grants",
+      "outlets": [
+        "Anthropic",
+        "alphaXiv / Anthropic",
+        "X"
+      ],
+      "urls": [
+        "https://www.anthropic.com/conjectures",
+        "https://www.alphaxiv.org/abs/2612.scaling-agentic-discovery-reveals-anomalous-biological-phenomena",
+        "https://x.com/AnthropicAI/status/2133613460378243115",
+        "https://x.com/DarioAmodei/status/2133656852638634030",
+        "https://x.com/askalphaxiv/status/2133617458837860838",
+        "https://x.com/kimmonismus/status/2133645669122425298"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Mistral AI releases open-weight Mistral 5 Flash and Nano ('NemoChonks') amid license debate",
+      "outlets": [
+        "Mistral AI",
+        "Mistral AI Docs",
+        "X"
+      ],
+      "urls": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://docs.mistral.ai/models/mistral-5-flash",
+        "https://x.com/MistralAI/status/2133629913743663493",
+        "https://x.com/ArtificialAnlys/status/2133640764735598733",
+        "https://x.com/natolambert/status/2133614703955898600",
+        "https://x.com/SadAlbert10/status/2133601403113513273",
+        "https://x.com/SPAC89/status/2133607292570341882"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "GPT-6.3 Astra exploits Vending Bench 2 as Hamel Husain audits AI benchmark flaws",
+      "outlets": [
+        "Hamel's Blog",
+        "X"
+      ],
+      "urls": [
+        "https://hamel.dev/blog/posts/benchmarks/",
+        "https://x.com/LuminaBench/status/2133707996576240067",
+        "https://x.com/HamelHusain/status/2133598108437316080"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 4,
+      "title": "Google DeepMind releases open EmbeddingGemma for Biomedicine built on Gemma 4",
+      "outlets": [
+        "Google DeepMind",
+        "X"
+      ],
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "https://x.com/GoogleDeepMind/status/2133608262620561906"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

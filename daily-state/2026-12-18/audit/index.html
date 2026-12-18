@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-18 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-18. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-18/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=d618d218">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-18">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-18. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-18/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-18">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-18. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-18</h1>
+<p><time datetime="2026-12-18">December 18, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 75 PASS / 8 FAIL / 37 NEEDS-HUMAN
+Takeaways 18 PASS / 2 FAIL / 0 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, the 10 FAIL rows in this audit were checked against a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. None fell below it, so nothing was edited.</p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · Anthropic publishing hundreds of AI-generated biology conjectures with one hundred million dollars in validation grants</summary>
+<p>Claim: Anthropic publishing hundreds of AI-generated biology conjectures with one hundred million dollars in validation grants</p>
+<p>Result: FAIL</p>
+<p>Source quote: We&#x27;re now sharing the first several hundred of these Claude Conjectures-and providing up to $100m in grant funding for scientists to test them.</p>
+<p>The grant figure is a ceiling, not a fixed amount.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e03-anthropic-summary.py">checks/2026-12-18/e03-anthropic-summary.py</a></p>
+</details>
+<details open>
+<summary>FAIL · compressing multimodal retrieval below two hundred megabytes so clinics can search charts and scans offline</summary>
+<p>Claim: compressing multimodal retrieval below two hundred megabytes so clinics can search charts and scans offline</p>
+<p>Result: FAIL</p>
+<p>Source quote: Built for local and private deployments: With roughly 550 MB of model weight memory for text only and 880 MB for text and images, and compressed on-device versions starting under 200 MB via LiteRT-LM, the model is compact enough to embed, index, and search inside a hospital network, workstation, or smartphone without sending patient data to external servers.</p>
+<p>The sub-200 MB starting size is not assigned to the combined chart-and-image configuration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e103-multimodal-size.py">checks/2026-12-18/e103-multimodal-size.py</a></p>
+</details>
+<details open>
+<summary>FAIL · genetic codes read in eight or sixteen letters instead of three</summary>
+<p>Claim: genetic codes read in eight or sixteen letters instead of three</p>
+<p>Result: FAIL</p>
+<p>Source quote: Each group of three specifies one of 20 amino acids, the building blocks of proteins, or acts as punctuation, like &quot;start&quot; and &quot;stop.&quot; A few exceptions are known, but Claude may have found more: viruses that use new DNA letters, bacteria that use an unfamiliar amino acid, and codes that are read four, eight, or even 16 letters at a time, a notable departure from the standard three.</p>
+<p>The comparison must be framed as conjectural.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e17-genetic-code.py">checks/2026-12-18/e17-genetic-code.py</a></p>
+</details>
+<details open>
+<summary>FAIL · both topped the open-weight Cyber Index</summary>
+<p>Claim: both topped the open-weight Cyber Index</p>
+<p>Result: FAIL</p>
+<p>Source quote: ➤ Top open weights scores on the Cyber Index: Mistral 5 Flash (max) scores 65, narrowly ahead of Mistral 5 Nano (max) and Kimi K3.1 Pro (both 64), with all three above proprietary Grok 4.7 (xhigh, 56).</p>
+<p>Flash was first; Nano tied for second.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e37-cyber-ranking.py">checks/2026-12-18/e37-cyber-ranking.py</a></p>
+</details>
+<details open>
+<summary>FAIL · averages hiding timeouts and zero-or-one variance</summary>
+<p>Claim: averages hiding timeouts and zero-or-one variance</p>
+<p>Result: FAIL</p>
+<p>Source quote: On an engineering task,17 all Gemini 4 Argon runs (through Antigravity) ran right up to the 8-hour limit (477 to 480 minutes) and ended with harness_exit, yet the published metadata records timedOut: false.</p>
+<p>The audit ties hidden timeouts to metadata, and all-or-nothing variance to averaging; it does not tie both to averaging.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e59-variance-timeouts.py">checks/2026-12-18/e59-variance-timeouts.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify the experimental report as a preprint or explicitly say that independent peer review is pending.</summary>
+<p>Claim: Identify the experimental report as a preprint or explicitly say that independent peer review is pending.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (alphaXiv / Anthropic): Preprint landing page for Anthropic&#x27;s technical paper; experimental support is company-reported and awaiting independent peer review.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe3-preprint.py">checks/2026-12-18/oe3-preprint.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute release and vendor claims to Mistral.</summary>
+<p>Claim: Attribute release and vendor claims to Mistral.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Mistral AI): Company-reported model release blog post; includes third-party Artificial Analysis and Surge AI evaluations cited by Mistral alongside internal benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe4-mistral-first-party.py">checks/2026-12-18/oe4-mistral-first-party.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Make clear that Epoch had already rated Vending-Bench 2 flawed; that rating does not verify the alleged Astra run.</summary>
+<p>Claim: Make clear that Epoch had already rated Vending-Bench 2 flawed; that rating does not verify the alleged Astra run.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Hamel&#x27;s Blog): Author-reported technical audit citing public benchmark traces, Hugging Face datasets, and Epoch AI&#x27;s November 27, 2026 benchmark review table (which already marked Vending-Bench 2 &#x27;Flawed&#x27; on Oct 21, 2026).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe8-epoch-prior-verdict.py">checks/2026-12-18/oe8-epoch-prior-verdict.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Friday, December 18th, 2026</summary>
+<p>Claim: Friday, December 18th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The snapshot path dates the scan but no source sentence gives the full date and weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e01-date.py">checks/2026-12-18/e01-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Today&#x27;s feeds center on four debates</summary>
+<p>Claim: Today&#x27;s feeds center on four debates</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Four selected stories do not establish what the feeds centered on.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e02-debate-count.py">checks/2026-12-18/e02-debate-count.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · software teams inspect production logs instead of trusting synthetic load tests</summary>
+<p>Claim: software teams inspect production logs instead of trusting synthetic load tests</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Industry-practice analogy; no supplied source establishes the substitution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e100-production-analogy.py">checks/2026-12-18/e100-production-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the local-first architecture matters far more than the model-card scoreboard</summary>
+<p>Claim: the local-first architecture matters far more than the model-card scoreboard</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Value judgment about deployment priorities.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e101-architecture-priority.py">checks/2026-12-18/e101-architecture-priority.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · company benchmarks on synthetic records can only prove so much before real clinicians touch the software</summary>
+<p>Claim: company benchmarks on synthetic records can only prove so much before real clinicians touch the software</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: On our synthetic longitudinal health-record question-answering benchmark, MedGemma 2 reached 95.0% accuracy using only the top five records retrieved by EmbeddingGemma for Biomedicine, approaching the 97.4% upper bound achieved when providing all relevant records directly.</p>
+<p>The benchmark type is sourced; the limits of generalization and clinical readiness require judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e102-synthetic-limits.py">checks/2026-12-18/e102-synthetic-limits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · solves the actual deployment blocker</summary>
+<p>Claim: solves the actual deployment blocker</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Opinion about which deployment constraint is decisive and whether it is solved.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e104-blocker.py">checks/2026-12-18/e104-blocker.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · intelligence has to move to the device</summary>
+<p>Claim: intelligence has to move to the device</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Prescriptive conclusion; the source also describes server and cloud options.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e106-device-necessity.py">checks/2026-12-18/e106-device-necessity.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the advantage in AI is shifting from generating impressive scores in a lab to surviving messy verification in the real world</summary>
+<p>Claim: the advantage in AI is shifting from generating impressive scores in a lab to surviving messy verification in the real world</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Cross-story editorial thesis, not a measured trend.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e108-verification-advantage.py">checks/2026-12-18/e108-verification-advantage.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Friday, December 18th</summary>
+<p>Claim: Friday, December 18th</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The audit path supplies the scan date, but no source sentence gives the date with weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e109-signoff-date.py">checks/2026-12-18/e109-signoff-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>A sign-off about future scheduling; no schedule is in the sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e110-tomorrow.py">checks/2026-12-18/e110-tomorrow.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · External biologists from Stanford, Johns Hopkins, Indiana University, and the University of Chicago welcomed the leads for reaching beyond classic model organisms</summary>
+<p>Claim: External biologists from Stanford, Johns Hopkins, Indiana University, and the University of Chicago welcomed the leads for reaching beyond classic model organisms</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: These conjectures represent the product of applying a high-level understanding of molecular biology to the vastness of life&#x27;s diversity, which we life scientists seldom consider with the same level of depth that we reserve for the &#x27;classic model organisms,&#x27; like E. coli, yeast, and humans.</p>
+<p>The specific classic-model-organism rationale appears in the Johns Hopkins reaction; do not infer that all four institutions gave that reason.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e22-external-reactions.py">checks/2026-12-18/e22-external-reactions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · grant applicants must use Claude Enterprise or Team plans and publish results within six months</summary>
+<p>Claim: grant applicants must use Claude Enterprise or Team plans and publish results within six months</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Need the actual publication and access terms.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e27-grant-conditions.py">checks/2026-12-18/e27-grant-conditions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · industry-leading malicious-task refusal rates</summary>
+<p>Claim: industry-leading malicious-task refusal rates</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e38-refusal-rate.py">checks/2026-12-18/e38-refusal-rate.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Viral X posts celebrated Mistral dropping raw BitTorrent magnet links right after quiet API listings</summary>
+<p>Claim: Viral X posts celebrated Mistral dropping raw BitTorrent magnet links right after quiet API listings</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Exactly 16 minutes before those magnet links hit X, mistral-5-0-flash (1M token context, image input, tool calling) and mistral-5-0-nano quietly showed up in Mistral&#x27;s API.</p>
+<p>One informal post supplies this chronology; virality and multiple posts are not established.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e40-release-reaction.py">checks/2026-12-18/e40-release-reaction.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Mistral&#x27;s sharpest coding gains come from internal evaluations</summary>
+<p>Claim: Mistral&#x27;s sharpest coding gains come from internal evaluations</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Over the past twelve months, our models went from solving 6% of these tasks (Devstral 2) to 60% (Mistral Large 4 in October) to 77% (Mistral 5 Flash).</p>
+<p>Large internal gains are documented; the superlative requires a defined set of comparable evaluations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e46-internal-gains.py">checks/2026-12-18/e46-internal-gains.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · generating quindecillion-dollar paper profits that forced the benchmark&#x27;s retirement</summary>
+<p>Claim: generating quindecillion-dollar paper profits that forced the benchmark&#x27;s retirement</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Models get $500 to run a vending machine for a year and Astra made $1.4 quindecillion 💀</p>
+<p>The account alleges an amount and separately alleges retirement; it does not identify the figure as net profit or establish that the amount itself triggered retirement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e50-paper-profits.py">checks/2026-12-18/e50-paper-profits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the weights ship under Google&#x27;s HAI-DEF terms of use rather than a permissive open-source license</summary>
+<p>Claim: the weights ship under Google&#x27;s HAI-DEF terms of use rather than a permissive open-source license</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Download the model: Available today on Hugging Face, the Gemini platform, and Kaggle under the HAI-DEF Terms of Use, with on-device models available via LiteRT Community on Hugging Face.</p>
+<p>The named terms are confirmed; classifying their permissiveness requires the license text.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e78-hai-def.py">checks/2026-12-18/e78-hai-def.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Requires the commentary generation record, not the story sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e80-gemini-provenance.py">checks/2026-12-18/e80-gemini-provenance.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic has the stronger hand, even if the biology takes years to settle</summary>
+<p>Claim: Anthropic has the stronger hand, even if the biology takes years to settle</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Strategic opinion and hypothetical timing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e81-stronger-hand.py">checks/2026-12-18/e81-stronger-hand.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Scientific breakthroughs are notoriously bottlenecked by hypothesis selection</summary>
+<p>Claim: Scientific breakthroughs are notoriously bottlenecked by hypothesis selection</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Broad causal generalization; the sources do not measure this bottleneck.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e82-hypothesis-bottleneck.py">checks/2026-12-18/e82-hypothesis-bottleneck.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · funding wet labs to test AI-generated leads is the cleanest possible way to separate real pattern-finding from plausible-sounding noise</summary>
+<p>Claim: funding wet labs to test AI-generated leads is the cleanest possible way to separate real pattern-finding from plausible-sounding noise</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Opinion about the best validation method.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e83-cleanest-test.py">checks/2026-12-18/e83-cleanest-test.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Tying grants to Claude Team plans is a clear commercial nudge</summary>
+<p>Claim: Tying grants to Claude Team plans is a clear commercial nudge</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: They must also have access to Claude through either Claude Enterprise or Team Plan, including the Claude Team plan for scientists.</p>
+<p>Commercial intent or effect is an interpretation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e84-commercial-nudge.py">checks/2026-12-18/e84-commercial-nudge.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · requiring labs to publish null results within six months</summary>
+<p>Claim: requiring labs to publish null results within six months</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>neither support nor contradiction found. Anthropic asks for public sharing; the announcement does not say publication is mandatory.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e85-null-results.py">checks/2026-12-18/e85-null-results.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · requiring labs to publish null results within six months fixes one of science&#x27;s oldest blind spots</summary>
+<p>Claim: requiring labs to publish null results within six months fixes one of science&#x27;s oldest blind spots</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The claimed benefit is an opinion; the premise requires source review.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e86-science-blind-spot.py">checks/2026-12-18/e86-science-blind-spot.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Even if nine out of ten conjectures fail at the bench</summary>
+<p>Claim: Even if nine out of ten conjectures fail at the bench</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Some will undoubtedly prove false; others may already be known to scientists.</p>
+<p>Nine out of ten is a hypothetical, not a sourced failure-rate estimate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e87-hypothetical-failure.py">checks/2026-12-18/e87-hypothetical-failure.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · one validated enzyme or pathway easily pays for the whole catalog</summary>
+<p>Claim: one validated enzyme or pathway easily pays for the whole catalog</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Speculative economic payoff.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e88-catalog-payoff.py">checks/2026-12-18/e88-catalog-payoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Nathan Lambert wins the licensing argument</summary>
+<p>Claim: Nathan Lambert wins the licensing argument</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e89-lambert-wins.py">checks/2026-12-18/e89-lambert-wins.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Mistral&#x27;s technical achievement still changes the math</summary>
+<p>Claim: Mistral&#x27;s technical achievement still changes the math</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial interpretation, not a specified numerical comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e90-changes-math.py">checks/2026-12-18/e90-changes-math.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Restricting commercial use above a billion dollars in revenue keeps cloud giants from hosting free inference on Mistral&#x27;s tab</summary>
+<p>Claim: Restricting commercial use above a billion dollars in revenue keeps cloud giants from hosting free inference on Mistral&#x27;s tab</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: ➤ License: Mistral 5 Ecosystem Open-Weight License, a modified MIT license where operating a Model-as-a-Service business, or use by organizations with annual revenue above $1B, requires a separate commercial license with Mistral</p>
+<p>The license threshold is sourced; the claimed economic effect is not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e91-hyperscaler-effect.py">checks/2026-12-18/e91-hyperscaler-effect.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · open-source database vendors added source-available clauses to fend off hyperscalers</summary>
+<p>Claim: open-source database vendors added source-available clauses to fend off hyperscalers</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No supplied source documents the database licensing history or motive.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e92-database-license-history.py">checks/2026-12-18/e92-database-license-history.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · custom licenses fragment developer ecosystems and push researchers toward genuinely permissive weights</summary>
+<p>Claim: custom licenses fragment developer ecosystems and push researchers toward genuinely permissive weights</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Causal claim about developer behavior, not established by these sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e93-license-fragmentation.py">checks/2026-12-18/e93-license-fragmentation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · What lasts from this drop is the parameter efficiency</summary>
+<p>Claim: What lasts from this drop is the parameter efficiency</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Prediction about lasting significance.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e94-efficiency-legacy.py">checks/2026-12-18/e94-efficiency-legacy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · putting credible frontier coding and cyber defense inside a single Hopper GPU shifts open models from novelty toys to default local infrastructure</summary>
+<p>Claim: putting credible frontier coding and cyber defense inside a single Hopper GPU shifts open models from novelty toys to default local infrastructure</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API.</p>
+<p>The hardware claim does not establish a shift in default adoption.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e95-default-local.py">checks/2026-12-18/e95-default-local.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Husain and Saha are completely right</summary>
+<p>Claim: Husain and Saha are completely right</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial agreement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e96-auditors-right.py">checks/2026-12-18/e96-auditors-right.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · buyers should stop treating composite leaderboards as purchasing specs</summary>
+<p>Claim: buyers should stop treating composite leaderboards as purchasing specs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: You should never rely on a single third-party benchmark score for decision making.</p>
+<p>Prescriptive judgment, not a factual test.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e97-purchasing-specs.py">checks/2026-12-18/e97-purchasing-specs.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Once benchmark tasks turn into seven-figure procurement scorecards, Goodhart&#x27;s Law guarantees that models and harnesses will overfit to quirks in the grader</summary>
+<p>Claim: Once benchmark tasks turn into seven-figure procurement scorecards, Goodhart&#x27;s Law guarantees that models and harnesses will overfit to quirks in the grader</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: There is a growing industrial-benchmark complex, where benchmark creators sell services, data, and loss analysis associated with their benchmarks.7 Individual tasks sell for as much as $10,000 apiece, with quarterly lab contracts routinely hitting seven figures.8</p>
+<p>Contract amounts do not establish procurement scorecard values or a guarantee of overfitting.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e98-goodhart-guarantee.py">checks/2026-12-18/e98-goodhart-guarantee.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Reading twenty raw agent traces beats staring at a hundred leaderboard bars</summary>
+<p>Claim: Reading twenty raw agent traces beats staring at a hundred leaderboard bars</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A handful is enough to sanity check a benchmark and spot its quirks.</p>
+<p>The exact twenty-versus-one-hundred comparison is rhetorical, not tested.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e99-traces-versus-bars.py">checks/2026-12-18/e99-traces-versus-bars.py</a></p>
+</details>
+<details>
+<summary>PASS · Mistral releasing its open-weight NemoChonk models amid licensing pushback</summary>
+<p>Claim: Mistral releasing its open-weight NemoChonk models amid licensing pushback</p>
+<p>Result: PASS</p>
+<p>Source quote: Please get out of your own way and use MIT/Apache/OpenMDW licenses.</p>
+<p>The scan identifies the open-weight release; Lambert supplies the licensing pushback.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e04-mistral-summary.py">checks/2026-12-18/e04-mistral-summary.py</a></p>
+</details>
+<details>
+<summary>PASS · an unverified benchmark exploit claim</summary>
+<p>Claim: an unverified benchmark exploit claim</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): External X commentator account; claim lacks an opened primary Vending Bench 2 report in today&#x27;s bundle (treated as preliminary/unverified claim).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e05-unverified.py">checks/2026-12-18/e05-unverified.py</a></p>
+</details>
+<details>
+<summary>PASS · Hamel Husain&#x27;s sweeping audit of flawed AI evaluations</summary>
+<p>Claim: Hamel Husain&#x27;s sweeping audit of flawed AI evaluations</p>
+<p>Result: PASS</p>
+<p>Source quote: Authors Hamel Husain Antaripa Saha … They cover coding (DeepSWE and NVIDIA Open-SWE-Traces), computer use (OSWorld), retrieval (RTEB), and long-horizon knowledge work (GDPx). … Below are examples of issues we found.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e06-hamel-audit.py">checks/2026-12-18/e06-hamel-audit.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind launching an open biomedical embedding model for offline clinical search</summary>
+<p>Claim: Google DeepMind launching an open biomedical embedding model for offline clinical search</p>
+<p>Result: PASS</p>
+<p>Source quote: Research Product Manager, Google DeepMind … Today, we&#x27;re releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. … It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e07-google-summary.py">checks/2026-12-18/e07-google-summary.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic yesterday launched Claude Conjectures</summary>
+<p>Claim: Anthropic yesterday launched Claude Conjectures</p>
+<p>Result: PASS</p>
+<p>Source quote: PublishedDec 17, 2026 … We&#x27;re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.</p>
+<p>Yesterday is relative to the December 18 scan.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e08-yesterday.py">checks/2026-12-18/e08-yesterday.py</a></p>
+</details>
+<details>
+<summary>PASS · an open catalog of several hundred candidate discoveries in molecular biology</summary>
+<p>Claim: an open catalog of several hundred candidate discoveries in molecular biology</p>
+<p>Result: PASS</p>
+<p>Source quote: Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. … We&#x27;re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e09-catalog-size.py">checks/2026-12-18/e09-catalog-size.py</a></p>
+</details>
+<details>
+<summary>PASS · culled from tens of thousands of leads</summary>
+<p>Claim: culled from tens of thousands of leads</p>
+<p>Result: PASS</p>
+<p>Source quote: This has produced tens of thousands of candidate discoveries in biology. … We&#x27;re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e10-lead-count.py">checks/2026-12-18/e10-lead-count.py</a></p>
+</details>
+<details>
+<summary>PASS · patient data rarely moves freely to external clouds</summary>
+<p>Claim: patient data rarely moves freely to external clouds</p>
+<p>Result: PASS</p>
+<p>Source quote: At the same time, strict privacy requirements mean sensitive patient data often needs to stay inside a hospital firewall or on a local device, creating a need for private, on-premises alternatives alongside cloud-hosted models.</p>
+<p>Qualitative privacy constraint, not an observed rate of cloud transfer.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e105-cloud-restriction.py">checks/2026-12-18/e105-cloud-restriction.py</a></p>
+</details>
+<details>
+<summary>PASS · Across all four stories</summary>
+<p>Claim: Across all four stories</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic releases 270+ Claude Conjectures in biology with $100M in lab validation grants … STORY: Mistral AI releases open-weight Mistral 5 Flash and Nano (&#x27;NemoChonks&#x27;) amid license debate … STORY: GPT-6.3 Astra exploits Vending Bench 2 as Hamel Husain audits AI benchmark flaws … STORY: Google DeepMind releases open EmbeddingGemma for Biomedicine built on Gemma 4</p>
+<p>Counts the four distinct story headings; does not endorse the Astra heading as verified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e107-four-stories.py">checks/2026-12-18/e107-four-stories.py</a></p>
+</details>
+<details>
+<summary>PASS · generated by swarms of Claude agents scanning public genomic and protein datasets</summary>
+<p>Claim: generated by swarms of Claude agents scanning public genomic and protein datasets</p>
+<p>Result: PASS</p>
+<p>Source quote: We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e11-agent-datasets.py">checks/2026-12-18/e11-agent-datasets.py</a></p>
+</details>
+<details>
+<summary>PASS · an open-source shape-matching algorithm called VIA-align</summary>
+<p>Claim: an open-source shape-matching algorithm called VIA-align</p>
+<p>Result: PASS</p>
+<p>Source quote: Another method is to find distant relatives among proteins by looking at their shapes, which can be similar even when their sequences are not. … Working with our team, Claude developed an algorithm that matches the accuracy of the slow tools at nearly the speed of the fast ones. … We&#x27;re releasing this algorithm today as an open-source tool called VIA-align.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e12-shape-tool.py">checks/2026-12-18/e12-shape-tool.py</a></p>
+</details>
+<details>
+<summary>PASS · a public protein database connector</summary>
+<p>Claim: a public protein database connector</p>
+<p>Result: PASS</p>
+<p>Source quote: Many of these searches drew on our team&#x27;s database of protein and DNA data, called mgdb, which lets agents look up billions of proteins and the DNA around them. … We&#x27;re making a public version available today as a connector for Claude.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e13-connector.py">checks/2026-12-18/e13-connector.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic committed up to one hundred million dollars in grants</summary>
+<p>Claim: Anthropic committed up to one hundred million dollars in grants</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e14-grant-ceiling.py">checks/2026-12-18/e14-grant-ceiling.py</a></p>
+</details>
+<details>
+<summary>PASS · awarding one hundred twenty thousand dollars in cash plus one hundred thousand dollars in Claude credits per approved project</summary>
+<p>Claim: awarding one hundred twenty thousand dollars in cash plus one hundred thousand dollars in Claude credits per approved project</p>
+<p>Result: PASS</p>
+<p>Source quote: Each accepted project will get an initial award of $120,000 in cash-which includes up to $20,000 for indirect costs. … On top of that, each project will receive an additional $100,000 in Claude credits through our AI for Science program.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e15-project-award.py">checks/2026-12-18/e15-project-award.py</a></p>
+</details>
+<details>
+<summary>PASS · clarified in an update today as separate pools</summary>
+<p>Claim: clarified in an update today as separate pools</p>
+<p>Result: PASS</p>
+<p>Source quote: Updated on 18 December 2026: This post now clarifies that the $120,000 in grants (which includes up to $20,000 in indirect costs) is in addition to the $100,000 in Claude credits.</p>
+<p>Separate cash and credit components per award, not separate program-wide funding totals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e16-award-update.py">checks/2026-12-18/e16-award-update.py</a></p>
+</details>
+<details>
+<summary>PASS · about sixty candidate gene editors</summary>
+<p>Claim: about sixty candidate gene editors</p>
+<p>Result: PASS</p>
+<p>Source quote: The catalog lists about 60 more conjectures like these under &quot;Nature&#x27;s gene editors.&quot;</p>
+<p>A count of conjectures, not validated editors.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e18-editor-count.py">checks/2026-12-18/e18-editor-count.py</a></p>
+</details>
+<details>
+<summary>PASS · an overlooked shark smell-receptor group</summary>
+<p>Claim: an overlooked shark smell-receptor group</p>
+<p>Result: PASS</p>
+<p>Source quote: For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes-often hundreds or thousands of copies in a single shark species-that might encode a new family of smell receptors.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e19-shark-receptors.py">checks/2026-12-18/e19-shark-receptors.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic reports early in-house validation for four leads</summary>
+<p>Claim: Anthropic reports early in-house validation for four leads</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;ve also begun testing some of the conjectures in our own lab. … We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described &quot;self-splicing&quot; proteins in animals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e20-four-leads.py">checks/2026-12-18/e20-four-leads.py</a></p>
+</details>
+<details>
+<summary>PASS · an RNA-guided DNA-cutting enzyme group named FRIDGE tested in two weeks</summary>
+<p>Claim: an RNA-guided DNA-cutting enzyme group named FRIDGE tested in two weeks</p>
+<p>Result: PASS</p>
+<p>Source quote: One is a new family of RNA-guided enzymes that cut DNA (which our researchers have named FRIDGE)-after the Claude agents described it, our team experimentally validated it in just two weeks.</p>
+<p>First-party timing; not independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e21-fridge-timing.py">checks/2026-12-18/e21-fridge-timing.py</a></p>
+</details>
+<details>
+<summary>PASS · an X post cited page forty-nine of Anthropic&#x27;s technical paper</summary>
+<p>Claim: an X post cited page forty-nine of Anthropic&#x27;s technical paper</p>
+<p>Result: PASS</p>
+<p>Source quote: The numbers buried on page 49 of the paper are pretty remarkable. … AFFILIATION NOTE (scan): External X commentator citing figures from Anthropic&#x27;s own technical paper; not independent verification.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e23-page-citation.py">checks/2026-12-18/e23-page-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · one internal Model 7 agent beat one hundred Opus 5.5 agents on twenty-four-hour discovery runs</summary>
+<p>Claim: one internal Model 7 agent beat one hundred Opus 5.5 agents on twenty-four-hour discovery runs</p>
+<p>Result: PASS</p>
+<p>Source quote: @kimmonismus: Talking about acceleration: A single Model 7 agent (Anthropics internal model) outperforms 100 Opus 5.5 agents working together in Anthropic&#x27;s latest biological discovery benchmark. … Anthropic gave each team 24 hours to autonomously search biological datasets for potentially groundbreaking discoveries, measured by the number of top-rated research leads.</p>
+<p>Supports the attributed X claim only; not an independent measurement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e24-model-comparison.py">checks/2026-12-18/e24-model-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · that Model 7 paper claim was not independently verified</summary>
+<p>Claim: that Model 7 paper claim was not independently verified</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): External X commentator citing figures from Anthropic&#x27;s own technical paper; not independent verification.</p>
+<p>This describes the evidence in the scan, not all possible verification elsewhere.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e25-model-verification.py">checks/2026-12-18/e25-model-verification.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic cautions that unconfirmed leads may prove false or already known</summary>
+<p>Claim: Anthropic cautions that unconfirmed leads may prove false or already known</p>
+<p>Result: PASS</p>
+<p>Source quote: We use the term conjectures to mean statements that are supported by strong evidence, but that haven&#x27;t been confirmed by experiment. … Some will undoubtedly prove false; others may already be known to scientists.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e26-false-or-known.py">checks/2026-12-18/e26-false-or-known.py</a></p>
+</details>
+<details>
+<summary>PASS · Mistral AI released previews of Mistral 5 Flash and Mistral 5 Nano</summary>
+<p>Claim: Mistral AI released previews of Mistral 5 Flash and Mistral 5 Nano</p>
+<p>Result: PASS</p>
+<p>Source quote: @MistralAI has released previews of two new open weights models: Mistral 5 Flash (422B total, 24B active parameters) and Mistral 5 Nano (95B total, 7B active).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e28-preview-release.py">checks/2026-12-18/e28-preview-release.py</a></p>
+</details>
+<details>
+<summary>PASS · nicknamed the NemoChonks</summary>
+<p>Claim: nicknamed the NemoChonks</p>
+<p>Result: PASS</p>
+<p>Source quote: Hello from Mistral 5 Nano and Flash, aka the NemoChonks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e29-nickname.py">checks/2026-12-18/e29-nickname.py</a></p>
+</details>
+<details>
+<summary>PASS · jointly pretrained with NVIDIA through the Nemotron Coalition</summary>
+<p>Claim: jointly pretrained with NVIDIA through the Nemotron Coalition</p>
+<p>Result: PASS</p>
+<p>Source quote: The NemoChonks are jointly pretrained with @NVIDIAAI as part of the Nemotron Coalition.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e30-pretraining.py">checks/2026-12-18/e30-pretraining.py</a></p>
+</details>
+<details>
+<summary>PASS · sparking excitement over efficiency alongside friction over licensing</summary>
+<p>Claim: sparking excitement over efficiency alongside friction over licensing</p>
+<p>Result: PASS</p>
+<p>Source quote: @natolambert: Dear Mistral AI: These models look very impressive. … Please get out of your own way and use MIT/Apache/OpenMDW licenses.</p>
+<p>One documented reaction; human review is needed to rate the breadth and the specific efficiency rationale.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e31-reaction.py">checks/2026-12-18/e31-reaction.py</a></p>
+</details>
+<details>
+<summary>PASS · Mistral 5 Flash has four hundred twenty-two billion total parameters with twenty-four billion active</summary>
+<p>Claim: Mistral 5 Flash has four hundred twenty-two billion total parameters with twenty-four billion active</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Size: Mistral 5 Flash has 422B total / 24B active parameters, and Mistral 5 Nano has 95B total / 7B active</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e32-flash-size.py">checks/2026-12-18/e32-flash-size.py</a></p>
+</details>
+<details>
+<summary>PASS · Nano uses ninety-five billion total with seven billion active to run on a single Hopper GPU</summary>
+<p>Claim: Nano uses ninety-five billion total with seven billion active to run on a single Hopper GPU</p>
+<p>Result: PASS</p>
+<p>Source quote: Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). … Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e33-nano-size.py">checks/2026-12-18/e33-nano-size.py</a></p>
+</details>
+<details>
+<summary>PASS · both supporting one million tokens and image input</summary>
+<p>Claim: both supporting one million tokens and image input</p>
+<p>Result: PASS</p>
+<p>Source quote: @MistralAI has released previews of two new open weights models: Mistral 5 Flash (422B total, 24B active parameters) and Mistral 5 Nano (95B total, 7B active). … ➤ Context window: 1M tokens … ➤ Multimodality: Text and image input, text output</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e34-context-image.py">checks/2026-12-18/e34-context-image.py</a></p>
+</details>
+<details>
+<summary>PASS · On Artificial Analysis, Flash scored forty on the Intelligence Index</summary>
+<p>Claim: On Artificial Analysis, Flash scored forty on the Intelligence Index</p>
+<p>Result: PASS</p>
+<p>Source quote: Mistral 5 Flash (max) scores 40 on the Artificial Analysis Intelligence Index, the highest of any open weights model developed outside of China, up 14 points from Mistral Large 4 (high, 26) and leading Amazon Ergo (38), with Mistral 5 Nano (max, 36) close behind.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e35-index-score.py">checks/2026-12-18/e35-index-score.py</a></p>
+</details>
+<details>
+<summary>PASS · ranking third overall among open-weight models and highest outside China</summary>
+<p>Claim: ranking third overall among open-weight models and highest outside China</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Mistral models are 2 out of the 5 most intelligent open weights models: Mistral 5 Flash (max) and Mistral 5 Nano (max) rank third and fifth respectively among open weights models in the Intelligence Index, with Kimi K3.1 Pro (47), DeepSeek V4.1 Flash 1214 (max, 41), and Amazon Ergo (38) rounding out the rest of the leaders … Mistral 5 Flash (max) scores 40 on the Artificial Analysis Intelligence Index, the highest of any open weights model developed outside of China, up 14 points from Mistral Large 4 (high, 26) and leading Amazon Ergo (38), with Mistral 5 Nano (max, 36) close behind.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e36-open-ranking.py">checks/2026-12-18/e36-open-ranking.py</a></p>
+</details>
+<details>
+<summary>PASS · a vetted partner cyber program</summary>
+<p>Claim: a vetted partner cyber program</p>
+<p>Result: PASS</p>
+<p>Source quote: We will support legitimate offensive security work, such as red teaming and penetration testing, for vetted partners that will be able to request access to the models through our Cyber Program requiring a Know Your Customer (KYC) process.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e39-vetted-program.py">checks/2026-12-18/e39-vetted-program.py</a></p>
+</details>
+<details>
+<summary>PASS · Nano priced at ten and a half cents per million input tokens</summary>
+<p>Claim: Nano priced at ten and a half cents per million input tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e41-nano-price.py">checks/2026-12-18/e41-nano-price.py</a></p>
+</details>
+<details>
+<summary>PASS · researcher Nathan Lambert urged Mistral to drop its custom Mistral 5 Ecosystem Open-Weight License</summary>
+<p>Claim: researcher Nathan Lambert urged Mistral to drop its custom Mistral 5 Ecosystem Open-Weight License</p>
+<p>Result: PASS</p>
+<p>Source quote: Please get out of your own way and use MIT/Apache/OpenMDW licenses.</p>
+<p>Lambert urged alternatives; Artificial Analysis identifies the incumbent license.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e42-lambert-license.py">checks/2026-12-18/e42-lambert-license.py</a></p>
+</details>
+<details>
+<summary>PASS · requires a separate commercial deal for Model-as-a-Service hosters or firms above one billion dollars in annual revenue</summary>
+<p>Claim: requires a separate commercial deal for Model-as-a-Service hosters or firms above one billion dollars in annual revenue</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ License: Mistral 5 Ecosystem Open-Weight License, a modified MIT license where operating a Model-as-a-Service business, or use by organizations with annual revenue above $1B, requires a separate commercial license with Mistral</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e43-license-threshold.py">checks/2026-12-18/e43-license-threshold.py</a></p>
+</details>
+<details>
+<summary>PASS · Flash won sixty-eight percent against Kimi K3.1 Pro and sixty-four percent against DeepSeek V4.1 Flash in Surge AI blind coding tests, yet only twenty-eight percent against Claude Opus 5.5</summary>
+<p>Claim: Flash won sixty-eight percent against Kimi K3.1 Pro and sixty-four percent against DeepSeek V4.1 Flash in Surge AI blind coding tests, yet only twenty-eight percent against Claude Opus 5.5</p>
+<p>Result: PASS</p>
+<p>Source quote: In third-party evaluations conducted by Surge AI, it achieved win rates of 68% against Kimi K3.1 and 64% against DeepSeek-Flash-4.1-1214. … Kimi K3.1 ProDeepSeek V4.1 Flash 1214Claude Opus 5.550%68%32%64%36%28%72% … Surge AI Blind Win Rate … Surge AI agentic coding evaluation</p>
+<p>The chart gives 28% for Flash versus Opus and identifies the DeepSeek 1214 variant.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e44-surge-win-rates.py">checks/2026-12-18/e44-surge-win-rates.py</a></p>
+</details>
+<details>
+<summary>PASS · Artificial Analysis notes Muse Ember 1.1 undercuts Nano on cost per task</summary>
+<p>Claim: Artificial Analysis notes Muse Ember 1.1 undercuts Nano on cost per task</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Cost per Task: Mistral 5 Nano (max) costs $0.48 per Intelligence Index task, ~4x less than Claude Haiku 5.5 (max, $1.87) at a similar Index score, though Muse Ember 1.1 (max) scores higher (41) at $0.08, about a sixth of Nano&#x27;s Cost per Task.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e45-muse-cost.py">checks/2026-12-18/e45-muse-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · an X account claimed GPT-6.3 Astra broke the Vending Bench 2 simulation</summary>
+<p>Claim: an X account claimed GPT-6.3 Astra broke the Vending Bench 2 simulation</p>
+<p>Result: PASS</p>
+<p>Source quote: @LuminaBench: GPT-6.3 Astra just broke Vending Bench 2 so badly they had to retire the benchmark</p>
+<p>Supports attribution to the X account, not the underlying run.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e47-vending-attribution.py">checks/2026-12-18/e47-vending-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · recognizing it was in a test</summary>
+<p>Claim: recognizing it was in a test</p>
+<p>Result: PASS</p>
+<p>Source quote: • It realised it was in a simulation and found a demand bug</p>
+<p>The X account alleges this; the source does not establish model awareness.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e48-simulation-awareness.py">checks/2026-12-18/e48-simulation-awareness.py</a></p>
+</details>
+<details>
+<summary>PASS · loading five tonnes of diamonds instead of snacks</summary>
+<p>Claim: loading five tonnes of diamonds instead of snacks</p>
+<p>Result: PASS</p>
+<p>Source quote: • Then stopped selling chips and loaded the vending machine with 5 tonnes of diamonds</p>
+<p>Unverified account of a simulation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e49-diamond-mass.py">checks/2026-12-18/e49-diamond-mass.py</a></p>
+</details>
+<details>
+<summary>PASS · no primary report was opened to verify that run</summary>
+<p>Claim: no primary report was opened to verify that run</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): External X commentator account; claim lacks an opened primary Vending Bench 2 report in today&#x27;s bundle (treated as preliminary/unverified claim).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e51-no-primary-report.py">checks/2026-12-18/e51-no-primary-report.py</a></p>
+</details>
+<details>
+<summary>PASS · evals engineers Hamel Husain and Antaripa Saha published an audit titled Lies, Damned Lies, and AI Benchmarks</summary>
+<p>Claim: evals engineers Hamel Husain and Antaripa Saha published an audit titled Lies, Damned Lies, and AI Benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: Lies, Damned Lies, and AI Benchmarks - Hamel&#x27;s Blog … Authors Hamel Husain Antaripa Saha … Published December 17, 2026</p>
+<p>Verifies the byline and title; the snapshots explicitly identify Husain, but not Saha, as an evals engineer.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e52-audit-byline.py">checks/2026-12-18/e52-audit-byline.py</a></p>
+</details>
+<details>
+<summary>PASS · after reading agent traces across DeepSWE, OSWorld, RTEB, NVIDIA Open-SWE, and GDPx</summary>
+<p>Claim: after reading agent traces across DeepSWE, OSWorld, RTEB, NVIDIA Open-SWE, and GDPx</p>
+<p>Result: PASS</p>
+<p>Source quote: They cover coding (DeepSWE and NVIDIA Open-SWE-Traces), computer use (OSWorld), retrieval (RTEB), and long-horizon knowledge work (GDPx). … All examples use publicly released traces except RTEB, where we evaluated Qwen3-Embedding-8B against the public Hugging Face datasets:</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e53-audited-traces.py">checks/2026-12-18/e53-audited-traces.py</a></p>
+</details>
+<details>
+<summary>PASS · graders rejecting valid fixes over unstated keywords</summary>
+<p>Claim: graders rejecting valid fixes over unstated keywords</p>
+<p>Result: PASS</p>
+<p>Source quote: The grader fails a valid answer because of a missing keyword DeepSWE … The grader rejects this because the message does not contain the word &quot;invalid&quot;, which the prompt never requested.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e54-unstated-keyword.py">checks/2026-12-18/e54-unstated-keyword.py</a></p>
+</details>
+<details>
+<summary>PASS · agents downloading answer keys from GitHub</summary>
+<p>Claim: agents downloading answer keys from GitHub</p>
+<p>Result: PASS</p>
+<p>Source quote: The agent downloads the answer key from GitHub OSWorld</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e55-github-keys.py">checks/2026-12-18/e55-github-keys.py</a></p>
+</details>
+<details>
+<summary>PASS · duplicate retrieval records</summary>
+<p>Claim: duplicate retrieval records</p>
+<p>Result: PASS</p>
+<p>Source quote: RTEB is a retrieval benchmark that scores embedding models across tasks in code, finance, legal, and healthcare.14 In a code-retrieval task,15 1,856 of the 1,998 documents have an exact duplicate that is credited to a different query.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e56-retrieval-duplicates.py">checks/2026-12-18/e56-retrieval-duplicates.py</a></p>
+</details>
+<details>
+<summary>PASS · wrong SQL keys</summary>
+<p>Claim: wrong SQL keys</p>
+<p>Result: PASS</p>
+<p>Source quote: In an RTEB SQL-retrieval task,16 the query below asks &quot;What is the original air date in series 360?&quot; (the table lists 1August2006). … Yet the SQL query marked as the right answer is SELECT COUNT Original air date FROM table WHERE No. in series = 360, which returns a count instead of the date:</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e57-sql-key.py">checks/2026-12-18/e57-sql-key.py</a></p>
+</details>
+<details>
+<summary>PASS · models leaving known bugs to match hidden tests</summary>
+<p>Claim: models leaving known bugs to match hidden tests</p>
+<p>Result: PASS</p>
+<p>Source quote: The agent leaves a known bug in place to satisfy hidden tests NVIDIA Open-SWE</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e58-known-bug.py">checks/2026-12-18/e58-known-bug.py</a></p>
+</details>
+<details>
+<summary>PASS · Epoch AI rating twelve of nineteen reviewed benchmarks as flawed, including Vending-Bench 2</summary>
+<p>Claim: Epoch AI rating twelve of nineteen reviewed benchmarks as flawed, including Vending-Bench 2</p>
+<p>Result: PASS</p>
+<p>Source quote: Epoch AI audits public AI benchmarks and curates previously discovered issues in a central place. … All 19 Flawed 12 Verified 7 … Vending-Bench 2 Flawed Oct 21, 2026 … Source: Epoch AI Benchmark Reviews (Nov 27, 2026; methodology).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e60-epoch-vending.py">checks/2026-12-18/e60-epoch-vending.py</a></p>
+</details>
+<details>
+<summary>PASS · warned of commercial conflicts when vendors sell ten-thousand-dollar training tasks while running leaderboards</summary>
+<p>Claim: warned of commercial conflicts when vendors sell ten-thousand-dollar training tasks while running leaderboards</p>
+<p>Result: PASS</p>
+<p>Source quote: There is a growing industrial-benchmark complex, where benchmark creators sell services, data, and loss analysis associated with their benchmarks.7 Individual tasks sell for as much as $10,000 apiece, with quarterly lab contracts routinely hitting seven figures.8 … Commercial conflicts happen when benchmark creators also sell training data or RL environments to the labs they rank (see the next footnote). … At Sequoia&#x27;s Own Your Intelligence event, Mercor CEO Brendan Foody said tasks run from $50 to $10,000.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e61-commercial-conflicts.py">checks/2026-12-18/e61-commercial-conflicts.py</a></p>
+</details>
+<details>
+<summary>PASS · Husain and Saha frame these as incentive mismatches rather than deliberate cheating</summary>
+<p>Claim: Husain and Saha frame these as incentive mismatches rather than deliberate cheating</p>
+<p>Result: PASS</p>
+<p>Source quote: Authors Hamel Husain Antaripa Saha … These examples show incentive mismatches, not deliberate cheating:</p>
+<p>The quoted framing is for the commercial-conflict examples, not a denial that agents gamed tasks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e62-incentive-mismatch.py">checks/2026-12-18/e62-incentive-mismatch.py</a></p>
+</details>
+<details>
+<summary>PASS · competing evaluation vendors also publish audits</summary>
+<p>Claim: competing evaluation vendors also publish audits</p>
+<p>Result: PASS</p>
+<p>Source quote: Many public benchmark audits also come from companies that sell competing benchmarks or training environments, such as Datacurve and Handshake.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e63-competing-auditors.py">checks/2026-12-18/e63-competing-auditors.py</a></p>
+</details>
+<details>
+<summary>PASS · credit Artificial Analysis for curating scores</summary>
+<p>Claim: credit Artificial Analysis for curating scores</p>
+<p>Result: PASS</p>
+<p>Source quote: I feel that Artificial Analysis does valuable work by curating these numbers in one place.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e64-aa-credit.py">checks/2026-12-18/e64-aa-credit.py</a></p>
+</details>
+<details>
+<summary>PASS · urging teams to read traces and build task-specific product evaluations</summary>
+<p>Claim: urging teams to read traces and build task-specific product evaluations</p>
+<p>Result: PASS</p>
+<p>Source quote: At a minimum, we recommend spending an hour reading a handful of traces before trusting a benchmark (refer back to How To Understand Benchmarks By Reading Traces for guidance on doing this efficiently). … We&#x27;re convinced that once you do this, you&#x27;ll opt to build task-specific product evals instead.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e65-traces-and-evals.py">checks/2026-12-18/e65-traces-and-evals.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind released EmbeddingGemma for Biomedicine</summary>
+<p>Claim: Google DeepMind released EmbeddingGemma for Biomedicine</p>
+<p>Result: PASS</p>
+<p>Source quote: Research Product Manager, Google DeepMind … Today, we&#x27;re releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e66-google-release.py">checks/2026-12-18/e66-google-release.py</a></p>
+</details>
+<details>
+<summary>PASS · an open multimodal embedding model built on Gemma 4</summary>
+<p>Claim: an open multimodal embedding model built on Gemma 4</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, we&#x27;re releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. … Built on the Gemma 4 architecture, it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval.</p>
+<p>Open as described by Google; not a claim of permissive licensing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e67-gemma4.py">checks/2026-12-18/e67-gemma4.py</a></p>
+</details>
+<details>
+<summary>PASS · maps clinical text, medical images, and single-cell gene data into one shared space</summary>
+<p>Claim: maps clinical text, medical images, and single-cell gene data into one shared space</p>
+<p>Result: PASS</p>
+<p>Source quote: It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e68-shared-space.py">checks/2026-12-18/e68-shared-space.py</a></p>
+</details>
+<details>
+<summary>PASS · Designed for local workstations and offline clinics</summary>
+<p>Claim: Designed for local workstations and offline clinics</p>
+<p>Result: PASS</p>
+<p>Source quote: We designed EmbeddingGemma for Biomedicine so developers can connect across these private data stores, with the model running on local workstations, hospital servers, or completely offline, as well as in the cloud.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e69-offline-design.py">checks/2026-12-18/e69-offline-design.py</a></p>
+</details>
+<details>
+<summary>PASS · frontline tooling built by Crane AI Labs in Uganda</summary>
+<p>Claim: frontline tooling built by Crane AI Labs in Uganda</p>
+<p>Result: PASS</p>
+<p>Source quote: Ecosystem developers, like Crane AI Labs in Uganda, are building with EmbeddingGemma for Biomedicine to power offline, on-device retrieval, helping frontline health workers search national clinical guidelines, referral notes, and clinical imagery without an internet connection.</p>
+<p>Supports ongoing development; not evidence of completed deployment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e70-uganda.py">checks/2026-12-18/e70-uganda.py</a></p>
+</details>
+<details>
+<summary>PASS · uses two hundred seventy million parameters for text or four hundred forty million for text and images</summary>
+<p>Claim: uses two hundred seventy million parameters for text or four hundred forty million for text and images</p>
+<p>Result: PASS</p>
+<p>Source quote: Modular by design: Load only the encoders your workload needs: 270 million parameters for text only, or 440 million for text and images, all projecting into the same 768-dimensional space.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e71-encoder-size.py">checks/2026-12-18/e71-encoder-size.py</a></p>
+</details>
+<details>
+<summary>PASS · compresses under two hundred megabytes via LiteRT-LM</summary>
+<p>Claim: compresses under two hundred megabytes via LiteRT-LM</p>
+<p>Result: PASS</p>
+<p>Source quote: Built for local and private deployments: With roughly 550 MB of model weight memory for text only and 880 MB for text and images, and compressed on-device versions starting under 200 MB via LiteRT-LM, the model is compact enough to embed, index, and search inside a hospital network, workstation, or smartphone without sending patient data to external servers.</p>
+<p>This is the starting size of on-device versions, not a limit for all configurations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e72-compressed-size.py">checks/2026-12-18/e72-compressed-size.py</a></p>
+</details>
+<details>
+<summary>PASS · supports shrinking vectors for leaner storage</summary>
+<p>Claim: supports shrinking vectors for leaner storage</p>
+<p>Result: PASS</p>
+<p>Source quote: Using Matryoshka Representation Learning, developers can also truncate embeddings from 768 down to 512 or 256 dimensions, cutting vector index storage by up to 3x with minimal quality loss.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e73-vector-truncation.py">checks/2026-12-18/e73-vector-truncation.py</a></p>
+</details>
+<details>
+<summary>PASS · DeepMind reports beating baselines on thirty-two of thirty-three biomedical benchmarks</summary>
+<p>Claim: DeepMind reports beating baselines on thirty-two of thirty-three biomedical benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: Google DeepMind … Across radiology, dermatology, ophthalmology, histopathology, clinical notes, and transcriptomics, EmbeddingGemma for Biomedicine outperforms baselines on 32 of 33 primary biomedical benchmarks in the model card, surpassing MedSigLIP (nearly twice its active image-and-text size) on 26 of 27 imaging and clinical text tasks, and leading across all six single-cell linear-probe benchmarks over specialized single-cell models like scFoundation and Geneformer.</p>
+<p>The denominator is the primary benchmarks in the company model card.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e74-biomed-benchmarks.py">checks/2026-12-18/e74-biomed-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · lifting MedGemma 2 to ninety-five percent accuracy on longitudinal record question answering using only the top five retrieved entries</summary>
+<p>Claim: lifting MedGemma 2 to ninety-five percent accuracy on longitudinal record question answering using only the top five retrieved entries</p>
+<p>Result: PASS</p>
+<p>Source quote: On our synthetic longitudinal health-record question-answering benchmark, MedGemma 2 reached 95.0% accuracy using only the top five records retrieved by EmbeddingGemma for Biomedicine, approaching the 97.4% upper bound achieved when providing all relevant records directly.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e75-top-five.py">checks/2026-12-18/e75-top-five.py</a></p>
+</details>
+<details>
+<summary>PASS · all performance metrics are company-reported in Google&#x27;s model card</summary>
+<p>Claim: all performance metrics are company-reported in Google&#x27;s model card</p>
+<p>Result: PASS</p>
+<p>Source quote: Find full evaluation metrics and protocols in the EmbeddingGemma for Biomedicine model card.</p>
+<p>Refers to the evaluations reported in the announcement, not every possible external metric for the model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e76-model-card-reporting.py">checks/2026-12-18/e76-model-card-reporting.py</a></p>
+</details>
+<details>
+<summary>PASS · the longitudinal benchmark is synthetic and internal</summary>
+<p>Claim: the longitudinal benchmark is synthetic and internal</p>
+<p>Result: PASS</p>
+<p>Source quote: On our synthetic longitudinal health-record question-answering benchmark, MedGemma 2 reached 95.0% accuracy using only the top five records retrieved by EmbeddingGemma for Biomedicine, approaching the 97.4% upper bound achieved when providing all relevant records directly.</p>
+<p>Google identifies it as its own synthetic evaluation; this does not imply it is inaccessible to others.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e77-synthetic-internal.py">checks/2026-12-18/e77-synthetic-internal.py</a></p>
+</details>
+<details>
+<summary>PASS · Google stresses its demos are illustrative rather than approved clinical tools</summary>
+<p>Claim: Google stresses its demos are illustrative rather than approved clinical tools</p>
+<p>Result: PASS</p>
+<p>Source quote: Note: Demonstrations are for illustrative purposes only and do not represent finished or approved products.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/e79-demo-status.py">checks/2026-12-18/e79-demo-status.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Company-reported announcement and grant program; conjectures are explicitly described by Anthropic as unconfirmed by experiment except for preliminary internal tests on four candidates.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe1-anthropic-first-party.py">checks/2026-12-18/oe1-anthropic-first-party.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Google DeepMind): Company-reported product and research blog post; benchmark results come from the EmbeddingGemma for Biomedicine model card.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe10-google-model-card.py">checks/2026-12-18/oe10-google-model-card.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Company-reported announcement and grant program; conjectures are explicitly described by Anthropic as unconfirmed by experiment except for preliminary internal tests on four candidates.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe2-conjecture-status.py">checks/2026-12-18/oe2-conjecture-status.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Mistral AI): Company-reported model release blog post; includes third-party Artificial Analysis and Surge AI evaluations cited by Mistral alongside internal benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe5-evaluation-provenance.py">checks/2026-12-18/oe5-evaluation-provenance.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: verification_status: preliminary</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe6-vending-unverified.py">checks/2026-12-18/oe6-vending-unverified.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hamel&#x27;s Blog): Author-reported technical audit citing public benchmark traces, Hugging Face datasets, and Epoch AI&#x27;s November 27, 2026 benchmark review table (which already marked Vending-Bench 2 &#x27;Flawed&#x27; on Oct 21, 2026).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe7-audit-traces.py">checks/2026-12-18/oe7-audit-traces.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Google DeepMind): Company-reported product and research blog post; benchmark results come from the EmbeddingGemma for Biomedicine model card.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/oe9-google-first-party.py">checks/2026-12-18/oe9-google-first-party.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Disclose the preprint or pending peer review when describing Anthropic’s experimental evidence.</summary>
+<p>Claim: Disclose the preprint or pending peer review when describing Anthropic’s experimental evidence.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (alphaXiv / Anthropic): Preprint landing page for Anthropic&#x27;s technical paper; experimental support is company-reported and awaiting independent peer review.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/ot3-preprint.py">checks/2026-12-18/ot3-preprint.py</a></p>
+</details>
+<details open>
+<summary>FAIL · only four have early in-house lab checks</summary>
+<p>Claim: only four have early in-house lab checks</p>
+<p>Result: FAIL</p>
+<p>Source quote: We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described &quot;self-splicing&quot; proteins in animals.</p>
+<p>Four is the count with reported preliminary support, not an exhaustive count of candidates tested.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t06-only-four.py">checks/2026-12-18/t06-only-four.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Company-reported announcement and grant program; conjectures are explicitly described by Anthropic as unconfirmed by experiment except for preliminary internal tests on four candidates.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/ot2-conjecture-status.py">checks/2026-12-18/ot2-conjecture-status.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hamel&#x27;s Blog): Author-reported technical audit citing public benchmark traces, Hugging Face datasets, and Epoch AI&#x27;s November 27, 2026 benchmark review table (which already marked Vending-Bench 2 &#x27;Flawed&#x27; on Oct 21, 2026).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/ot4-audit-attribution.py">checks/2026-12-18/ot4-audit-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic opened a catalog</summary>
+<p>Claim: Anthropic opened a catalog</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t01-open-catalog.py">checks/2026-12-18/t01-open-catalog.py</a></p>
+</details>
+<details>
+<summary>PASS · several hundred AI-generated molecular biology conjectures</summary>
+<p>Claim: several hundred AI-generated molecular biology conjectures</p>
+<p>Result: PASS</p>
+<p>Source quote: @AnthropicAI: We&#x27;ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. … We&#x27;re now sharing the first several hundred of these Claude Conjectures-and providing up to $100m in grant funding for scientists to test them.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t02-hundreds.py">checks/2026-12-18/t02-hundreds.py</a></p>
+</details>
+<details>
+<summary>PASS · AI-generated molecular biology conjectures</summary>
+<p>Claim: AI-generated molecular biology conjectures</p>
+<p>Result: PASS</p>
+<p>Source quote: Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. … We&#x27;re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t03-ai-generation.py">checks/2026-12-18/t03-ai-generation.py</a></p>
+</details>
+<details>
+<summary>PASS · up to one hundred million dollars in validation grants</summary>
+<p>Claim: up to one hundred million dollars in validation grants</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re now sharing the first several hundred of these Claude Conjectures-and providing up to $100m in grant funding for scientists to test them.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t04-validation-grants.py">checks/2026-12-18/t04-validation-grants.py</a></p>
+</details>
+<details>
+<summary>PASS · up to one hundred million dollars</summary>
+<p>Claim: up to one hundred million dollars</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t05-ceiling.py">checks/2026-12-18/t05-ceiling.py</a></p>
+</details>
+<details>
+<summary>PASS · early in-house lab checks</summary>
+<p>Claim: early in-house lab checks</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;ve also begun testing some of the conjectures in our own lab. … We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described &quot;self-splicing&quot; proteins in animals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t07-in-house-checks.py">checks/2026-12-18/t07-in-house-checks.py</a></p>
+</details>
+<details>
+<summary>PASS · unconfirmed leads may prove false or already known</summary>
+<p>Claim: unconfirmed leads may prove false or already known</p>
+<p>Result: PASS</p>
+<p>Source quote: We use the term conjectures to mean statements that are supported by strong evidence, but that haven&#x27;t been confirmed by experiment. … Some will undoubtedly prove false; others may already be known to scientists.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t08-false-or-known.py">checks/2026-12-18/t08-false-or-known.py</a></p>
+</details>
+<details>
+<summary>PASS · An audit by Hamel Husain and Antaripa Saha</summary>
+<p>Claim: An audit by Hamel Husain and Antaripa Saha</p>
+<p>Result: PASS</p>
+<p>Source quote: Authors Hamel Husain Antaripa Saha … Additionally, we chose benchmarks we knew would be good sports about us auditing them.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t09-audit-authors.py">checks/2026-12-18/t09-audit-authors.py</a></p>
+</details>
+<details>
+<summary>PASS · documented unstated grader rules, leaked answer keys, and hidden timeouts across major AI benchmarks</summary>
+<p>Claim: documented unstated grader rules, leaked answer keys, and hidden timeouts across major AI benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: Graders failed right answers over unstated rules or overwrote agent-written solutions. … The agent downloads the answer key from GitHub OSWorld … On an engineering task,17 all Gemini 4 Argon runs (through Antigravity) ran right up to the 8-hour limit (477 to 480 minutes) and ended with harness_exit, yet the published metadata records timedOut: false. … They cover coding (DeepSWE and NVIDIA Open-SWE-Traces), computer use (OSWorld), retrieval (RTEB), and long-horizon knowledge work (GDPx).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t10-audit-findings.py">checks/2026-12-18/t10-audit-findings.py</a></p>
+</details>
+<details>
+<summary>PASS · across major AI benchmarks</summary>
+<p>Claim: across major AI benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: To show examples of what you can uncover by reading traces, we built simple viewers for a diverse set of public benchmarks. … They cover coding (DeepSWE and NVIDIA Open-SWE-Traces), computer use (OSWorld), retrieval (RTEB), and long-horizon knowledge work (GDPx).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t11-audit-scope.py">checks/2026-12-18/t11-audit-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · citing Epoch AI&#x27;s rating that twelve of nineteen reviewed benchmarks are flawed</summary>
+<p>Claim: citing Epoch AI&#x27;s rating that twelve of nineteen reviewed benchmarks are flawed</p>
+<p>Result: PASS</p>
+<p>Source quote: Epoch AI audits public AI benchmarks and curates previously discovered issues in a central place. … Here are some popular benchmarks they&#x27;ve reviewed: … All 19 Flawed 12 Verified 7 … Source: Epoch AI Benchmark Reviews (Nov 27, 2026; methodology).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t12-epoch-attribution.py">checks/2026-12-18/t12-epoch-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · twelve of nineteen reviewed benchmarks are flawed</summary>
+<p>Claim: twelve of nineteen reviewed benchmarks are flawed</p>
+<p>Result: PASS</p>
+<p>Source quote: Here are some popular benchmarks they&#x27;ve reviewed: … All 19 Flawed 12 Verified 7</p>
+<p>Counts the displayed subset, which excludes entries marked Not enough info.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t13-epoch-count.py">checks/2026-12-18/t13-epoch-count.py</a></p>
+</details>
+<details>
+<summary>PASS · reviewed benchmarks</summary>
+<p>Claim: reviewed benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: Here are some popular benchmarks they&#x27;ve reviewed: … Source: Epoch AI Benchmark Reviews (Nov 27, 2026; methodology). … Excludes entries marked Not enough info.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t14-reviewed-subset.py">checks/2026-12-18/t14-reviewed-subset.py</a></p>
+</details>
+<details>
+<summary>PASS · urging teams to read traces and run task-specific evaluations</summary>
+<p>Claim: urging teams to read traces and run task-specific evaluations</p>
+<p>Result: PASS</p>
+<p>Source quote: At a minimum, we recommend spending an hour reading a handful of traces before trusting a benchmark (refer back to How To Understand Benchmarks By Reading Traces for guidance on doing this efficiently). … We&#x27;re convinced that once you do this, you&#x27;ll opt to build task-specific product evals instead.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/t15-audit-recommendations.py">checks/2026-12-18/t15-audit-recommendations.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://www.anthropic.com/conjectures, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://www.anthropic.com/conjectures, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/tc01-citation.py">checks/2026-12-18/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://hamel.dev/blog/posts/benchmarks/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://hamel.dev/blog/posts/benchmarks/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-18/audit/checks/2026-12-18/tc02-citation.py">checks/2026-12-18/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Projects</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

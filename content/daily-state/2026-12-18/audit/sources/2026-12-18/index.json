@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-18",
+ "bundle_sha256": "1ff7a015a1195bf950170c93a789fd052b85b9a7f6dc0e4f3e1edefbebcf4f47",
+ "sources": {
+  "primary-claude-conjectures-biology-grants": {
+   "file": "primary-claude-conjectures-biology-grants.txt",
+   "url": "https://www.anthropic.com/conjectures",
+   "title": "Introducing Claude Conjectures",
+   "kind": "primary",
+   "sha256": "b846af2ddb184b1fd049d51426593bfbba0b01b25c0ed93e8228d72655ca5370"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "d401e031b05e9ff7b9a0cad46f40aa718a42ee4555c77c93070aeaa1c868a7ac"
+  },
+  "x-darioamodei": {
+   "file": "x-darioamodei.txt",
+   "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+   "title": "X post by @DarioAmodei (Dario Amodei)",
+   "kind": "x_post",
+   "sha256": "af86b1d4b33fa27fdb3da0b4cc0222c477c77ede5b375ac102ceec656c7263de"
+  },
+  "x-askalphaxiv": {
+   "file": "x-askalphaxiv.txt",
+   "url": "https://x.com/askalphaxiv/status/2133617458837860838",
+   "title": "X post by @askalphaxiv (alphaXiv)",
+   "kind": "x_post",
+   "sha256": "187b13226aa3c4af3df79cb6a6ac0367fbd1176bdd7ca33601ebb6d94cbd181c"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2133645669122425298",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "29efcf1aa18ee79a5cd6a33fb44c6d777a1a5d97849487bf64a32c2517cb20da"
+  },
+  "primary-mistral-5-nemochonk-open-weights": {
+   "file": "primary-mistral-5-nemochonk-open-weights.txt",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "title": "Mistral 5. Nano and Flash",
+   "kind": "primary",
+   "sha256": "1e3b27c854dfbb49daa11588b9c75a4e6592ba175c014d6652571be89c00e673"
+  },
+  "x-mistralai": {
+   "file": "x-mistralai.txt",
+   "url": "https://x.com/MistralAI/status/2133629913743663493",
+   "title": "X post by @MistralAI (Mistral)",
+   "kind": "x_post",
+   "sha256": "b03b363ac0a32b255fdb301aa77da7e41820be982e82e981953a8b4af4cb8fee"
+  },
+  "x-artificialanlys": {
+   "file": "x-artificialanlys.txt",
+   "url": "https://x.com/ArtificialAnlys/status/2133640764735598733",
+   "title": "X post by @ArtificialAnlys (Artificial Analysis)",
+   "kind": "x_post",
+   "sha256": "24cca859b58ab686db3909ef2da78b465c15d69e799e1ef45b49f04eec8d99eb"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2133614703955898600",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "7780ef747be82c5818eec075549347cb07e343e34ad7e9202703360854615eec"
+  },
+  "x-sadalbert10": {
+   "file": "x-sadalbert10.txt",
+   "url": "https://x.com/SadAlbert10/status/2133601403113513273",
+   "title": "X post by @SadAlbert10 (Sad Albert)",
+   "kind": "x_post",
+   "sha256": "228e01799cff5c09b412152368358d63788a48c7d07d165cfe0a5f960e45ca9a"
+  },
+  "x-spac89": {
+   "file": "x-spac89.txt",
+   "url": "https://x.com/SPAC89/status/2133607292570341882",
+   "title": "X post by @SPAC89 (Iam_)",
+   "kind": "x_post",
+   "sha256": "b4f8102ff1ef1626b30208245fc85fe84e759d724b9dd03f7155bcb3497b73e2"
+  },
+  "primary-gpt63-astra-vending-bench-audit": {
+   "file": "primary-gpt63-astra-vending-bench-audit.txt",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "kind": "primary",
+   "sha256": "836d0d92a109bf10c088e91d5c5c50f99d49b1404a227409db02ff077c10e04e"
+  },
+  "x-luminabench": {
+   "file": "x-luminabench.txt",
+   "url": "https://x.com/LuminaBench/status/2133707996576240067",
+   "title": "X post by @LuminaBench (Lumina)",
+   "kind": "x_post",
+   "sha256": "ba6e85e494dc5f01e6ce25f22b0cfbae24b8a9484c76c72ef3d62c80de6062ee"
+  },
+  "x-hamelhusain": {
+   "file": "x-hamelhusain.txt",
+   "url": "https://x.com/HamelHusain/status/2133598108437316080",
+   "title": "X post by @HamelHusain (Hamel Husain)",
+   "kind": "x_post",
+   "sha256": "91b948d63a90999be0220e54cfb69de1d6715d742bcb2a4a23138a137da87cda"
+  },
+  "primary-embeddinggemma-for-biomedicine": {
+   "file": "primary-embeddinggemma-for-biomedicine.txt",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "kind": "primary",
+   "sha256": "1c6173a7db3179559f8517989a273d4b07600a20e2dbc5e227031cdce6100bf6"
+  },
+  "x-googledeepmind": {
+   "file": "x-googledeepmind.txt",
+   "url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+   "title": "X post by @GoogleDeepMind (Google DeepMind)",
+   "kind": "x_post",
+   "sha256": "3cab61bb123b8087295bd53c7fa11da95a58cbc05e101b319650bfa3435770f8"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-18/audit/sources/2026-12-18/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "4115d3391deb0361a68e5acb36644cf9fe36a8d3d7ea3bf808178b3e45d477a2"
+  },
+  "primary-claude-conjectures-biology-grants-2": {
+   "file": "primary-claude-conjectures-biology-grants-2.txt",
+   "url": "https://www.alphaxiv.org/abs/2612.scaling-agentic-discovery-reveals-anomalous-biological-phenomena",
+   "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+   "kind": "primary",
+   "sha256": "ae8c554c467c20b24c2e6b14b4652d4205bac673083dfddaecffbd42bd751f07"
+  },
+  "primary-mistral-5-nemochonk-open-weights-2": {
+   "file": "primary-mistral-5-nemochonk-open-weights-2.txt",
+   "url": "https://docs.mistral.ai/models/mistral-5-flash",
+   "title": "Mistral 5 Flash",
+   "kind": "primary",
+   "sha256": "fedfac81e3bc1a3cf5433a43db91ad3edad87def8fe7d6e03604989734ae9e7d"
+  }
+ }
+}
