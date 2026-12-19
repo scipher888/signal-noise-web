@@ -19,7 +19,9 @@
     "sources_sha256": "5adc8f534b40d28f6bc8ab3e06601914b0718e003d8de996f5a99f84557b7218",
     "neon_run_sha256": "374a048e9b1adab96f36aebb0c27910b2b2386b3d2e7fdac2846f1da14e8954e",
     "episode_sha256": "77982fe5b6d81a0d35de4dddb1f7d4321c90bb103d4f7a375fb408838c7ab2de",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "dc35cce1651d5b0b7ddd5b5d667f300f812c1d3e4c1897cf197a392bcdbcb777",
+    "audit_short_sha256": "b28c52961d0b5b610f4f18b6040595aae4f1e63314cb315319fa0a0d0ad95c17"
   },
   "headline": "Anthropic Gates Pretraining While Gemini Helium Cuts Costs"
 }
