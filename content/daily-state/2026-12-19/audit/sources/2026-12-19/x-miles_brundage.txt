@@ -1,0 +1,8 @@
+@Miles_Brundage: I would be more sympathetic to the Anthropic policy update if they had better security now or were pausing AI R&amp;D while they improve it.
+
+Not doing so means that the flow of top-Claude-generated compute multipliers only goes to Ant itself and states who steal them, but not others
+
+AFFILIATION NOTE (scan): External AI policy researcher (former OpenAI); independent commentary.
+
+REPLIES:
+

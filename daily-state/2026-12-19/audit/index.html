@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-19 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-19. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-19/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=d618d218">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-19">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-19. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-19/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-19">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-19. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Projects</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-19</h1>
+<p><time datetime="2026-12-19">December 19, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 77 PASS / 13 FAIL / 32 NEEDS-HUMAN
+Takeaways 17 PASS / 3 FAIL / 0 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 3 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>c6f736c60b9ae39aa3876961b84f73726fed2afb0fa22ebeb805aa16ad65de87</code></p>
+<p>First audit: episode 64 PASS / 18 FAIL; takeaways 16 PASS / 4 FAIL<br>Refreshed audit: episode 77 PASS / 13 FAIL; takeaways 17 PASS / 3 FAIL</p>
+<details open>
+<summary>Wrong person or company · jumperz urged canceling Claude after Anthropic trained on shredded books before gating research</summary>
+<p>The post urges cancellation and alleges book shredding, but it does not claim that Anthropic trained on those specific books.</p>
+<p>Source quote: these guys built their business on humanity&#x27;s collective knowledge, shredded millions of books in the process, and now want to decide who gets to advance AI and who doesn&#x27;t..</p>
+<p>Audit row: e26-jumperz (episode)</p>
+</details>
+<details open>
+<summary>Fabricated event · OpenAI highlights deployments at Fin Voice, HubSpot, Sable, noon E-Commerce, and Be My Eyes</summary>
+<p>The script reports customer deployments where OpenAI describes testing, including at Be My Eyes.</p>
+<p>Source quote: They have been testing GPT-Live-1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence.</p>
+<p>Audit row: e57-customers (episode)</p>
+</details>
+<details open>
+<summary>Wrong person or company · Meta reports weights plus a one-million-token context fit in twenty-two point one gigabytes</summary>
+<p>The supplied material gives the memory estimate in Mike Gannotti&#x27;s article, not in Meta&#x27;s own reporting.</p>
+<p>Source quote: Using 4-bit KV-cache quantization, Meta&#x27;s INT4 checkpoint fits weights plus a full one-million-token context window in roughly 22.1 GiB, while the Blackwell-targeted NVFP4 checkpoint comes in around 21.8 GiB with a self-reported 1.3 percent average accuracy drop across 16 benchmarks.</p>
+<p>Audit row: e66-memory-attribution (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>jumperz urged canceling Claude after Anthropic trained on shredded books before gating research</del><br>after: <ins>jumperz urged canceling Claude, accusing Anthropic of building on collective knowledge and shredding millions of books before gating research</ins></p>
+<p>Script, before: <del>OpenAI highlights deployments at Fin Voice, HubSpot, Sable, noon E-Commerce, and Be My Eyes</del><br>after: <ins>OpenAI highlights tests with Fin Voice, HubSpot, Sable, noon E-Commerce, and Be My Eyes</ins></p>
+<p>Script, before: <del>Meta reports weights plus a one-million-token context fit in twenty-two point one gigabytes, hitting vendor-reported speeds</del><br>after: <ins>Mike Gannotti writes that weights plus a one-million-token context fit in roughly twenty-two point one gibibytes, while Meta reports speeds</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · Fitting a thirty-billion-parameter Apache model with a million-token window onto a single consumer GPU</summary>
+<p>Claim: Fitting a thirty-billion-parameter Apache model with a million-token window onto a single consumer GPU</p>
+<p>Result: FAIL</p>
+<p>Source quote: On a 24 GiB GPU, that means 512K context out of the box or a full million tokens if you offload the vision encoder to CPU.</p>
+<p>The cited consumer GPU setup requires CPU offload for the full window; weights-plus-cache footprint is not the full deployment footprint.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e108-consumer-gpu-context.py">checks/2026-12-19/e108-consumer-gpu-context.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Refusing half of general knowledge questions</summary>
+<p>Claim: Refusing half of general knowledge questions</p>
+<p>Result: FAIL</p>
+<p>Source quote: It declines to answer 51% of questions, up from 5% for Muse Glimmer, which cuts its hallucination rate from 84% to 34%</p>
+<p>About half is supported on AA-Omniscience only; the claim generalizes the rate beyond that benchmark.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e110-half-declined.py">checks/2026-12-19/e110-half-declined.py</a></p>
+</details>
+<details open>
+<summary>FAIL · keeping public releases near Claude Opus 5.5 in AI research</summary>
+<p>Claim: keeping public releases near Claude Opus 5.5 in AI research</p>
+<p>Result: FAIL</p>
+<p>Source quote: Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.</p>
+<p>The source states a design goal for the targeted area, not a demonstrated ceiling across AI research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e13-opus-ceiling.py">checks/2026-12-19/e13-opus-ceiling.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Blocked requests show a notice and fall back to an earlier model</summary>
+<p>Claim: Blocked requests show a notice and fall back to an earlier model</p>
+<p>Result: FAIL</p>
+<p>Source quote: Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.</p>
+<p>Automatic fallback applies in apps; API developers must opt in.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e14-fallback.py">checks/2026-12-19/e14-fallback.py</a></p>
+</details>
+<details open>
+<summary>FAIL · McCandlish argued that algorithms compound into compute multipliers that spread faster than chip export controls</summary>
+<p>Claim: McCandlish argued that algorithms compound into compute multipliers that spread faster than chip export controls</p>
+<p>Result: FAIL</p>
+<p>Source quote: Export controls on chips are still important, but as I mentioned, the spread of algorithms is harder to contain.</p>
+<p>McCandlish argues that algorithms are harder to contain; he does not compare their speed with export controls.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e16-algorithm-argument.py">checks/2026-12-19/e16-algorithm-argument.py</a></p>
+</details>
+<details open>
+<summary>FAIL · compute multipliers that spread faster than chip export controls</summary>
+<p>Claim: compute multipliers that spread faster than chip export controls</p>
+<p>Result: FAIL</p>
+<p>Source quote: Export controls on chips are still important, but as I mentioned, the spread of algorithms is harder to contain.</p>
+<p>Harder to contain is not a measured comparison of speed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e17-export-comparison.py">checks/2026-12-19/e17-export-comparison.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Fable 5.2 matched baseline honesty and general coding scores</summary>
+<p>Claim: Fable 5.2 matched baseline honesty and general coding scores</p>
+<p>Result: FAIL</p>
+<p>Source quote: Fable 5.2 was at least as honest as a version trained without the changes in an internal evaluation, and within noise of it on hallucination, general coding, and traditional machine-learning work.</p>
+<p>Honesty was at least as good, not necessarily equal; coding was within noise in internal testing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e20-fable-baseline.py">checks/2026-12-19/e20-fable-baseline.py</a></p>
+</details>
+<details open>
+<summary>FAIL · paired unrestricted internal research models with a six-week pretraining delay, a fourteen-day internal waiting test, and support for federal waiting-period laws</summary>
+<p>Claim: paired unrestricted internal research models with a six-week pretraining delay, a fourteen-day internal waiting test, and support for federal waiting-period laws</p>
+<p>Result: FAIL</p>
+<p>Source quote: We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we&#x27;re testing a 14-day waiting period before we use new frontier models on capabilities research.</p>
+<p>The delay is a lower bound; internal models lack the described limits, and the quoted legislative proposal does not explicitly say federal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e21-internal-package.py">checks/2026-12-19/e21-internal-package.py</a></p>
+</details>
+<details open>
+<summary>FAIL · six-week pretraining delay</summary>
+<p>Claim: six-week pretraining delay</p>
+<p>Result: FAIL</p>
+<p>Source quote: We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we&#x27;re testing a 14-day waiting period before we use new frontier models on capabilities research.</p>
+<p>The claim drops at least.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e22-six-week-delay.py">checks/2026-12-19/e22-six-week-delay.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Helium adds a minimal thinking tier across the Gemini API, AI Studio, Antigravity, Workspace, Search AI Mode, and the Gemini app</summary>
+<p>Claim: Helium adds a minimal thinking tier across the Gemini API, AI Studio, Antigravity, Workspace, Search AI Mode, and the Gemini app</p>
+<p>Result: FAIL</p>
+<p>Source quote: Informed by feedback, we&#x27;re reintroducing a minimal thinking level for developers via the API, making it easier to move latency-sensitive routing and high-volume workloads from earlier Flash models to Helium.</p>
+<p>The artifact conflates model rollout surfaces with availability of the minimal setting.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e37-minimal-surfaces.py">checks/2026-12-19/e37-minimal-surfaces.py</a></p>
+</details>
+<details open>
+<summary>FAIL · forty-three percent faster than Hydrogen</summary>
+<p>Claim: forty-three percent faster than Hydrogen</p>
+<p>Result: FAIL</p>
+<p>Source quote: Gemini 4 Hydrogen (xHigh): Helium scores 19 pts higher, costs 17% less ($1.25 vs. $1.51), and takes 43% less time (3.9 vs. 6.8 minutes)</p>
+<p>Arena uses faster in its headline, but the underlying figure is 43% less task time, not 43% higher speed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e43-arena-speed.py">checks/2026-12-19/e43-arena-speed.py</a></p>
+</details>
+<details open>
+<summary>FAIL · it becomes the default voice model across paid ChatGPT tiers, Codex, and Dots</summary>
+<p>Claim: it becomes the default voice model across paid ChatGPT tiers, Codex, and Dots</p>
+<p>Result: FAIL</p>
+<p>Source quote: GPT-Live-1.2 Quip is now the default voice model for Free and Go users in ChatGPT.</p>
+<p>The regular model is default for Plus, Pro, Business, and Enterprise, not Go; Go has Quip.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e57-paid-default.py">checks/2026-12-19/e57-paid-default.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify Google’s internal coding and efficiency metrics as vendor-reported; a security caveat alone is insufficient.</summary>
+<p>Claim: Identify Google’s internal coding and efficiency metrics as vendor-reported; a security caveat alone is insufficient.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Google AI Blog): Vendor launch blog from Google DeepMind; internal coding and efficiency metrics are company-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/oe2-google-internal-metrics.py">checks/2026-12-19/oe2-google-internal-metrics.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Saturday, December 19th, 2026</summary>
+<p>Claim: Saturday, December 19th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The source sentences do not establish the episode date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e01-date.py">checks/2026-12-19/e01-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Today&#x27;s feeds center on four debates</summary>
+<p>Claim: Today&#x27;s feeds center on four debates</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: STORY: Anthropic blocks Claude for LLM pretraining research amid developer backlash</p>
+<p>Four selected stories do not establish what the feeds as a whole center on.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e02-four-debates.py">checks/2026-12-19/e02-four-debates.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · OpenAI&#x27;s self-run benchmarks deserve skepticism until independent labs test them</summary>
+<p>Claim: OpenAI&#x27;s self-run benchmarks deserve skepticism until independent labs test them</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We ran additional evaluations to fill gaps.</p>
+<p>The appropriate level of skepticism is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e100-benchmark-skepticism.py">checks/2026-12-19/e100-benchmark-skepticism.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Most real-world troubleshooting stalls because describing a screen or hardware problem in text is painfully slow compared to simply pointing a camera</summary>
+<p>Claim: Most real-world troubleshooting stalls because describing a screen or hardware problem in text is painfully slow compared to simply pointing a camera</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Show it what you see, and it can walk you through what to do step-by-step.</p>
+<p>An example does not establish the cause of most troubleshooting delays.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e101-most-troubleshooting.py">checks/2026-12-19/e101-most-troubleshooting.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · describing a screen or hardware problem in text is painfully slow compared to simply pointing a camera</summary>
+<p>Claim: describing a screen or hardware problem in text is painfully slow compared to simply pointing a camera</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Show it what you see, and it can walk you through what to do step-by-step.</p>
+<p>No timed text-versus-camera comparison is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e102-text-versus-camera.py">checks/2026-12-19/e102-text-versus-camera.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · The catch is latency versus overconfidence</summary>
+<p>Claim: The catch is latency versus overconfidence</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial characterization of a trade-off.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e103-latency-overconfidence.py">checks/2026-12-19/e103-latency-overconfidence.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a voice model speaking fluidly over missed frames can sound dead certain while claiming a skipped step succeeded</summary>
+<p>Claim: a voice model speaking fluidly over missed frames can sound dead certain while claiming a skipped step succeeded</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped.</p>
+<p>The source confirms possible skipped-step errors but does not establish perceived certainty or link those errors to missed frames.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e104-confident-skipped-step.py">checks/2026-12-19/e104-confident-skipped-step.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · trust will hinge on catching errors early</summary>
+<p>Claim: trust will hinge on catching errors early</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Prediction about user trust.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e105-trust-prediction.py">checks/2026-12-19/e105-trust-prediction.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Meta makes the smart strategic bet</summary>
+<p>Claim: Meta makes the smart strategic bet</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Strategic judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e106-meta-strategy.py">checks/2026-12-19/e106-meta-strategy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · its weak trivia recall is an acceptable trade for a local coding specialist</summary>
+<p>Claim: its weak trivia recall is an acceptable trade for a local coding specialist</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: ➤ Knowledge is the main weakness, though it hallucinates far less than Muse Glimmer.</p>
+<p>Acceptability depends on the intended use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e107-trivia-tradeoff.py">checks/2026-12-19/e107-trivia-tradeoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · gives developers autonomous coding loops free from cloud throttles or policy blocks</summary>
+<p>Claim: gives developers autonomous coding loops free from cloud throttles or policy blocks</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Download the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.</p>
+<p>Local deployment avoids a hosted dependency but does not establish the absence of all policy blocks in the model, harness, or tools.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e109-unblocked-local-loops.py">checks/2026-12-19/e109-unblocked-local-loops.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Refusing half of general knowledge questions hurts open-ended chat</summary>
+<p>Claim: Refusing half of general knowledge questions hurts open-ended chat</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: It declines to answer 51% of questions, up from 5% for Muse Glimmer, which cuts its hallucination rate from 84% to 34%</p>
+<p>A benchmark abstention rate does not measure open-ended chat experience.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e111-chat-impact.py">checks/2026-12-19/e111-chat-impact.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · inside a code editor backed by real test suites, abstaining beats guessing</summary>
+<p>Claim: inside a code editor backed by real test suites, abstaining beats guessing</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>This preference depends on workflow and error costs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e112-abstain-versus-guess.py">checks/2026-12-19/e112-abstain-versus-guess.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Across all four stories sits one shifting boundary</summary>
+<p>Claim: Across all four stories sits one shifting boundary</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial synthesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e113-shifting-boundary.py">checks/2026-12-19/e113-shifting-boundary.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · flagship labs tighten controls over who can push frontier research in the cloud</summary>
+<p>Claim: flagship labs tighten controls over who can push frontier research in the cloud</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).</p>
+<p>One lab’s policy does not establish a trend across flagship labs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e114-labs-tighten-controls.py">checks/2026-12-19/e114-labs-tighten-controls.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · fast mid-tier models and permissive local weights are quietly taking over everyday execution</summary>
+<p>Claim: fast mid-tier models and permissive local weights are quietly taking over everyday execution</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The sources do not provide adoption data to test the asserted trend.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e115-everyday-takeover.py">checks/2026-12-19/e115-everyday-takeover.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Saturday, December 19th</summary>
+<p>Claim: Saturday, December 19th</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The source sentences do not establish the signoff date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e116-signoff-date.py">checks/2026-12-19/e116-signoff-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The snapshots do not establish the next publication date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e117-tomorrow.py">checks/2026-12-19/e117-tomorrow.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · accuracy rose six points to fifty-six percent and stayed below Opus 5.5 and GPT-6.2 Sol</summary>
+<p>Claim: accuracy rose six points to fifty-six percent and stayed below Opus 5.5 and GPT-6.2 Sol</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%).</p>
+<p>The gain is supported; the cited Opus and Sol percentages are hallucination rates, not accuracy rates.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e50-accuracy-peer-ranking.py">checks/2026-12-19/e50-accuracy-peer-ranking.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · commentator Mike Gannotti notes clean harness scores still need testing on messy real repositories</summary>
+<p>Claim: commentator Mike Gannotti notes clean harness scores still need testing on messy real repositories</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e86-messy-repositories.py">checks/2026-12-19/e86-messy-repositories.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Requires provenance for the generation process; the story snapshots cannot establish whether research or tools were used.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e87-weights-only.py">checks/2026-12-19/e87-weights-only.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · critics like Miles Brundage and Nathan Lambert have the stronger case</summary>
+<p>Claim: critics like Miles Brundage and Nathan Lambert have the stronger case</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Miles_Brundage: I would be more sympathetic to the Anthropic policy update if they had better security now or were pausing AI R&amp;amp;D while they improve it.</p>
+<p>Strength of the case is an editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e88-critics-stronger.py">checks/2026-12-19/e88-critics-stronger.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Throttling public models while keeping unrestricted research systems in-house does not halt algorithmic progress</summary>
+<p>Claim: Throttling public models while keeping unrestricted research systems in-house does not halt algorithmic progress</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Our internal research models do not have these limits, for reasons I explain below.</p>
+<p>The source establishes the policy distinction, not its effect on future progress.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e89-progress-continues.py">checks/2026-12-19/e89-progress-continues.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · it mainly concentrates frontier experimentation inside a smaller club and pushes developers straight toward competitors</summary>
+<p>Claim: it mainly concentrates frontier experimentation inside a smaller club and pushes developers straight toward competitors</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Teknium: I officially use @OpenAI&#x27;s astra 6.3 as my primary model now.</p>
+<p>An individual switch does not establish an industry-wide causal effect.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e90-concentration.py">checks/2026-12-19/e90-concentration.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Unilateral product bans without a shared industry pause trade open scientific scrutiny for selective gatekeeping</summary>
+<p>Claim: Unilateral product bans without a shared industry pause trade open scientific scrutiny for selective gatekeeping</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: These steps are voluntary.</p>
+<p>The asserted trade-off is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e91-gatekeeping.py">checks/2026-12-19/e91-gatekeeping.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the goodwill lost from earlier quiet degradations will take far longer to rebuild than any model update</summary>
+<p>Claim: the goodwill lost from earlier quiet degradations will take far longer to rebuild than any model update</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.</p>
+<p>The source does not quantify goodwill or recovery time.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e92-goodwill-recovery.py">checks/2026-12-19/e92-goodwill-recovery.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the cost-and-speed shift matters more than dropping version numbers</summary>
+<p>Claim: the cost-and-speed shift matters more than dropping version numbers</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A spokesperson confirms that just months after reaching the long-awaited v4 release, Gemini is dropping numbering entirely.</p>
+<p>Relative importance is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e93-cost-versus-naming.py">checks/2026-12-19/e93-cost-versus-naming.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the hallucination spike is a genuine warning sign</summary>
+<p>Claim: the hallucination spike is a genuine warning sign</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%).</p>
+<p>Whether that change is a warning sign is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e94-hallucination-warning.py">checks/2026-12-19/e94-hallucination-warning.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Matching flagship scores at roughly a third of Opus&#x27;s task cost turns parallel agent loops from a luxury into routine infrastructure</summary>
+<p>Claim: Matching flagship scores at roughly a third of Opus&#x27;s task cost turns parallel agent loops from a luxury into routine infrastructure</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p>A benchmark cost ratio does not establish adoption or operating economics in production.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e96-parallel-agent-economics.py">checks/2026-12-19/e96-parallel-agent-economics.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · developers using lower effort tiers for speed will pay a heavy verification tax unless they pair Helium with strict retrieval and checks</summary>
+<p>Claim: developers using lower effort tiers for speed will pay a heavy verification tax unless they pair Helium with strict retrieval and checks</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Helium&#x27;s hallucination rate rises further at lower effort levels, to 30% at low and 59% at minimal.</p>
+<p>The benchmark does not measure production verification costs or the proposed mitigations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e98-verification-tax.py">checks/2026-12-19/e98-verification-tax.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · full-duplex video and screen sharing is the right product leap</summary>
+<p>Claim: full-duplex video and screen sharing is the right product leap</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Product judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e99-right-product-leap.py">checks/2026-12-19/e99-right-product-leap.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · drafted check rejected by the screen (imports, I/O or syntax); review by hand</summary>
+<p>Claim: drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/oe4-openai-self-reported.py">checks/2026-12-19/oe4-openai-self-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic blocking Claude from large language model pretraining research</summary>
+<p>Claim: Anthropic blocking Claude from large language model pretraining research</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re expanding safeguards on the use of Claude for AI research. … Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e03-anthropic-block.py">checks/2026-12-19/e03-anthropic-block.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind launching Gemini Helium to match flagship scores at lower cost</summary>
+<p>Claim: Google DeepMind launching Gemini Helium to match flagship scores at lower cost</p>
+<p>Result: PASS</p>
+<p>Source quote: @GoogleDeepMind has released Gemini Helium, its successor to Gemini 4 Hydrogen. … Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p>The match is on the Intelligence Index, not across all benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e04-helium-pitch.py">checks/2026-12-19/e04-helium-pitch.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI shipping GPT-Live-1.2 with full-duplex video and phone screen sharing</summary>
+<p>Claim: OpenAI shipping GPT-Live-1.2 with full-duplex video and phone screen sharing</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re introducing GPT-Live-1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. … You can also share your phone screen with ChatGPT and talk through what&#x27;s currently visible, like a car insurance form you&#x27;re filling out or finding your way around a new app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e05-openai-pitch.py">checks/2026-12-19/e05-openai-pitch.py</a></p>
+</details>
+<details>
+<summary>PASS · Meta releasing Muse Glimmer 1.5 as a thirty-billion-parameter Apache two point zero local coding model</summary>
+<p>Claim: Meta releasing Muse Glimmer 1.5 as a thirty-billion-parameter Apache two point zero local coding model</p>
+<p>Result: PASS</p>
+<p>Source quote: Introducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU … Download the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e06-meta-pitch.py">checks/2026-12-19/e06-meta-pitch.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic co-founder and Responsible Scaling Officer Sam McCandlish</summary>
+<p>Claim: Anthropic co-founder and Responsible Scaling Officer Sam McCandlish</p>
+<p>Result: PASS</p>
+<p>Source quote: By Sam McCandlish, Co-Founder and Responsible Scaling Officer</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e07-mccandlish-role.py">checks/2026-12-19/e07-mccandlish-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Sam McCandlish announced yesterday that starting with its next Opus model, Anthropic will block Claude from assisting with large language model pretraining research</summary>
+<p>Claim: Sam McCandlish announced yesterday that starting with its next Opus model, Anthropic will block Claude from assisting with large language model pretraining research</p>
+<p>Result: PASS</p>
+<p>Source quote: PublishedDec 18, 2026 … By Sam McCandlish, Co-Founder and Responsible Scaling Officer … We&#x27;re expanding safeguards on the use of Claude for AI research. … Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e08-mccandlish-announcement.py">checks/2026-12-19/e08-mccandlish-announcement.py</a></p>
+</details>
+<details>
+<summary>PASS · starting with its next Opus model</summary>
+<p>Claim: starting with its next Opus model</p>
+<p>Result: PASS</p>
+<p>Source quote: Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e09-next-opus.py">checks/2026-12-19/e09-next-opus.py</a></p>
+</details>
+<details>
+<summary>PASS · covering data, tokenizers, architectures, optimizers, and scaling</summary>
+<p>Claim: covering data, tokenizers, architectures, optimizers, and scaling</p>
+<p>Result: PASS</p>
+<p>Source quote: Starting with our next Opus model, we&#x27;ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e10-blocked-topics.py">checks/2026-12-19/e10-blocked-topics.py</a></p>
+</details>
+<details>
+<summary>PASS · since releasing Claude Fable 5.2 in November</summary>
+<p>Claim: since releasing Claude Fable 5.2 in November</p>
+<p>Result: PASS</p>
+<p>Source quote: Since launching Claude Fable 5.2, we&#x27;ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. … For the highest-risk work, we&#x27;ve found that training changes on their own aren&#x27;t enough to sufficiently reduce risk, so we also use blocks as &quot;defense in depth.&quot; I recognize we didn&#x27;t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November-that&#x27;s partly why I&#x27;m writing this post.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e11-november-fable.py">checks/2026-12-19/e11-november-fable.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic also disclosed that since releasing Claude Fable 5.2 in November, it baked training changes into public models to slow gains on pretraining, architectures, and GPU kernels</summary>
+<p>Claim: Anthropic also disclosed that since releasing Claude Fable 5.2 in November, it baked training changes into public models to slow gains on pretraining, architectures, and GPU kernels</p>
+<p>Result: PASS</p>
+<p>Source quote: Since launching Claude Fable 5.2, we&#x27;ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. … We&#x27;re also limiting how much each new model improves at developing pretraining methods, AI architectures, and kernels. … In areas like kernels, using training changes instead of blocks allows us to support more adjacent work, such as GPU code for video games. … For the highest-risk work, we&#x27;ve found that training changes on their own aren&#x27;t enough to sufficiently reduce risk, so we also use blocks as &quot;defense in depth.&quot; I recognize we didn&#x27;t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November-that&#x27;s partly why I&#x27;m writing this post.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e12-training-changes.py">checks/2026-12-19/e12-training-changes.py</a></p>
+</details>
+<details>
+<summary>PASS · general coding and non-language-model machine learning remain allowed</summary>
+<p>Claim: general coding and non-language-model machine learning remain allowed</p>
+<p>Result: PASS</p>
+<p>Source quote: Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren&#x27;t targeted.</p>
+<p>These uses are not targeted; the source separately warns of false positives.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e15-allowed-work.py">checks/2026-12-19/e15-allowed-work.py</a></p>
+</details>
+<details>
+<summary>PASS · risking unchecked dangerous models, runaway recursive loops, and faster catch-up by China</summary>
+<p>Claim: risking unchecked dangerous models, runaway recursive loops, and faster catch-up by China</p>
+<p>Result: PASS</p>
+<p>Source quote: I don&#x27;t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can&#x27;t control. … Each compute multiplier leads to more capable models, which can themselves help find more multipliers. … If this loop continues, it could soon become possible for models to build themselves without human intervention-without humans understanding what is happening. … I also don&#x27;t want Claude to help authoritarian governments such as China&#x27;s close the gap with democracies.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e18-risk-list.py">checks/2026-12-19/e18-risk-list.py</a></p>
+</details>
+<details>
+<summary>PASS · He admitted an invisible June safeguard was wrong</summary>
+<p>Claim: He admitted an invisible June safeguard was wrong</p>
+<p>Result: PASS</p>
+<p>Source quote: Some people suspect otherwise, and that&#x27;s partly our fault: in June, we launched a safeguard that weakened Claude&#x27;s responses without telling users when it affected their requests. … We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e19-june-admission.py">checks/2026-12-19/e19-june-admission.py</a></p>
+</details>
+<details>
+<summary>PASS · fourteen-day internal waiting test</summary>
+<p>Claim: fourteen-day internal waiting test</p>
+<p>Result: PASS</p>
+<p>Source quote: We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we&#x27;re testing a 14-day waiting period before we use new frontier models on capabilities research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e23-fourteen-day-test.py">checks/2026-12-19/e23-fourteen-day-test.py</a></p>
+</details>
+<details>
+<summary>PASS · On X, Nous Research co-founder Teknium switched to OpenAI&#x27;s GPT-6.3 Astra</summary>
+<p>Claim: On X, Nous Research co-founder Teknium switched to OpenAI&#x27;s GPT-6.3 Astra</p>
+<p>Result: PASS</p>
+<p>Source quote: @Teknium: I officially use @OpenAI&#x27;s astra 6.3 as my primary model now. … After at least a year of Claude being my one and only, OpenAI has finally made a model that I feel works the way I need it to, has the quality I want it to, and while none of these labs are awesome, seem to be way better especially as of late, than Anthropic. … AFFILIATION NOTE (scan): External open-source AI developer (Nous Research co-founder); personal workflow decision.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e24-teknium-switch.py">checks/2026-12-19/e24-teknium-switch.py</a></p>
+</details>
+<details>
+<summary>PASS · Miles Brundage questioned keeping top multipliers in-house without an internal pause</summary>
+<p>Claim: Miles Brundage questioned keeping top multipliers in-house without an internal pause</p>
+<p>Result: PASS</p>
+<p>Source quote: @Miles_Brundage: I would be more sympathetic to the Anthropic policy update if they had better security now or were pausing AI R&amp;amp;D while they improve it. … Not doing so means that the flow of top-Claude-generated compute multipliers only goes to Ant itself and states who steal them, but not others</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e25-brundage-pause.py">checks/2026-12-19/e25-brundage-pause.py</a></p>
+</details>
+<details>
+<summary>PASS · Ramez Naam warned of a winner-take-all monopoly</summary>
+<p>Claim: Ramez Naam warned of a winner-take-all monopoly</p>
+<p>Result: PASS</p>
+<p>Source quote: It&#x27;s also consistent with their aspiration to a winner-take-all AI world, with Anthropic as the winner. … I find that world more concerning from a safety perspective than one of democratized AI capabilities. https://t.co/LwzYxtseEC</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e26-naam-monopoly.py">checks/2026-12-19/e26-naam-monopoly.py</a></p>
+</details>
+<details>
+<summary>PASS · Nathan Lambert called the China framing short-sighted</summary>
+<p>Claim: Nathan Lambert called the China framing short-sighted</p>
+<p>Result: PASS</p>
+<p>Source quote: @natolambert: Fuck this shit, I understand why they may think this, but to do it so early in the development of LLMs, especially with China as the boogeyman, feels so short sighted and driven by a narrow culture internally.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e27-lambert-china.py">checks/2026-12-19/e27-lambert-china.py</a></p>
+</details>
+<details>
+<summary>PASS · jumperz urged canceling Claude, accusing Anthropic of building on collective knowledge and shredding millions of books before gating research</summary>
+<p>Claim: jumperz urged canceling Claude, accusing Anthropic of building on collective knowledge and shredding millions of books before gating research</p>
+<p>Result: PASS</p>
+<p>Source quote: @jumperz: cancel Claude. … these guys built their business on humanity&#x27;s collective knowledge, shredded millions of books in the process, and now want to decide who gets to advance AI and who doesn&#x27;t..</p>
+<p>Verifies the attribution, not the allegation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e28-jumperz-accusation.py">checks/2026-12-19/e28-jumperz-accusation.py</a></p>
+</details>
+<details>
+<summary>PASS · shredding millions of books before gating research</summary>
+<p>Claim: shredding millions of books before gating research</p>
+<p>Result: PASS</p>
+<p>Source quote: these guys built their business on humanity&#x27;s collective knowledge, shredded millions of books in the process, and now want to decide who gets to advance AI and who doesn&#x27;t..</p>
+<p>Millions is the attributed allegation, not an independently verified count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e29-books-allegation.py">checks/2026-12-19/e29-books-allegation.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind launched Gemini Helium</summary>
+<p>Claim: Google DeepMind launched Gemini Helium</p>
+<p>Result: PASS</p>
+<p>Source quote: @GoogleDeepMind: We&#x27;re dropping Gemini Helium.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e30-helium-launch.py">checks/2026-12-19/e30-helium-launch.py</a></p>
+</details>
+<details>
+<summary>PASS · replacing month-old Gemini 4 Hydrogen</summary>
+<p>Claim: replacing month-old Gemini 4 Hydrogen</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini Helium is Google&#x27;s new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company&#x27;s AI ecosystem.</p>
+<p>Replacement is a rollout, not immediate removal from every surface.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e31-hydrogen-replacement.py">checks/2026-12-19/e31-hydrogen-replacement.py</a></p>
+</details>
+<details>
+<summary>PASS · month-old Gemini 4 Hydrogen</summary>
+<p>Claim: month-old Gemini 4 Hydrogen</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini Helium is Google&#x27;s new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company&#x27;s AI ecosystem.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e32-hydrogen-age.py">checks/2026-12-19/e32-hydrogen-age.py</a></p>
+</details>
+<details>
+<summary>PASS · dropping version numbers</summary>
+<p>Claim: dropping version numbers</p>
+<p>Result: PASS</p>
+<p>Source quote: A spokesperson confirms that just months after reaching the long-awaited v4 release, Gemini is dropping numbering entirely.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e33-version-numbering.py">checks/2026-12-19/e33-version-numbering.py</a></p>
+</details>
+<details>
+<summary>PASS · Priced unchanged at one dollar fifty cents input and seven dollars fifty cents output per million tokens</summary>
+<p>Claim: Priced unchanged at one dollar fifty cents input and seven dollars fifty cents output per million tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini Helium will keep the same API rate as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e34-unchanged-prices.py">checks/2026-12-19/e34-unchanged-prices.py</a></p>
+</details>
+<details>
+<summary>PASS · one dollar fifty cents input and seven dollars fifty cents output per million tokens</summary>
+<p>Claim: one dollar fifty cents input and seven dollars fifty cents output per million tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e35-token-prices.py">checks/2026-12-19/e35-token-prices.py</a></p>
+</details>
+<details>
+<summary>PASS · one-million-token context window</summary>
+<p>Claim: one-million-token context window</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e36-helium-context.py">checks/2026-12-19/e36-helium-context.py</a></p>
+</details>
+<details>
+<summary>PASS · On Artificial Analysis Intelligence Index five point one, Helium at extra high scores fifty-five</summary>
+<p>Claim: On Artificial Analysis Intelligence Index five point one, Helium at extra high scores fifty-five</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e38-helium-index-score.py">checks/2026-12-19/e38-helium-index-score.py</a></p>
+</details>
+<details>
+<summary>PASS · beating Hydrogen by five and GPT-6.2 Sol by one</summary>
+<p>Claim: beating Hydrogen by five and GPT-6.2 Sol by one</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e39-helium-score-gaps.py">checks/2026-12-19/e39-helium-score-gaps.py</a></p>
+</details>
+<details>
+<summary>PASS · tying Claude Opus 5.5 at roughly thirty-two percent of Opus&#x27;s task cost</summary>
+<p>Claim: tying Claude Opus 5.5 at roughly thirty-two percent of Opus&#x27;s task cost</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e40-opus-tie-cost.py">checks/2026-12-19/e40-opus-tie-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · default high matches Hydrogen&#x27;s top score using over forty percent fewer output tokens</summary>
+<p>Claim: default high matches Hydrogen&#x27;s top score using over forty percent fewer output tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: At its default high effort, Helium scores 50, matching Hydrogen (xhigh, 50) at ~37% lower Cost per Task ($2.28 vs $3.61)</p>
+<p>At its default thinking setting, it matches Hydrogen&#x27;s top intelligence score while using over 40% fewer output tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e41-default-output-saving.py">checks/2026-12-19/e41-default-output-saving.py</a></p>
+</details>
+<details>
+<summary>PASS · Arena puts Helium at twelve hundred eighty-four</summary>
+<p>Claim: Arena puts Helium at twelve hundred eighty-four</p>
+<p>Result: PASS</p>
+<p>Source quote: @arena: Exciting news: Gemini 4 Helium (xHigh) by @GoogleDeepMind just landed in the Agent Arena Index with 1284 pts, +19 pts above the similar-sized Gemini 4 Hydrogen (xHigh), for 17% less cost and 43% faster speed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e42-arena-score.py">checks/2026-12-19/e42-arena-score.py</a></p>
+</details>
+<details>
+<summary>PASS · SemiAnalysis estimates Google&#x27;s two-hundred-dollar Ultra plan offers usage limits worth seventy-two billion Helium tokens monthly</summary>
+<p>Claim: SemiAnalysis estimates Google&#x27;s two-hundred-dollar Ultra plan offers usage limits worth seventy-two billion Helium tokens monthly</p>
+<p>Result: PASS</p>
+<p>Source quote: @SemiAnalysis_: Google AI Ultra&#x27;s usage limit is worth $10,416 a month of Gemini Helium at API prices, 52x the $200 price. … But Helium is far cheaper per token, so the same $200 buys about 72 billion tokens a month, vs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e44-ultra-estimate.py">checks/2026-12-19/e44-ultra-estimate.py</a></p>
+</details>
+<details>
+<summary>PASS · Google&#x27;s two-hundred-dollar Ultra plan</summary>
+<p>Claim: Google&#x27;s two-hundred-dollar Ultra plan</p>
+<p>Result: PASS</p>
+<p>Source quote: @SemiAnalysis_: Google AI Ultra&#x27;s usage limit is worth $10,416 a month of Gemini Helium at API prices, 52x the $200 price.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e45-ultra-price.py">checks/2026-12-19/e45-ultra-price.py</a></p>
+</details>
+<details>
+<summary>PASS · usage limits worth seventy-two billion Helium tokens monthly</summary>
+<p>Claim: usage limits worth seventy-two billion Helium tokens monthly</p>
+<p>Result: PASS</p>
+<p>Source quote: But Helium is far cheaper per token, so the same $200 buys about 72 billion tokens a month, vs.</p>
+<p>Approximate API-equivalent estimate, not a literal token allotment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e46-ultra-tokens.py">checks/2026-12-19/e46-ultra-tokens.py</a></p>
+</details>
+<details>
+<summary>PASS · Ethan Mollick praised a one-shot video test building a Piranesi City Builder app</summary>
+<p>Claim: Ethan Mollick praised a one-shot video test building a Piranesi City Builder app</p>
+<p>Result: PASS</p>
+<p>Source quote: @emollick: In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. … I pointed it at a video I made months ago of a fake &quot;Piranesi City Builder&quot; and it one-shotted it into reality.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e47-mollick-demo.py">checks/2026-12-19/e47-mollick-demo.py</a></p>
+</details>
+<details>
+<summary>PASS · Artificial Analysis flagged hallucinations jumping from eight percent on Hydrogen to eighteen percent at extra high and fifty-nine percent at minimal</summary>
+<p>Claim: Artificial Analysis flagged hallucinations jumping from eight percent on Hydrogen to eighteen percent at extra high and fifty-nine percent at minimal</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. … Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%). … Helium&#x27;s hallucination rate rises further at lower effort levels, to 30% at low and 59% at minimal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e48-aa-hallucination-attribution.py">checks/2026-12-19/e48-aa-hallucination-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · hallucinations jumping from eight percent on Hydrogen to eighteen percent at extra high and fifty-nine percent at minimal</summary>
+<p>Claim: hallucinations jumping from eight percent on Hydrogen to eighteen percent at extra high and fifty-nine percent at minimal</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. … Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%). … Helium&#x27;s hallucination rate rises further at lower effort levels, to 30% at low and 59% at minimal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e49-hallucination-tiers.py">checks/2026-12-19/e49-hallucination-tiers.py</a></p>
+</details>
+<details>
+<summary>PASS · Ars Technica&#x27;s Ryan Whitwam questioned dropping version numbers after the troubled three point five Pro rollout</summary>
+<p>Claim: Ars Technica&#x27;s Ryan Whitwam questioned dropping version numbers after the troubled three point five Pro rollout</p>
+<p>Result: PASS</p>
+<p>Source quote: Ryan Whitwam … A spokesperson confirms that just months after reaching the long-awaited v4 release, Gemini is dropping numbering entirely. … It&#x27;s an interesting pitch, but it seems more likely that Google just doesn&#x27;t want to repeat the embarrassment of the botched 3.5 Pro launch.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e51-whitwam-naming.py">checks/2026-12-19/e51-whitwam-naming.py</a></p>
+</details>
+<details>
+<summary>PASS · several security claims are company-reported</summary>
+<p>Claim: several security claims are company-reported</p>
+<p>Result: PASS</p>
+<p>Source quote: Respecting limits without taking shortcuts: In internal evaluations, Helium tried to work around restrictions on impossible tasks half as often as Hydrogen, took coding shortcuts on 1.2% of tasks (vs. … In our internal coding deployments, Helium&#x27;s per-call confirmed-alert rate was comparable to Gemini Hydrogen and Gemini Neon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e52-security-reporting.py">checks/2026-12-19/e52-security-reporting.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI released GPT-Live-1.2</summary>
+<p>Claim: OpenAI released GPT-Live-1.2</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re introducing GPT-Live-1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e53-openai-launch.py">checks/2026-12-19/e53-openai-launch.py</a></p>
+</details>
+<details>
+<summary>PASS · extending full-duplex voice to live video and mobile screen sharing on iOS and Android</summary>
+<p>Claim: extending full-duplex voice to live video and mobile screen sharing on iOS and Android</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-Live-1.2 extends this architecture to live video - enabling the model to listen, speak, and see all at once. … During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. … GPT-Live-1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e54-mobile-duplex.py">checks/2026-12-19/e54-mobile-duplex.py</a></p>
+</details>
+<details>
+<summary>PASS · ChatGPT listens, speaks, and sees simultaneously</summary>
+<p>Claim: ChatGPT listens, speaks, and sees simultaneously</p>
+<p>Result: PASS</p>
+<p>Source quote: Full-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e55-simultaneous-modalities.py">checks/2026-12-19/e55-simultaneous-modalities.py</a></p>
+</details>
+<details>
+<summary>PASS · Replacing the retired Advanced Voice mode</summary>
+<p>Claim: Replacing the retired Advanced Voice mode</p>
+<p>Result: PASS</p>
+<p>Source quote: These features are no longer powered by Advanced Voice, which we retired earlier this month.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e56-advanced-voice.py">checks/2026-12-19/e56-advanced-voice.py</a></p>
+</details>
+<details>
+<summary>PASS · GPT-Live-1.2 Quip serves Free and Go users</summary>
+<p>Claim: GPT-Live-1.2 Quip serves Free and Go users</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-Live-1.2 Quip is the default voice model for Free and Go users in ChatGPT.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e58-quip-tiers.py">checks/2026-12-19/e58-quip-tiers.py</a></p>
+</details>
+<details>
+<summary>PASS · fifteen new ChatGPT voices</summary>
+<p>Claim: fifteen new ChatGPT voices</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e59-chatgpt-voices.py">checks/2026-12-19/e59-chatgpt-voices.py</a></p>
+</details>
+<details>
+<summary>PASS · ten API voices</summary>
+<p>Claim: ten API voices</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English-bringing the total number of API voices you can choose to 40.</p>
+<p>Ten new API voices.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e60-api-voices.py">checks/2026-12-19/e60-api-voices.py</a></p>
+</details>
+<details>
+<summary>PASS · a speech eagerness parameter</summary>
+<p>Claim: a speech eagerness parameter</p>
+<p>Result: PASS</p>
+<p>Source quote: For more control over the pace of conversation, developers can also adjust how quickly the model responds with the new speech_eagerness parameter.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e61-speech-eagerness.py">checks/2026-12-19/e61-speech-eagerness.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI highlights tests with Fin Voice, HubSpot, Sable, noon E-Commerce, and Be My Eyes</summary>
+<p>Claim: OpenAI highlights tests with Fin Voice, HubSpot, Sable, noon E-Commerce, and Be My Eyes</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;GPT-Live-1.2 has made Fin Voice noticeably more reliable. … In our tests, it reduced hallucinations in voice generation by an order of magnitude and improved answer reliability by about 20% compared to GPT-Live-1.1.&quot;-Alihan Zihna, Staff Machine Learning Scientist, Fin … In our tests, GPT-Live-1.2 successfully delegated 79 of 80 spoken requests to Breeze for action in the CRM.&quot;-Mehmet Aydar, Software Engineer, HubSpot … In our early tests, Aidan got that timing right 94% of the time, a significant leap from what we saw with GPT-Live-1.1.&quot;-Bridget Ma, Member of Technical Staff, Sable … In our tests, GPT-Live-1.2 was faster, handled interruptions and corrections cleanly, and was noticeably more accurate with Arabic numbers across dialects, so customers get exactly what they asked for.&quot;-Maneeha Ejaz, Lead PM - Applied AI, noon E-Commerce … Be My Eyes is an app that connects people who are blind or have low vision with sighted volunteers and AI-powered visual assistance. … They have been testing GPT-Live-1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence.</p>
+<p>The launch post highlights partner testing; this does not establish independent audits.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e62-partner-tests.py">checks/2026-12-19/e62-partner-tests.py</a></p>
+</details>
+<details>
+<summary>PASS · claims wins or ties on four of five video benchmarks and four of five voice benchmarks</summary>
+<p>Claim: claims wins or ties on four of five video benchmarks and four of five voice benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-Live-1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks. … GPT-Live-1.2 also scored higher than every other model on 4 out of 5 voice benchmarks.</p>
+<p>The voice result is four outright wins, which satisfy wins or ties.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e63-benchmark-attribution.py">checks/2026-12-19/e63-benchmark-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · wins or ties on four of five video benchmarks and four of five voice benchmarks</summary>
+<p>Claim: wins or ties on four of five video benchmarks and four of five voice benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: GPT-Live-1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks. … GPT-Live-1.2 also scored higher than every other model on 4 out of 5 voice benchmarks.</p>
+<p>The comparison is against evaluated models, with four outright voice wins.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e64-benchmark-counts.py">checks/2026-12-19/e64-benchmark-counts.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI&#x27;s limitations warn live video can miss quick movements, misread small text, or claim skipped steps finished</summary>
+<p>Claim: OpenAI&#x27;s limitations warn live video can miss quick movements, misread small text, or claim skipped steps finished</p>
+<p>Result: PASS</p>
+<p>Source quote: While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e65-openai-limitations.py">checks/2026-12-19/e65-openai-limitations.py</a></p>
+</details>
+<details>
+<summary>PASS · live video can miss quick movements, misread small text, or claim skipped steps finished</summary>
+<p>Claim: live video can miss quick movements, misread small text, or claim skipped steps finished</p>
+<p>Result: PASS</p>
+<p>Source quote: While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e66-live-video-errors.py">checks/2026-12-19/e66-live-video-errors.py</a></p>
+</details>
+<details>
+<summary>PASS · its evaluation notes show OpenAI ran Gemini Live Duplex 1 itself and filled voice gaps internally rather than using independent audits</summary>
+<p>Claim: its evaluation notes show OpenAI ran Gemini Live Duplex 1 itself and filled voice gaps internally rather than using independent audits</p>
+<p>Result: PASS</p>
+<p>Source quote: We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level. … We ran additional evaluations to fill gaps. … An asterisk (*) marks our runs on non-OpenAI models.</p>
+<p>Applies to the runs named, not all competitor results; published scores were also used.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e67-self-run-evals.py">checks/2026-12-19/e67-self-run-evals.py</a></p>
+</details>
+<details>
+<summary>PASS · Meta released Muse Glimmer 1.5</summary>
+<p>Claim: Meta released Muse Glimmer 1.5</p>
+<p>Result: PASS</p>
+<p>Source quote: @AIatMeta&#x27;s Muse Glimmer 1.5 is a 30B open weights model released under Apache 2.0</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e68-meta-launch.py">checks/2026-12-19/e68-meta-launch.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-billion-parameter dense multimodal model</summary>
+<p>Claim: thirty-billion-parameter dense multimodal model</p>
+<p>Result: PASS</p>
+<p>Source quote: Introducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e69-meta-model-size.py">checks/2026-12-19/e69-meta-model-size.py</a></p>
+</details>
+<details>
+<summary>PASS · under Apache two point zero</summary>
+<p>Claim: under Apache two point zero</p>
+<p>Result: PASS</p>
+<p>Source quote: Download the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e70-apache-license.py">checks/2026-12-19/e70-apache-license.py</a></p>
+</details>
+<details>
+<summary>PASS · day-one support in llama.cpp, vLLM, SGLang, and ExecuTorch</summary>
+<p>Claim: day-one support in llama.cpp, vLLM, SGLang, and ExecuTorch</p>
+<p>Result: PASS</p>
+<p>Source quote: In Meta&#x27;s Muse Glimmer 1.5 release post yesterday, the company confirmed open weights on Hugging Face and dev.meta.ai alongside an open-source runtime called muse-inference on GitHub, with day-one support for llama.cpp, ExecuTorch, vLLM, and SGLang.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e71-day-one-runtimes.py">checks/2026-12-19/e71-day-one-runtimes.py</a></p>
+</details>
+<details>
+<summary>PASS · Using four-bit cache quantization, Mike Gannotti writes that weights plus a one-million-token context fit in roughly twenty-two point one gibibytes</summary>
+<p>Claim: Using four-bit cache quantization, Mike Gannotti writes that weights plus a one-million-token context fit in roughly twenty-two point one gibibytes</p>
+<p>Result: PASS</p>
+<p>Source quote: Using 4-bit KV-cache quantization, Meta&#x27;s INT4 checkpoint fits weights plus a full one-million-token context window in roughly 22.1 GiB, while the Blackwell-targeted NVFP4 checkpoint comes in around 21.8 GiB with a self-reported 1.3 percent average accuracy drop across 16 benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e72-gannotti-memory.py">checks/2026-12-19/e72-gannotti-memory.py</a></p>
+</details>
+<details>
+<summary>PASS · four-bit cache quantization</summary>
+<p>Claim: four-bit cache quantization</p>
+<p>Result: PASS</p>
+<p>Source quote: Using 4-bit KV-cache quantization, Meta&#x27;s INT4 checkpoint fits weights plus a full one-million-token context window in roughly 22.1 GiB, while the Blackwell-targeted NVFP4 checkpoint comes in around 21.8 GiB with a self-reported 1.3 percent average accuracy drop across 16 benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e73-cache-bits.py">checks/2026-12-19/e73-cache-bits.py</a></p>
+</details>
+<details>
+<summary>PASS · weights plus a one-million-token context fit in roughly twenty-two point one gibibytes</summary>
+<p>Claim: weights plus a one-million-token context fit in roughly twenty-two point one gibibytes</p>
+<p>Result: PASS</p>
+<p>Source quote: Using 4-bit KV-cache quantization, Meta&#x27;s INT4 checkpoint fits weights plus a full one-million-token context window in roughly 22.1 GiB, while the Blackwell-targeted NVFP4 checkpoint comes in around 21.8 GiB with a self-reported 1.3 percent average accuracy drop across 16 benchmarks.</p>
+<p>This is the checkpoint footprint with 4-bit KV-cache quantization, not the entire deployment memory requirement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e74-memory-footprint.py">checks/2026-12-19/e74-memory-footprint.py</a></p>
+</details>
+<details>
+<summary>PASS · Meta reports speeds of two hundred fifty-eight point six tokens per second on an RTX 5090 and fifty-five point six on an Apple M5 Max</summary>
+<p>Claim: Meta reports speeds of two hundred fifty-eight point six tokens per second on an RTX 5090 and fifty-five point six on an Apple M5 Max</p>
+<p>Result: PASS</p>
+<p>Source quote: Paired with bundled DFlash-2 speculative-decoding drafters, Meta reports batch-1 decode speeds of 258.6 tokens per second on an RTX 5090 in NVFP4 and 55.6 tokens per second on an Apple M5 Max at 128-token prompts, holding 45.8 tokens per second even out at 128K context.</p>
+<p>Vendor measurements relayed by Gannotti, using speculative decoding.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e75-meta-speed-attribution.py">checks/2026-12-19/e75-meta-speed-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · two hundred fifty-eight point six tokens per second on an RTX 5090 and fifty-five point six on an Apple M5 Max</summary>
+<p>Claim: two hundred fifty-eight point six tokens per second on an RTX 5090 and fifty-five point six on an Apple M5 Max</p>
+<p>Result: PASS</p>
+<p>Source quote: Paired with bundled DFlash-2 speculative-decoding drafters, Meta reports batch-1 decode speeds of 258.6 tokens per second on an RTX 5090 in NVFP4 and 55.6 tokens per second on an Apple M5 Max at 128-token prompts, holding 45.8 tokens per second even out at 128K context.</p>
+<p>Batch-1 decode results with speculative decoding, not unconditional speeds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e76-decode-speeds.py">checks/2026-12-19/e76-decode-speeds.py</a></p>
+</details>
+<details>
+<summary>PASS · Artificial Analysis scores it thirty-one on Intelligence Index five point one</summary>
+<p>Claim: Artificial Analysis scores it thirty-one on Intelligence Index five point one</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Meta&#x27;s Muse Glimmer 1.5 scores 31 on the Artificial Analysis Intelligence Index v5.1, the highest of any open weights model under 50B parameters and ahead of some models more than 30 times its size</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e77-meta-aa-attribution.py">checks/2026-12-19/e77-meta-aa-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-one on Intelligence Index five point one</summary>
+<p>Claim: thirty-one on Intelligence Index five point one</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Meta&#x27;s Muse Glimmer 1.5 scores 31 on the Artificial Analysis Intelligence Index v5.1, the highest of any open weights model under 50B parameters and ahead of some models more than 30 times its size</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e78-meta-index-score.py">checks/2026-12-19/e78-meta-index-score.py</a></p>
+</details>
+<details>
+<summary>PASS · leading open-weights models under fifty billion parameters</summary>
+<p>Claim: leading open-weights models under fifty billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Meta&#x27;s Muse Glimmer 1.5 scores 31 on the Artificial Analysis Intelligence Index v5.1, the highest of any open weights model under 50B parameters and ahead of some models more than 30 times its size</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e79-under-fifty-leader.py">checks/2026-12-19/e79-under-fifty-leader.py</a></p>
+</details>
+<details>
+<summary>PASS · topping trillion-parameter MiMo-V2.6-Pro and Mistral Large 4</summary>
+<p>Claim: topping trillion-parameter MiMo-V2.6-Pro and Mistral Large 4</p>
+<p>Result: PASS</p>
+<p>Source quote: At 30B, it is ahead of MiMo-V2.6-Pro (27, 1.02T) and Mistral Large 4 (24, 1.05T), and 4 points behind Amazon Ergo (35, 1.1T)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e80-trillion-models.py">checks/2026-12-19/e80-trillion-models.py</a></p>
+</details>
+<details>
+<summary>PASS · Artificial Analysis flags weak factual knowledge</summary>
+<p>Claim: Artificial Analysis flags weak factual knowledge</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Knowledge is the main weakness, though it hallucinates far less than Muse Glimmer. … Its AA-Omniscience accuracy falls from 28% to 21%, among the lowest of the models we compared.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e81-knowledge-weakness.py">checks/2026-12-19/e81-knowledge-weakness.py</a></p>
+</details>
+<details>
+<summary>PASS · AA-Omniscience accuracy falling from twenty-eight to twenty-one percent</summary>
+<p>Claim: AA-Omniscience accuracy falling from twenty-eight to twenty-one percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Its AA-Omniscience accuracy falls from 28% to 21%, among the lowest of the models we compared.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e82-omniscience-accuracy.py">checks/2026-12-19/e82-omniscience-accuracy.py</a></p>
+</details>
+<details>
+<summary>PASS · it declines fifty-one percent of questions</summary>
+<p>Claim: it declines fifty-one percent of questions</p>
+<p>Result: PASS</p>
+<p>Source quote: It declines to answer 51% of questions, up from 5% for Muse Glimmer, which cuts its hallucination rate from 84% to 34%</p>
+<p>This rate is for AA-Omniscience.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e83-decline-rate.py">checks/2026-12-19/e83-decline-rate.py</a></p>
+</details>
+<details>
+<summary>PASS · cut hallucinations from eighty-four to thirty-four percent</summary>
+<p>Claim: cut hallucinations from eighty-four to thirty-four percent</p>
+<p>Result: PASS</p>
+<p>Source quote: It declines to answer 51% of questions, up from 5% for Muse Glimmer, which cuts its hallucination rate from 84% to 34%</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e84-meta-hallucinations.py">checks/2026-12-19/e84-meta-hallucinations.py</a></p>
+</details>
+<details>
+<summary>PASS · Meta offers no hosted API at launch</summary>
+<p>Claim: Meta offers no hosted API at launch</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Pricing: Meta is not serving the model on its API at launch, so pricing depends on third-party providers</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e85-no-meta-api.py">checks/2026-12-19/e85-no-meta-api.py</a></p>
+</details>
+<details>
+<summary>PASS · Matching flagship scores at roughly a third of Opus&#x27;s task cost</summary>
+<p>Claim: Matching flagship scores at roughly a third of Opus&#x27;s task cost</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p>Supports the match on this index, not a blanket match across benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e95-flagship-third-cost.py">checks/2026-12-19/e95-flagship-third-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · more than doubling hallucinations from Hydrogen</summary>
+<p>Claim: more than doubling hallucinations from Hydrogen</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. … Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/e97-more-than-double.py">checks/2026-12-19/e97-more-than-double.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Company-reported policy and training announcement by Anthropic co-founder and RSO Sam McCandlish.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/oe1-anthropic-company-report.py">checks/2026-12-19/oe1-anthropic-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Ars Technica): Independent technology reporting on Google&#x27;s launch claims and naming shift.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/oe3-ars-distinction.py">checks/2026-12-19/oe3-ars-distinction.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Meta AI): Vendor model page from Meta AI; benchmark figures and deployment claims are company-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/oe5-meta-vendor-metrics.py">checks/2026-12-19/oe5-meta-vendor-metrics.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · already limits public gains near Opus 5.5</summary>
+<p>Claim: already limits public gains near Opus 5.5</p>
+<p>Result: FAIL</p>
+<p>Source quote: Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.</p>
+<p>Training changes are already in place, but the Opus comparison is a design goal, not a demonstrated result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t03-public-gains.py">checks/2026-12-19/t03-public-gains.py</a></p>
+</details>
+<details open>
+<summary>FAIL · near Opus 5.5</summary>
+<p>Claim: near Opus 5.5</p>
+<p>Result: FAIL</p>
+<p>Source quote: Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.</p>
+<p>The source describes a goal for targeted capabilities, not demonstrated proximity.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t04-opus-reference.py">checks/2026-12-19/t04-opus-reference.py</a></p>
+</details>
+<details open>
+<summary>FAIL · a six-week pretraining delay</summary>
+<p>Claim: a six-week pretraining delay</p>
+<p>Result: FAIL</p>
+<p>Source quote: We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we&#x27;re testing a 14-day waiting period before we use new frontier models on capabilities research.</p>
+<p>The claim drops at least.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t06-delay-lower-bound.py">checks/2026-12-19/t06-delay-lower-bound.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Anthropic): Company-reported policy and training announcement by Anthropic co-founder and RSO Sam McCandlish.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/ot1-anthropic-company-report.py">checks/2026-12-19/ot1-anthropic-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Google AI Blog): Vendor launch blog from Google DeepMind; internal coding and efficiency metrics are company-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/ot2-helium-vendor-boundary.py">checks/2026-12-19/ot2-helium-vendor-boundary.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic announced it will block large language model pretraining research starting with its next Opus model</summary>
+<p>Claim: Anthropic announced it will block large language model pretraining research starting with its next Opus model</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;re expanding safeguards on the use of Claude for AI research. … Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t01-anthropic-next-opus.py">checks/2026-12-19/t01-anthropic-next-opus.py</a></p>
+</details>
+<details>
+<summary>PASS · starting with its next Opus model</summary>
+<p>Claim: starting with its next Opus model</p>
+<p>Result: PASS</p>
+<p>Source quote: Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t02-opus-start.py">checks/2026-12-19/t02-opus-start.py</a></p>
+</details>
+<details>
+<summary>PASS · keeping internal research models unrestricted</summary>
+<p>Claim: keeping internal research models unrestricted</p>
+<p>Result: PASS</p>
+<p>Source quote: Our internal research models do not have these limits, for reasons I explain below.</p>
+<p>Unrestricted with respect to the limits described, not an assertion that no internal safeguards exist.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t05-internal-exemption.py">checks/2026-12-19/t05-internal-exemption.py</a></p>
+</details>
+<details>
+<summary>PASS · drawing developer pushback</summary>
+<p>Claim: drawing developer pushback</p>
+<p>Result: PASS</p>
+<p>Source quote: @jumperz: cancel Claude. … they&#x27;ve admitted to nerfing responses and are now deliberately limiting AI research capabilities … AFFILIATION NOTE (scan): External X developer commentator; polemical reaction quoting @Sam_McCandlish.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t07-developer-pushback.py">checks/2026-12-19/t07-developer-pushback.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind launched Gemini Helium</summary>
+<p>Claim: Google DeepMind launched Gemini Helium</p>
+<p>Result: PASS</p>
+<p>Source quote: @GoogleDeepMind: We&#x27;re dropping Gemini Helium.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t08-helium-release.py">checks/2026-12-19/t08-helium-release.py</a></p>
+</details>
+<details>
+<summary>PASS · tie Claude Opus 5.5 at 55 on Artificial Analysis Intelligence Index 5.1</summary>
+<p>Claim: tie Claude Opus 5.5 at 55 on Artificial Analysis Intelligence Index 5.1</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t09-opus-tie.py">checks/2026-12-19/t09-opus-tie.py</a></p>
+</details>
+<details>
+<summary>PASS · 55 on Artificial Analysis Intelligence Index 5.1</summary>
+<p>Claim: 55 on Artificial Analysis Intelligence Index 5.1</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t10-helium-score.py">checks/2026-12-19/t10-helium-score.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly 32 percent of Opus&#x27;s task cost</summary>
+<p>Claim: roughly 32 percent of Opus&#x27;s task cost</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t11-cost-ratio.py">checks/2026-12-19/t11-cost-ratio.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly 32 percent</summary>
+<p>Claim: roughly 32 percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task ($3.80 vs $11.99).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t12-cost-percent.py">checks/2026-12-19/t12-cost-percent.py</a></p>
+</details>
+<details>
+<summary>PASS · Artificial Analysis flagged extra-high hallucinations rising from 8 to 18 percent</summary>
+<p>Claim: Artificial Analysis flagged extra-high hallucinations rising from 8 to 18 percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. … Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%).</p>
+<p>The baseline is Hydrogen, not an earlier Helium measurement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t13-aa-hallucination-change.py">checks/2026-12-19/t13-aa-hallucination-change.py</a></p>
+</details>
+<details>
+<summary>PASS · extra-high hallucinations</summary>
+<p>Claim: extra-high hallucinations</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. … Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t14-xhigh-hallucinations.py">checks/2026-12-19/t14-xhigh-hallucinations.py</a></p>
+</details>
+<details>
+<summary>PASS · rising from 8 to 18 percent</summary>
+<p>Claim: rising from 8 to 18 percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. … Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t15-eight-to-eighteen.py">checks/2026-12-19/t15-eight-to-eighteen.py</a></p>
+</details>
+<details>
+<summary>PASS · several security claims remain company-reported</summary>
+<p>Claim: several security claims remain company-reported</p>
+<p>Result: PASS</p>
+<p>Source quote: Respecting limits without taking shortcuts: In internal evaluations, Helium tried to work around restrictions on impossible tasks half as often as Hydrogen, took coding shortcuts on 1.2% of tasks (vs. … In our internal coding deployments, Helium&#x27;s per-call confirmed-alert rate was comparable to Gemini Hydrogen and Gemini Neon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/t16-security-company-reported.py">checks/2026-12-19/t16-security-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://www.anthropic.com/news/expanding-safeguards-ai-research, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://www.anthropic.com/news/expanding-safeguards-ai-research, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/tc01-citation.py">checks/2026-12-19/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://x.com/ArtificialAnlys/status/2133972228161327373, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://x.com/ArtificialAnlys/status/2133972228161327373, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-19/audit/checks/2026-12-19/tc02-citation.py">checks/2026-12-19/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Projects</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

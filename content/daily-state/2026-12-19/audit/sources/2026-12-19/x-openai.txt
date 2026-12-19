@@ -1,0 +1,16 @@
+@OpenAI: A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:
+
+- Live video to talk about what you’re seeing
+
+- Better reasoning and instruction following
+
+- Screen sharing to show what’s happening on your phone
+
+- 15 new voices in ChatGPT and more natural accents across languages
+
+https://t.co/yxeFEKZcGW
+
+AFFILIATION NOTE (scan): Vendor announcement from @OpenAI.
+
+REPLIES:
+

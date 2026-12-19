@@ -1,0 +1,160 @@
+Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica
+Skip to content
+Ars Technica home
+Sections
+Forum
+Subscribe
+Search
+AI
+Biz & IT
+Cars
+Culture
+Gaming
+Health
+Policy
+Science
+Security
+Space
+Tech
+Feature
+Reviews
+AI
+Biz & IT
+Cars
+Culture
+Gaming
+Health
+Policy
+Science
+Security
+Space
+Tech
+Forum
+Subscribe
+Story text
+Size
+Small
+Standard
+Large
+Width
+*
+Standard
+Wide
+Links
+Standard
+Orange
+* Subscribers only
+Learn more
+Pin to story
+Theme
+HyperLight
+Day & Night
+Dark
+System
+Search
+Sign In
+Sign in dialog...
+Sign in
+Periodic table of AI
+Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen
+Gemini Helium outclasses Hydrogen while using fewer tokens.
+Ryan Whitwam
+–
+Dec 18, 2026 11:33 am
+|
+42
+...
+...
+...
+Credit:
+Aurich Lawson
+Credit:
+Aurich Lawson
+Text
+settings
+Story text
+Size
+Small
+Standard
+Large
+Width
+*
+Standard
+Wide
+Links
+Standard
+Orange
+* Subscribers only
+Learn more
+Minimize to nav
+It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company’s AI efforts. Gemini Helium is Google’s new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company’s AI ecosystem. Google claims Helium should improve on Hydrogen’s capabilities modestly while using fewer tokens, and pricing will remain the same.
+According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen. Coding tasks are completed up to twice as fast when compared to Hydrogen as well. Google also claims the new model’s outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens. That means you’ll save on your usage quota (or API spend) compared to the last lightweight Gemini model.
+Lighter models tend to get tripped up when a task involves multiple steps and tool calls, but Google says Helium has been optimized specifically for this use case. In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen’s 44 percent. In the HLE-Diamond multi-domain reasoning test, Helium manages 64.7 percent at xhigh, six points above Hydrogen. Google claims this puts it ahead of all other models in its weight class.
+Google will also expand control over thinking levels in Helium based on developer feedback. This model will again support a minimal thinking mode for the simplest and most latency-sensitive queries, along with the standard low, medium, high, and xhigh levels. With this change, developers coming off the old Flash models in the API should have much more control over their spending.
+Credit:
+Google
+Credit:
+Google
+You might notice that Helium doesn’t have a version number attached, and that’s a conscious choice for Google. A spokesperson confirms that just months after reaching the long-awaited v4 release, Gemini is dropping numbering entirely. This will allegedly make it “easier for developers and users to pick the right model without having to track generation numbers.”
+It’s an interesting pitch, but it seems more likely that Google just doesn’t want to repeat the embarrassment of the botched 3.5 Pro launch. Now it will just give each release a new elemental name, making it less obvious when the development of one tier or another lags behind.
+Helium is available in the Gemini app immediately, where it will replace Hydrogen as the low-end option. Free users will see most of their queries routed to Helium via the auto model picker. Pro and Ultra users can select this or one of the more powerful models. It will also become the default for AI Mode search, but Hydrogen will remain available alongside it for now.
+On the developer side, Helium will be available in Antigravity, AI Studio, and the API. Google says it will also keep serving Hydrogen in these products for now. Gemini Helium will keep the same API rate as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens.
+Ryan Whitwam
+Senior Technology Reporter
+Ryan Whitwam
+Senior Technology Reporter
+Ryan Whitwam is a senior technology reporter at Ars Technica, covering the ways Google, AI, and mobile technology continue to change the world. Over his 20-year career, he's written for Android Police, ExtremeTech, Wirecutter, NY Times, and more. He has reviewed more phones than most people will ever own. You can follow him on Bluesky, where you will see photos of his dozens of mechanical keyboards.
+42 Comments
+Comments
+Forum view
+Loading comments...
+Prev story
+Next story
+Most Read
+1.
+PBS station learned “important lessons” after losing access to 50TB of data
+2.
+Caution: That typeface could be hazardous to your driving
+3.
+A new era of meaner, stealthier payment card skimming attacks is dawning
+4.
+Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen
+5.
+Smartphones have been two-handed devices for years—wide foldables make it official
+Customize
+Ars Technica has been separating the signal from
+the noise for over 25 years. With our unique combination of
+technical savvy and wide-ranging interest in the technological arts
+and sciences, Ars is the trusted source in a sea of information. After
+all, you don’t need to know everything, only what’s important.
+More
+from Ars
+About Us
+Staff Directory
+Newsletters
+General FAQ
+Posting Guidelines
+AI Policy
+RSS Feeds
+Contact
+Contact us
+Advertise with us
+Reprints
+Manage Preferences
+© 2026 Condé Nast. All rights reserved. Use of and/or
+registration on any portion of this site constitutes acceptance of our User Agreement and
+Privacy Policy and
+Cookie Statement and Ars
+Technica Addendum and Your
+California Privacy Rights. Ars Technica may earn compensation on
+sales from links on this site. Read our
+affiliate link policy. The material on this site may not be
+reproduced, distributed, transmitted, cached or otherwise used, except
+with the prior written permission of Condé Nast. Ad
+Choices
+Dashboard
+Edit Post
+Howdy, Account
+AccountEdit Profile
+Log Out
+Connecting…

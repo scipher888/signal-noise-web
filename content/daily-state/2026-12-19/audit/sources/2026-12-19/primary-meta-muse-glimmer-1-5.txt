@@ -1,0 +1,135 @@
+Muse Glimmer 1.5 | Meta
+Skip to content
+ProductsModelsResourcesEnterprise ↗
+Documentation
+Log in
+Muse Glimmer 1.5
+Muse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs.
+Download model
+Documentation
+Meet Muse Glimmer 1.5
+Built for always-on agents
+Reliable tool calling, persistent state across restarts and self-managed memory keep your agents working reliably through hours-long sessions.
+Reads screens and documents
+Muse Glimmer 1.5 can analyze what's on screen and use connected tools to take action. It can use apps, read documents and pull out what matters, all on your own machine.
+Open weights, ready to run on your machine
+Download the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.
+Learn more
+Muse Glimmer
+Introducing Muse Glimmer 1.5
+Introducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU
+Read more
+Muse Glimmer 1.5 benchmarks
+BenchmarkMuse Glimmer 1.5(xhigh)Muse Glimmer 1.0(high)Inkling 2 Mini(xhigh)Qwen 3.8-27B(xhigh)Qwen4-35B-A3B(xhigh)AgentsAA-Briefcase v1.1Elo1,5474801,2631,3911,485GDP.pdf-AA26.810.016.816.415.6AutomationBench-AA65.06.841.848.257.9Terminal-Bench-Science 0.1-AA18.10.01.40.55.2Agents’ Last Exam (ALE v1.1)39.713.220.724.828.9CodingDeepSWE v1.174.14.448.249.163.0FrontierCode-AA 2.026.21.315.114.916.1Terminal-Bench 4.1-AA34.90.55.65.621.2MultimodalOSWorld v2.132.11.910.022.417.2ScreenSpot Prooriginal / with Python72.6/ 83.960.4/ 53.776.5/ 87.760.2/ 43.370.0/ 71.4Chartographyoriginal / with Python29.8/ 78.013.0/ 13.522.1/ 72.514.5/ 51.220.5/ 67.7VideoMME v266.052.356.661.162.8MultilingualOmnilingual GAIAen / non-en84.0/ 73.073.2/ 62.472.2/ 59.072.2/ 61.378.3/ 63.9Multiloko (with search)avg EM / gap EM (↓)74.9/ 46.458.9/ 72.473.1/ 49.260.7/ 68.846.3/ 66.0ReasoningHLE Diamond-AA24.79.115.215.311.1AA-Omniscience v1.1-5.9-32.0-9.0-6.02.0MLCR-AA23.3——22.85.6
+Cookbooks and quickstarts
+Documentation
+Prompting guide
+Get the most out of Muse Glimmer by using the correct chat template and following these prompting best practices.
+Learn more
+Quantization
+Run on smaller hardware by reducing the precision of model weights.
+Learn more
+Speculative decoding
+Speed up inference by using a smaller, faster draft model to propose candidate tokens that the full model verifies.
+Learn more
+vLLM
+Deploy with vLLM for high-throughput, low-latency inference with an OpenAI-compatible API endpoint.
+Learn more
+llama.cpp
+Run on your machine with llama.cpp, a C/C++ inference engine that supports CPU, mixed CPU/GPU and full GPU execution.
+Learn more
+ExecuTorch
+Run Muse Glimmer 1.5 on supported phones, tablets, and edge devices with ExecuTorch, the PyTorch framework for on-device inference.
+Learn more
+Stay up-to-date
+Our latest updates delivered to your inbox
+Subscribe to our newsletter to keep up with the latest AI updates, releases and more.
+Sign up
+Products
+Muse Code
+Meta Model API
+Meta AI Connectors
+Muse Connectors
+Models
+Muse Wonder
+Muse Spark 1.3
+Muse Spark 1.2
+Muse Spark 1.1
+Muse Ember 1.1
+Muse Ember 1.0
+Muse Spark Open
+Muse Glimmer 1.5
+Muse Glimmer 1.0
+Muse Video 2
+Muse Image 2
+Muse Image 1
+Muse Realtime Voice
+Muse Voice Transcribe
+SAM 3.1
+Documentation
+Meta Model API Docs
+Muse Spark Open Docs
+Muse Glimmer Docs
+Llama Docs
+Resources
+Cookbook
+Blog
+Videos
+Help Center
+Contact Support
+Contact Sales
+Status
+Community
+Meta-Models Github
+Llama GitHub
+Hugging Face
+Terms & policies
+Terms of Service
+Privacy Policy
+Cookie Policy
+Acceptable Use Policy
+Cookie Settings
+Products
+Muse Code
+Meta Model API
+Meta AI Connectors
+Muse Connectors
+Models
+Muse Wonder
+Muse Spark 1.3
+Muse Spark 1.2
+Muse Spark 1.1
+Muse Ember 1.1
+Muse Ember 1.0
+Muse Spark Open
+Muse Glimmer 1.5
+Muse Glimmer 1.0
+Muse Video 2
+Muse Image 2
+Muse Image 1
+Muse Realtime Voice
+Muse Voice Transcribe
+SAM 3.1
+Documentation
+Meta Model API Docs
+Muse Spark Open Docs
+Muse Glimmer Docs
+Llama Docs
+Resources
+Cookbook
+Blog
+Videos
+Help Center
+Contact Support
+Contact Sales
+Status
+Community
+Meta-Models Github
+Llama GitHub
+Hugging Face
+Terms & policies
+Terms of Service
+Privacy Policy
+Cookie Policy
+Acceptable Use Policy
+Cookie Settings

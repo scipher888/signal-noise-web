@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-19",
+ "bundle_sha256": "08141409834178f5c6c99ff4d83f7742b7a25a16549cbafbc9ade35f72694ebc",
+ "sources": {
+  "primary-anthropic-pretraining-research-block": {
+   "file": "primary-anthropic-pretraining-research-block.txt",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "title": "Expanding our safeguards on AI research",
+   "kind": "primary",
+   "sha256": "95caf0af4c8c8d19cc141ec57b3cfb4164f7660ca7dafe98367c92e6704ebeb8"
+  },
+  "x-teknium": {
+   "file": "x-teknium.txt",
+   "url": "https://x.com/Teknium/status/2134139644140834853",
+   "title": "X post by @Teknium (Teknium \ud83e\udebd)",
+   "kind": "x_post",
+   "sha256": "8d476e8eba772ac28d624b6cdcd5b8b6bd4b46ab94965ab1e2f4d65b1e69c298"
+  },
+  "x-jumperz": {
+   "file": "x-jumperz.txt",
+   "url": "https://x.com/jumperz/status/2134149290658271495",
+   "title": "X post by @jumperz (JUMPERZ)",
+   "kind": "x_post",
+   "sha256": "0e15b2642bebda667d9e9a7739d4b3327c7109751d3cfd2fea0b34b7b123aa0c"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2134126441935900958",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "b7fe96dd79f010ed1784a6d8a13bd35a2cead928901c03a69abfce02b0c996e0"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2134162846309322810",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "2772b30c20de977ae906426f0c4649abb319be68084f6a31215b01c1fd2104b2"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2134261340361445421",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "37c727d888396d164ceda02cb1635103e479ed97a7976e212e319127db78bf6b"
+  },
+  "primary-gemini-helium-launch": {
+   "file": "primary-gemini-helium-launch.txt",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "title": "Gemini Helium: fast AI for high-volume workloads",
+   "kind": "primary",
+   "sha256": "e6f3327318e46d74b4ee8f59785b87fe8a6db0c2e6cbcfc53e92b3ba3ce37ab1"
+  },
+  "x-googledeepmind": {
+   "file": "x-googledeepmind.txt",
+   "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+   "title": "X post by @GoogleDeepMind (Google DeepMind)",
+   "kind": "x_post",
+   "sha256": "4b943d2e83d5505c1d376cd23c2ccd692b940b3111d576da074fd500005af780"
+  },
+  "x-demishassabis": {
+   "file": "x-demishassabis.txt",
+   "url": "https://x.com/demishassabis/status/2133966950648643796",
+   "title": "X post by @demishassabis (Demis Hassabis)",
+   "kind": "x_post",
+   "sha256": "2cefb9235d932a872ad6f76588d459847f3d3e7d98435712934c31230db0cf0c"
+  },
+  "x-artificialanlys": {
+   "file": "x-artificialanlys.txt",
+   "url": "https://x.com/ArtificialAnlys/status/2133972228161327373",
+   "title": "X post by @ArtificialAnlys (Artificial Analysis)",
+   "kind": "x_post",
+   "sha256": "7a0c58b79e71516e7f9b9c9dbcb0a48d03e7e4dc4ebf418014acdcec25cfd63b"
+  },
+  "x-arena": {
+   "file": "x-arena.txt",
+   "url": "https://x.com/arena/status/2133970152219971841",
+   "title": "X post by @arena (Arena.ai)",
+   "kind": "x_post",
+   "sha256": "6ee8db14f2976e5dcb839627e2bcb6ddc5f1657f399e80130b57a38b9572928f"
+  },
+  "x-semianalysis_": {
+   "file": "x-semianalysis_.txt",
+   "url": "https://x.com/SemiAnalysis_/status/2134000809830412641",
+   "title": "X post by @SemiAnalysis_ (SemiAnalysis)",
+   "kind": "x_post",
+   "sha256": "27f0bda2604691f6f87ae35a14d4149735fe62bb7c165e93bdd709db5dc245c9"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2133973655617150994",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "599295b9055e836c9cef34f08d99f63bd7bed15056a67671008f15a5cec8c348"
+  },
+  "primary-openai-gpt-live-1-2": {
+   "file": "primary-openai-gpt-live-1-2.txt",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "kind": "primary",
+   "sha256": "eb4259133d04c97a05988489c53b2e8b4b32a8ef308a396c33c2068c45e46c9b"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2133960979360985268",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "77c64a580bd7cb3fdc1fddbf8795bbfc754c47e2252e72419c530946a390d0c3"
+  },
+  "x-gdb": {
+   "file": "x-gdb.txt",
+   "url": "https://x.com/gdb/status/2133993424911282209",
+   "title": "X post by @gdb (Greg Brockman)",
+   "kind": "x_post",
+   "sha256": "a84d4da8a9149b519591d0724bcebc630a40ed107eba7ff67d50c5f91a02ef92"
+  },
+  "primary-meta-muse-glimmer-1-5": {
+   "file": "primary-meta-muse-glimmer-1-5.txt",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "title": "Muse Glimmer 1.5",
+   "kind": "primary",
+   "sha256": "101e4101dc9d677681d2233580cfc158fdd01b3c5f9f5b5c03c6ccaaa0fbf20c"
+  },
+  "x-miaai_lab": {
+   "file": "x-miaai_lab.txt",
+   "url": "https://x.com/MiaAI_lab/status/2134046850306957713",
+   "title": "X post by @MiaAI_lab (Mia)",
+   "kind": "x_post",
+   "sha256": "43cbb50f9f8407455187d56478fbc39e1a976232d5f942060f148fcd206207a9"
+  },
+  "x-michaelgannotti": {
+   "file": "x-michaelgannotti.txt",
+   "url": "https://x.com/MichaelGannotti/status/2134247692268179739",
+   "title": "X post by @MichaelGannotti (Mike Gannotti \ud83d\udd33)",
+   "kind": "x_post",
+   "sha256": "a1bb1cd7580dd4324baefc1cca168a3366a80657a8f99b433f2f99184d8703bc"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-19/audit/sources/2026-12-19/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "187eb95a67175c2a2ef111cea17d7f42197af67f6e0b3f66f10a6671144724e5"
+  },
+  "primary-gemini-helium-launch-2": {
+   "file": "primary-gemini-helium-launch-2.txt",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "kind": "primary",
+   "sha256": "c738e0ad5d17849db5f015e3e345b7558b8f11685e8654679d9ef2f3fc0a0b93"
+  },
+  "x-artificialanlys-2": {
+   "file": "x-artificialanlys-2.txt",
+   "url": "https://x.com/ArtificialAnlys/status/2134039172801605859",
+   "title": "X post by @ArtificialAnlys (Artificial Analysis)",
+   "kind": "x_post",
+   "sha256": "e5ea4a279c03d126f3e536156b9d0363cee9499ed87ed27a7ff494dd571479ae"
+  }
+ }
+}

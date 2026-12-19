@@ -1,0 +1,16 @@
+STORY: Anthropic blocks Claude for LLM pretraining research amid developer backlash
+verification_status: company_reported
+framing (Anthropic): Company-reported policy and training announcement by Anthropic co-founder and RSO Sam McCandlish.
+
+STORY: Google DeepMind launches Gemini Helium to match Opus 5.5 at lower cost
+verification_status: company_reported
+framing (Google AI Blog): Vendor launch blog from Google DeepMind; internal coding and efficiency metrics are company-reported.
+framing (Ars Technica): Independent technology reporting on Google's launch claims and naming shift.
+
+STORY: OpenAI ships GPT-Live-1.2 with full-duplex video and phone screen sharing
+verification_status: company_reported
+framing (OpenAI): Vendor launch post from OpenAI; video and voice benchmark comparisons and safety evaluations are company-reported.
+
+STORY: Meta releases Muse Glimmer 1.5, a 30B Apache 2.0 local coding model
+verification_status: company_reported
+framing (Meta AI): Vendor model page from Meta AI; benchmark figures and deployment claims are company-reported.

@@ -1,0 +1,10 @@
+@SemiAnalysis_: Google AI Ultra’s usage limit is worth $10,416 a month of Gemini Helium at API prices, 52x the $200 price.
+
+That is level with ChatGPT Pro 200 on GPT-6.3 Astra ($10,474) and close to Claude Ultra on Opus 5.5 ($11,726). But Helium is far cheaper per token, so the same $200 buys about 72 billion tokens a month, vs. 29 billion of Opus 5.5 and 13 billion of GPT-6.3 Astra.
+
+The cheaper plans: $521 a month on the $20 AI Pro plan and $2,608 on the $100 AI Ultra plan, both 26x. (1/2)🧵
+
+AFFILIATION NOTE (scan): Independent semiconductor/AI research outlet; analysis not independently audited.
+
+REPLIES:
+
