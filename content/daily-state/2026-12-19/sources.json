@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-19",
+  "urls": [
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://x.com/Teknium/status/2134139644140834853",
+    "https://x.com/jumperz/status/2134149290658271495",
+    "https://x.com/ramez/status/2134126441935900958",
+    "https://x.com/Miles_Brundage/status/2134162846309322810",
+    "https://x.com/natolambert/status/2134261340361445421",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "https://x.com/GoogleDeepMind/status/2133963958016999919",
+    "https://x.com/demishassabis/status/2133966950648643796",
+    "https://x.com/ArtificialAnlys/status/2133972228161327373",
+    "https://x.com/arena/status/2133970152219971841",
+    "https://x.com/SemiAnalysis_/status/2134000809830412641",
+    "https://x.com/emollick/status/2133973655617150994",
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://x.com/OpenAI/status/2133960979360985268",
+    "https://x.com/gdb/status/2133993424911282209",
+    "https://dev.meta.ai/models/muse-glimmer",
+    "https://x.com/ArtificialAnlys/status/2134039172801605859",
+    "https://x.com/MiaAI_lab/status/2134046850306957713",
+    "https://x.com/MichaelGannotti/status/2134247692268179739"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic blocks Claude for LLM pretraining research amid developer backlash",
+      "outlets": [
+        "Anthropic",
+        "X"
+      ],
+      "urls": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://x.com/Teknium/status/2134139644140834853",
+        "https://x.com/jumperz/status/2134149290658271495",
+        "https://x.com/ramez/status/2134126441935900958",
+        "https://x.com/Miles_Brundage/status/2134162846309322810",
+        "https://x.com/natolambert/status/2134261340361445421"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Google DeepMind launches Gemini Helium to match Opus 5.5 at lower cost",
+      "outlets": [
+        "Google AI Blog",
+        "Ars Technica",
+        "X"
+      ],
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "https://x.com/GoogleDeepMind/status/2133963958016999919",
+        "https://x.com/demishassabis/status/2133966950648643796",
+        "https://x.com/ArtificialAnlys/status/2133972228161327373",
+        "https://x.com/arena/status/2133970152219971841",
+        "https://x.com/SemiAnalysis_/status/2134000809830412641",
+        "https://x.com/emollick/status/2133973655617150994"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "OpenAI ships GPT-Live-1.2 with full-duplex video and phone screen sharing",
+      "outlets": [
+        "OpenAI",
+        "X"
+      ],
+      "urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/",
+        "https://x.com/OpenAI/status/2133960979360985268",
+        "https://x.com/gdb/status/2133993424911282209"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "Meta releases Muse Glimmer 1.5, a 30B Apache 2.0 local coding model",
+      "outlets": [
+        "Meta AI",
+        "X"
+      ],
+      "urls": [
+        "https://dev.meta.ai/models/muse-glimmer",
+        "https://x.com/ArtificialAnlys/status/2134039172801605859",
+        "https://x.com/MiaAI_lab/status/2134046850306957713",
+        "https://x.com/MichaelGannotti/status/2134247692268179739"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

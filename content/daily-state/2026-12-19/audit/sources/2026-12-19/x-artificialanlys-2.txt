@@ -1,0 +1,26 @@
+@ArtificialAnlys: Meta's Muse Glimmer 1.5 scores 31 on the Artificial Analysis Intelligence Index v5.1, the highest of any open weights model under 50B parameters and ahead of some models more than 30 times its size
+
+@AIatMeta's Muse Glimmer 1.5 is a 30B open weights model released under Apache 2.0
+
+Key Takeaways:
+
+➤ Leading open weights model under 40B parameters by 7 points. Qwen4 35B A3B (xhigh) is next at 24, and trails on both Terminal-Bench 4.1 (21.2% vs 34.8%) and FrontierCode-AA 2.0 (16.1% vs 26.2%)
+
+➤ Scores higher than some open weights models more than 30 times its size. At 30B, it is ahead of MiMo-V2.6-Pro (27, 1.02T) and Mistral Large 4 (24, 1.05T), and 4 points behind Amazon Ergo (35, 1.1T)
+
+➤ Large gains over Muse Glimmer, particularly in agentic coding. Its Intelligence Index score rises from 6 to 31. Compared with Muse Glimmer (high), Terminal-Bench 4.1 rises from 0.5% to 34.8%, FrontierCode-AA 2.0 from 1.3% to 26.2%, and AA-Briefcase from 487 to 1545 Elo
+
+➤ Knowledge is the main weakness, though it hallucinates far less than Muse Glimmer. Its AA-Omniscience accuracy falls from 28% to 21%, among the lowest of the models we compared. It declines to answer 51% of questions, up from 5% for Muse Glimmer, which cuts its hallucination rate from 84% to 34%
+
+Other details:
+
+➤ Parameters: 30B, dense (built on the Muse Glimmer architecture)
+
+➤ Pricing: Meta is not serving the model on its API at launch, so pricing depends on third-party providers
+
+➤ Availability: Apache 2.0 Licence, weights on @HuggingFace
+
+AFFILIATION NOTE (scan): Independent benchmarking organization; public X benchmark thread.
+
+REPLIES:
+

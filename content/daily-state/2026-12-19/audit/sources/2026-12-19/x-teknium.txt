@@ -1,0 +1,10 @@
+@Teknium: I officially use @OpenAI's astra 6.3 as my primary model now.
+
+After at least a year of Claude being my one and only, OpenAI has finally made a model that I feel works the way I need it to, has the quality I want it to, and while none of these labs are awesome, seem to be way better especially as of late, than Anthropic. 
+
+I hope they and Google and others keep it up so I dont feel like I have any reason to return to Claude again.
+
+AFFILIATION NOTE (scan): External open-source AI developer (Nous Research co-founder); personal workflow decision.
+
+REPLIES:
+

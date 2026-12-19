@@ -1,0 +1,15 @@
+@arena: Exciting news: Gemini 4 Helium (xHigh) by @GoogleDeepMind just landed in the Agent Arena Index with 1284 pts, +19 pts above the similar-sized Gemini 4 Hydrogen (xHigh), for 17% less cost and 43% faster speed.
+
+Gemini 4 Helium (xHigh) is the second-fastest model in the Agent Arena Index, with a median time of 3.9 minutes per task and a median cost of $1.25 per task. Compared to:
+- Gemini 4 Hydrogen (xHigh): Helium scores 19 pts higher, costs 17% less ($1.25 vs. $1.51), and takes 43% less time (3.9 vs. 6.8 minutes).
+- Claude Opus 5.5 (High): Helium scores 1 pt higher, costs 48% less ($1.25 vs. $2.42), and takes 24% less time (3.9 vs. 5.1 minutes).
+- Claude Sonnet 5.5 (Max): Helium scores just 6 pts below, costs 73% less ($1.25 vs. $4.59), and takes 82% less time (3.9 vs. 21.8 minutes).
+
+Dive into the thread for more information on Gemini 4 Helium’s capability, cost and speed.
+
+Congrats to the team at @GoogleDeepmind on this efficient release!
+
+AFFILIATION NOTE (scan): Independent leaderboard organization (Arena.ai); affiliation not otherwise verified.
+
+REPLIES:
+
