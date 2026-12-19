@@ -1,5 +1,6 @@
 """Homepage Question+Clash card, Unified Issue Hub (/issues/40/), and Issue 40 raw-notes phrasing."""
 
+import html
 import re
 import sys
 import unittest
@@ -20,12 +21,12 @@ class IssueHubTests(unittest.TestCase):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('class="latest latest-clash"', home)
         self.assertIn("The Originating Question", home)
-        self.assertIn(build.MACHINE_QUESTIONS[41][0], home)
-        self.assertIn("The Coming Enlightenment of the Undisciplined Mind", home)
-        self.assertIn("An Education in Reverse", home)
-        self.assertIn('href="issues/41/"', home)
-        self.assertIn('href="issues/41/#raw-notes"', home)
-        self.assertIn("issue-041/development/", home)
+        self.assertIn(html.escape(build.MACHINE_QUESTIONS[42][0]), home)
+        self.assertIn('Why AI Is &quot;GTA 6&quot; for Geezers', home)
+        self.assertIn("The End of the Favor", home)
+        self.assertIn('href="issues/42/"', home)
+        self.assertIn('href="issues/42/#raw-notes"', home)
+        self.assertIn("issue-042/development/", home)
 
     def test_issue_40_hub_structure_and_content(self):
         hub = (ROOT / "issues/40/index.html").read_text(encoding="utf-8")

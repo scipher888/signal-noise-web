@@ -64,6 +64,7 @@ AUDIO = {
     39: "https://open.spotify.com/episode/37FvQ8Ny2wnOAvlza3PJlT",
     40: "https://open.spotify.com/episode/33Zu6rOlctJ5n7jwhRcTba",
     41: "https://open.spotify.com/episode/0JBlQD4WtGtQ7v9b2Ty75k",
+    42: "https://open.spotify.com/episode/6os4DHI62d5lh7e1c0rz4o",
 }
 
 # Machine-row audio companions (Spotify episode pages; issue -> URL). Distinct
@@ -85,6 +86,7 @@ MACHINE_AUDIO = {
     39: "https://open.spotify.com/episode/0sh3lw5aSSXznofm7qMNz7",
     40: "https://open.spotify.com/episode/5htAnY5hIDgQVdmTaQ42Xq",
     41: "https://open.spotify.com/episode/0iCDHApOQVGAxgYjRvq184",
+    42: "https://open.spotify.com/episode/68bNd2CfZL0c3eTW0LDRsl",
 }
 
 # Video companions (slop core music videos; issue -> public URL). VIDEO is the
@@ -151,6 +153,7 @@ LOCAL_MACHINE = {
     39: "the-tutor-who-never-sighs",
     40: "the-only-witness",
     41: "an-education-in-reverse",
+    42: "the-end-of-the-favor",
 }
 
 # A separate page, written without AI (issue -> slug). Not a second issue and
@@ -170,6 +173,7 @@ UNAIDED = {
     39: "issue-039-source-material",
     40: "issue-040-source-material",
     41: "issue-041-source-material",
+    42: "issue-042-source-material",
 }
 UNAIDED_LEAF = "Written without AI"
 # Issue 37's source mixes the author's own words with Grok Heavy research, so
@@ -178,7 +182,7 @@ UNAIDED_LEAF = "Written without AI"
 # one private link removed), so it keeps Issue 37's "Source material" name.
 # Issue 39's source is all the author's editorial-run input, published verbatim,
 # so it keeps the same "Source material" name.
-UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material", 40: "Source material", 41: "Source material"}
+UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material", 40: "Source material", 41: "Source material", 42: "Source material"}
 
 # Snapshot audit records that 404. Omit the audit leaf the same way audio is
 # omitted when there is no episode. Issue 31's record is published.
@@ -243,6 +247,7 @@ MANIFEST = {
     "in-praise-of-the-ai-dilettante": (39, "drafts/issue-039-web-paste-2026-11-29.html", "2026-11-29", "day"),
     "ai-gave-us-a-genie-we-needed-a-fairy-godmother": (40, "drafts/issue-040-web-paste-2026-12-05.html", "2026-12-05", "day"),
     "the-coming-enlightenment-of-the-undisciplined-mind": (41, "drafts/issue-041-web-paste-2026-12-12.html", "2026-12-12", "day"),
+    "why-ai-is-gta-6-for-geezers": (42, "drafts/issue-042-web-paste-2026-12-19.html", "2026-12-19", "day"),
 }
 
 # Pages that belong to an issue but are not its archive row or feed item.
@@ -293,6 +298,10 @@ SIDE_PAGES = {
         41, "machine", "drafts/issue-041-machine-web-paste-2026-12-12.html", "2026-12-12", "day"),
     "issue-041-source-material": (
         41, "unaided", "drafts/issue-041-source-web-paste-2026-12-12.html", "2026-12-12", "day"),
+    "the-end-of-the-favor": (
+        42, "machine", "drafts/issue-042-machine-web-paste-2026-12-19.html", "2026-12-19", "day"),
+    "issue-042-source-material": (
+        42, "unaided", "drafts/issue-042-source-web-paste-2026-12-19.html", "2026-12-19", "day"),
 
 }
 
@@ -808,6 +817,14 @@ MACHINE_QUESTIONS = {
         f'<a href="{AUDIT_BASE}/issue-041/source/metadata/isolation.json">isolation record</a>), '
         "and selected GPT-6.3 Astra verbatim.",
     ),
+    42: (
+        "Setting aside healthcare, accessibility, and scams, what will AI's most consequential impact be on how people experience aging and the second half of life?",
+        "This question, in the author&rsquo;s own words, is the sole human input. "
+        "An isolated Gemini subagent (never shown the author&rsquo;s raw notes, drafts, or pre-drafting brainstorm) designed an independent essay prompt, "
+        f'ran four models in parallel (<a href="{AUDIT_BASE}/issue-042/development/#machine-question">Full prompt</a>; '
+        f'<a href="{AUDIT_BASE}/issue-042/source/metadata/isolation.json">isolation record</a>), '
+        "and anchored on Claude Fable 5.2 (~87% verbatim) with targeted mechanisms from GPT-6.3 Astra and Gemini 4 Neon.",
+    ),
 }
 
 # Cross-picks shown below the essay body (never above it), recording taste divergence
@@ -834,6 +851,18 @@ CROSS_PICKS = {
             "The human author would have picked Gemini 4 Neon&rsquo;s machine draft "
             "(<em>The Age of Rented Understanding</em>) for its balance of substance and readability on the net-negative case "
             f'(<a href="{AUDIT_BASE}/issue-041/development/#machine-neon">read it in the development record</a>).'
+        ),
+    },
+    42: {
+        "author": (
+            "The AI editorial partner would have picked Muse Wonder&rsquo;s draft "
+            "(<em>AI Is GTA 6 for Geezers</em>) as the strongest single draft from the same four runs "
+            f'(<a href="{AUDIT_BASE}/issue-042/development/#author-muse">read it in the development record</a>).'
+        ),
+        "machine": (
+            "The human author would have picked the sole contrarian machine draft, Muse Wonder&rsquo;s "
+            "(<em>The Age of Starting Over</em>), closest in tone and optimism to their own essay "
+            f'(<a href="{AUDIT_BASE}/issue-042/development/#machine-muse">read it in the development record</a>).'
         ),
     },
 }
@@ -876,6 +905,23 @@ ISSUE_HUBS = {
         ),
         "author_audio_duration": "8:01",
         "machine_audio_duration": "6:06",
+    },
+    42: {
+        "raw_notes_words": 1263,
+        "raw_notes_excerpt": (
+            "GTA 6 for Geezers. Working with an alien intelligence to create almost anything you can imagine "
+            "destroys the old cliché blocker, and creating artifacts for yourself, your family, and others "
+            "meets and surpasses the meaning and purpose motivator."
+        ),
+        "collision_html": (
+            "The author&rsquo;s essay sees AI <em>adding</em> an open-world arena where decades of taste, "
+            "curiosity, and perspective turn into shareable artifacts and bridges back to other people. "
+            "The machine&rsquo;s essay&mdash;echoing three of four isolated frontier models&mdash;sees AI "
+            "<em>removing</em> the quiet web of small everyday favors that kept young and old in contact, "
+            "turning later life into a stark test of who is wanted rather than who is needed."
+        ),
+        "author_audio_duration": "7:17",
+        "machine_audio_duration": "6:27",
     },
 }
 
