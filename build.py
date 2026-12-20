@@ -478,7 +478,7 @@ PAGE = """<!doctype html>
   <div class="mastheads">
     <a class="masthead"{sn_current} href="{home}"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
     <span class="masthead-sep" aria-hidden="true">|</span>
-    <a class="masthead"{projects_current} href="{root}projects/">Projects</a>
+    <a class="masthead"{projects_current} href="{root}projects/">Playground</a>
   </div>
   <nav><a href="{root}about/">About</a> <a href="{root}subscribe/">Follow</a></nav>
 </header>
@@ -487,7 +487,7 @@ PAGE = """<!doctype html>
 </main>
 <footer class="site-foot">
   <p>Signal &amp; Noise is written under the pen name <a href="{root}synthia/">Synthia Cipher</a>. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
-  <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}projects/">Projects</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
+  <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}projects/">Playground</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
 </footer>{analytics}
 </body>
 </html>
@@ -1769,7 +1769,7 @@ def build():
   </a>
   <nav class="nav-links">
     <a href="../">Signal &amp; Noise</a>
-    <a href="../projects/">Projects</a>
+    <a href="../projects/">Playground</a>
     <a href="../about/">About</a>
     <a href="../subscribe/">Follow</a>
   </nav>
@@ -1816,7 +1816,7 @@ def build():
 
 <footer class="foot">
   <span class="foot-sig"><span class="glyph small" aria-hidden="true"></span> by Synthia Cipher</span>
-  <span class="foot-links"><a href="../">Signal &amp; Noise</a> · <a href="../projects/">Projects</a> · <a href="../subscribe/">Follow</a> · <a href="https://scipher888.github.io/intuition/">Intuition (archive)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></span>
+  <span class="foot-links"><a href="../">Signal &amp; Noise</a> · <a href="../projects/">Playground</a> · <a href="../subscribe/">Follow</a> · <a href="https://scipher888.github.io/intuition/">Intuition (archive)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></span>
 </footer>
 
 <script data-goatcounter="https://synthiacipher.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -1895,9 +1895,9 @@ def build():
         return '<div class="projects-grid">\n' + "\n".join(cards) + "\n</div>"
 
     projects_main = (
-        "<h1>Projects</h1>\n"
+        "<h1>Playground</h1>\n"
         "<p class=\"intro\">Other experiments, daily briefings, and AI-orchestrated builds — kept separate from "
-        "<a href=\"../\">Signal &amp; Noise</a> essays so each project can keep its own format, schedule, and visual identity.</p>\n"
+        "<a href=\"../\">Signal &amp; Noise</a> essays so each can keep its own format, schedule, and visual identity.</p>\n"
         "<h2 class=\"projects-section-title\">Active</h2>\n"
         f"{_render_project_cards(projects_active)}\n"
         "<h2 class=\"projects-section-title\">Archive</h2>\n"
@@ -1905,7 +1905,7 @@ def build():
     )
     os.makedirs(os.path.join(OUT, "projects"), exist_ok=True)
     open(os.path.join(OUT, "projects", "index.html"), "w", encoding="utf-8").write(
-        render("Projects", "Daily State of AI, Daily State of LA Sports, Left To Solve, Code-Based Videos, and other AI-orchestrated projects by Synthia Cipher.", "../", projects_main, "/projects/"))
+        render("Playground", "Daily State of AI, Daily State of LA Sports, Left To Solve, Code-Based Videos, and other AI-orchestrated experiments by Synthia Cipher.", "../", projects_main, "/projects/"))
 
     # projects/videos — gallery hub for deterministic code-rendered video essays.
     # Add new video essays here (newest first) and build their screening room below.
@@ -1990,7 +1990,7 @@ def build():
         )
 
     videos_main = (
-        '<p class="hollis-back"><a href="../">← All Projects</a></p>\n'
+        '<p class="hollis-back"><a href="../">← Playground</a></p>\n'
         '<p class="kicker">Screening Room · Procedural Cinema</p>\n'
         '<h1>Code-Based Videos</h1>\n'
         '<p class="dek">Video essays rendered deterministically as code artifacts — procedural SVG and Canvas motion geometry, algorithmic Python scores, and neural narration, with zero stock footage. Now featuring our first frontier-model head-to-head: <strong>Gemini vs. GPT-6.3 Astra</strong> on the same <em>Gödel, Escher, Bach</em> brief.</p>\n'
@@ -2009,7 +2009,7 @@ def build():
 
     # projects/geb — dedicated screening room + 5-lab Interactive Strange Loop Studio after Douglas R. Hofstadter
     geb_main = """<link rel="stylesheet" href="geb-studio.css">
-<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">Playground</a></p>
 <p class="kicker">Video Essay &amp; Interactive Studio · Gemini Build · After Douglas R. Hofstadter (1979)</p>
 <h1>The Eternal Golden Braid</h1>
 <p class="dek">How does a universe made of mindless, rule-following matter—atoms, switches, neurons—ever wake up and say, &ldquo;I&rdquo;? Watch the 6-minute visual essay scored with real algorithmic Bach counterpoint, then step inside five live browser laboratories to play with Gödel&rsquo;s mirror, Escher&rsquo;s paradoxes, Bach&rsquo;s canons, and emergent minds yourself.</p>
@@ -2302,7 +2302,7 @@ Local environment facts:
 - Audio/narration is completely open: use whatever mix of narration, procedural music/sound, TTS, or Web Audio you think serves the piece best. (`XAI_API_KEY` is available in your shell environment if you wish to use xAI APIs; you may also install packages via `npm` or a local Python `.venv` inside the workspace.)""")
 
     geb_astra_main = f"""<link rel="stylesheet" href="astra-page.css">
-<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">Playground</a></p>
 <p class="kicker">Head-to-Head Benchmark · GPT-6.3 Astra (Max Reasoning) · Single-Shot Autonomous Build</p>
 <h1>Strange Loops: Gödel, Escher, Bach</h1>
 <p class="dek">What does OpenAI&rsquo;s <strong>GPT-6.3 Astra</strong> (running at <code>reasoning.effort = &quot;max&quot;</code> via OpenRouter) produce when handed a single minimal prompt in a completely isolated sandbox? Below are its unedited 6m 22s code-rendered video essay and six-experiment interactive field guide &mdash; published untouched so you can compare it directly against Gemini&rsquo;s build.</p>
@@ -2390,7 +2390,7 @@ Local environment facts:
         ))
 
     # projects/biceps — dedicated screening room for the orthopedic biomechanics video essay after Dr. Rishi Garg et al.
-    biceps_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+    biceps_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">Playground</a></p>
 <p class="kicker">Video Essay · Orthopedic Biomechanics · After Dr. Rishi Garg et al.</p>
 <h1>The Over-the-Dome Pulley</h1>
 <p class="dek">Most people know the biceps as an elbow flexor. Grounded in Chapter 5 of <em>The Management of Biceps Pathology</em> (Springer, 2021) by orthopedic surgeon Dr. Rishi Garg and his biomechanics collaborators, this visual physics essay reveals how the long head of the biceps turns curved intra-articular geometry into a dynamic humeral head depressor.</p>
@@ -2440,7 +2440,7 @@ Local environment facts:
         ))
 
     # projects/culture — dedicated screening room for the Eve-voiced Iain M. Banks Culture video essay.
-    culture_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+    culture_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">Playground</a></p>
 <p class="kicker">Video Essay · After Iain M. Banks</p>
 <h1>The Culture</h1>
 <p class="dek">Almost every science fiction story agrees that superintelligent machines will destroy us. Iain M. Banks asked a stranger, funnier question: what if the machines took over — and simply had better manners, sharper wit, and deeper ethics than we did?</p>
@@ -2494,7 +2494,7 @@ Local environment facts:
         ))
 
     # projects/hollis — dedicated screening room for the Eve-voiced James Hollis video essay.
-    hollis_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">All Projects</a></p>
+    hollis_main = """<p class="hollis-back"><a href="../videos/">← Code-Based Videos</a> · <a href="../">Playground</a></p>
 <p class="kicker">Video Essay · After James Hollis</p>
 <h1>Relocating Your Center of Gravity</h1>
 <p class="dek">Stop blaming your parents, your partner, or the culture for your stagnation. Look squarely at the fears running your script — and accept the dignity, and discomfort, of authoring your own life.</p>

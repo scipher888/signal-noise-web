@@ -1707,7 +1707,7 @@ def daily_footer(root):
         "  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. "
         "The script is model wording, published verbatim, and may contain errors.</p>\n"
         f"  <p><a href=\"{home}\">Signal &amp; Noise</a> · "
-        f"<a href=\"{root}projects/\">Projects</a> · "
+        f"<a href=\"{root}projects/\">Playground</a> · "
         f"<a href=\"{root}daily-state/\">Daily State</a> · "
         f"<a href=\"{root}about/\">About</a> · "
         f"<a href=\"{root}subscribe/\">Follow</a></p>\n"
