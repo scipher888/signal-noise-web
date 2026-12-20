@@ -1723,20 +1723,17 @@ def apply_daily_footer(page, root):
 
 def styles_cache_token():
     """Short hash of styles.css so Daily State pages pick up CSS changes immediately."""
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "styles.css")
-    with open(path, "rb") as handle:
-        return hashlib.sha256(handle.read()).hexdigest()[:8]
+    return build.styles_cache_token()
 
 
 def render_page(title, description, root, main, path, ogtype):
     page = build.render(title, description, root, main, path, ogtype=ogtype)
     page = apply_daily_footer(page, root)
     href = f"{root}styles.css"
-    needle = f'<link rel="stylesheet" href="{href}">'
     versioned = f'<link rel="stylesheet" href="{href}?v={styles_cache_token()}">'
-    if needle not in page:
+    if versioned not in page:
         raise Hold("stylesheet link is missing")
-    return page.replace(needle, versioned, 1)
+    return page
 
 
 def render_edition_html(edition, paragraphs, sources, *, editor_mode=False):
