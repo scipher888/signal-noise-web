@@ -486,7 +486,7 @@ PAGE = """<!doctype html>
 {main}
 </main>
 <footer class="site-foot">
-  <p>Signal &amp; Noise is written under the pen name <a href="{root}synthia/">Synthia Cipher</a>. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
+  <p>Signal &amp; Noise is written under the pen name <a href="{root}about/">Synthia Cipher</a>. Each issue pairs a human-authored essay with a machine-only essay, both checked by AI. Final say, editorial judgment, and errors are mine.</p>
   <p><a href="{home}">Signal &amp; Noise</a> · <a href="{root}projects/">Playground</a> · <a href="{root}archive/">Archive</a> · <a href="{root}about/">About</a> · <a href="{root}subscribe/">Follow</a></p>
 </footer>{analytics}
 </body>
@@ -991,7 +991,7 @@ def essay_page(slug, issue, title, dek_html, body, date, precision, here="author
 
 
 HOME_DESC = (
-    "Essays about AI, judgment, and human consequences — a human essay and an AI essay on the same subject, then published audits."
+    "Learning and creating with AI in public: paired human and machine essays on the same question, open development records, published audits, and Playground experiments by Synthia Cipher."
 )
 
 
@@ -1481,7 +1481,7 @@ def render_home_main(essays, teaser, side_by_issue=None):
 <h1>Signal &amp; Noise</h1>
 <div class="gold-rule"></div>
 <p class="tagline">Same subject. Two kinds of intelligence.</p>
-<p class="hero-intro">Essays exploring the interplay between AI, judgment, and human consequences. Each issue starts with one question and produces two essays: <strong>the human-authored essay</strong>, built with AI from my raw draft, and <strong>the machine-only essay</strong>, written and edited by AI with no human input. Both are checked by AI, with discovered errors published in the <a href="https://github.com/scipher888/signal-noise-audit-snapshot">audit</a>.</p>
+<p class="hero-intro">A public record of learning with AI, creating with AI, and showing the work behind the scenes. Each issue of Signal &amp; Noise starts with one question and produces two essays: <strong>the human-authored essay</strong>, built with AI from my raw notes, and <strong>the machine-only essay</strong>, written and edited by AI with no human input. Both are audited independently, with the development record and remaining flaws published openly in the <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">audit archive</a>.</p>
 </section>
 {latest_card}
 {teaser_block}<section class="recent">
@@ -1580,36 +1580,41 @@ def build():
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
         render_home(essays, teaser, side_by_issue))
 
-    # about
+    # about (unified About & Synthia Cipher page)
     about_main = """<article>
 <h1>About</h1>
-<p><strong>Signal &amp; Noise</strong> is for people who like to think about the interplay between AI, judgment, and human consequences.</p>
-<p><strong>Daily State of AI</strong> is for people who enjoy keeping up with AI and exploring AI-discovered angles that may not be in the news or on social media yet.</p>
+<p>This site is a public record of learning with AI, creating with AI, and sharing the work behind the scenes across <strong>Signal &amp; Noise</strong> (paired essays and open process records) and <strong><a href="../projects/">Playground</a></strong> (experiments and AI-built artifacts).</p>
+<p>Everything here is open to anyone, though it is likely most useful to regular, curious people (not AI or creative experts) who want to learn and build with AI in writing, video, or small applications, and use what they learn to answer their own questions, scratch their own itches, and solve their own problems.</p>
 <h2>Who Writes This</h2>
-<p>I'm Synthia Cipher.</p>
-<p>This is a transparent public record of learning how to create things with AI. I am a novice with aspirations to be a dilettante.</p>
-<p>I use a pen name because my day-job industry understandably takes a dim view of people who, on purpose or by accident, wade into controversial issues on social media and create PR liabilities for the institution.</p>
-<p>I use AI workflows to research, draft, and pressure-test the work. The final say, editorial judgment, published claims, and any errors are mine.</p>
-<h2>Signal &amp; Noise</h2>
-<p>One of the most fascinating parts of building with AI is seeing the difference between how AI (already superhuman in some domains and arguably approaching AGI) "thinks" and how humans (in this case, me) think.</p>
-<p>To explore this, each Signal &amp; Noise issue starts with a question that I answer with a raw brain sweep, a stream-of-consciousness first draft. One workflow uses four frontier AI models to turn that raw draft into the human-authored essay. In parallel, another workflow sends the exact same question to the same four models to draft machine-only essays, and a separate AI picks the winner and handles edits with no human input.</p>
-<p>It's surprising (though maybe it shouldn't be, given that AI is trained on human thought) how much overlap there often is in the claims. The real difference usually comes down to lived experience, desires, and goals: an individual human perspective that is mostly absent from the machine essays.</p>
+<div class="about-author">
+  <figure class="about-portrait">
+    <img src="../assets/synthia-portrait.png" alt="An illustrated author portrait for the pen name Synthia Cipher">
+    <figcaption>A hand-drawn, AI-colored portrait depicting the pen name rather than a physical likeness.</figcaption>
+  </figure>
+  <div class="about-bio">
+    <p>I'm <strong>Synthia Cipher</strong>, a novice with aspirations to be a dilettante.</p>
+    <p>I use a pen name because my day-job industry understandably takes a dim view of people who, on purpose or by accident, wade into controversial issues online and create PR liabilities for the institution.</p>
+    <p>I use AI workflows to research, draft, build, and pressure-test the work. The final say, editorial judgment, published claims, and any errors are mine.</p>
+  </div>
+</div>
+<h2>Signal &amp; Noise: Essays, Process, and the Ethical Floor</h2>
+<p>Much of what I am trying to understand here is how AI "thinks," both when generating work and when auditing it, and how to use that to make things that do not just sound good, but are genuinely substantive and valid.</p>
+<p>Each issue starts with a question I want to think through and my raw notes on it. One workflow uses four frontier AI models to help turn those raw notes into the human-authored essay, which I direct, splice, and edit until it says what I mean. In parallel, a separate, isolated workflow sends the exact same question (with none of my notes) to the same four models, and an independent AI editor picks and shapes the machine-only essay with no human input.</p>
 <p>Same subject. Two kinds of intelligence.</p>
-<p>For transparency, each essay is checked by AI and the discovered errors are published in the <a href="https://github.com/scipher888/signal-noise-audit-snapshot">audit</a>, which may itself contain errors.</p>
-<h2>Daily State of AI</h2>
-<p>The workflow scans AI-related X feeds, looks for insights that aren't already being discussed, and builds a daily report, audio episode, short, and occasional cartoon around them. The goal is to stay grounded in where the AI conversation is today while surfacing a genuinely fresh angle that AI discovers in the day's material.</p>
-<blockquote>
-<p>My hope is that others can learn to orchestrate this intelligence to improve their own lives in new and yet-to-be-discovered ways.</p>
-</blockquote>
-<h2>Process Transparency</h2>
-<p>Public audit trail: <a href="https://github.com/scipher888/signal-noise-audit-snapshot">Editorial Audit Snapshot</a>.</p>
-<p>How I approach X and other public platforms: <a href="../social/">Social Media Notes</a>.</p>
-<h2>Follow</h2>
-<p>Free. New issues on <a href="../subscribe/">X, Bluesky, or by RSS</a>.</p>
+<p>The essays themselves are only half the point. Just as important is showing what happens behind the scenes: the raw notes, the development record showing who contributed what, and an independent AI audit listing what problems remain (which may itself contain errors).</p>
+<p>One lesson from doing this in public is why we audit to an <strong>ethical floor</strong> rather than trying to patch every critique an audit finds. Sanding down every flagged tension produces very safe artifacts that end up saying nothing interesting. The goal is to clear a hard factual and ethical floor, keep the argument intact, and publish the remaining issues openly so readers can judge for themselves.</p>
+<h2>Playground</h2>
+<p><a href="../projects/">Playground</a> is where I explore building other artifacts with AI to answer questions and test creative AI-generated formats, including daily briefings (<em>Daily State of AI</em>, <em>Daily State of LA Sports</em>), code-based video essays, formal math experiments (<em>Left To Solve</em>), and the completed <em>Intuition</em> archive.</p>
+<h2>Process Transparency &amp; Follow</h2>
+<ul>
+  <li><strong>Public audit archive:</strong> <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a> (and the <a href="https://github.com/scipher888/signal-noise-audit-snapshot">GitHub repository</a>).</li>
+  <li><strong>How I use X and other platforms:</strong> <a href="../social/">Social Media Notes</a>.</li>
+  <li><strong>Follow:</strong> Free. New issues on <a href="../subscribe/">X, Bluesky, or by RSS</a>.</li>
+</ul>
 </article>"""
     os.makedirs(os.path.join(OUT, "about"), exist_ok=True)
     open(os.path.join(OUT, "about", "index.html"), "w", encoding="utf-8").write(
-        render("About", "Signal & Noise and Daily State of AI: human-vs-AI essays, published audits, and AI-discovered angles by Synthia Cipher.", "../", about_main, "/about/"))
+        render("About", "Learning and creating with AI in public: Signal & Noise paired essays, ethical-floor audits, and Playground experiments by Synthia Cipher.", "../", about_main, "/about/"))
 
     # social — public transparency note on how Synthia Cipher uses social media
     social_main = """<article>
@@ -1638,193 +1643,7 @@ def build():
     open(os.path.join(OUT, "social", "index.html"), "w", encoding="utf-8").write(
         render("Social Media Notes", "How Synthia Cipher uses X and other public platforms: manual posting, AI sparring, and public rules of the road.", "../", social_main, "/social/"))
 
-    # synthia — custom-domain author hub page (Twilight palette, matching scipher888.github.io/synthia-cipher/)
-    synthia_desc = "Signal & Noise by Synthia Cipher: my argument vs. an AI's on the same hard question, with published claim audits. Pen name; AI workflows assist, I decide and own every claim."
-    synthia_url = f"{BASE_URL}/synthia/"
-    synthia_ogimage = preview_image_url()
-    synthia_html = f"""<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Synthia Cipher — Signal &amp; Noise</title>
-  <meta name="description" content="{html.escape(synthia_desc)}">
-  <link rel="canonical" href="{synthia_url}">
-  <link rel="icon" href="../assets/cipher-glyph.svg">
-  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../feed.xml">
-  <meta property="og:site_name" content="Signal &amp; Noise">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Synthia Cipher">
-  <meta property="og:description" content="{html.escape(synthia_desc)}">
-  <meta property="og:url" content="{synthia_url}">
-  <meta property="og:image" content="{synthia_ogimage}">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Synthia Cipher">
-  <meta name="twitter:description" content="{html.escape(synthia_desc)}">
-  <meta name="twitter:image" content="{synthia_ogimage}">
-  <style>
-    :root {{
-      --aubergine: #211827;
-      --iris: #7664a6;
-      --copper: #c47855;
-      --bone: #f4efe6;
-      --paper: #faf7f2;
-      --ink: #211827;
-      --muted: #6b6275;
-      --rule: #e3ddd6;
-      --font-serif: "Iowan Old Style", Palatino, Georgia, serif;
-      --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-    }}
-    * {{ box-sizing: border-box; }}
-    html {{ background: var(--paper); }}
-    body {{
-      margin: 0 auto;
-      max-width: 960px;
-      padding: 0 1.5rem;
-      color: var(--ink);
-      background: var(--paper);
-      font-family: var(--font-sans);
-      font-size: 17px;
-      line-height: 1.6;
-    }}
-    a {{ color: var(--ink); }}
-    .glyph {{
-      display: inline-block;
-      width: 24px;
-      height: 24px;
-      background: center / contain no-repeat url("../assets/cipher-glyph.svg");
-      vertical-align: -5px;
-    }}
-    .glyph.small {{ width: 16px; height: 16px; vertical-align: -2px; }}
-    .nav {{
-      display: flex; align-items: center; justify-content: space-between;
-      flex-wrap: wrap; gap: 1rem; padding: 1.6rem 0; border-bottom: 1px solid var(--rule);
-    }}
-    .brand {{ display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }}
-    .brand-name {{ font-family: var(--font-serif); font-size: 1.3rem; color: var(--aubergine); }}
-    .nav-links {{ display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; }}
-    .nav-links a {{ font-size: 0.95rem; color: var(--muted); text-decoration: none; }}
-    .nav-links a:hover {{ color: var(--copper); }}
-    .hero {{
-      display: flex; gap: 2.4rem; align-items: center; flex-wrap: wrap;
-      background: var(--aubergine); color: var(--bone);
-      border-radius: 14px; padding: 2.4rem; margin: 2.2rem 0;
-    }}
-    .portrait-wrap {{ flex: 0 0 200px; }}
-    .portrait {{
-      width: 200px; height: 200px; object-fit: cover; border-radius: 12px;
-      display: block; background: #2c2030;
-    }}
-    .hero-text {{ flex: 1; min-width: 300px; }}
-    .hero-text h1 {{ font-family: var(--font-serif); font-size: 2.6rem; margin: 0 0 0.3rem; color: var(--bone); }}
-    .tagline {{ font-style: italic; color: #c4b6e0; font-size: 1.2rem; line-height: 1.3; margin: 0 0 1rem; }}
-    .intro {{ font-size: 1.05rem; color: #e8ddec; margin: 0 0 1rem; max-width: 46ch; }}
-    .intro p {{ margin: 0 0 1em; }}
-    .intro p:last-child {{ margin-bottom: 0; }}
-    .portrait-note {{ font-size: 0.82rem; color: #b3a3bd; margin: 0; }}
-    @media (max-width: 720px) {{
-      .hero {{ padding: 1.6rem; }}
-      .hero-text h1 {{ font-size: 2.15rem; }}
-      .tagline {{ font-size: 1.08rem; }}
-    }}
-    .cards {{ display: flex; flex-direction: column; gap: 1.1rem; margin: 0 0 2.4rem; }}
-    .card {{
-      border: 1px solid var(--rule); border-radius: 12px;
-      padding: 1.6rem 1.5rem; text-decoration: none; color: var(--ink);
-      background: #fff; display: flex; flex-direction: column; gap: 0.6rem;
-    }}
-    .card:hover {{ border-color: var(--copper); }}
-    .card-eyebrow {{ font-family: var(--font-serif); font-size: 1.25rem; color: var(--aubergine); }}
-    .card-line {{ margin: 0; color: var(--muted); font-size: 0.98rem; max-width: 62ch; }}
-    .card-go {{ color: var(--copper); font-size: 0.92rem; margin-top: auto; }}
-    .card-primary {{ border-width: 2px; border-color: var(--iris); }}
-    .card-primary:hover {{ border-color: var(--copper); }}
-    .card-archive {{ background: transparent; padding: 1.1rem 1.5rem; }}
-    .card-archive .card-eyebrow {{ font-size: 1.05rem; }}
-    .card-archive .card-line {{ font-size: 0.92rem; }}
-    .card-archive .card-go {{ font-size: 0.88rem; }}
-    .card-flag {{
-      font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.06em;
-      text-transform: uppercase; color: var(--muted); border: 1px solid var(--rule);
-      border-radius: 999px; padding: 0.15rem 0.55rem; vertical-align: 2px; margin-left: 0.4rem;
-    }}
-    .about {{ border-top: 1px solid var(--rule); padding-top: 1.8rem; margin-bottom: 2.4rem; max-width: 62ch; }}
-    .about h2 {{ font-family: var(--font-serif); font-size: 1.4rem; color: var(--aubergine); margin: 0 0 0.8rem; }}
-    .about p {{ color: #3a3340; margin: 0 0 1rem; }}
-    .foot {{
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.8rem;
-      align-items: center; border-top: 1px solid var(--rule);
-      padding: 1.4rem 0 3rem; color: var(--muted); font-size: 0.85rem;
-    }}
-    .foot a {{ color: var(--muted); text-decoration: none; }}
-    .foot a:hover {{ color: var(--copper); }}
-  </style>
-</head>
-<body>
-
-<header class="nav">
-  <a class="brand" href="./">
-    <span class="glyph" aria-hidden="true"></span>
-    <span class="brand-name">Synthia Cipher</span>
-  </a>
-  <nav class="nav-links">
-    <a href="../">Signal &amp; Noise</a>
-    <a href="../projects/">Playground</a>
-    <a href="../about/">About</a>
-    <a href="../subscribe/">Follow</a>
-  </nav>
-</header>
-
-<section class="hero">
-  <div class="portrait-wrap">
-    <img class="portrait" src="../assets/synthia-portrait.png" alt="An illustrated author portrait for the pen name Synthia Cipher">
-  </div>
-  <div class="hero-text">
-    <h1>Synthia Cipher</h1>
-    <p class="tagline">One hard question. Two arguments: mine and an AI's.</p>
-    <div class="intro">
-      <p>I publish Signal&nbsp;&amp;&nbsp;Noise under a pen name: paired essays putting my argument side by side with a machine-only argument on the same question, plus published claim audits.</p>
-      <p>I use AI workflows to research, draft, and pressure-test the work. The editorial judgment, published claims, and any errors are mine.</p>
-    </div>
-    <p class="portrait-note">A hand-drawn, AI-colored portrait depicting the pen name rather than a physical likeness.</p>
-  </div>
-</section>
-
-<section class="cards">
-  <a class="card card-primary" href="../">
-    <span class="card-eyebrow">Signal &amp; Noise</span>
-    <p class="card-line">One hard question, two essays — mine and an AI's — side by side. Both are checked and the discovered errors are published in open claim audits.</p>
-    <span class="card-go">Read Signal &amp; Noise →</span>
-  </a>
-  <a class="card" href="../daily-state/">
-    <span class="card-eyebrow">Daily State of AI</span>
-    <p class="card-line">A few minutes each morning on what changed in AI and why it matters. Video shorts, a written edition, Spotify audio, and executable claim audits. Made with AI from public sources, then checked.</p>
-    <span class="card-go">Open Daily State of AI →</span>
-  </a>
-  <a class="card card-archive" href="https://scipher888.github.io/intuition/">
-    <span class="card-eyebrow">Intuition <span class="card-flag">complete</span></span>
-    <p class="card-line">Where an idea could stay early, personal, and in motion — the version I wanted to be true, set down first. Four issues, 2026, staying as written.</p>
-    <span class="card-go">Browse the archive →</span>
-  </a>
-</section>
-
-<section class="about" id="about">
-  <h2>About</h2>
-  <p>Synthia Cipher is a pen name, used for professional privacy. There used to be two publications: Signal &amp; Noise was the rigorous side; Intuition was the early side — hunches and arguments still forming. In August 2026 that became one place. Every Signal &amp; Noise topic now ships as two essays — mine, and the AI's — with published audits of what checking found. Intuition closed, complete — its four issues stay as written.</p>
-  <p>I use AI tools to draft and pressure-test the work. The editorial judgment, final wording, published claims, and any errors are mine. <a href="../about/">Read the full About page →</a></p>
-</section>
-
-<footer class="foot">
-  <span class="foot-sig"><span class="glyph small" aria-hidden="true"></span> by Synthia Cipher</span>
-  <span class="foot-links"><a href="../">Signal &amp; Noise</a> · <a href="../projects/">Playground</a> · <a href="../subscribe/">Follow</a> · <a href="https://scipher888.github.io/intuition/">Intuition (archive)</a> · <a href="https://scipher888.github.io/signal-noise-audit-snapshot/world/">The World Behind the Words</a></span>
-</footer>
-
-<script data-goatcounter="https://synthiacipher.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
-</html>
-"""
-    os.makedirs(os.path.join(OUT, "synthia"), exist_ok=True)
-    open(os.path.join(OUT, "synthia", "index.html"), "w", encoding="utf-8").write(synthia_html)
+    # synthia — consolidated into /about/; redirect stub written below alongside /bio/.
 
     # projects — curated showcase of AI-orchestrated builds outside Signal & Noise essays.
     # Add new public projects here to have them appear automatically on /projects/.
@@ -2563,17 +2382,18 @@ Local environment facts:
     open(os.path.join(OUT, "subscribe", "index.html"), "w", encoding="utf-8").write(
         render("Follow", "How to follow Signal & Noise — on X, on Bluesky, or by RSS.", "../", follow_main, "/subscribe/"))
 
-    # redirects for legacy beehiiv paths
-    for old, target in [("bio", "../about/"), ("archive-legacy", None)]:
+    # redirects for legacy paths (bio and synthia both consolidated into /about/)
+    for old, target in [("bio", "../about/"), ("synthia", "../about/"), ("archive-legacy", None)]:
         if target is None:
             continue
         d = os.path.join(OUT, old)
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(
             f"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Signal &amp; Noise</title>"
+            f"<meta name=\"robots\" content=\"noindex\">"
             f"<meta http-equiv=\"refresh\" content=\"0; url={target}\">"
             f"<link rel=\"canonical\" href=\"{BASE_URL}/about/\"></head>"
-            f"<body><p><a href=\"{target}\">Continue to Signal &amp; Noise</a></p></body></html>")
+            f"<body><p><a href=\"{target}\">Continue to About — Signal &amp; Noise</a></p></body></html>")
 
     # Short-link stubs: shared links that dropped the beehiiv "/p/" segment.
     # GitHub Pages has no server redirects, so each is a meta-refresh stub at

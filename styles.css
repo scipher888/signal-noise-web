@@ -973,3 +973,55 @@ body.theme-geb .site-foot a:hover,
 body.theme-videos .site-foot a:hover {
   color: var(--screen-link);
 }
+
+/* Unified About page author block (portrait + bio in Signal & Noise palette) */
+.about-author {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4rem;
+  margin: 1rem 0 1.4rem;
+}
+.about-portrait {
+  flex: 0 0 156px;
+  margin: 0.2rem 0 0;
+}
+.about-portrait img {
+  display: block;
+  width: 156px;
+  height: 156px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--paper-bright);
+}
+.about-portrait figcaption {
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--muted);
+  margin-top: 0.45rem;
+}
+.about-bio {
+  flex: 1;
+  min-width: 0;
+}
+.about-bio p:first-child {
+  margin-top: 0;
+}
+.about-bio p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 560px) {
+  .about-author {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .about-portrait {
+    flex: none;
+    max-width: 170px;
+  }
+  .about-portrait img {
+    width: 170px;
+    height: 170px;
+  }
+}
