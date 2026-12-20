@@ -1,0 +1,17 @@
+STORY: Developers launch MIT + NO CLAUDE license (MITNC-1.0) and Dump Claude campaign against Anthropic
+verification_status: author_reported
+framing (GitHub (the-shop/mitnc)): Author-published source-available license repository; GitHub notes it is not an OSI-approved Open Source license.
+framing (Dump Claude): Advocacy campaign site; its self-reported cancellation ledger cannot independently verify identity, billing, or cancellations.
+
+STORY: Former OpenAI and Anthropic safety staff allege labs relaxed safeguards as 24 specialists exit frontier labs
+verification_status: preliminary
+framing (NPR): News report on sworn declarations in a four-state attorneys general lawsuit; Anthropic disputes the claims and OpenAI did not answer questions about the statements.
+
+STORY: OpenAI posts Birch and Swinnerton-Dyer rank conjecture preprint on GitHub from unreleased internal model
+verification_status: company_reported
+framing (GitHub (openai/math)): Company-published GitHub preprint directory; neither human mathematical peer review nor full Clay-level verification is established.
+
+STORY: Developers balk at Claude API per-task costs and merged quotas while DeepSeek v4.1 Flash 1214 undercuts pricing
+verification_status: author_reported
+framing (Lukas Schwab): Independent developer analysis of December 15, 2026 Artificial Analysis Intelligence Index data; author notes Vals Index ranks Claude more competitively.
+framing (Compute Cheap): Third-party provider pricing page for an abliterated DeepSeek V4.1 Flash 1214 variant; blended real cost assumes 95.2% cached input.

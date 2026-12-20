@@ -1,0 +1,10 @@
+@dummerspast39: Developers just dropped a new "MIT + NO CLAUDE" software license. OpenAI, Google and everyone else on earth still get the code for free. Only Anthropic is banned.
+
+It hit 1,500 GitHub stars in 10 hours and projects are already switching over.
+
+&gt; The ban spreads like a virus. https://t.co/4dstLPV4Cv
+
+AFFILIATION NOTE (scan): External X commentator; repository adoption figures are author-reported.
+
+REPLIES:
+

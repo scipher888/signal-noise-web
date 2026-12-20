@@ -1,0 +1,22 @@
+{
+ "mitnc": "primary-mitnc-no-claude-license-backlash",
+ "mitnc2": "primary-mitnc-no-claude-license-backlash-2",
+ "safety": "primary-safety-departures-whistleblowers-metr",
+ "openai": "primary-openai-bsd-rank-conjecture-preprint",
+ "claude": "primary-claude-api-rates-quota-deepseek",
+ "claude2": "primary-claude-api-rates-quota-deepseek-2",
+ "dummerspast39": "x-dummerspast39",
+ "tquietengineer": "x-tquietengineer",
+ "texhnogatsby": "x-texhnogatsby",
+ "natolambert": "x-natolambert",
+ "fchollet": "x-fchollet",
+ "polymarket": "x-polymarket",
+ "kalshi": "x-kalshi",
+ "ramez": "x-ramez",
+ "sumolaidowu": "x-sumolaidowu",
+ "buckleyplanet": "x-buckleyplanet",
+ "haleeeemahh": "x-haleeeemahh",
+ "jtyles": "x-jtyles",
+ "miem1enssm": "x-miem1enssm",
+ "framing": "scan-framing"
+}

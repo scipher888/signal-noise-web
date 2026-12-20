@@ -1,0 +1,10 @@
+@texhnogatsby: Anthropic is restricting how developers can use the next Opus for AI research.
+
+Developers are restricting how Anthropic can use their code to train Claude.
+
+I found 486 repos with the “MIT + NO CLAUDE” licence and 4 sites blocking ClaudeBot but not GPTBot or Google-Extended. https://t.co/ZMirMC8qb9
+
+AFFILIATION NOTE (scan): Independent X user; self-reported search count not independently audited.
+
+REPLIES:
+

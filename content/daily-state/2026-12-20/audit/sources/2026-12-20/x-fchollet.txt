@@ -1,0 +1,6 @@
+@fchollet: Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend), on the Transformer architecture, on a decade of open publishing. Don't forget that the frontier stands on the shoulders of giants.
+
+AFFILIATION NOTE (scan): Independent researcher/engineer; no Anthropic affiliation.
+
+REPLIES:
+

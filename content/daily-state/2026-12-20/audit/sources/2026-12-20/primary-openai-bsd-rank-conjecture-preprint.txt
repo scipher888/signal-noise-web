@@ -1,0 +1,154 @@
+math/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+openai
+math
+Repository navigation
+Code
+Pull requestsOnly collaborators can create PRs
+Actions
+Security and quality
+Insights
+More items
+FilesExpand file tree
+82134501e62799757b9ca899d24403885c3dd1bf
+Breadcrumbs
+math
+/preprints
+/
+The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/Copy path
+Directory actions
+More optionsMore options
+Directory actions
+More optionsMore options
+Latest commit
+HistoryHistory
+History
+8213450
+Breadcrumbs
+math
+/preprints
+/
+The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/Copy pathTop
+Folders and files
+NameName
+Last commit message
+Last commit date
+parent directory
+..
+build
+build
+README.md
+README.md
+paper.pdf
+paper.pdf
+View all files
+README.mdOutline
+The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ
+OpenAI · December 19, 2026 edition · The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups
+For every elliptic curve $E$ over ℚ, the rank of $E(\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at $s=1$. The paper proves both inequalities separately, using results from the papers on symmetric powers and Tate–Shafarevich groups.
+The rank equality leaves the leading coefficient undetermined in general. See the earlier paper on low Selmer corank for the full formula in coranks zero and one, and the Tate conjecture paper for the full formula over global function fields.
+See the Lean guide for the scope of the formalization.
+Manuscript files
+The LaTeX source includes the bibliography. The build uses glyphtounicode-cmr.tex from the TeX Live pdfx package. From this manuscript directory, rebuild the PDF with pdfLaTeX through latexmk.
+cd build
+latexmk -pdf -halt-on-error -interaction=nonstopmode main.tex
+cp main.pdf ../paper.pdf
+Citation
+@misc{OAI:The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026,
+author = {{OpenAI}},
+title = {{The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over $\mathbb Q$}},
+howpublished = {OpenAI Math Release preprint
+\href{https://github.com/openai/math/blob/main/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/paper.pdf}{OAI:The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026}},
+year = {2026}
+}
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

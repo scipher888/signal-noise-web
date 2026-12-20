@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-20",
+ "bundle_sha256": "2d66c530bb3f82fabe76c5996b7dded169479b53cdd4f476b7773bd2ccc3a4c3",
+ "sources": {
+  "primary-mitnc-no-claude-license-backlash": {
+   "file": "primary-mitnc-no-claude-license-backlash.txt",
+   "url": "https://github.com/the-shop/mitnc",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "kind": "primary",
+   "sha256": "f5b5933e841a28a3c5c5f02dac4ef5aec0d6310c2f4177ee16e3b47c377073a0"
+  },
+  "primary-mitnc-no-claude-license-backlash-2": {
+   "file": "primary-mitnc-no-claude-license-backlash-2.txt",
+   "url": "https://dumpclaude.com/",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "kind": "primary",
+   "sha256": "62eccae3ba6f18b0a3aceebd68cdf66b5411919c38b1daf47b8e4954ef8f6cf8"
+  },
+  "primary-safety-departures-whistleblowers-metr": {
+   "file": "primary-safety-departures-whistleblowers-metr.txt",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "kind": "primary",
+   "sha256": "20490eb310de969f7d972c848eea9276c2546e7e84bc3c6cdef054444ca3cfce"
+  },
+  "primary-openai-bsd-rank-conjecture-preprint": {
+   "file": "primary-openai-bsd-rank-conjecture-preprint.txt",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q (December 19, 2026)",
+   "kind": "primary",
+   "sha256": "90b57d296c2266c1727b542c804a80cc790a748f580bbd5d26df80f1c1b8d274"
+  },
+  "primary-claude-api-rates-quota-deepseek": {
+   "file": "primary-claude-api-rates-quota-deepseek.txt",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "title": "Don\u2019t Pay Claude API Rates",
+   "kind": "primary",
+   "sha256": "5722a42f8d29f871f73d8d76d7a10402e57ea69d8a79193098839fe52d26e136"
+  },
+  "primary-claude-api-rates-quota-deepseek-2": {
+   "file": "primary-claude-api-rates-quota-deepseek-2.txt",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "title": "DeepSeek V4.1 Flash uncensored (abliterated) API pricing",
+   "kind": "primary",
+   "sha256": "fa1c38f5ae352aa58778055f3153fb190579dabc19ed8c378286adf488e8bd97"
+  },
+  "x-dummerspast39": {
+   "file": "x-dummerspast39.txt",
+   "url": "https://x.com/dummerspast39/status/2134432173461582298",
+   "title": "X post by @dummerspast39 (Binkg)",
+   "kind": "x_post",
+   "sha256": "43e44b21509f5deb30606295b6ceddc22eacf9adbda9a17cef511d394c9742ca"
+  },
+  "x-tquietengineer": {
+   "file": "x-tquietengineer.txt",
+   "url": "https://x.com/tQuietEngineer/status/2134519295443140846",
+   "title": "X post by @tQuietEngineer (The Quiet Engineer)",
+   "kind": "x_post",
+   "sha256": "67b026b70b2ac4da2c5700051cfb986615eef6f0487558b6e63772b8c768d091"
+  },
+  "x-texhnogatsby": {
+   "file": "x-texhnogatsby.txt",
+   "url": "https://x.com/texhnogatsby/status/2134416642524553638",
+   "title": "X post by @texhnogatsby (Arron Knight)",
+   "kind": "x_post",
+   "sha256": "ab5412b628924d34e1e9b9dd00726200a8101ed2eb4b1bdcb319950779ed4e48"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2134323421626404967",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "a9674b82bb91dc3ac244fdb70fcd11aaabe140b0eb956ce91c2b394fd21f153f"
+  },
+  "x-fchollet": {
+   "file": "x-fchollet.txt",
+   "url": "https://x.com/fchollet/status/2134320626232123636",
+   "title": "X post by @fchollet (Fran\u00e7ois Chollet)",
+   "kind": "x_post",
+   "sha256": "a47f1a80646893a78def50112ab92f04443b278762816a5c19c711ab9f0847e6"
+  },
+  "x-polymarket": {
+   "file": "x-polymarket.txt",
+   "url": "https://x.com/Polymarket/status/2134335386981749071",
+   "title": "X post by @Polymarket (Polymarket)",
+   "kind": "x_post",
+   "sha256": "13a67682b26ac1391ab95bd3ae6430e8dfe69e7471f5d96c82f23df1cbc50941"
+  },
+  "x-kalshi": {
+   "file": "x-kalshi.txt",
+   "url": "https://x.com/Kalshi/status/2134355332054855774",
+   "title": "X post by @Kalshi (Kalshi)",
+   "kind": "x_post",
+   "sha256": "82e60e02ac360baec1744c409de748f4771b6c107831f309a35f12f72ce25044"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2134439575464628440",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "537b4e818c66567b01cc84b74683a81a2eab7b01d9356145977ca843fc417573"
+  },
+  "x-sumolaidowu": {
+   "file": "x-sumolaidowu.txt",
+   "url": "https://x.com/SumolaIdowu/status/2134614099686215854",
+   "title": "X post by @SumolaIdowu (Call For The Dark Knight)",
+   "kind": "x_post",
+   "sha256": "d5176ebe6831f329689e8bfdf5f2a6f6d63f6a119ca1631fd7fa9ced2077e101"
+  },
+  "x-buckleyplanet": {
+   "file": "x-buckleyplanet.txt",
+   "url": "https://x.com/buckleyplanet/status/2134605360111435876",
+   "title": "X post by @buckleyplanet (Christian Buckley)",
+   "kind": "x_post",
+   "sha256": "7d33bc56aa0c29bf28c6954eb0be4d3d71e7b170de5803d862206e287f694979"
+  },
+  "x-haleeeemahh": {
+   "file": "x-haleeeemahh.txt",
+   "url": "https://x.com/Haleeeemahh/status/2134462569037369426",
+   "title": "X post by @Haleeeemahh (Haleemah)",
+   "kind": "x_post",
+   "sha256": "e518cc467e0395240a6b09c398231c0053a982e5521a76a080ee7770c8c118ea"
+  },
+  "x-jtyles": {
+   "file": "x-jtyles.txt",
+   "url": "https://x.com/Jtyles/status/2134296828879212923",
+   "title": "X post by @Jtyles (Jackson)",
+   "kind": "x_post",
+   "sha256": "3184e477e6d63f75e62ec3148cc5f60c84be2d2b52b181fac0610ba4d5cd61d6"
+  },
+  "x-miem1enssm": {
+   "file": "x-miem1enssm.txt",
+   "url": "https://x.com/MIEm1enssm/status/2134330838104113390",
+   "title": "X post by @MIEm1enssm (Vins)",
+   "kind": "x_post",
+   "sha256": "48ac5fceb04bbdc73a9c33210f3f788779d639df19d8fb76316be024e2262287"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-20/audit/sources/2026-12-20/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "ed489400cc2d82bada4601b5d82acf2db4b57bb6ad46d264f3d9e4f1e88ad13b"
+  }
+ }
+}
