@@ -459,7 +459,7 @@ PAGE = """<!doctype html>
   <title>{title} — Signal &amp; Noise</title>
   <meta name="description" content="{desc}">
   <link rel="canonical" href="{url}">
-  <link rel="stylesheet" href="{root}styles.css">
+  <link rel="stylesheet" href="{root}styles.css?v={styles_v}">
   <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="{root}feed.xml">
   <link rel="icon" href="{root}assets/mark.svg">
   <meta property="og:site_name" content="Signal &amp; Noise">
@@ -492,6 +492,13 @@ PAGE = """<!doctype html>
 </body>
 </html>
 """
+
+
+def styles_cache_token():
+    """Short SHA-256 hash of styles.css so pages pick up CSS changes immediately."""
+    path = os.path.join(OUT, "styles.css")
+    with open(path, "rb") as handle:
+        return hashlib.sha256(handle.read()).hexdigest()[:8]
 
 
 def preview_image_url():
@@ -553,6 +560,7 @@ def render(title, desc, root, main, path, ogtype="website", ogimage=None):
     return PAGE.format(title=html.escape(title), desc=html.escape(desc, quote=True),
                        root=root, home=home, main=main, url=BASE_URL + path,
                        ogtype=ogtype, ogimage=ogimage or preview_image_url(),
+                       styles_v=styles_cache_token(),
                        body_class=body_class,
                        sn_current=sn_current, projects_current=projects_current,
                        analytics=analytics)
