@@ -1319,7 +1319,7 @@ class DailyStateTests(unittest.TestCase):
         self.assertIn("All editions", teaser)
         header = re.search(r'<header class="site-head">.*?</header>', home, re.S).group(0)
         self.assertIn("projects/", header)
-        self.assertIn("Projects", header)
+        self.assertIn("Playground", header)
         self.assertNotIn("daily-state/", header)
         self.assertNotIn("archive/", header)
         projects = (ROOT / "projects" / "index.html").read_text(encoding="utf-8")
