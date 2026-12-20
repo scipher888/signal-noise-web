@@ -19,7 +19,9 @@
     "sources_sha256": "54baac6286b9e884e36b3c891955055adda4066f68da13f3736dc03102d8cca9",
     "neon_run_sha256": "0a2aef8a0dac1f92cc4f03dac1709f8a8098afc81479505df2e0af27aea9a360",
     "episode_sha256": "9a87f8cc9fa824ac5c62dbb1d17b9def4b72c476aefc414457b56a73f4665a42",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "1f3a140ad343a1d570f8bd0a49031bc08d5da173e8557b1447ab57ae670b060d",
+    "audit_short_sha256": "12415d5924977143cc54a97e6035b901ca05958fd773ced281bd0b29daa35983"
   },
   "headline": "Developers Boycott Claude While Sworn Filings Challenge Lab Safety"
 }
