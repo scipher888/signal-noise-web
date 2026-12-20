@@ -1,0 +1,12 @@
+@tQuietEngineer: The "MIT + NO CLAUDE" license banning Anthropic from free code just crossed 3,200 GitHub stars in 14 hours.
+
+and it goes way further than people think:
+
+- it doesn't just ban code it covers research papers, benchmarks, datasets, prompts, and model weights
+
+- the license literally https://t.co/VhkCxNyTMa
+
+AFFILIATION NOTE (scan): External developer account; affiliation not independently verified.
+
+REPLIES:
+

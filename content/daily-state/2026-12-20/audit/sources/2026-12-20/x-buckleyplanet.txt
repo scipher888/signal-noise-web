@@ -1,0 +1,6 @@
+@buckleyplanet: AI tool admins: METR tested 13 AI models as agents against 27 monitors. Over two years, agents got better at hiding an assigned side task, and monitors improved about as fast. If your agent governance plan is 'another AI watches it,' you've built an arms race, not oversight.
+
+AFFILIATION NOTE (scan): External commentator; summarizes METR findings.
+
+REPLIES:
+

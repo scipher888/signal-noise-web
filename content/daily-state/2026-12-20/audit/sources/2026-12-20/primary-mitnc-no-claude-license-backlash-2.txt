@@ -1,0 +1,113 @@
+Cancel Claude and Keep AI Research Open | Dump Claude
+Dump Claude
+Live ledger
+—Reports
+— est. / yrDollars reclaimed
+They pirated
+the books.
+Anthropic downloaded over seven million pirated copies. Publishers say five million came via BitTorrent.
+Court rulingPublishers’ complaint
+They built on
+open source.
+PyTorch and JAX helped build Claude. Anthropic keeps Claude’s model weights private.
+ResearchToolsWeights
+PyTorch
+JAX
+Python
+NumPy
+pandas
+scikit-learn
+Bun
+Kubernetes
+TypeScript
+They sabotaged
+their customers.
+Anthropic weakened some answers without telling users.
+June rollout
+They got
+rich.
+Forbes estimated the seven founders’ combined wealth at $163 billion.
+Forbes estimate
+They want to
+write the rules.
+Anthropic wants its own rules written into law.
+Anthropic’s proposal
+They want to
+gatekeep AI.
+The next Opus will block LLM pretraining work. Anthropic’s internal models are exempt.
+Safety policyMcCandlish on X
+You have
+the power.
+1. Cancel Claude 2. Share proof
+Once you confirm, we’ll add your badge to the live ledger.
+Subscribed through Apple or Google?
+Ledger
+Independent and self-funded. No AI lab affiliation or paid sponsorship. We discard screenshots after processing.
+Privacy
+Companies
+Organizations supporting open research. A listing makes no claim about a company’s subscriptions.
+Add your company’s logo
+Live ledgerUpload cancellation
+—Self-reported cancellations
+—Dollars reclaimed · estimated per year
+Connecting…How this works
+Entries
+Refresh entries ↑
+← NewerOlder →
+CompaniesShare campaignPrivacy
+Independent and self-funded. No AI lab affiliation or paid sponsorship. We discard screenshots after processing.
+About the ledger
+Each badge represents one self-report. We check screenshots, but we can’t independently verify identity, billing or cancellation.
+“Dollars reclaimed” estimates yearly savings from reported USD prices. Changes in the total may reveal an individual price.
+We discard screenshots and extracted text. We keep report details. We use private fingerprints and a 24-hour cookie to spot duplicates.
+Cancellation guide
+How to cancel
+Choose where you signed up for your personal plan.
+Web / desktopiOSAndroid
+Open Claude and select your name or initials at the bottom left.
+Go to Settings → Billing and select Cancel.
+Complete the prompts and check your plan end date.
+Open the Claude app’s side menu. Tap the gear or your initials.
+Tap Billing → Manage subscription.
+Select Cancel Subscription and confirm with Apple. Check your expiration date.
+In Claude, open the side menu. Tap your profile or the gear.
+Go to Billing → Manage subscriptions.
+Choose Claude in Google Play, tap Cancel subscription and finish the prompts.
+Cancel at least 24 hours before renewal. Paid access continues until your billing period ends.
+Official instructions
+Open billing I’ve canceled
+Step 1 of 2
+Upload cancellation
+Show one plan and its end date. Hide names, emails and payment details.
+Choose a screenshotPNG, JPEG or WebP · 7 MB / 16 MP max
+Replace
+A separate private computer run by the site operator may read your screenshot.
+We discard your screenshot and extracted text after processing. We keep private fingerprints to prevent duplicate submissions.
+Upload and read →
+Amount in USD
+Billing cycleMonthlyYearly
+Public message Optional
+I canceled Claude. Publish my badge hash, date, screenshot check and message. My price may be inferred from the total.
+Mint my badge →
+Use a different screenshot
+Self-reported
+Your badge
+Post on X
+JPG ↓
+PNG ↓
+Attach the JPG on X. The PNG is transparent.
+Your badge is on the ledger. Only this browser holds your removal key. Clearing site data loses it.
+Copy linkCopy hashView ledgerRemove listing
+Company support
+Add your logo
+A logo signals support for open research. It makes no claim about subscriptions.
+Company name
+Website
+Work email Private, for review only
+Company logo PNG, JPEG or WebP · 2 MB / 16 MP max
+I’m authorized to list this company as a supporter and display its name, website and logo after review.
+Submit for review
+Spread the word
+Share the campaign
+I believe AI research should stay open. Join the movement to cancel Claude over Anthropic’s restrictions on model development.
+Post on X Copy messageCopy link

@@ -1,0 +1,61 @@
+DeepSeek V4.1 Flash uncensored (abliterated) API pricing: $0.0938 input / $0.375 output per million tokens — Compute Cheap
+💽compute.cheap
+Products
+GPUsSpot NVIDIA GPUs by the hourModelsUncensored models by the tokenBenchmarksDocsPricing
+Resources
+BlogLeaderboardAboutComparisonCompliance
+Sign inCreate account
+ProductsGPUsModels
+BenchmarksDocsPricing
+ResourcesBlogLeaderboardAboutComparisonCompliance
+Sign inCreate account All models
+DeepSeek V4.1 FlashLive
+Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1M context · text inputGet API key
+Pricing USD per million tokens
+Input$0.0938
+Cached input$0.003
+Output$0.375
+Real cost$0.0094
+List prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input).
+Cached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens).
+How is the real cost calculated?
+List prices are billed per token. The real cost estimate uses 4.1% new input, 95.2% cached input and 0.72% output from the base DeepSeek V4.1 Flash model’s typical traffic mix. Your bill depends on your actual usage.Compare uncensored (abliterated) providers
+Selected providers with higher real cost for uncensored (abliterated) DeepSeek V4.1 Flash, closest price first. Public list prices, checked December 14, 2026.
+Abliterated DeepSeek V4.1 Flash: Compute Cheap compared with selected providersProviderReal cost / MInputCachedOutput
+1
+💽
+Compute Cheap1214Get API key $0.0094$0.0938$0.003$0.375
+2
+A
+Abliterator1214$0.026$0.12$0.019$0.45
+3
+B
+Boundless1017 · older model$0.028$0.24$0.012$0.96
+4
+N
+Nodecode1214Via Dagon$0.033$0.34485$0.009405$1.3794
+5
+U
+UncensuredAI1214$0.042$0.20$0.03$0.76
+6
+S
+Silk Compute1214$0.047$0.24$0.032$0.90All models
+💽Compute Cheap
+Spot GPUs and uncensored open-weight models.
+GPU rentals
+Spot GPU prices
+Request spot GPUs
+How it works
+Inference API
+Models
+Get API key
+Resources
+Leaderboard
+Benchmarks
+For agents
+FAQ
+Blog
+About
+Compliance
+hello@compute.cheap
+🌉San Francisco, California

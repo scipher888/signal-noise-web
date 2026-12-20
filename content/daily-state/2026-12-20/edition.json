@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-20",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-20/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-20/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-20/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "3ed25ad408eaf7e1a4c6e29ec66d93a596a5af540a68685b4318ea4864fbd271",
+    "sources_sha256": "54baac6286b9e884e36b3c891955055adda4066f68da13f3736dc03102d8cca9",
+    "neon_run_sha256": "0a2aef8a0dac1f92cc4f03dac1709f8a8098afc81479505df2e0af27aea9a360",
+    "episode_sha256": "9a87f8cc9fa824ac5c62dbb1d17b9def4b72c476aefc414457b56a73f4665a42",
+    "short_sha256": null
+  },
+  "headline": "Developers Boycott Claude While Sworn Filings Challenge Lab Safety"
+}

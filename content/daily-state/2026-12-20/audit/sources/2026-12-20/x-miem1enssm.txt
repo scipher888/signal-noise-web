@@ -1,0 +1,16 @@
+@MIEm1enssm: Just yesterday, I was defending OpenAI in the comments, arguing that heavy Plus users wouldn't jump ship to Gemini because OpenAI's ecosystem is still way more polished.
+
+​I take it all back. Today completely broke me.
+
+​My account got hit with the merged quota this morning, and the experience is a complete joke. One single image generation session ate 30% of my 5-hour limit. Right now I don't even dare exchange two extra messages with Chat, terrified it'll eat into Codex's already pathetic quota. What? "Why don't you just use Instant?" Why don't you ask me why I don't just go use free DeepSeek instead? You spent years building an all-in-one ecosystem, only to pit Chat, Image Gen, and Codex against each other in the same tiny bucket—the more features you ship, the less I dare to touch them. I pay $20/month to get work done, not to babysit a usage bar every five hours.
+
+​If OpenAI's master plan is to squeeze Plus users into upgrading to Pro—congrats, it worked. I am becoming a Pro user now. Just a Google AI Pro user.
+
+​Look at what Gemini actually gives you for your money: separate quotas across Web, App, and Antigravity so you don't have to choose between chatting and coding, plus Google Flow, FlowMusic, YouTube Premium, and massive cloud storage. Even if their tooling still has rough edges, the value completely obliterates this gutted Plus plan.
+
+​Honestly, don't even bother reverting the quotas, OpenAI. I'm out. I'm taking my subscription to Gemini. As for OpenAI—best of luck training your next-gen GPT model.
+
+AFFILIATION NOTE (scan): External user account; single-user subscription report.
+
+REPLIES:
+

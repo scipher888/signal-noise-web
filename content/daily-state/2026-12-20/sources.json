@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "urls": [
+    "https://github.com/the-shop/mitnc",
+    "https://dumpclaude.com/",
+    "https://x.com/dummerspast39/status/2134432173461582298",
+    "https://x.com/tQuietEngineer/status/2134519295443140846",
+    "https://x.com/texhnogatsby/status/2134416642524553638",
+    "https://x.com/natolambert/status/2134323421626404967",
+    "https://x.com/fchollet/status/2134320626232123636",
+    "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "https://x.com/Polymarket/status/2134335386981749071",
+    "https://x.com/Kalshi/status/2134355332054855774",
+    "https://x.com/ramez/status/2134439575464628440",
+    "https://x.com/SumolaIdowu/status/2134614099686215854",
+    "https://x.com/buckleyplanet/status/2134605360111435876",
+    "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "https://x.com/Haleeeemahh/status/2134462569037369426",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "https://compute.cheap/models/deepseek-v4-1-flash",
+    "https://x.com/Jtyles/status/2134296828879212923",
+    "https://x.com/MIEm1enssm/status/2134330838104113390"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Developers launch MIT + NO CLAUDE license (MITNC-1.0) and Dump Claude campaign against Anthropic",
+      "outlets": [
+        "GitHub (the-shop/mitnc)",
+        "Dump Claude",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/the-shop/mitnc",
+        "https://dumpclaude.com/",
+        "https://x.com/dummerspast39/status/2134432173461582298",
+        "https://x.com/tQuietEngineer/status/2134519295443140846",
+        "https://x.com/texhnogatsby/status/2134416642524553638",
+        "https://x.com/natolambert/status/2134323421626404967",
+        "https://x.com/fchollet/status/2134320626232123636"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 2,
+      "title": "Former OpenAI and Anthropic safety staff allege labs relaxed safeguards as 24 specialists exit frontier labs",
+      "outlets": [
+        "NPR",
+        "X"
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "https://x.com/Polymarket/status/2134335386981749071",
+        "https://x.com/Kalshi/status/2134355332054855774",
+        "https://x.com/ramez/status/2134439575464628440",
+        "https://x.com/SumolaIdowu/status/2134614099686215854",
+        "https://x.com/buckleyplanet/status/2134605360111435876"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 3,
+      "title": "OpenAI posts Birch and Swinnerton-Dyer rank conjecture preprint on GitHub from unreleased internal model",
+      "outlets": [
+        "GitHub (openai/math)",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+        "https://x.com/Haleeeemahh/status/2134462569037369426"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "Developers balk at Claude API per-task costs and merged quotas while DeepSeek v4.1 Flash 1214 undercuts pricing",
+      "outlets": [
+        "Lukas Schwab",
+        "Compute Cheap",
+        "X"
+      ],
+      "urls": [
+        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "https://compute.cheap/models/deepseek-v4-1-flash",
+        "https://x.com/Jtyles/status/2134296828879212923",
+        "https://x.com/MIEm1enssm/status/2134330838104113390"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}
