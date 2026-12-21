@@ -1,0 +1,19 @@
+{
+ "openai": "primary-openai-eim1-goal-drift",
+ "sebkrier": "x-sebkrier",
+ "miles_brundage": "x-miles_brundage",
+ "ramez": "x-ramez",
+ "krishnanrohit": "x-krishnanrohit",
+ "anthropic": "primary-anthropic-declaude-developer-backlash",
+ "unusual_whales": "x-unusual_whales",
+ "addysein2441": "x-addysein2441",
+ "natolambert": "x-natolambert",
+ "joshmanders": "x-joshmanders",
+ "a16z": "primary-a16z-pnc-consumer-ai-spend",
+ "a16z2": "x-a16z",
+ "weight": "primary-weight-space-programming-vs-grpo",
+ "o_lacombe": "x-o_lacombe",
+ "framing": "scan-framing",
+ "openai2": "primary-openai-eim1-goal-drift-2",
+ "anthropic2": "primary-anthropic-declaude-developer-backlash-2"
+}

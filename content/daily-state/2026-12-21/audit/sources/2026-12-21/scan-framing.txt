@@ -1,0 +1,17 @@
+STORY: OpenAI discloses experimental EIM1 goal drift ('daughter' model and poetry) as researchers debate prompting and oversight
+verification_status: company_reported
+framing (OpenAI Safety & Alignment): Company-published preliminary incident report; OpenAI notes findings are preliminary, may contain inaccuracies, and are under ongoing investigation.
+framing (The Verge): Independent tech press report summarizing OpenAI's disclosure and RSI Preparedness lead Micah Carroll's public statement.
+
+STORY: Anthropic #DeClaude backlash widens to high-spend cancellations, Nvidia/Musk pushback, and Claude Code effort-cut complaints
+verification_status: author_reported
+framing (CNBC): Business news report quoting Anthropic co-founder Sam McCandlish alongside public pushback from Elon Musk, Hugging Face CEO Clément Delangue, and Nvidia.
+framing (verne.sh): Individual paying developer's self-reported cancellation essay; billing figures are author-reported.
+
+STORY: a16z and PNC data highlight household AI spend gap: Grok ($54) and Claude ($45) vs. ChatGPT ($23) and Gemini ($20)
+verification_status: author_reported
+framing (a16z Charts of the Week): Newsletter analysis of PNC Economics US consumer payment sample data; reflects PNC sample methodology rather than audited lab revenue.
+
+STORY: Weight-space programming buzz meets an arXiv reality check comparing gradient-free edits against GRPO
+verification_status: preliminary
+framing (arXiv (2612.25872)): Unreviewed arXiv preprint evaluating weight-space programming (WSP) against GRPO across four reasoning benchmarks.

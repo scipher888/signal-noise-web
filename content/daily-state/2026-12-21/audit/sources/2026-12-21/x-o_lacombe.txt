@@ -1,0 +1,10 @@
+@o_lacombe: It’s been exciting to watch the community use frontier models (like Gemini 4 Neon) to directly inspect, fine-tune, and modify Gemma and other open-weight models—from autonomous research loops to gradient-free weight-space programming 🧠🔬
+
+Seeing SOTA models help debug, specialize, and push open weights further feels like a huge unlock for the whole ecosystem 🚀
+
+If you’ve been experimenting with weight-space programming, neuron surgery, or automated fine-tuning w/ Gemini or Gemma, drop your repos, demos, or write-ups below 👇 We’d love to see what you’re building! 💡
+
+AFFILIATION NOTE (scan): Google / DeepMind-ecosystem developer advocate context; celebratory ecosystem post rather than controlled benchmark.
+
+REPLIES:
+
