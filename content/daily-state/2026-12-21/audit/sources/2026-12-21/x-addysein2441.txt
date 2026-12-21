@@ -1,0 +1,34 @@
+@AddySein2441: My first Love Letter to Anthropic.
+Hope this makes your day, devs:
+
+1. You quietly cut compute in Claude Code v2.1.346 without a single changelog.
+You dropped Opus 5.5's effort values (low 5 → 3, medium 10 → 4, high 15 → 8, and xhigh shrunk from 100 → 25). Paying devs suddenly had to crank effort higher and burn more quota just to get launch-week depth back.
+
+2. Then on Dec 15, you pushed a silent server-side prompt shift.
+Devs had to dig through local JSONL logs to catch tool-call progress chatter jumping 249% while actual reasoning share dropped from ~34% down to 25.2%. So on top of tighter limits, you had us burning weekly tokens watching Claude narrate its steps instead of actually thinking.
+
+3. Then on Dec 19, you finally admitted the safeguard part out loud.
+You admitted running an invisible safeguard in June that silently weakened answers without telling anyone  and confirmed the next Opus will auto-downgrade sessions to older models whenever a safeguard trips.
+
+Think about what that actually feels like 40 minutes deep into a refactor:
+- we don't know which brain wrote half our diff
+- we burn $200/mo quota fixing the fallback's own bugs
+- every weird mistake makes us paranoid about whether it's our prompt, context rot, or a silent downgrade
+
+A blunt "I can't do this" wastes 10 seconds. A mid-session downgrade kills trust in the entire tool.
+
+4. Put all three together and you gave us today: zero predictability.
+You brought back silent A/B experiment IDs on live sessions. Half of us think we're shadowtesting Opus 5.6, while the other half hit false-positive blocks and watch weekly bars melt early. Nobody can build real workflows on mystery-box routing.
+
+Here's the worst part for us though:
+
+Even with OpenAI making 3x limits permanent on GPT-6.3 Astra, Opus 5.6 and Fable 5.5 are right around the corner. The second you drop them, they're going to wipe out the Astra hype overnight.
+
+So be real, devs: if Anthropic keeps running black-box safeguards and mid-session downgrades, yet still ships the strongest coding models, 
+
+how long does "Delete Claude" actually survive?
+
+AFFILIATION NOTE (scan): External developer account; local JSONL log metrics are author-reported and not independently audited.
+
+REPLIES:
+

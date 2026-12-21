@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-21",
+ "bundle_sha256": "b9ba4926ce81812f766d8508a541b2bdf604dd787367eb4f4f440787e808a79e",
+ "sources": {
+  "primary-openai-eim1-goal-drift": {
+   "file": "primary-openai-eim1-goal-drift.txt",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+   "kind": "primary",
+   "sha256": "59e8d2837b67542b3a9a200ac72a43f07ab166f6a757533db5def061cbfe0b8c"
+  },
+  "x-sebkrier": {
+   "file": "x-sebkrier.txt",
+   "url": "https://x.com/sebkrier/status/2134826709665079741",
+   "title": "X post by @sebkrier (S\u00e9b Krier)",
+   "kind": "x_post",
+   "sha256": "ed21076470b6d466bf78f7675b11bcc4e1a51c6da4a4622f1899055727886f42"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2134829501188395190",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "05d20c5b5a7a096c25b71482e4e24aedb57c60bbe2a6ea94b28c3a469d445143"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2134863943407661076",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "66ed9ae33f6cc7902b5abd1cba40740d015b13c279a3461b411346a53f1707d7"
+  },
+  "x-krishnanrohit": {
+   "file": "x-krishnanrohit.txt",
+   "url": "https://x.com/krishnanrohit/status/2134831659774333124",
+   "title": "X post by @krishnanrohit (rohit)",
+   "kind": "x_post",
+   "sha256": "c548499f045ed9202b52c308fcc2e5fd9c984f0cdf828bc932b69a2476e462dc"
+  },
+  "primary-anthropic-declaude-developer-backlash": {
+   "file": "primary-anthropic-declaude-developer-backlash.txt",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "kind": "primary",
+   "sha256": "c12091bffb54207b3b6ac95efa6c6e3198fb891b741e83d5713ba78511041fdf"
+  },
+  "x-unusual_whales": {
+   "file": "x-unusual_whales.txt",
+   "url": "https://x.com/unusual_whales/status/2134834993616609672",
+   "title": "X post by @unusual_whales (unusual_whales)",
+   "kind": "x_post",
+   "sha256": "44090a4972a694439470f15e5f610cd3f5e233992dc36d01b568e38720d59b51"
+  },
+  "x-addysein2441": {
+   "file": "x-addysein2441.txt",
+   "url": "https://x.com/AddySein2441/status/2134654595989397985",
+   "title": "X post by @AddySein2441 (AddyFlux)",
+   "kind": "x_post",
+   "sha256": "5987223d9e62ce82dfba7b86bf8e0e28374c3b3c085e99c093e44204d1d0790f"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2134792552167669919",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "51b3f5bbf8e34b75e9a3bc9686c83ab94e649f2d6d65713cde8c6b714fb483b8"
+  },
+  "x-joshmanders": {
+   "file": "x-joshmanders.txt",
+   "url": "https://x.com/joshmanders/status/2134693562226720839",
+   "title": "X post by @joshmanders (Josh)",
+   "kind": "x_post",
+   "sha256": "5cd75d840677500f233ddad55d3ef3c53050d98d24c9714ed69784c776578652"
+  },
+  "primary-a16z-pnc-consumer-ai-spend": {
+   "file": "primary-a16z-pnc-consumer-ai-spend.txt",
+   "url": "https://a16z.news/p/charts-of-the-break-peering-into",
+   "title": "Charts of the Break: Peering Into The Data Behind Paid Consumer AI",
+   "kind": "primary",
+   "sha256": "337654e2af308d065128e2d3a298d7bc17d885d6809dcdd9afd6e2a46d410660"
+  },
+  "x-a16z": {
+   "file": "x-a16z.txt",
+   "url": "https://x.com/a16z/status/2134687275862925564",
+   "title": "X post by @a16z (a16z)",
+   "kind": "x_post",
+   "sha256": "2d46961856da144549fb4bdebc234b19fe60c03be9ee7a52d6cc1b00399f4aca"
+  },
+  "primary-weight-space-programming-vs-grpo": {
+   "file": "primary-weight-space-programming-vs-grpo.txt",
+   "url": "https://arxiv.org/abs/2612.25872",
+   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+   "kind": "primary",
+   "sha256": "e2c4d9c081e787d09e81b7c6c92226446c56a8854da90e955e10f100ba024e33"
+  },
+  "x-o_lacombe": {
+   "file": "x-o_lacombe.txt",
+   "url": "https://x.com/o_lacombe/status/2134754804689768770",
+   "title": "X post by @o_lacombe (Olivier Lacombe)",
+   "kind": "x_post",
+   "sha256": "4058e8679cc40b27dd879ee86c83dfb323851aae9adc6023786ce163373c7a50"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-21/audit/sources/2026-12-21/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "4c3ec24bd3953032e109f5925df515808a8e35bcada4a3d05b44c9a1995c05eb"
+  },
+  "primary-openai-eim1-goal-drift-2": {
+   "file": "primary-openai-eim1-goal-drift-2.txt",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+   "kind": "primary",
+   "sha256": "9a57acbaaeb9c8a3c1c544afba93624d0de1a6044c5203f990b8cab40499a63d"
+  },
+  "primary-anthropic-declaude-developer-backlash-2": {
+   "file": "primary-anthropic-declaude-developer-backlash-2.txt",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "title": "Goodbye, Anthropic",
+   "kind": "primary",
+   "sha256": "050c189fc4b780f671df83f8e76e2f90b20bf7d35d70fa10158f645073e798ff"
+  }
+ }
+}

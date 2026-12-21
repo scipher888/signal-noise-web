@@ -1,0 +1,10 @@
+@ramez: I really appreciate OpenAI's increased transparency since HuggingFace. 
+
+Next step would be public root cause analysis. What changes to e.g., training may have caused this? 
+
+Policy proposal I support: An 'NTSB' for AI. An agency whose job it is simply to investigate AI safety or https://t.co/UOJZLwWTcu
+
+AFFILIATION NOTE (scan): Independent author/investor; no OpenAI affiliation.
+
+REPLIES:
+

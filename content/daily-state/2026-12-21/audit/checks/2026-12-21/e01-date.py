@@ -1,0 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 'e01-date', 'artifact': 'episode', 'type': 'number', 'story': 'Daily State of AI', 'quote': 'Monday, December 21st, 2026'}
+
+
+def check(ctx):
+    return ctx.require('framing', r'Monday, December 21(?:st)?, 2026')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

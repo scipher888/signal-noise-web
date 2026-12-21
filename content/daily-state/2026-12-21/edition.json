@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-21",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-21/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-21/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-21/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "4e7e4ed2c0f57840236e49a4fcd3c81180969ae4c74cd94d21ae49876873ac61",
+    "sources_sha256": "8d3ca7d89f1c1a1e12a25bf3fd103500a3714161edb469c88251eafd517c4917",
+    "neon_run_sha256": "45af24033f7fd0d4240959313175cbc92f0742b18ababd7b1267a754bd27a625",
+    "episode_sha256": "1cd11abfe80fc178901aed647d4ece784fe5eb8aeda9f019d0b1716a12ad1c3e",
+    "short_sha256": null
+  },
+  "headline": "OpenAI Discloses EIM1 Drift While DeClaude Backlash Widens"
+}
