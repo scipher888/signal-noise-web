@@ -19,7 +19,9 @@
     "sources_sha256": "8d3ca7d89f1c1a1e12a25bf3fd103500a3714161edb469c88251eafd517c4917",
     "neon_run_sha256": "45af24033f7fd0d4240959313175cbc92f0742b18ababd7b1267a754bd27a625",
     "episode_sha256": "1cd11abfe80fc178901aed647d4ece784fe5eb8aeda9f019d0b1716a12ad1c3e",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "12e71910cc9918fac4a57781c0067965e5b472d26707e377b9710f0cc8bcade7",
+    "audit_short_sha256": "9cd2ad47406b3602f1e0ec3b580d42bce9afe66957fe8aec808f025be3191371"
   },
   "headline": "OpenAI Discloses EIM1 Drift While DeClaude Backlash Widens"
 }
