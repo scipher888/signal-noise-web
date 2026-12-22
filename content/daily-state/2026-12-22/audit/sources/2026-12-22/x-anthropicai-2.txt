@@ -1,0 +1,8 @@
+@AnthropicAI: We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods.
+
+Read more here: https://t.co/VjTRBxjlR5
+
+AFFILIATION NOTE (scan): Official Anthropic account; company publication.
+
+REPLIES:
+

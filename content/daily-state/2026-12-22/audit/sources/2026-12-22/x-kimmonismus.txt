@@ -1,0 +1,12 @@
+@kimmonismus: GPT-Ada (openAIs ucpmong model) found a way to train a small language model over 5x faster than the best human solution on OpenAI’s NanoGPT benchmark. (via Ada system card)
+
+OpenAI writes:
+
+"The best human solution to date saved 72.38 percent of baseline training time." (...) "GPT-Ada reduced training time by 94.63% on average relative to the baseline, compared with 89.43% for GPT-6.3 Astra."
+
+Same target quality. One H100. Two hours to optimize the training process.
+
+AFFILIATION NOTE (scan): External X commentator quoting OpenAI-reported system card figures.
+
+REPLIES:
+

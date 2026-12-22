@@ -1,0 +1,10 @@
+@dummerspast39: We're watching a new intellectual elite form in real time. Megacorps get the real models to design chips and print money while the rest of us get watered-down consumer versions.
+
+OpenAI locks GPT-Ada behind 9-figure paywalls while keeping even stronger models internal. Google hides Gemini Titanium. Anthropic is nerfing the next Opus on anything valuable before it even drops, and Model 7 is 3 generations ahead of anything public.
+
+Nobody expects unlimited compute for $200 a month. The problem is these models don't cost much more to run per token than the public ones, and the labs still wouldn't release them even with harsh safeguards on. Selling them exclusively to a handful of companies for hundreds of millions is just way more profitable, and "safety" is the cleanest excuse ever invented to keep them away from normal people.
+
+AFFILIATION NOTE (scan): External X commentator; opinion claim, nine-figure pricing figure not verified in OpenAI post.
+
+REPLIES:
+

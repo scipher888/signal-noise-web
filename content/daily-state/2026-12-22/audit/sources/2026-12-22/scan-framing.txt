@@ -1,0 +1,19 @@
+STORY: OpenAI launches gated Voyager program with GPT-Ada amid two-tier access backlash
+verification_status: company_reported
+framing (OpenAI): Company-reported program announcement and internal/partner benchmark claims; not independent replication.
+framing (OpenAI): Company-reported game-development case studies built with GPT-Ada and Codex.
+
+STORY: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 under shadow of usage restrictions
+verification_status: company_reported
+framing (Anthropic): Company-reported model release, benchmark tables, pricing, and safeguard disclosures; not independent replication.
+framing (Simon Willison's Weblog): Independent developer evaluation combining hands-on tests with commentary on MITNC-1.0 backlash.
+framing (The Verge): Independent tech press coverage quoting Anthropic Safeguards head Emily Dalton Smith and external critic Tejas Kumar.
+
+STORY: Anthropic pilots 14-day self-improvement speed limit and reports 100x researcher agent spend
+verification_status: company_reported
+framing (Anthropic): Company-reported internal R&D telemetry through October/November 2026; Anthropic notes assumptions around internal model pricing.
+
+STORY: Anthropic updates Claude's Constitution for autonomous behavior and removes lab bias
+verification_status: company_reported
+framing (Anthropic): Company-published policy and training design update under CC0 1.0 license; Anthropic notes it plans to remove synthetic stories from its training pipeline.
+framing (Ramez Naam): Independent Substack analysis summarizing Peter Kirgis and Tim Hua's 1,001-edit self-alignment experiment across 10 models.

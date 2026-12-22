@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-22",
+ "bundle_sha256": "3b380072677ae7aa6fed8035c6179b105f3edcb07252e4708082bd7a1d3e3fa6",
+ "sources": {
+  "primary-openai-voyager-gpt-ada": {
+   "file": "primary-openai-voyager-gpt-ada.txt",
+   "url": "https://openai.com/index/voyager/",
+   "title": "Introducing OpenAI Voyager",
+   "kind": "primary",
+   "sha256": "1aa4d97ba4ac14f81326f69277af95843f5c0c8fb6b5080dd1f3fdf31d02f6f1"
+  },
+  "primary-openai-voyager-gpt-ada-2": {
+   "file": "primary-openai-voyager-gpt-ada-2.txt",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "title": "The next generation of game development",
+   "kind": "primary",
+   "sha256": "4f23b6d3db0005279452bacc4795e2476319b4d4b31b903f64c01462f6130c3c"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2135014448427565210",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "22c0a927e8c6f334b0543de30516f536e6264ee4f2b3d203b693e00d054cc3cd"
+  },
+  "x-sama": {
+   "file": "x-sama.txt",
+   "url": "https://x.com/sama/status/2135018874408239401",
+   "title": "X post by @sama (Sam Altman)",
+   "kind": "x_post",
+   "sha256": "27ded2e861a47b8cac0664862d24c8e996eb7793e73d5af0fc60ad3075501253"
+  },
+  "x-gdb": {
+   "file": "x-gdb.txt",
+   "url": "https://x.com/gdb/status/2135039666764259504",
+   "title": "X post by @gdb (Greg Brockman)",
+   "kind": "x_post",
+   "sha256": "8646aeabe2ea6f69f9bd141751b846f60fdd60554082e2fd2c836191da6bf1b1"
+  },
+  "x-dummerspast39": {
+   "file": "x-dummerspast39.txt",
+   "url": "https://x.com/dummerspast39/status/2135036598995616054",
+   "title": "X post by @dummerspast39 (Binkg)",
+   "kind": "x_post",
+   "sha256": "73904178e4f45054a6e496de01ec3fafba60fd3dde7755334d8dd3960f1eeb57"
+  },
+  "x-da7_tech": {
+   "file": "x-da7_tech.txt",
+   "url": "https://x.com/Da7_Tech/status/2135031278906880051",
+   "title": "X post by @Da7_Tech (Da7em)",
+   "kind": "x_post",
+   "sha256": "3c7075464e7ff64da1d9c3863adca125bd67c88ad42fbd0d96f1a10565e967e1"
+  },
+  "x-thezvi": {
+   "file": "x-thezvi.txt",
+   "url": "https://x.com/TheZvi/status/2135036977305043053",
+   "title": "X post by @TheZvi (Zvi Mowshowitz)",
+   "kind": "x_post",
+   "sha256": "0b92a71cfad81ab397fd9747f6c6374b260a82bc19afd4252cfa39c1d41f4d7c"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2135044034691227922",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "dd0a7f79b4930b7cb68f204812ca196f10eb15916cdcbf174db769a765a8fb2a"
+  },
+  "primary-anthropic-claude-opus-sonnet-5-6": {
+   "file": "primary-anthropic-claude-opus-sonnet-5-6.txt",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "kind": "primary",
+   "sha256": "990df5d0ff552c1f7c7078a49914f71bfcf0b908139d422a6df0760837b3a476"
+  },
+  "primary-anthropic-claude-opus-sonnet-5-6-2": {
+   "file": "primary-anthropic-claude-opus-sonnet-5-6-2.txt",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "kind": "primary",
+   "sha256": "0117e78388f2eb712e57f648d93a361e29ee8ef2be8a661d88c4aae6e9b8d8de"
+  },
+  "primary-anthropic-claude-opus-sonnet-5-6-3": {
+   "file": "primary-anthropic-claude-opus-sonnet-5-6-3.txt",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "kind": "primary",
+   "sha256": "a0cdd32a502722b1f55aa06f60e3900dbb0d8cb651fff1d36343093012e08cea"
+  },
+  "x-simonw": {
+   "file": "x-simonw.txt",
+   "url": "https://x.com/simonw/status/2135160944611459135",
+   "title": "X post by @simonw (Simon Willison)",
+   "kind": "x_post",
+   "sha256": "051e981dfaae3bab49ae6e89019b968a5a5dbf25bfa5977e3b6ffa2b3717093e"
+  },
+  "x-semianalysis_": {
+   "file": "x-semianalysis_.txt",
+   "url": "https://x.com/SemiAnalysis_/status/2135097998149394837",
+   "title": "X post by @SemiAnalysis_ (SemiAnalysis)",
+   "kind": "x_post",
+   "sha256": "b4eb0dcf67be3163e780ae656f1967f7bbae2a3ba02f68a6a2b57c7d368df31b"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2135097816351699390",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "51397df935bee12f2fee678687f968fc18ccadb8ffe795da12a98d436756f323"
+  },
+  "x-quixiai": {
+   "file": "x-quixiai.txt",
+   "url": "https://x.com/QuixiAI/status/2135115794841477169",
+   "title": "X post by @QuixiAI (Eric Hartford)",
+   "kind": "x_post",
+   "sha256": "23b27aa0371e90649af2fea08c2764b569541974978dbd8652e309de81f576e8"
+  },
+  "x-swyx": {
+   "file": "x-swyx.txt",
+   "url": "https://x.com/swyx/status/2135134970553528709",
+   "title": "X post by @swyx (swyx)",
+   "kind": "x_post",
+   "sha256": "cb528e9678d176e88efa356c17c963c53595a4e2fd73479a1aa642f78139f2c6"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2135210627174121858",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "b3dc3fcc9b58212dc41f1f4a5b97ae3c900e1b0415e10385401121e098983cbe"
+  },
+  "primary-anthropic-rsi-speed-limit-research": {
+   "file": "primary-anthropic-rsi-speed-limit-research.txt",
+   "url": "https://anthropic.com/research/ai-changing-ai-research",
+   "title": "How AI is changing AI research",
+   "kind": "primary",
+   "sha256": "3ab5ff218d809a4180c504a4694776caa120944312c4299e218fdf8d6149723b"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "31dc5934b0b49fbbef9d70d2c675826918bbcb4cfb833563c7df61a1b93d4115"
+  },
+  "x-anthropicai-2": {
+   "file": "x-anthropicai-2.txt",
+   "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "f5136b3f0c8f17e28233ffa55f43a1dbb5f044d08c5df91ea53845169555630e"
+  },
+  "x-ramez-2": {
+   "file": "x-ramez-2.txt",
+   "url": "https://x.com/ramez/status/2135172530004693387",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "d6b075dbd3c507d115330c7b83b114afb3034c681c9f05cb2f511e321ef33da2"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2135262752948273523",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "1f6df0679513b944723a3f3960cb87d0dd0f79e54fb3fbb82921ee8b483da5f2"
+  },
+  "primary-anthropic-claude-constitution-v2": {
+   "file": "primary-anthropic-claude-constitution-v2.txt",
+   "url": "https://anthropic.com/news/updating-claudes-constitution",
+   "title": "Updating Claude\u2019s constitution",
+   "kind": "primary",
+   "sha256": "a6c00cf3e1fddfb5aa2131e52e6b9648ed9313fa1ab223af1d4e03605bfe8ea4"
+  },
+  "primary-anthropic-claude-constitution-v2-2": {
+   "file": "primary-anthropic-claude-constitution-v2-2.txt",
+   "url": "https://rameznaam.com/p/what-happens-when-ai-aligns-itself",
+   "title": "What Happens When AI Aligns Itself?",
+   "kind": "primary",
+   "sha256": "ebd4ce8b0816f226c7a4789606e9892b00e35177cf6ab4bc76f2fd26317ba75e"
+  },
+  "x-amandaaskell": {
+   "file": "x-amandaaskell.txt",
+   "url": "https://x.com/AmandaAskell/status/2135103250059989411",
+   "title": "X post by @AmandaAskell (Amanda Askell)",
+   "kind": "x_post",
+   "sha256": "4eb2cd43215709a469be1a0b09c3e8c162e2da9eba79853cdd396de05f957dcc"
+  },
+  "x-miles_brundage-2": {
+   "file": "x-miles_brundage-2.txt",
+   "url": "https://x.com/Miles_Brundage/status/2135122910713192957",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "26528bd03723818f6dc9b36befc40bc878bde6a6829617b32c53c5528afed070"
+  },
+  "x-ramez-3": {
+   "file": "x-ramez-3.txt",
+   "url": "https://x.com/ramez/status/2135138054960754750",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "877e13f1f0055010ce7bb46bc310fde5d8e11b762ddd0bd8d4d4f2873537af5b"
+  },
+  "x-michele_merelli": {
+   "file": "x-michele_merelli.txt",
+   "url": "https://x.com/michele_merelli/status/2135333445949923730",
+   "title": "X post by @michele_merelli (micmer.tweet)",
+   "kind": "x_post",
+   "sha256": "fdb339691414afe03fd0cd1e970f0cfebef32b8afdb6165f52e1adfcad49fc03"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-22/audit/sources/2026-12-22/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "4e36b0288bd7f99f893def7fc20ce41437b24e3d6afc669f5a9a2be03219248c"
+  }
+ }
+}
