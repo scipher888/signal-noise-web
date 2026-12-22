@@ -1,0 +1,10 @@
+@swyx: christmas come early! 
+
+opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)
+
+sonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)
+
+AFFILIATION NOTE (scan): External developer/commentator; codename claim not independently verified in launch post.
+
+REPLIES:
+

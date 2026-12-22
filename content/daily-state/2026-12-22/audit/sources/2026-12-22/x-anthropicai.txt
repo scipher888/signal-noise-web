@@ -1,0 +1,8 @@
+@AnthropicAI: We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.
+
+We’re sharing what we learned to inform other labs and policymakers. https://t.co/U1MrrPM92P
+
+AFFILIATION NOTE (scan): Official Anthropic account; self-reported pilot.
+
+REPLIES:
+

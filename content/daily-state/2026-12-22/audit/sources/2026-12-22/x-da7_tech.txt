@@ -1,0 +1,14 @@
+@Da7_Tech: This is a disaster.
+
+I just read the access terms for GPT-Ada.
+
+They want to know what you'll work on and what you need, and they approve every use case one by one.
+
+Anyone who uses the model has to pass an eligibility check, meet geographic requirements, and accept extra usage restrictions.
+
+In short, OpenAI is doing exactly what Anthropic does.
+
+AFFILIATION NOTE (scan): External X commentator; paraphrases access terms without linking the legal text.
+
+REPLIES:
+

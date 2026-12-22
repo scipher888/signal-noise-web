@@ -1,0 +1,300 @@
+Anthropic debuts new models with controversial restrictions on AI research | The Verge
+Skip to main content
+The homepageThe VergeThe Verge logo.
+The VergeThe Verge logo.
+Tech
+Reviews
+Science
+Entertainment
+AI
+Policy
+Notifications
+Notifications
+Hamburger Navigation Button
+The homepageThe VergeThe Verge logo.
+Notifications
+Notifications
+Hamburger Navigation Button
+Navigation Drawer
+The VergeThe Verge logo.
+Login
+/ Sign UpcloseClose
+Search
+LightSystemDark
+TechExpand
+Amazon
+Apple
+Facebook
+Google
+Microsoft
+Samsung
+Business
+See all tech
+ReviewsExpand
+Smart Home Reviews
+Phone Reviews
+Tablet Reviews
+Headphone Reviews
+See all reviews
+ScienceExpand
+Space
+Energy
+Environment
+Health
+See all science
+EntertainmentExpand
+TV Shows
+Movies
+Audio
+See all entertainment
+AIExpand
+OpenAI
+Anthropic
+See all AI
+PolicyExpand
+Antitrust
+Politics
+Law
+Security
+See all policy
+GadgetsExpand
+Laptops
+Phones
+TVs
+Headphones
+Speakers
+Wearables
+See all gadgets
+Verge ShoppingExpand
+Buying Guides
+Deals
+Gift Guides
+See all shopping
+GamingExpand
+Xbox
+PlayStation
+Nintendo
+See all gaming
+StreamingExpand
+Disney
+HBO
+Netflix
+YouTube
+Creators
+See all streaming
+TransportationExpand
+Electric Cars
+Autonomous Cars
+Ride-sharing
+Scooters
+See all transportation
+Features
+Verge VideoExpand
+TikTok
+YouTube
+Instagram
+PodcastsExpand
+Decoder
+The Vergecast
+Version History
+Newsletters
+Archives
+Store
+Verge Product Updates
+Subscribe
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+The VergeThe Verge logo.
+Anthropic debuts new models with controversial restrictions on AI research
+Notifications
+Notifications
+Comments Drawer
+Notifications
+Comments
+Loading comments
+Getting the conversation ready...
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+Report
+Close
+Report
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Report
+Analysis
+Close
+Analysis
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Analysis
+Anthropic debuts new models with controversial restrictions on AI research
+‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.
+‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.
+by Hayden Field
+Close
+Hayden Field
+Senior AI Reporter
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Hayden FieldDec 21, 2026, 7:00 PM UTC
+Link
+Share
+Gift
+Image: Cath Virginia / The Verge, Getty Images
+Hayden Field
+Close
+Hayden Field
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Hayden Field is The Verge’s senior AI reporter. An AI beat reporter for more than five years, her work has also appeared in CNBC, MIT Technology Review, Wired UK, and other outlets.
+On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding and professional work.” But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.
+Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models). He said the decision was to help slow down some aspects of AI R&D, or the ability of AI to self-improve.
+“AI is becoming better at finding algorithms that make AI more powerful,” McCandlish wrote. “When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control.”
+But since the announcement, there’s been widespread criticism that Anthropic’s limits boil down to intentionally kneecapping competitors — and it doesn’t help that in the official blog post, Anthropic makes it clear that the external limits do not apply to the company’s own internal models. One Hacker News user wrote, “If an AI system is too dangerous to make available to the public, then it’s also too dangerous to use privately to develop its successor.”
+McCandlish addressed the speculation in Friday’s blog post: “We don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.” In this case, though — differently from the past — he wrote, “training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.”
+Emily Dalton Smith, head of product safeguards at Anthropic, told The Verge in an interview that the decision “was guided entirely by safety,” adding that the goal is to prevent others from building and releasing models with similar capabilities without corresponding safeguards in place.
+Tejas Kumar, an AI engineer at IBM, wrote a blog post breaking down Anthropic’s reasoning, questioning whether it amounted to “AI censorship” and that if Anthropic wasn’t restricting itself, then “what’s left of the exemption is ‘trust us’.” He added that though Anthropic had admitted to implementing the safeguard McCandlish mentioned — the one that essentially worsened Claude’s responses without any prior announcement — that’s still “6 months between ‘we secretly made your answers worse’ and ‘trust us with the only unrestricted copy’.”
+In an Anthropic release, the company wrote that the new safeguards would appear in the form of existing biology and cyber safeguards, as well as “new measures to prevent cryptanalysis, and protections against advanced AI R&D (Opus 5.6 only) and misuse in visual outputs.” Security teams and life scientists, the company said, can apply for some exemptions to the safeguards via Anthropic’s verification programs. The company also said that since it was “starting out cautious,” some “harmless requests may be blocked” and that the company would narrow the safeguards over time as it did with Claude Fable 5.
+McCandlish wrote in his blog post, “We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development.”
+Follow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.
+Hayden Field
+Close
+Hayden Field
+Senior AI Reporter
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Hayden Field
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+Analysis
+Close
+Analysis
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Analysis
+Anthropic
+Close
+Anthropic
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Anthropic
+Report
+Close
+Report
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Report
+Most Popular
+Most Popular
+Anthropic debuts new models with controversial restrictions on AI research
+OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+More Xbox Elite 3 controller leaks reveal customizable faceplates
+When we look at AI all we see is ourselves
+OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+The Verge Daily
+A free daily digest of the news that matters most.
+Email (required)
+Sign Up
+By providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+Advertiser Content From
+This is the title for the native ad
+More in AI
+Nvidia scandal propels Congress to crack down on chip exports
+Play
+Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
+Instinct is the first AI agent given access to Amazon listings
+When we look at AI all we see is ourselves
+OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+Nvidia scandal propels Congress to crack down on chip exports
+Lauren FeinerDec 21
+Play
+Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
+Nilay Patel, Nick Statt and 1 moreDec 21
+Instinct is the first AI agent given access to Amazon listings
+Jess WeatherbedDec 21
+When we look at AI all we see is ourselves
+Elizabeth LopattoDec 21
+OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+Richard LawlerDec 21
+OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+Robert HartDec 20
+Advertiser Content From
+This is the title for the native ad
+Top Stories
+Dec 21
+When we look at AI all we see is ourselves
+Dec 21
+Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI﻿Video
+Dec 19
+Of course AI can’t make GTA VI
+Dec 20
+The US is supercharging car dependency
+Dec 21
+OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+The VergeThe Verge logo.
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+Contact
+Tip Us
+Community Guidelines
+Archives
+About
+Ethics Statement
+How We Rate and Review Products
+Cookie Settings
+Terms of Use
+Privacy Policy
+Your California Privacy Rights
+Your Privacy Choices
+Cookie Notice
+AdChoices
+Licensing FAQ
+Accessibility
+Platform Status
+Penske Media Corporation
+The Verge is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation.
+© 2026 VM Publishing, LLC. All rights reserved.Our Sites
+The American Pavilion
+ARTnews
+Art in America
+Artforum
+Art Week NYC
+Beauty Inc
+Billboard
+Deadline
+Dick Clark Productions
+The Dodo
+Eater
+Flow Space
+FN
+Gold Derby
+Golden Globes
+The Hollywood Reporter
+IndieWire
+Life is Beautiful
+Popsugar
+Punch
+SJ Denim
+Robb Report
+Rolling Stone
+SB Nation
+SHE Media
+She Knows
+Sourcing Journal
+Soaps
+Sportico
+StyleCaster
+SXSW
+Thrillist
+Variety
+The Verge
+Vibe
+WWD
+Notifications Drawer
+The VergeThe Verge logo.
+Sign in to see your notifications or create an account to join the conversation.Sign in

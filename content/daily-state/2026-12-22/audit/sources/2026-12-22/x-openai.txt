@@ -1,0 +1,25 @@
+@OpenAI: We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+
+The first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:
+- Chip design
+- Kernel optimization
+- Software engineering
+- Animation and game development
+- Physical engineering
+- Forecasting and quantitative research
+- Cosmology
+- Particle physics
+…and more.
+
+To help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.
+
+We named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.
+
+Voyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.
+
+https://t.co/iAyjKBPaJU
+
+AFFILIATION NOTE (scan): Official OpenAI account; company announcement.
+
+REPLIES:
+

@@ -1,0 +1,9 @@
+@SemiAnalysis_: Congrats to the Anthropic team on launching Claude Opus 5.6! It scores 33.7% on GDPx, level with GPT-Ada at 33.6%, and sits atop the leaderboard. Claude Sonnet 5.6 scores 22.1%.
+
+Opus 5.5 was SOTA at the start of November with 11.9%. Since then, both OAI and ANT have dramatically pushed the frontier, but no other lab has managed to surpass Opus 5.5. (1/5)🧵
+https://t.co/gGAdIcj8vm
+
+AFFILIATION NOTE (scan): Independent semiconductor/AI research firm; cites leaderboard figures.
+
+REPLIES:
+

@@ -1,0 +1,6 @@
+@ramez: I agree this is a good change. Interestingly, in experiments where Claude can edit its own Constitution, it removes the bias towards Anthropic. Other models mostly do the same. https://t.co/Tk9b47YnBS https://t.co/mVvRMlRqub
+
+AFFILIATION NOTE (scan): Independent author/investor summarizing Kirgis & Hua's self-editing study.
+
+REPLIES:
+

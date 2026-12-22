@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-22",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-22/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-22/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-22/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "2a6ba71e95d8bfdaf2567b15b2c1ca2a3af26435150a9174bf686b6a4596b246",
+    "sources_sha256": "e639b7ac6ad7574c42d09f9a4269bd5d8e1158bd7345a43f7e77f12616f57f24",
+    "neon_run_sha256": "0bb24b2bf045a0576918142a96bd2a0785296768b27d379788929086969e018d",
+    "episode_sha256": "1fe602a519be42150186be585ce7a201213cf7e30516ebc1354e5a4e3ad7b0ea",
+    "short_sha256": null
+  },
+  "headline": "OpenAI Gates GPT-Ada While Anthropic Ships Restricted Opus 5.6"
+}
