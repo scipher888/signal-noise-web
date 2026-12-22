@@ -19,7 +19,9 @@
     "sources_sha256": "e639b7ac6ad7574c42d09f9a4269bd5d8e1158bd7345a43f7e77f12616f57f24",
     "neon_run_sha256": "0bb24b2bf045a0576918142a96bd2a0785296768b27d379788929086969e018d",
     "episode_sha256": "1fe602a519be42150186be585ce7a201213cf7e30516ebc1354e5a4e3ad7b0ea",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "8b7ff2f82baa2c9145624d9a6b08ef1be7db3ac2ff24901d169b60fc1c8e3105",
+    "audit_short_sha256": "f15c05df2e22de00e5b0bf2a9edcf65fb1e1669d5ba447fbfdaa1066f2d07ce7"
   },
   "headline": "OpenAI Gates GPT-Ada While Anthropic Ships Restricted Opus 5.6"
 }
