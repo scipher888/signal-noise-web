@@ -19,7 +19,9 @@
     "sources_sha256": "81a03e234c7ac55fed0b639b99c59333bab2f200dbc727d01098834d78c4d124",
     "neon_run_sha256": "2e49ba1d2b5f81d946bb63561b521b5a3ae4c3b5e873f2a6cd6968af293b0ee9",
     "episode_sha256": "e0ddab191e05c9a250166d7885dc23ec8b9a8796c44dc95e996775894a158e34",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "7adcdedcf13a7e1f2a22946cf1b95509b9c5e8d86dfd610c84e495ab2d05e2ac",
+    "audit_short_sha256": "c2708e784f4f6c228bd3ea5f31df3c247899f72b763640ebaa4a75c7e8aa1d6c"
   },
   "headline": "METR Audits Anthropic as Mistral Challenges Lab Gatekeeping"
 }
