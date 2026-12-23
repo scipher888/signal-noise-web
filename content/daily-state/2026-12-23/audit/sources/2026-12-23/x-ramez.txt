@@ -1,0 +1,10 @@
+@ramez: This sort of red teaming is incredibly valuable. The headline will be about how insecure Anthropic's internal guardrails are. The real value is finding those flaws so they can be fixed. 
+
+Every frontier AI company should be using every tool available to red team their alignment, monitoring, sandboxes, RL environments, etc. 
+
+Well done, @METR_Evals and well done @AnthropicAI for bringing them in and giving them access to do this.
+
+AFFILIATION NOTE (scan): Independent writer and technologist; no Anthropic affiliation disclosed.
+
+REPLIES:
+

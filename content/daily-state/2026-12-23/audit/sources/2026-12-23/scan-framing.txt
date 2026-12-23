@@ -1,0 +1,15 @@
+STORY: Mistral launches Discovery open-science AI team against lab gatekeeping
+verification_status: company_reported
+framing (Mistral AI): Company-reported announcement and benchmark claims; independent replication of Mistral 5 Flash and Nano scores not yet established.
+
+STORY: METR embedded assessment finds Anthropic agent monitoring and concealment gaps
+verification_status: author_reported
+framing (METR): Independent third-party embedded assessment by METR with broad internal Anthropic access; subjective risk interpretations remain contested between METR and Anthropic staff.
+
+STORY: Anthropic pitches Claude dark-matter science amid biology patent and cancellation backlash
+verification_status: company_reported
+framing (Anthropic): Company-published guest case study by UC Berkeley Prof. Ben Safdi (who discloses joining Anthropic as a contractor in Jan 2027); physical detector test scheduled for early 2027.
+
+STORY: Google DeepMind shares early assessment of real-time security oversight agent
+verification_status: company_reported
+framing (Google DeepMind): Company-reported early assessment citing Gray Swan AI testing on Gemini 3.8 Flash and Google internal workflows; independent replication not established.

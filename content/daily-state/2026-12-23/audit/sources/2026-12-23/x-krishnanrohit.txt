@@ -1,0 +1,6 @@
+@krishnanrohit: One way to read this report is that Anthropic seems to run itself as a lightly monitored wrapper sitting on top of multiple overlapping Claude swarms and even at the scale of tens of millions of dollars a month if not a day it all seems to go pretty well. https://t.co/maAxJuhyon
+
+AFFILIATION NOTE (scan): External investor and technology writer; no Anthropic affiliation disclosed.
+
+REPLIES:
+

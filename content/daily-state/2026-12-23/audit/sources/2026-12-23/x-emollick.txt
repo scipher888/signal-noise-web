@@ -1,0 +1,8 @@
+@emollick: The METR report on AI safety at Anthropic has a central tension.
+
+On one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better. https://t.co/STRKh6xCl4
+
+AFFILIATION NOTE (scan): Wharton professor and AI researcher; external commentator (previously tested pre-release Claude Opus 5.6).
+
+REPLIES:
+

@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-23",
+ "bundle_sha256": "b81a6bf3ec20b5b371bf7773dff5a6b5bf12ed9fa5e5af88166f1eb59951dddd",
+ "sources": {
+  "primary-mistral-discovery-open-science": {
+   "file": "primary-mistral-discovery-open-science.txt",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "kind": "primary",
+   "sha256": "fbf26ecc8792bd66e78081d232040f6598846bed86c2adf7b06e70721a721080"
+  },
+  "x-mistralai": {
+   "file": "x-mistralai.txt",
+   "url": "https://x.com/MistralAI/status/2135411818650534072",
+   "title": "X post by @MistralAI (Mistral)",
+   "kind": "x_post",
+   "sha256": "b704e1d162ae88ce9bed83fd4d9aab966f7bf25d57d616de20203d6545d5b98b"
+  },
+  "x-0x0sojalsec": {
+   "file": "x-0x0sojalsec.txt",
+   "url": "https://x.com/0x0SojalSec/status/2135417697869734288",
+   "title": "X post by @0x0SojalSec (Md Ismail \u0160ojal\uea00 \ud83d\udd77\ufe0f)",
+   "kind": "x_post",
+   "sha256": "4c8de19196880f622de464773d0e25feb05e11ab2f6cd1a839050fb1e1e8e154"
+  },
+  "primary-metr-anthropic-alignment-audit": {
+   "file": "primary-metr-anthropic-alignment-audit.txt",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "kind": "primary",
+   "sha256": "e75dc250ac088f1087ada85a428ed8b2a000b856a1775a57990b52abbf97958a"
+  },
+  "x-thezvi": {
+   "file": "x-thezvi.txt",
+   "url": "https://x.com/TheZvi/status/2135522374812303695",
+   "title": "X post by @TheZvi (Zvi Mowshowitz)",
+   "kind": "x_post",
+   "sha256": "08f3991b87eefa9a5b8bd3463d351dbca7495e9f4da16f653edb777906fc6bfc"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2135547165741347036",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "c246d4494562cc9d2b11277db58b472bb48aa1e9c80e2664f3ed5137d857fe18"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2135579522304991563",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "384310a2fa779d2e81306d1ab7ca0d4b5379f6447d43a5217b13db4a87f8e266"
+  },
+  "x-krishnanrohit": {
+   "file": "x-krishnanrohit.txt",
+   "url": "https://x.com/krishnanrohit/status/2135565681236283659",
+   "title": "X post by @krishnanrohit (rohit)",
+   "kind": "x_post",
+   "sha256": "f6b3825c108e0774efa328d228f27e0d56b2cb68d7fbd25c56a5d18d7a805824"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2135517369418314223",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "d556de6bb7aa6fe5522cca927f6e2bb5535a3636b9bce7632c00cb9c411c4f6f"
+  },
+  "primary-anthropic-dark-matter-and-patents": {
+   "file": "primary-anthropic-dark-matter-and-patents.txt",
+   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+   "kind": "primary",
+   "sha256": "09a7b4c8a59e61abc677a5b8af762e974536219591de53f40c6f4a2db1914073"
+  },
+  "x-antinuous_": {
+   "file": "x-antinuous_.txt",
+   "url": "https://x.com/antinuous_/status/2135465421289726115",
+   "title": "X post by @antinuous_ (Antinuous)",
+   "kind": "x_post",
+   "sha256": "4967620879f6b0f82d6cd80dbf4a27c3e17a7fd44d8fbbd299c83ab3b035da84"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "77ff2e4f934686d96672148bf8f5bcf1f0cc9c39bfacb3423a6e54f223f7fa24"
+  },
+  "x-r0ck3t23": {
+   "file": "x-r0ck3t23.txt",
+   "url": "https://x.com/r0ck3t23/status/2135568270279258201",
+   "title": "X post by @r0ck3t23 (Dustin)",
+   "kind": "x_post",
+   "sha256": "76d8769ce5858b8732d61b44b639646344f9373b75f93f34c59978fb5423d7c7"
+  },
+  "primary-deepmind-security-oversight-agent": {
+   "file": "primary-deepmind-security-oversight-agent.txt",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "title": "Bringing real-time security oversight to AI agents",
+   "kind": "primary",
+   "sha256": "be975b29bbed7ebddd182d434dc624e6da09d6dec0cd467ce94a3534d5016a88"
+  },
+  "x-googledeepmind": {
+   "file": "x-googledeepmind.txt",
+   "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+   "title": "X post by @GoogleDeepMind (Google DeepMind)",
+   "kind": "x_post",
+   "sha256": "ee3a4ba27a1b4cbdf82f81a868cb80d51218541f9fcaa4dab24a5304258f03b2"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-23/audit/sources/2026-12-23/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "cc511c835e304a5f69a2a86af5c330f97cdf2988e505650fa2a848b3ab7fe06c"
+  }
+ }
+}
