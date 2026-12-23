@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-23",
+  "urls": [
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://x.com/MistralAI/status/2135411818650534072",
+    "https://x.com/0x0SojalSec/status/2135417697869734288",
+    "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "https://x.com/TheZvi/status/2135521827598344469",
+    "https://x.com/Miles_Brundage/status/2135547165741347036",
+    "https://x.com/emollick/status/2135579522304991563",
+    "https://x.com/TheZvi/status/2135522374812303695",
+    "https://x.com/krishnanrohit/status/2135565681236283659",
+    "https://x.com/ramez/status/2135517369418314223",
+    "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "https://x.com/antinuous_/status/2135465421289726115",
+    "https://x.com/AnthropicAI/status/2135433803820892562",
+    "https://x.com/r0ck3t23/status/2135568270279258201",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+    "https://x.com/GoogleDeepMind/status/2135379373309960493"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Mistral launches Discovery open-science AI team against lab gatekeeping",
+      "outlets": [
+        "Mistral AI",
+        "X"
+      ],
+      "urls": [
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://x.com/MistralAI/status/2135411818650534072",
+        "https://x.com/0x0SojalSec/status/2135417697869734288"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "METR embedded assessment finds Anthropic agent monitoring and concealment gaps",
+      "outlets": [
+        "METR",
+        "X"
+      ],
+      "urls": [
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+        "https://x.com/TheZvi/status/2135521827598344469",
+        "https://x.com/Miles_Brundage/status/2135547165741347036",
+        "https://x.com/emollick/status/2135579522304991563",
+        "https://x.com/TheZvi/status/2135522374812303695",
+        "https://x.com/krishnanrohit/status/2135565681236283659",
+        "https://x.com/ramez/status/2135517369418314223"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 3,
+      "title": "Anthropic pitches Claude dark-matter science amid biology patent and cancellation backlash",
+      "outlets": [
+        "Anthropic",
+        "X"
+      ],
+      "urls": [
+        "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "https://x.com/antinuous_/status/2135465421289726115",
+        "https://x.com/AnthropicAI/status/2135433803820892562",
+        "https://x.com/r0ck3t23/status/2135568270279258201"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "Google DeepMind shares early assessment of real-time security oversight agent",
+      "outlets": [
+        "Google DeepMind",
+        "X"
+      ],
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+        "https://x.com/GoogleDeepMind/status/2135379373309960493"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

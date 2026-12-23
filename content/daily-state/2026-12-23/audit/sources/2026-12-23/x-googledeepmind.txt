@@ -1,0 +1,10 @@
+@GoogleDeepMind: We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.
+
+Working alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.
+
+Find out more → https://t.co/rSK6a42hCa
+
+AFFILIATION NOTE (scan): Official Google DeepMind corporate account announcing its own internal safety system; interested party.
+
+REPLIES:
+

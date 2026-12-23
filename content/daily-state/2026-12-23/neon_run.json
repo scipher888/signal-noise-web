@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-23",
+ "status": "ok",
+ "pipeline": "neon",
+ "model": "antigravity/gemini-4-neon",
+ "reasoning_effort": "high",
+ "system_prompt": null,
+ "editor": null,
+ "qa": null,
+ "edits_after_generation": "none (model self-revision only; published as produced)",
+ "fallback": "none (fail closed)",
+ "prompts": {
+  "episode": "Here are today's top 1 to 4 hottest AI debates on X, along with recent aired episodes for 24-hour delta context.\n\nWrite Part A of today's Daily State of AI spoken audio episode: a strictly source-grounded report covering these 1 to 4 debates (~650 to 800 words). For each debate, report what actually happened, dropped, or shifted in the last 24 hours—even if the broader story ran yesterday, focus tightly on today's new details and claims—and lay out the strongest, fairest arguments on both sides. Do NOT include your own opinion or take yet; Part B will handle that separately.\n\nEnd Part A cleanly with: That is where today's debates stand in the sources.\nPlain spoken text only, no markdown, no em dashes, no bullet lists.\n",
+  "critique": "Review this Part A debate brief against today's sources. List the most important factual, attribution, 24-hour delta, or steelmanning problems (including any uneven representation of either side or leaked editorializing that belongs in Part B) and say what to change.",
+  "revise": "Revise using the critique. Reply with only the revised episode."
+ },
+ "model_attempts": [
+  {
+   "stage": "episode",
+   "model": "antigravity/gemini-4-neon",
+   "reasoning_effort": "high",
+   "outcome": "ok",
+   "cost_usd": 0.0
+  }
+ ],
+ "words": 1195,
+ "duration_seconds": 492.23,
+ "bundle_sha256": "b81a6bf3ec20b5b371bf7773dff5a6b5bf12ed9fa5e5af88166f1eb59951dddd",
+ "script_sha256": "1e955e91f4b3e84c92924e80a1d1389300cef7b737610828ece8782d1595b067",
+ "ethical_floor": {
+  "version": 1,
+  "checked": true,
+  "triggered": false,
+  "status": "clean",
+  "error": null,
+  "audit_runs": 1,
+  "fail_rows_reviewed": 23,
+  "audit_counts": {
+   "initial": {
+    "episode": {
+     "PASS": 73,
+     "FAIL": 16,
+     "NEEDS-HUMAN": 46,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 22,
+     "FAIL": 7,
+     "NEEDS-HUMAN": 1,
+     "ERROR": 0
+    }
+   },
+   "final": {
+    "episode": {
+     "PASS": 73,
+     "FAIL": 16,
+     "NEEDS-HUMAN": 46,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 22,
+     "FAIL": 7,
+     "NEEDS-HUMAN": 1,
+     "ERROR": 0
+    }
+   }
+  },
+  "pre_fix": null,
+  "post_fix": null,
+  "cost_usd": 2.242126,
+  "seconds": 222.3,
+  "violations": [],
+  "edits": 0
+ },
+ "material": {
+  "source": "box_material",
+  "sha256": "6c84714cc033d6f9ce96adefb9edbd30b36d49143abeb2e832d8b9a335c5985a",
+  "chars": 768250
+ },
+ "audit": {
+  "gate": false,
+  "status": "ran before TTS (ethical floor check)"
+ }
+}
