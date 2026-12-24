@@ -1,0 +1,12 @@
+@natolambert: People criticize my work saying I don't properly explain why I am okay with given everyone cyber/bio weapons. They misunderstand, I wouldn't give everyone weapons. I'm not a libertarian at all. 
+
+The trajectory of AI is one where bad actors can get these "weapons" but bans on open models just prevent positive uses of the technology. Guardrails on any model are imperfect. 
+
+Stopping the diffusion of technology is a terribly tricky thing to do -- plan and prepare for it broad diffusion, is my goal. This means many bottlenecks are societal, and I think this could be a very "no regret" thing to regulate, improving our critical infra.
+
+Open models also can be harnessed as a wonderful tool for said defense (along with closed models, which are ahead in capabilities / different properties).
+
+AFFILIATION NOTE (scan): Open-model researcher; independent perspective from closed frontier labs.
+
+REPLIES:
+

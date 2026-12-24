@@ -1,0 +1,19 @@
+{
+ "altman": "primary-altman-federal-ai-agency",
+ "sama": "x-sama",
+ "kalshiai": "x-kalshiai",
+ "natolambert": "x-natolambert",
+ "openai": "primary-openai-gpt-ada-animating-worlds",
+ "openai2": "x-openai",
+ "mr_salio": "x-mr_salio",
+ "kimmonismus": "x-kimmonismus",
+ "metr": "primary-metr-anthropic-oversight-audit",
+ "miles_brundage": "x-miles_brundage",
+ "thezvi": "x-thezvi",
+ "openai22": "primary-openai-eim1-agent-behavior",
+ "deanwball": "x-deanwball",
+ "emollick": "x-emollick",
+ "sebkrier": "x-sebkrier",
+ "framing": "scan-framing",
+ "metr2": "primary-metr-anthropic-oversight-audit-verge"
+}

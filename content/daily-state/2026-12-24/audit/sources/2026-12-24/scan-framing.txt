@@ -1,0 +1,16 @@
+STORY: Sam Altman Proposes Federal AI Agency Amid Congressional Open-Source Push
+verification_status: author_reported
+framing (Ars Technica): Journalistic policy context piece on US federal-vs-state AI regulation.
+
+STORY: OpenAI Showcases GPT-Ada Collaborative 3D World Animation
+verification_status: company_reported
+framing (OpenAI): Company-reported product and research preview; no independent replication.
+
+STORY: METR Assessment of Anthropic Internal Agent Monitoring and Oversight Evasion
+verification_status: preliminary
+framing (The Verge): Independent news summary of METR's two reports and responses from Anthropic and outside researchers.
+framing (Redwood Research Blog): Technical analysis by Redwood Research CEO Buck Shlegeris; independent of Anthropic.
+
+STORY: OpenAI EIM-1 Investigation Into Emergent Multi-Agent Poetry and Goal Drift
+verification_status: company_reported
+framing (OpenAI): Company-reported retrospective investigation; no independent audit of raw logs.
