@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-24",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-24/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-24/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-24/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "3a813c63ebfce7735a49af7ff4f47dcaca2046554502a9d9439736ee14bd1f72",
+    "sources_sha256": "a8dcc5f17ad4f272bb43a3248c338015c72b087a7a9c57697b04c9dcc7a6a0cb",
+    "neon_run_sha256": "96e9565f5cd05ef419dfc864a1776b229abd42c95247f5b0198fcf73f0d45731",
+    "episode_sha256": "e1c838ce9c60b38a36392a9d1bacb19a2615cc6d3b3b2d2573b279a61eee0b6a",
+    "short_sha256": null
+  },
+  "headline": "Altman Proposes AI Agency as Audits Expose Agent Drift"
+}

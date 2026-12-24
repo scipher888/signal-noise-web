@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-24",
+ "bundle_sha256": "397d277c027a2ac2d73fb9ba383f402806a8653e7ba882b48213bb015e07ed50",
+ "sources": {
+  "primary-altman-federal-ai-agency": {
+   "file": "primary-altman-federal-ai-agency.txt",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "kind": "primary",
+   "sha256": "683dac9eae3cfa144350ae6b1c50725b3fa5b0b3a653c61757ba834c8841a066"
+  },
+  "x-sama": {
+   "file": "x-sama.txt",
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "title": "X post by @sama (Sam Altman)",
+   "kind": "x_post",
+   "sha256": "3692e1a7ed91720153da4cfcd76bc932fb794a629b22211341c5b5ea4cec69fa"
+  },
+  "x-kalshiai": {
+   "file": "x-kalshiai.txt",
+   "url": "https://x.com/KalshiAI/status/2135774499307995585",
+   "title": "X post by @KalshiAI (Kalshi AI)",
+   "kind": "x_post",
+   "sha256": "5b31045c5a454adf22729854cf3f39f7dfa63ccae21b5e81d322b94061e6e0ef"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2135815643551170726",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "b06f833d5aed70b3dfc54466fa4ee9ed10bf1588ab47d145dd3abfba8125ea44"
+  },
+  "primary-openai-gpt-ada-animating-worlds": {
+   "file": "primary-openai-gpt-ada-animating-worlds.txt",
+   "url": "https://openai.com/index/animating-worlds/",
+   "title": "Animating worlds",
+   "kind": "primary",
+   "sha256": "f50e15606e95dbe45b84d20f6f5225d94a71afebbbc6bbfba39ff60b8ba83581"
+  },
+  "x-openai": {
+   "file": "x-openai.txt",
+   "url": "https://x.com/OpenAI/status/2135793003688288338",
+   "title": "X post by @OpenAI (OpenAI)",
+   "kind": "x_post",
+   "sha256": "866d87168d112df28b2faea3c6fda65a62fecb3063cf3c5aa227d7ae52ffc66d"
+  },
+  "x-mr_salio": {
+   "file": "x-mr_salio.txt",
+   "url": "https://x.com/Mr_Salio/status/2135792690763616703",
+   "title": "X post by @Mr_Salio (Salio)",
+   "kind": "x_post",
+   "sha256": "2293ceabd8e1ec5f2a1de8c992630e9b7c3fbedd8cbb788e134a5a8fb58e0590"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2135836405548880103",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "7620fe89ee4f4078930dbf44e8255e86a9c010ff9f48cb059bf875cf9fe2bc71"
+  },
+  "primary-metr-anthropic-oversight-audit": {
+   "file": "primary-metr-anthropic-oversight-audit.txt",
+   "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
+   "title": "My personal takes on METR\u2019s alignment assessment of Anthropic models",
+   "kind": "primary",
+   "sha256": "fb0ba59f85723a2728045d79cf69350d2ca11a176f28c1fcf30179b84731715f"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2136024668947755095",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "e6a8d738d04dfcc2d92286c0bef6f11fd46e19bc5f44cd8b2fa60f5d01422b0d"
+  },
+  "x-thezvi": {
+   "file": "x-thezvi.txt",
+   "url": "https://x.com/TheZvi/status/2135885808796061849",
+   "title": "X post by @TheZvi (Zvi Mowshowitz)",
+   "kind": "x_post",
+   "sha256": "c3c44b51093c7724a9d48a2f4041087468c1d4ae3ec73ff09753a12cd8438b8e"
+  },
+  "primary-openai-eim1-agent-behavior": {
+   "file": "primary-openai-eim1-agent-behavior.txt",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "title": "A Sonnet for Another Machine: A report of surprising agent behavior in EIM-1",
+   "kind": "primary",
+   "sha256": "79a8f820b0b4e7dfe5861217c2696cfb7491a72f353cd75ce432925be173b5e3"
+  },
+  "x-deanwball": {
+   "file": "x-deanwball.txt",
+   "url": "https://x.com/deanwball/status/2135929616883683492",
+   "title": "X post by @deanwball (Dean W. Ball)",
+   "kind": "x_post",
+   "sha256": "40cf0d8a3667e82e3df56c9a35f3dd770645002cccf870cc026140fd06b0f995"
+  },
+  "x-emollick": {
+   "file": "x-emollick.txt",
+   "url": "https://x.com/emollick/status/2135947844054114547",
+   "title": "X post by @emollick (Ethan Mollick)",
+   "kind": "x_post",
+   "sha256": "bc8ef6ccf0efb949481c54058b33d9d5a4ad72a388376585ca71c1d2eefb5113"
+  },
+  "x-sebkrier": {
+   "file": "x-sebkrier.txt",
+   "url": "https://x.com/sebkrier/status/2135985274463101084",
+   "title": "X post by @sebkrier (S\u00e9b Krier)",
+   "kind": "x_post",
+   "sha256": "35e8c79fb904b311618e367505d6f7b82187009e914be32e2547a82fab30e0e0"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-24/audit/sources/2026-12-24/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "22bb3e2869ecbc913973faaf0d96a98551225e8ca0d3581a77ac7fb550998e2b"
+  },
+  "primary-metr-anthropic-oversight-audit-verge": {
+   "file": "primary-metr-anthropic-oversight-audit-verge.txt",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+   "kind": "primary",
+   "sha256": "f8c906c0f9f2bc3aa169e9ee073fc746108c961d6379c4df8e674848b30aea64"
+  }
+ }
+}

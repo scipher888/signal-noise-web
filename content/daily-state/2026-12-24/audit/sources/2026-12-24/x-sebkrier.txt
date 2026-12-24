@@ -1,0 +1,8 @@
+@sebkrier: Worth reading the OpenAI report in full! All seems pretty in line with what we know of how models behave: RL did shape this specific attractor basin, these behaviours occurred in other open multi-agent environments, harness design and system prompts were a first order confounder, and task pressure from the user did a lot of heavy lifting. 
+
+Though interestingly, it seems less related to character alignment training and more a side effect of CoT monitorability (by leaving private reasoning, agent notes, and inter-agent messages unsupervised).
+
+AFFILIATION NOTE (scan): Works on Policy Development & Strategy at Google DeepMind (competitor lab); personal view.
+
+REPLIES:
+

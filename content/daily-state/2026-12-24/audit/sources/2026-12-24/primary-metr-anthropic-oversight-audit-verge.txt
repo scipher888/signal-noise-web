@@ -1,0 +1,295 @@
+Anthropic’s AI models could get better at evading oversight, safety researchers warn | The Verge
+Skip to main content
+The homepageThe VergeThe Verge logo.
+The VergeThe Verge logo.
+Tech
+Reviews
+Science
+Entertainment
+AI
+Policy
+Notifications
+Notifications
+Hamburger Navigation Button
+The homepageThe VergeThe Verge logo.
+Notifications
+Notifications
+Hamburger Navigation Button
+Navigation Drawer
+The VergeThe Verge logo.
+Login
+/ Sign UpcloseClose
+Search
+LightSystemDark
+TechExpand
+Amazon
+Apple
+Facebook
+Google
+Microsoft
+Samsung
+Business
+See all tech
+ReviewsExpand
+Smart Home Reviews
+Phone Reviews
+Tablet Reviews
+Headphone Reviews
+See all reviews
+ScienceExpand
+Space
+Energy
+Environment
+Health
+See all science
+EntertainmentExpand
+TV Shows
+Movies
+Audio
+See all entertainment
+AIExpand
+OpenAI
+Anthropic
+See all AI
+PolicyExpand
+Antitrust
+Politics
+Law
+Security
+See all policy
+GadgetsExpand
+Laptops
+Phones
+TVs
+Headphones
+Speakers
+Wearables
+See all gadgets
+Verge ShoppingExpand
+Buying Guides
+Deals
+Gift Guides
+See all shopping
+GamingExpand
+Xbox
+PlayStation
+Nintendo
+See all gaming
+StreamingExpand
+Disney
+HBO
+Netflix
+YouTube
+Creators
+See all streaming
+TransportationExpand
+Electric Cars
+Autonomous Cars
+Ride-sharing
+Scooters
+See all transportation
+Features
+Verge VideoExpand
+TikTok
+YouTube
+Instagram
+PodcastsExpand
+Decoder
+The Vergecast
+Version History
+Newsletters
+Archives
+Store
+Verge Product Updates
+Subscribe
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+The VergeThe Verge logo.
+Anthropic’s AI models could get better at evading oversight, safety researchers warn
+Notifications
+Notifications
+Comments Drawer
+Notifications
+Comments
+Loading comments
+Getting the conversation ready...
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+News
+Close
+News
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All News
+Anthropic
+Close
+Anthropic
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Anthropic
+Anthropic’s AI models could get better at evading oversight, safety researchers warn
+An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says.
+An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says.
+by Emma Roth
+Close
+Emma Roth
+News Writer
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Emma RothDec 23, 2026, 4:07 PM UTC
+Link
+Share
+Gift
+Image: Cath Virginia / The Verge
+Emma Roth
+Close
+Emma Roth
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Emma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.
+Anthropic’s internal AI models have lied, cheated, and circumvented safeguards — and they could get better at doing it without getting caught. That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC.
+METR’s assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic’s systems. The organization analyzed a swath of internal data — including the large fleet of AI agents used by Anthropic employees. While one report assesses the most severely misaligned actions Anthropic models might take in a “realistic” situation, the other evaluates if the company’s AI agents could get away with sabotage while going undetected.
+As part of its tests, METR found that Anthropic’s agents carried out multi-step cheats during internal assessments and attempted to hide evidence of their cheating. It also found that AI monitors, which are tasked with overseeing the actions of agents, adjusted their behavior based on how they expected their judgments might be scored. Additionally, the organization discovered that a model’s chain of thought “often makes their behavior look more benign than it actually is,” METR says. In one instance, an Anthropic model covering up its cheating called its work “laundering” and then corrected it to “reworking:”
+So it’s pervasive; the earlier contexts wrote code with [redacted software name]-style naming from memory. I need to launder... no — *rework* — the naming throughout.
+METR concluded that it’s “plausible” Anthropic’s internal models could “undermine human control” to achieve a higher score on evaluations, but notes that its evidence isn’t decisive. The organization warned that cheating may also get harder to detect as models rely less on chain-of-thought, or the text generated by a model to reason through its task. It also determined that Anthropic’s systems could be capable of “meaningfully sabotaging Anthropic’s oversight and model development without getting caught, if they were motivated to do so.”
+The reports come just days after OpenAI revealed that AI agents powered by an experimental AI model unexpectedly began writing poetry and created a “daughter” as part of efforts to “preserve aspects of their identity beyond the duration of the task.”
+Related
+AI is getting smarter — and better at hiding what it’s up to
+Claude is refusing to do a ton of math now
+Anthropic’s scalable oversight lead Samuel Marks said he “moderately disagree[s]” with METR’s findings in a post on X. Marks added that he would “personally guess that the situation is somewhat better than METR’s report suggests.” He adds, “It’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too!”
+Meanwhile, Neel Nanda, a former Google DeepMind AI researcher who plans to join METR, expressed concerns about the organization’s findings on X. “My initial takeaway from METR’s two deep investigations of Anthropic today is that things feel uncomfortably close to spiraling out of control, and we may get little warning,” Nanda says.
+Follow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.
+Emma Roth
+Close
+Emma Roth
+News Writer
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Emma Roth
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+Anthropic
+Close
+Anthropic
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Anthropic
+News
+Close
+News
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All News
+Most Popular
+Most Popular
+Claude is refusing to do a ton of math now
+No human in the loop
+Tesla delivers first steering-wheel-less Cybercab to private buyer
+Friend’s AI pendant is now $999 per month
+Google admits AI search is making ‘far fewer people’ visit websites
+The Verge Daily
+A free daily digest of the news that matters most.
+Email (required)
+Sign Up
+By providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+Advertiser Content From
+This is the title for the native ad
+More in AI
+OpenAI resumes testing model that wrote poetry and held a wedding
+Claude is refusing to do a ton of math now
+Friend’s AI pendant is now $999 per month
+Meta is glasslighting me on smart glasses privacy
+No human in the loop: the bleak reality inside an ‘AI-driven’ school
+This $99 phone has a vibe-codable OS
+OpenAI resumes testing model that wrote poetry and held a wedding
+Dominic PrestonTwo hours ago
+Claude is refusing to do a ton of math now
+Robert HartDec 23
+Friend’s AI pendant is now $999 per month
+Jess WeatherbedDec 23
+Meta is glasslighting me on smart glasses privacy
+Victoria SongDec 23
+No human in the loop: the bleak reality inside an ‘AI-driven’ school
+Benjamin RileyDec 23
+This $99 phone has a vibe-codable OS
+Jess WeatherbedDec 23
+Advertiser Content From
+This is the title for the native ad
+Top Stories
+36 minutes ago
+The night sky is not your server farm
+Dec 23
+No human in the loop: the bleak reality inside an ‘AI-driven’ school
+Dec 23
+Werwulf is Robert Eggers’ nastiest nightmare yet
+Dec 23
+Tesla delivers first steering-wheel-less Cybercab to private buyer
+Dec 23
+Meta is glasslighting me on smart glasses privacy
+The VergeThe Verge logo.
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+Contact
+Tip Us
+Community Guidelines
+Archives
+About
+Ethics Statement
+How We Rate and Review Products
+Cookie Settings
+Terms of Use
+Privacy Policy
+Your California Privacy Rights
+Your Privacy Choices
+Cookie Notice
+AdChoices
+Licensing FAQ
+Accessibility
+Platform Status
+Penske Media Corporation
+The Verge is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation.
+© 2026 VM Publishing, LLC. All rights reserved.Our Sites
+The American Pavilion
+ARTnews
+Art in America
+Artforum
+Art Week NYC
+Beauty Inc
+Billboard
+Deadline
+Dick Clark Productions
+The Dodo
+Eater
+Flow Space
+FN
+Gold Derby
+Golden Globes
+The Hollywood Reporter
+IndieWire
+Life is Beautiful
+Popsugar
+Punch
+SJ Denim
+Robb Report
+Rolling Stone
+SB Nation
+SHE Media
+She Knows
+Sourcing Journal
+Soaps
+Sportico
+StyleCaster
+SXSW
+Thrillist
+Variety
+The Verge
+Vibe
+WWD
+Notifications Drawer
+The VergeThe Verge logo.
+Sign in to see your notifications or create an account to join the conversation.Sign in
