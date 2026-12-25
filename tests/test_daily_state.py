@@ -1475,30 +1475,47 @@ class DailyStateTests(unittest.TestCase):
         )
         self.assertIn('<p><a href="audit/">Audit</a></p>', nov22)
         self.assertNotIn("<video", nov22)
-        # With hosted shorts (2026-11-24): both shorts, then one link row.
+        # After 30-day prune (2026-11-24): falls back to X links on two lines.
         nov24 = (ROOT / "daily-state" / "2026-11-24" / "index.html").read_text(encoding="utf-8")
         self.assertIn(
-            '<p class="ds-links">'
-            '<a href="https://open.spotify.com/episode/3qLOMVpCvQ2KmDBM9J5F4E">Audio on Spotify</a>'
-            ' · <a href="audit/">Audit</a></p>',
+            '<p><a href="https://open.spotify.com/episode/3qLOMVpCvQ2KmDBM9J5F4E">Audio on Spotify</a>'
+            ' · <a href="https://x.com/signalnoisepub/status/2125298407271227416">Short</a></p>',
             nov24,
         )
-        self.assertEqual(nov24.count(
-            '<a href="https://x.com/signalnoisepub/status/2125298407271227416">Watch on X</a>'), 1)
-        self.assertEqual(nov24.count(
-            '<a href="https://x.com/signalnoisepub/status/2125317078139953354">Watch on X</a>'), 1)
-        self.assertLess(nov24.index("daily-short.mp4"), nov24.index("audit-short.mp4"))
-        self.assertLess(nov24.index("audit-short.mp4"), nov24.index('<p class="ds-links">'))
+        self.assertIn(
+            '<p><a href="audit/">Audit</a>'
+            ' · <a href="https://x.com/signalnoisepub/status/2125317078139953354">Audit short</a></p>',
+            nov24,
+        )
+        self.assertNotIn("<video", nov24)
         self.assertNotIn("ds-audit-links", nov24)
         self.assertNotIn("Written report</a>", nov24)
-        self.assertEqual(nov24.count('id="report"'), 1)
+        self.assertNotIn('id="report"', nov24)
         self.assertNotIn(">Sources</a>", nov24.split('<div class="script">', 1)[0])
         self.assertIn('<section class="sources">', nov24)
         self.assertEqual(nov24.count("Audio on Spotify"), 1)
         self.assertEqual(nov24.count('<a href="audit/">Audit</a>'), 1)
+        # With hosted shorts (latest hosted edition): both shorts, then one link row.
+        hosted = next(
+            e for e in reversed(daily_state.load_editions(str(ROOT)))
+            if {"daily", "audit"}.issubset(e.get("shorts", {}))
+        )
+        hosted_page = (ROOT / "daily-state" / hosted["date"] / "index.html").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn('<p class="ds-links">', hosted_page)
+        self.assertIn('<a href="audit/">Audit</a></p>', hosted_page)
+        self.assertLess(hosted_page.index("daily-short.mp4"), hosted_page.index("audit-short.mp4"))
+        self.assertLess(hosted_page.index("audit-short.mp4"), hosted_page.index('<p class="ds-links">'))
+        self.assertNotIn("ds-audit-links", hosted_page)
+        self.assertNotIn("Written report</a>", hosted_page)
+        self.assertEqual(hosted_page.count('id="report"'), 1)
+        self.assertNotIn(">Sources</a>", hosted_page.split('<div class="script">', 1)[0])
+        self.assertIn('<section class="sources">', hosted_page)
+        self.assertEqual(hosted_page.count('<a href="audit/">Audit</a>'), 1)
 
     def test_published_audit_page_mirrors_edition_link_style(self):
-        """Audit header: check sentence, Audit results callout, hosted audit short, edition link, and the house label."""
+        """Audit header: check sentence, Audit results callout, hosted audit short or X link, edition link, and the house label."""
         house = '<p class="disclaimer">%s</p>' % HOUSE
         edition_link = '<p><a href="../">Daily State of AI</a></p>'
         explanation = (
@@ -1509,16 +1526,13 @@ class DailyStateTests(unittest.TestCase):
             encoding="utf-8"
         )
         short = (
-            '<figcaption>Audit short · <a href="https://x.com/signalnoisepub/status/2125317078139953354">'
-            "Watch on X</a></figcaption>"
+            '<p><a href="https://x.com/signalnoisepub/status/2125317078139953354">'
+            "Audit short</a></p>"
         )
-        video = 'src="/content/daily-state/2026-11-24/audit-short.mp4">'
         self.assertIn(explanation, nov24)
         self.assertEqual(nov24.count(edition_link), 1)
         self.assertEqual(nov24.count(short), 1)
-        self.assertEqual(nov24.count(video), 1)
-        self.assertEqual(nov24.count("<video "), 1)
-        self.assertNotIn(">Audit short</a>", nov24)
+        self.assertNotIn("<video ", nov24)
         self.assertEqual(nov24.count(house), 1)
         self.assertEqual(nov24.count(HOUSE), 1)
         episode = "Episode 33 PASS / 2 FAIL / 11 NEEDS-HUMAN"
@@ -1535,15 +1549,35 @@ class DailyStateTests(unittest.TestCase):
         self.assertLess(nov24.index(explanation), nov24.index(caption))
         self.assertLess(nov24.index(caption), nov24.index(episode))
         self.assertLess(nov24.index(episode), nov24.index(takeaways))
-        self.assertLess(nov24.index(takeaways), nov24.index(video))
-        self.assertLess(nov24.index(video), nov24.index(short))
-        self.assertLess(nov24.index(short), nov24.index(edition_link))
-        self.assertLess(nov24.index(edition_link), nov24.index(house))
+        self.assertLess(nov24.index(takeaways), nov24.index(edition_link))
+        self.assertLess(nov24.index(edition_link), nov24.index(short))
+        self.assertLess(nov24.index(short), nov24.index(house))
         self.assertLess(nov24.index(house), nov24.index("<h2>Episode</h2>"))
         self.assertNotIn("Watch the audit short", nov24)
         self.assertNotIn("ds-audit-short", nov24)
         self.assertNotIn("Short: not audited", nov24)
         self.assertNotIn("Short 0 PASS / 0 FAIL / 0 NEEDS-HUMAN", nov24)
+        hosted = next(
+            e for e in reversed(daily_state.load_editions(str(ROOT)))
+            if "audit" in e.get("shorts", {})
+        )
+        hosted_audit = (ROOT / "daily-state" / hosted["date"] / "audit" / "index.html").read_text(
+            encoding="utf-8"
+        )
+        hosted_video = 'src="/content/daily-state/%s/audit-short.mp4">' % hosted["date"]
+        self.assertIn(explanation, hosted_audit)
+        self.assertEqual(hosted_audit.count(edition_link), 1)
+        self.assertEqual(hosted_audit.count(hosted_video), 1)
+        self.assertEqual(hosted_audit.count("<video "), 1)
+        self.assertNotIn(">Audit short</a>", hosted_audit)
+        self.assertEqual(hosted_audit.count(house), 1)
+        self.assertEqual(hosted_audit.count('<figure class="ds-prompt">'), 1)
+        self.assertEqual(hosted_audit.count(caption), 1)
+        self.assertLess(hosted_audit.index(explanation), hosted_audit.index(caption))
+        self.assertLess(hosted_audit.index(caption), hosted_audit.index(hosted_video))
+        self.assertLess(hosted_audit.index(hosted_video), hosted_audit.index(edition_link))
+        self.assertLess(hosted_audit.index(edition_link), hosted_audit.index(house))
+        self.assertLess(hosted_audit.index(house), hosted_audit.index("<h2>Episode</h2>"))
         nov23 = (ROOT / "daily-state" / "2026-11-23" / "audit" / "index.html").read_text(
             encoding="utf-8"
         )
