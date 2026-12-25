@@ -19,7 +19,9 @@
     "sources_sha256": "97731959105a1af6518d33d812afb7f8c6855368c718fb9ce3b59f5c30f9994a",
     "neon_run_sha256": "f906ef10991e6bbf152e9b5bd857b05731e7a7fe62fc2145babc5c01e7f14678",
     "episode_sha256": "f7c6f008d997c770b80d5a1631720712534aba60fb49c89e78215d90027d6aed",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "296090f9b1472c254f376ccdb22c4eb7b0344b2a0aa053ec46ee2c45648ed5a4",
+    "audit_short_sha256": "7217dfcb91fcf8a3a4407f5259206f10ee733f130baf5f11a2176090b6851289"
   },
   "headline": "Labs Claim AI Leaps While Verification Gaps Grow"
 }
