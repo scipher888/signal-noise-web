@@ -1,0 +1,167 @@
+GitHub - anthropics/crypto-notes · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+anthropics
+crypto-notes
+Repository navigation
+Code
+Security and quality
+Insights
+More items
+crypto-notesPublic
+NotificationsYou must be signed in to change notification settings
+Fork605 (605)
+Star2.6k (2.6k)You must be signed in to star a repository
+About
+No description, website, or topics provided.
+Resources
+Readme
+CC0-1.0, MIT licenses found
+Activity
+Custom properties
+Stars
+2.6k stars
+Watchers
+86 watching
+Forks
+605 forks
+Report repository
+main
+BranchesTags
+Go to fileCode
+Open more actions menu
+Latest commit
+History1 Commit
+1 Commit
+Folders and files
+NameName
+Last commit message
+Last commit date
+notes
+notes
+tools
+tools
+LICENSE-CC0
+LICENSE-CC0
+LICENSE-MIT
+LICENSE-MIT
+README.md
+README.md
+View all files
+Repository files navigation
+README
+CC0-1.0 license
+MIT license
+More items
+crypto-notes
+This repo contains rough notes and working ideas related to cryptography research. Unless otherwise specified, these notes are presented “as is”, without warranty of any kind. By sharing these unpolished working ideas, we hope to advance discussion of cryptography. Pull requests and issues will not be accepted.
+The contents are dual-licensed under MIT or CC0 1.0. Third-party material in a note, such as published test vectors, keeps its own license.
+About
+No description, website, or topics provided.
+Resources
+Readme
+CC0-1.0, MIT licenses found
+Activity
+Custom properties
+Stars
+2.6k stars
+Watchers
+86 watching
+Forks
+605 forks
+Report repository
+Releases
+Packages
+Used by
+Contributors
+Languages
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

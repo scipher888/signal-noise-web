@@ -1,0 +1,1674 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-25 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-25. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-25/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=724fc0c7">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-25">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-25. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-25/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-25">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-25. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Playground</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-25</h1>
+<p><time datetime="2026-12-25">December 25, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 119 PASS / 9 FAIL / 64 NEEDS-HUMAN
+Takeaways 14 PASS / 9 FAIL / 0 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, the 18 FAIL rows in this audit were checked against a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. None fell below it, so nothing was edited.</p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · a twenty-two-point climb</summary>
+<p>Claim: a twenty-two-point climb</p>
+<p>Result: FAIL</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p>The source qualifies the figure as approximate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e164-climb-precision.py">checks/2026-12-25/e164-climb-precision.py</a></p>
+</details>
+<details open>
+<summary>FAIL · commentator Chubby noted Gemini four led ten of twelve suites, spotted a likely causal variant in an unsolved newborn genome, and caught twenty-three of thirty planted prescription errors, arguing Google leads comfortably</summary>
+<p>Claim: commentator Chubby noted Gemini four led ten of twelve suites, spotted a likely causal variant in an unsolved newborn genome, and caught twenty-three of thirty planted prescription errors, arguing Google leads comfortably</p>
+<p>Result: FAIL</p>
+<p>Source quote: Gemini 4 topped 10 of 12 medical benchmarks and identified a potentially diagnostic genetic variant in a newborn whose case had remained unsolved.</p>
+<p>Potentially diagnostic is weaker than likely causal; the paraphrase strengthens the attributed claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e17-chubby-summary.py">checks/2026-12-25/e17-chubby-summary.py</a></p>
+</details>
+<details open>
+<summary>FAIL · spotted a likely causal variant in an unsolved newborn genome</summary>
+<p>Claim: spotted a likely causal variant in an unsolved newborn genome</p>
+<p>Result: FAIL</p>
+<p>Source quote: Gemini 4 topped 10 of 12 medical benchmarks and identified a potentially diagnostic genetic variant in a newborn whose case had remained unsolved.</p>
+<p>The attributed post says potentially diagnostic, not likely causal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e20-causal-variant.py">checks/2026-12-25/e20-causal-variant.py</a></p>
+</details>
+<details open>
+<summary>FAIL · likely causal</summary>
+<p>Claim: likely causal</p>
+<p>Result: FAIL</p>
+<p>Source quote: Gemini 4 topped 10 of 12 medical benchmarks and identified a potentially diagnostic genetic variant in a newborn whose case had remained unsolved.</p>
+<p>The post does not make this stronger causal assessment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e21-causal-qualifier.py">checks/2026-12-25/e21-causal-qualifier.py</a></p>
+</details>
+<details open>
+<summary>FAIL · lifting ZEC twenty-two percent and bitcoin seven percent Tuesday before expert review</summary>
+<p>Claim: lifting ZEC twenty-two percent and bitcoin seven percent Tuesday before expert review</p>
+<p>Result: FAIL</p>
+<p>Source quote: Crypto markets moved before the notes had been read.</p>
+<p>Temporal proximity does not establish that the notes lifted prices.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e71-market-causation.py">checks/2026-12-25/e71-market-causation.py</a></p>
+</details>
+<details open>
+<summary>FAIL · a nine-point gain in twenty twenty-five</summary>
+<p>Claim: a nine-point gain in twenty twenty-five</p>
+<p>Result: FAIL</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p>The source gives an approximate nine-point gain, not an exact one.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e90-prior-gain.py">checks/2026-12-25/e90-prior-gain.py</a></p>
+</details>
+<details open>
+<summary>FAIL · its top score climbed roughly twenty-two points in twenty twenty-six after a nine-point gain in twenty twenty-five</summary>
+<p>Claim: its top score climbed roughly twenty-two points in twenty twenty-six after a nine-point gain in twenty twenty-five</p>
+<p>Result: FAIL</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p>Both gains are approximate; the artifact retains that qualifier only for 2026.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e91-year-comparison.py">checks/2026-12-25/e91-year-comparison.py</a></p>
+</details>
+<details open>
+<summary>FAIL · token use rose three percent</summary>
+<p>Claim: token use rose three percent</p>
+<p>Result: FAIL</p>
+<p>Source quote: Median daily usage valued at API list prices fell 44%, while median token use rose 3% - a drop OpenAI attributes to cheaper, more efficient models.</p>
+<p>The source specifies median token use, not token use generally.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e97-token-increase.py">checks/2026-12-25/e97-token-increase.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Make clear that this is not independent peer-reviewed replication.</summary>
+<p>Claim: Make clear that this is not independent peer-reviewed replication.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe3-medical-replication.py">checks/2026-12-25/oe3-medical-replication.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Friday, December 25th, 2026</summary>
+<p>Claim: Friday, December 25th, 2026</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: NewsDec 25, 2026, 05:27 UTC</p>
+<p>The timestamp dates the Dealroom article, not the episode.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e01-date.py">checks/2026-12-25/e01-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Today&#x27;s feeds center on four debates</summary>
+<p>Claim: Today&#x27;s feeds center on four debates</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Four selected stories do not establish what dominated the feeds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e02-debate-count.py">checks/2026-12-25/e02-debate-count.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · X debate over Nvidia CEO Jensen Huang&#x27;s open-model and chip-rental pivot</summary>
+<p>Claim: X debate over Nvidia CEO Jensen Huang&#x27;s open-model and chip-rental pivot</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This is another brilliant strategic move by Jensen on par with the development of CUDA.</p>
+<p>One favorable post does not establish a debate about both parts of the strategy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e07-nvidia-debate.py">checks/2026-12-25/e07-nvidia-debate.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Google DeepMind&#x27;s December twenty-third medical preprint is driving debate on X</summary>
+<p>Claim: Google DeepMind&#x27;s December twenty-third medical preprint is driving debate on X</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @kimmonismus: Google DeepMind just released its Gemini 4 medicine report, thanks to @SRSchmidgall for pointing me to the report.</p>
+<p>A post discussing the report does not establish that it drove a debate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e08-medical-debate.py">checks/2026-12-25/e08-medical-debate.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · over twelve hundred likes</summary>
+<p>Claim: over twelve hundred likes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No visible like count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e100-prinz-likes.py">checks/2026-12-25/e100-prinz-likes.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Supporters say internal metrics capture progress ahead of public launches</summary>
+<p>Claim: Supporters say internal metrics capture progress ahead of public launches</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Epoch AI&#x27;s public index, which reported frontier growth of about 14 points a year, offers a broader external comparison - while OpenAI&#x27;s internal data captures a view that public-release tracking alone misses.</p>
+<p>Dealroom offers this rationale; unnamed supporters are not identified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e104-supporters.py">checks/2026-12-25/e104-supporters.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · internal metrics capture progress ahead of public launches</summary>
+<p>Claim: internal metrics capture progress ahead of public launches</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Epoch AI&#x27;s public index, which reported frontier growth of about 14 points a year, offers a broader external comparison - while OpenAI&#x27;s internal data captures a view that public-release tracking alone misses.</p>
+<p>Whether the internal metrics reliably measure progress is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e105-metric-opinion.py">checks/2026-12-25/e105-metric-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · X users debated Nvidia CEO Jensen Huang&#x27;s No Priors podcast declaration</summary>
+<p>Claim: X users debated Nvidia CEO Jensen Huang&#x27;s No Priors podcast declaration</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: I&#x27;m betting on Jensen and his vision.</p>
+<p>The snapshot shows one reaction, not a debate among users.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e109-podcast-debate.py">checks/2026-12-25/e109-podcast-debate.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · covered by Vector Wire</summary>
+<p>Claim: covered by Vector Wire</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Huang: Nvidia Will Now Be a Frontier AI Model Company — Vector Wire/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e111-vector-wire.py">checks/2026-12-25/e111-vector-wire.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Nvidia will become a frontier AI model company and rent chips wherever end-use questions arise</summary>
+<p>Claim: Nvidia will become a frontier AI model company and rent chips wherever end-use questions arise</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist/. Executive statement, not confirmation of implementation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e112-model-rental-plan.py">checks/2026-12-25/e112-model-rental-plan.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · conceding rivals will likely keep leading general chatbots</summary>
+<p>Claim: conceding rivals will likely keep leading general chatbots</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /frontier general purpose model,.*Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e117-huang-rival-expectation.py">checks/2026-12-25/e117-huang-rival-expectation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · rivals will likely keep leading general chatbots</summary>
+<p>Claim: rivals will likely keep leading general chatbots</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /frontier general purpose model,.*Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there/. Huang predicts leadership in general-purpose models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e118-rival-lead.py">checks/2026-12-25/e118-rival-lead.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Following a personal scandal, a board-reporting compliance chief, intelligence-community tracking hires, and congressional passage of three export-control bills by a unanimous Senate and a three hundred thirty-one to zero House vote</summary>
+<p>Claim: Following a personal scandal, a board-reporting compliance chief, intelligence-community tracking hires, and congressional passage of three export-control bills by a unanimous Senate and a three hundred thirty-one to zero House vote</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Check the chronology of the appointment and declaration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e123-compliance-context.py">checks/2026-12-25/e123-compliance-context.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a board-reporting compliance chief</summary>
+<p>Claim: a board-reporting compliance chief</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said/. The role is planned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e124-board-reporting.py">checks/2026-12-25/e124-board-reporting.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Supporters see recurring rental revenue and specialized enterprise models</summary>
+<p>Claim: Supporters see recurring rental revenue and specialized enterprise models</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /a shift he hopes builds “one of the largest recurring revenues businesses in the world”/. The views are attributed to Huang and Baker respectively.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e134-supporters-rental.py">checks/2026-12-25/e134-supporters-rental.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · analysts warn Nvidia risks competing with its largest frontier-lab customers under tighter export rules</summary>
+<p>Claim: analysts warn Nvidia risks competing with its largest frontier-lab customers under tighter export rules</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If it holds, the near-frontier becomes a commodity layer Nvidia supplies - partially competing with the frontier labs that are also its biggest customers.</p>
+<p>Vector Wire offers this analysis; the snapshot does not identify plural analysts issuing a warning tied to tighter rules.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e135-analyst-warning.py">checks/2026-12-25/e135-analyst-warning.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · under tighter export rules</summary>
+<p>Claim: under tighter export rules</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: On Monday, Congress sent three chip export-control bills to the president&#x27;s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].</p>
+<p>Passage and transmission do not establish that tighter rules were already in force.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e137-tighter-rules.py">checks/2026-12-25/e137-tighter-rules.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Need provenance for the commentary and its generation setup.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e138-commentary-provenance.py">checks/2026-12-25/e138-commentary-provenance.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · unresearched, weights-only</summary>
+<p>Claim: unresearched, weights-only</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Source text does not verify the absence of research or tool use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e139-weights-only.py">checks/2026-12-25/e139-weights-only.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the skeptical caveats carry more weight than the headline victory lap</summary>
+<p>Claim: the skeptical caveats carry more weight than the headline victory lap</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Strong benchmark scores do not establish readiness for direct diagnostic or acute-care use; clinical deployment requires deterministic safeguards, source checks, clinician review, prospective trials, and regulatory review.</p>
+<p>Editorial weighting of the evidence.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e140-medical-skepticism.py">checks/2026-12-25/e140-medical-skepticism.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Leading ten of twelve benchmarks and cutting API cost matter for routing routine triage</summary>
+<p>Claim: Leading ten of twelve benchmarks and cutting API cost matter for routing routine triage</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Because strengths and budgets diverge, workload-aware routing fits better than one default model.</p>
+<p>The benchmark and cost results do not measure routine triage outcomes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e142-triage-routing.py">checks/2026-12-25/e142-triage-routing.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · twenty-three percent strict completion on multi-file administrative operations and missed drug interactions show where current systems still crack</summary>
+<p>Claim: twenty-three percent strict completion on multi-file administrative operations and missed drug interactions show where current systems still crack</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A steeper cliff appeared on DAYJOB: Healthcare, where audited models satisfied 83% to 86% of single criteria, yet strict pass@1 topped out at 23.3% on Neon because every check per deliverable had to pass.</p>
+<p>Generalizing these examples to current systems is editorial interpretation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e145-failure-interpretation.py">checks/2026-12-25/e145-failure-interpretation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Medicine punishes the last five percent of silent omissions, not the average rubric score</summary>
+<p>Claim: Medicine punishes the last five percent of silent omissions, not the average rubric score</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Post-run audits showed that fluent text can hide silent omissions and unsupported claims, in line with structured evaluations of medical summarization (Asgari et al., 2025).</p>
+<p>Rhetorical comparison, not a measured clinical threshold.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e146-silent-omissions-opinion.py">checks/2026-12-25/e146-silent-omissions-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the last five percent of silent omissions</summary>
+<p>Claim: the last five percent of silent omissions</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Post-run audits showed that fluent text can hide silent omissions and unsupported claims, in line with structured evaluations of medical summarization (Asgari et al., 2025).</p>
+<p>No 5% silent-omission metric is stated in that evidence; determine whether the number is rhetorical.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e147-five-percent.py">checks/2026-12-25/e147-five-percent.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the right posture is cautious workflow assistance under clinician sign-off, not autonomy</summary>
+<p>Claim: the right posture is cautious workflow assistance under clinician sign-off, not autonomy</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Strong benchmark scores do not establish readiness for direct diagnostic or acute-care use; clinical deployment requires deterministic safeguards, source checks, clinician review, prospective trials, and regulatory review.</p>
+<p>This is a recommendation, not a benchmark finding.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e149-clinician-signoff.py">checks/2026-12-25/e149-clinician-signoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the critics have the sharper point</summary>
+<p>Claim: the critics have the sharper point</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e151-critics-sharper.py">checks/2026-12-25/e151-critics-sharper.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Putting Lean files online is useful in theory</summary>
+<p>Claim: Putting Lean files online is useful in theory</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The proofs ship with Lean files intended to be machine-checked.</p>
+<p>Usefulness is an assessment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e153-lean-usefulness.py">checks/2026-12-25/e153-lean-usefulness.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · formal verification catches logical leaps</summary>
+<p>Claim: formal verification catches logical leaps</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The proofs ship with Lean files intended to be machine-checked.</p>
+<p>Intent to machine-check does not establish that a check was run or caught any error in this corpus.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e154-formal-verification.py">checks/2026-12-25/e154-formal-verification.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · claiming decades-old conjectures in a single commit signed only by a model with issues and pull requests closed</summary>
+<p>Claim: claiming decades-old conjectures in a single commit signed only by a model with issues and pull requests closed</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p>Displayed authorship does not establish a model-only commit signature; the other pieces are separately checkable.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e155-commit-summary.py">checks/2026-12-25/e155-commit-summary.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · with issues and pull requests closed</summary>
+<p>Claim: with issues and pull requests closed</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e159-issues-and-prs.py">checks/2026-12-25/e159-issues-and-prs.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · dumps the hardest work, checking whether the formal definitions actually match the real mathematical problems, onto unpaid outsiders</summary>
+<p>Claim: dumps the hardest work, checking whether the formal definitions actually match the real mathematical problems, onto unpaid outsiders</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: For the first time a frontier lab has signed a corpus of decades-old open-problem claims entirely to a model; the next move belongs to the experts who have to decide whether the Lean statements actually match the conjectures the notes say they settle.</p>
+<p>The allocation and compensation of review labor are not established.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e160-outsider-labor.py">checks/2026-12-25/e160-outsider-labor.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Like submitting unvetted financial audits stamped by software</summary>
+<p>Claim: Like submitting unvetted financial audits stamped by software</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial analogy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e161-financial-audit-analogy.py">checks/2026-12-25/e161-financial-audit-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · it manufactures hype and price swings faster than peers can verify the premises</summary>
+<p>Claim: it manufactures hype and price swings faster than peers can verify the premises</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Crypto markets moved before the notes had been read.</p>
+<p>The source describes timing, not the claimed causal effect.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e162-hype-and-prices.py">checks/2026-12-25/e162-hype-and-prices.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Dealroom&#x27;s skepticism wins cleanly</summary>
+<p>Claim: Dealroom&#x27;s skepticism wins cleanly</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The signal: This is a company-reported claim of faster progress, not independently verified proof.</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e163-dealroom-skepticism.py">checks/2026-12-25/e163-dealroom-skepticism.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · asks observers to grade a race where only one runner sees the track</summary>
+<p>Claim: asks observers to grade a race where only one runner sees the track</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The gain rests on models outsiders cannot inspect, dated by internal deployment rather than public release.</p>
+<p>Editorial analogy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e167-race-analogy.py">checks/2026-12-25/e167-race-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · sharing clean methodological disclosures alongside external benchmarks beats releasing self-graded scorecards that do not even reconcile earlier numbers on the same page</summary>
+<p>Claim: sharing clean methodological disclosures alongside external benchmarks beats releasing self-graded scorecards that do not even reconcile earlier numbers on the same page</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: OpenAI&#x27;s own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.</p>
+<p>Preference about reporting practices.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e168-disclosure-preference.py">checks/2026-12-25/e168-disclosure-preference.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · I am genuinely split</summary>
+<p>Claim: I am genuinely split</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Subjective judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e170-split-opinion.py">checks/2026-12-25/e170-split-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the hinge is whether Nvidia&#x27;s coalition partners can turn near-frontier open weights into real switching costs before frontier labs build around Nvidia hardware</summary>
+<p>Claim: the hinge is whether Nvidia&#x27;s coalition partners can turn near-frontier open weights into real switching costs before frontier labs build around Nvidia hardware</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The language push runs through a coalition, not a consumer chatbot.</p>
+<p>Strategic forecast; the source does not establish the timing or switching costs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e171-switching-costs.py">checks/2026-12-25/e171-switching-costs.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Renting high-end chips solves two problems at once</summary>
+<p>Claim: Renting high-end chips solves two problems at once</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: &quot;Rather than selling the product, we&#x27;re essentially going to be renting the product&quot; - monitored for its entire life, a shift he hopes builds &quot;one of the largest recurring revenues businesses in the world&quot;[2].</p>
+<p>The interview states intended benefits, not demonstrated solutions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e172-rentals-two-benefits.py">checks/2026-12-25/e172-rentals-two-benefits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · two problems</summary>
+<p>Claim: two problems</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: &quot;Rather than selling the product, we&#x27;re essentially going to be renting the product&quot; - monitored for its entire life, a shift he hopes builds &quot;one of the largest recurring revenues businesses in the world&quot;[2].</p>
+<p>The number counts editorially selected benefits, not a reported statistic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e173-two-problems.py">checks/2026-12-25/e173-two-problems.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · turning cyclical hardware sales into recurring revenue</summary>
+<p>Claim: turning cyclical hardware sales into recurring revenue</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The source supports a hope, not an observed revenue transition or sales cyclicality.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e174-recurring-revenue.py">checks/2026-12-25/e174-recurring-revenue.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · giving Washington lifecycle visibility</summary>
+<p>Claim: giving Washington lifecycle visibility</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Nvidia will have a chief compliance officer whose organization &quot;reports directly to the board,&quot; Huang said, and has hired veterans of the intelligence community as employees &quot;for the very first time&quot; - &quot;a small team that&#x27;s gonna grow&quot; - to share information with the US government on end-use concerns.</p>
+<p>Intended information sharing does not establish government access to lifecycle monitoring.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e175-washington-visibility.py">checks/2026-12-25/e175-washington-visibility.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Competing in models, though, walks a narrow tightrope between helping enterprise buyers customize AI and antagonizing the frontier labs writing Nvidia&#x27;s largest checks</summary>
+<p>Claim: Competing in models, though, walks a narrow tightrope between helping enterprise buyers customize AI and antagonizing the frontier labs writing Nvidia&#x27;s largest checks</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If it holds, the near-frontier becomes a commodity layer Nvidia supplies - partially competing with the frontier labs that are also its biggest customers.</p>
+<p>The predicted customer reaction is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e176-model-competition-tradeoff.py">checks/2026-12-25/e176-model-competition-tradeoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · today&#x27;s debates show the gap between claiming capability and bearing the cost of verification</summary>
+<p>Claim: today&#x27;s debates show the gap between claiming capability and bearing the cost of verification</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial synthesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e178-verification-gap.py">checks/2026-12-25/e178-verification-gap.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · trust now belongs to whoever shows the receipts</summary>
+<p>Claim: trust now belongs to whoever shows the receipts</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e179-trust.py">checks/2026-12-25/e179-trust.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Friday, December 25th</summary>
+<p>Claim: Friday, December 25th</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: NewsDec 25, 2026, 05:27 UTC</p>
+<p>The article date does not establish the sign-off or episode date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e180-signoff-date.py">checks/2026-12-25/e180-signoff-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Need an episode schedule to verify this promise.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e181-next-episode.py">checks/2026-12-25/e181-next-episode.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Google leads comfortably</summary>
+<p>Claim: Google leads comfortably</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: So far, Google is leading by a good margin.</p>
+<p>This is the commentator’s assessment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e25-comfortable-lead.py">checks/2026-12-25/e25-comfortable-lead.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · DeepMind reports Neon led overall at sixty-seven point zero five percent at two point six times lower estimated API cost than Opus five point five, while Helium matched Opus five point five at six point one times lower cost on provisional pricing</summary>
+<p>Claim: DeepMind reports Neon led overall at sixty-seven point zero five percent at two point six times lower estimated API cost than Opus five point five, while Helium matched Opus five point five at six point one times lower cost on provisional pricing</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Helium matched Opus 5\.5’s accuracy at 6\.1-fold lower cost/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e26-cost-score-summary.py">checks/2026-12-25/e26-cost-score-summary.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Critics and paper caveats temper that claim</summary>
+<p>Claim: Critics and paper caveats temper that claim</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Against Opus 5.5, Neon won 11 of 12 benchmarks, yet its overall margin was not statistically significant (p=0.10p=0.10) because one large loss on AMIE Multimodal offset the remaining gains.</p>
+<p>The paper supplies caveats; the outside critics are not identified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e36-critics-and-caveats.py">checks/2026-12-25/e36-critics-and-caveats.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · because Neon closed simulated interviews early</summary>
+<p>Claim: because Neon closed simulated interviews early</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /This gap accounted for peak-effort Neon’s sole loss to Opus 5\.5 and offset a 4\.3-point mean lead/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e40-early-closure.py">checks/2026-12-25/e40-early-closure.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · one point nine times</summary>
+<p>Claim: one point nine times</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Under equalized caching, peak-effort Neon shifted to 53% to 54% of Opus 5\.5’s cost, or roughly 1\.9-fold lower/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e48-cache-factor.py">checks/2026-12-25/e48-cache-factor.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the offline Practo test lacked clean control orders</summary>
+<p>Claim: the offline Practo test lacked clean control orders</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Practo’s prescribing test lacked clean-order negative controls/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e50-no-clean-controls.py">checks/2026-12-25/e50-no-clean-controls.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · post by X account Amy drew over thirteen hundred likes</summary>
+<p>Claim: post by X account Amy drew over thirteen hundred likes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Amy787: Anthropic steals Chinese researchers unpublished report - and says it made by &quot;Claude&quot;.</p>
+<p>The snapshot identifies the account but does not show a like count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e65-amy-engagement.py">checks/2026-12-25/e65-amy-engagement.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · over thirteen hundred likes</summary>
+<p>Claim: over thirteen hundred likes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No verifiable engagement count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e66-amy-likes.py">checks/2026-12-25/e66-amy-likes.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a claim uncorroborated by the repository or AI Weekly</summary>
+<p>Claim: a claim uncorroborated by the repository or AI Weekly</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AFFILIATION NOTE (scan): Unverified third-party allegation on X; treat as unconfirmed claim rather than established fact.</p>
+<p>The scan labels it unverified; absence of corroboration in two other texts requires editorial review.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e69-no-corroboration.py">checks/2026-12-25/e69-no-corroboration.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Defenders note Anthropic&#x27;s readme presents the files strictly as rough working notes as is under MIT and CC0 licenses, letting cryptographers inspect Bitcoin payment-channel freeze risks openly</summary>
+<p>Claim: Defenders note Anthropic&#x27;s readme presents the files strictly as rough working notes as is under MIT and CC0 licenses, letting cryptographers inspect Bitcoin payment-channel freeze risks openly</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Need the README qualifier and a source for the defenders.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e75-readme-and-defenders.py">checks/2026-12-25/e75-readme-and-defenders.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · strictly as rough working notes as is</summary>
+<p>Claim: strictly as rough working notes as is</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>neither support nor contradiction found. Strictly as is removes the stated exception.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e76-as-is-exception.py">checks/2026-12-25/e76-as-is-exception.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Critics counter that publishing unreviewed proofs with pull requests and issues disabled shifts verification labor onto outside experts, moves markets prematurely, and invites definition and attribution disputes</summary>
+<p>Claim: Critics counter that publishing unreviewed proofs with pull requests and issues disabled shifts verification labor onto outside experts, moves markets prematurely, and invites definition and attribution disputes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: For the first time a frontier lab has signed a corpus of decades-old open-problem claims entirely to a model; the next move belongs to the experts who have to decide whether the Lean statements actually match the conjectures the notes say they settle.</p>
+<p>The editorial notes verification concerns but does not identify critics making all these assertions or establish market causation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e78-critics-attribution.py">checks/2026-12-25/e78-critics-attribution.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · with pull requests and issues disabled</summary>
+<p>Claim: with pull requests and issues disabled</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e80-contributions-closed.py">checks/2026-12-25/e80-contributions-closed.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · shifts verification labor onto outside experts, moves markets prematurely, and invites definition and attribution disputes</summary>
+<p>Claim: shifts verification labor onto outside experts, moves markets prematurely, and invites definition and attribution disputes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: For the first time a frontier lab has signed a corpus of decades-old open-problem claims entirely to a model; the next move belongs to the experts who have to decide whether the Lean statements actually match the conjectures the notes say they settle.</p>
+<p>Interpretation about external burdens and market effects.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e81-review-burden.py">checks/2026-12-25/e81-review-burden.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · commentator prinz drew over twelve hundred likes inferring a four-week internal cadence and claiming recent math results took an internal model just hours</summary>
+<p>Claim: commentator prinz drew over twelve hundred likes inferring a four-week internal cadence and claiming recent math results took an internal model just hours</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Second, I am now nearly certain that arithmetic tensor geometry and Schanuel&#x27;s conjecture results were each the product of just a few hours of thinking by OpenAI&#x27;s latest internal model.* Think about what it means that results of *this* magnitude were obtained not just fully autonomously, but seemingly without much effort.</p>
+<p>The post contains the inferences but no visible like count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e99-prinz-summary.py">checks/2026-12-25/e99-prinz-summary.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · The episode cites the November index figure, not the task-level autonomy results.</summary>
+<p>Claim: The episode cites the November index figure, not the task-level autonomy results.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: framing (TNW): Baseline report context from November 2026 detailing task-level agent autonomy metrics and self-reported caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe10-november-self-report.py">checks/2026-12-25/oe10-november-self-report.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · drafted check rejected by the screen (imports, I/O or syntax); review by hand</summary>
+<p>Claim: drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe6-notes-contributions.py">checks/2026-12-25/oe6-notes-contributions.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind&#x27;s Gemini four medical preprint drawing X praise alongside audit caveats</summary>
+<p>Claim: Google DeepMind&#x27;s Gemini four medical preprint drawing X praise alongside audit caveats</p>
+<p>Result: PASS</p>
+<p>Source quote: @JeffDean: Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉 https://t.co/FJfkJD8Thp</p>
+<p>Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of frontier AI in practice: Gemini 4 accelerated research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps underscoring the need for source verification and clinician oversight. | framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e03-medical-intro.py">checks/2026-12-25/e03-medical-intro.py</a></p>
+</details>
+<details>
+<summary>PASS · an X attribution backlash over Anthropic&#x27;s two hundred twenty-two Claude-authored cryptography notes</summary>
+<p>Claim: an X attribution backlash over Anthropic&#x27;s two hundred twenty-two Claude-authored cryptography notes</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic Releases 222 Claude-Authored Cryptography Notes on GitHub Amid Attribution Backlash</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e04-backlash.py">checks/2026-12-25/e04-backlash.py</a></p>
+</details>
+<details>
+<summary>PASS · two hundred twenty-two Claude-authored cryptography notes</summary>
+<p>Claim: two hundred twenty-two Claude-authored cryptography notes</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e05-note-count.py">checks/2026-12-25/e05-note-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Dealroom&#x27;s breakdown of OpenAI&#x27;s updated internal capability jump</summary>
+<p>Claim: Dealroom&#x27;s breakdown of OpenAI&#x27;s updated internal capability jump</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI on December 23 updated its &quot;Research acceleration: The jagged frontier&quot; report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities. … On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e06-dealroom-intro.py">checks/2026-12-25/e06-dealroom-intro.py</a></p>
+</details>
+<details>
+<summary>PASS · December twenty-third medical preprint</summary>
+<p>Claim: December twenty-third medical preprint</p>
+<p>Result: PASS</p>
+<p>Source quote: [Submitted on 23 Dec 2026] … Title:Capabilities of Gemini 4 in Medicine</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e09-preprint-date.py">checks/2026-12-25/e09-preprint-date.py</a></p>
+</details>
+<details>
+<summary>PASS · DeepMind tested four Gemini four variants, Neon, Carbon, Helium, and Hydrogen, against Claude Opus five point five and GPT-6 Astra</summary>
+<p>Claim: DeepMind tested four Gemini four variants, Neon, Carbon, Helium, and Hydrogen, against Claude Opus five point five and GPT-6 Astra</p>
+<p>Result: PASS</p>
+<p>Source quote: We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e10-model-lineup.py">checks/2026-12-25/e10-model-lineup.py</a></p>
+</details>
+<details>
+<summary>PASS · a four-week internal cadence</summary>
+<p>Claim: a four-week internal cadence</p>
+<p>Result: PASS</p>
+<p>Source quote: Instead, we found out that OpenAI is at a 4-week internal model release cadence.</p>
+<p>Confirms the commentator said it, not the actual cadence.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e101-four-week-cadence.py">checks/2026-12-25/e101-four-week-cadence.py</a></p>
+</details>
+<details>
+<summary>PASS · recent math results took an internal model just hours</summary>
+<p>Claim: recent math results took an internal model just hours</p>
+<p>Result: PASS</p>
+<p>Source quote: Second, I am now nearly certain that arithmetic tensor geometry and Schanuel&#x27;s conjecture results were each the product of just a few hours of thinking by OpenAI&#x27;s latest internal model.* Think about what it means that results of *this* magnitude were obtained not just fully autonomously, but seemingly without much effort.</p>
+<p>Only the attributed inference is supported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e102-hours-inference.py">checks/2026-12-25/e102-hours-inference.py</a></p>
+</details>
+<details>
+<summary>PASS · deductions OpenAI has not confirmed</summary>
+<p>Claim: deductions OpenAI has not confirmed</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): External commentator; inference about hours spent on math results is author&#x27;s own deduction.</p>
+<p>The snapshot identifies the hours claim as the author’s deduction, not an OpenAI result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e103-unconfirmed-deductions.py">checks/2026-12-25/e103-unconfirmed-deductions.py</a></p>
+</details>
+<details>
+<summary>PASS · Dealroom notes the jump relies on uninspectable models, proprietary tests, and an unreconciled November line citing sixteen point four points of annual growth</summary>
+<p>Claim: Dealroom notes the jump relies on uninspectable models, proprietary tests, and an unreconciled November line citing sixteen point four points of annual growth</p>
+<p>Result: PASS</p>
+<p>Source quote: The gain rests on models outsiders cannot inspect, dated by internal deployment rather than public release. … OECI mirrors the methodology of Epoch AI&#x27;s Capabilities Index, which combines many benchmark results into one score, but blends public tests with OpenAI&#x27;s own internal benchmarks. … OpenAI&#x27;s own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e106-dealroom-caveats.py">checks/2026-12-25/e106-dealroom-caveats.py</a></p>
+</details>
+<details>
+<summary>PASS · uninspectable models, proprietary tests, and an unreconciled November line</summary>
+<p>Claim: uninspectable models, proprietary tests, and an unreconciled November line</p>
+<p>Result: PASS</p>
+<p>Source quote: The gain rests on models outsiders cannot inspect, dated by internal deployment rather than public release. … OECI mirrors the methodology of Epoch AI&#x27;s Capabilities Index, which combines many benchmark results into one score, but blends public tests with OpenAI&#x27;s own internal benchmarks. … OpenAI&#x27;s own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e107-index-limitations.py">checks/2026-12-25/e107-index-limitations.py</a></p>
+</details>
+<details>
+<summary>PASS · sixteen point four points of annual growth</summary>
+<p>Claim: sixteen point four points of annual growth</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI&#x27;s own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e108-november-rate.py">checks/2026-12-25/e108-november-rate.py</a></p>
+</details>
+<details>
+<summary>PASS · four Gemini four variants</summary>
+<p>Claim: four Gemini four variants</p>
+<p>Result: PASS</p>
+<p>Source quote: We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e11-variant-count.py">checks/2026-12-25/e11-variant-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Nvidia CEO Jensen Huang</summary>
+<p>Claim: Nvidia CEO Jensen Huang</p>
+<p>Result: PASS</p>
+<p>Source quote: 1No Priors: Jensen Huang&#x27;s first interview since returning as Nvidia CEO (with Gavin Baker) ↗youtube.comMedium-</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e110-ceo-role.py">checks/2026-12-25/e110-ceo-role.py</a></p>
+</details>
+<details>
+<summary>PASS · wherever end-use questions arise</summary>
+<p>Claim: wherever end-use questions arise</p>
+<p>Result: PASS</p>
+<p>Source quote: ◆&quot;Rather than selling the product, we&#x27;re essentially going to be renting the product,&quot; Huang said of chips wherever end-use questions exist1.SINGLE SOURCE</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e113-end-use-condition.py">checks/2026-12-25/e113-end-use-condition.py</a></p>
+</details>
+<details>
+<summary>PASS · Huang cited five open-model lines and joint Nemotron-four pre-training behind Mistral five Nano and Flash</summary>
+<p>Claim: Huang cited five open-model lines and joint Nemotron-four pre-training behind Mistral five Nano and Flash</p>
+<p>Result: PASS</p>
+<p>Source quote: He counted five open-model lines - Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology - and claimed the lead in four: &quot;With the exception of language, we are the frontier. … The receipt is public: &quot;Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,&quot; he said. … Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e114-open-lines-and-mistral.py">checks/2026-12-25/e114-open-lines-and-mistral.py</a></p>
+</details>
+<details>
+<summary>PASS · five open-model lines</summary>
+<p>Claim: five open-model lines</p>
+<p>Result: PASS</p>
+<p>Source quote: He counted five open-model lines - Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology - and claimed the lead in four: &quot;With the exception of language, we are the frontier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e115-open-line-count.py">checks/2026-12-25/e115-open-line-count.py</a></p>
+</details>
+<details>
+<summary>PASS · joint Nemotron-four pre-training behind Mistral five Nano and Flash</summary>
+<p>Claim: joint Nemotron-four pre-training behind Mistral five Nano and Flash</p>
+<p>Result: PASS</p>
+<p>Source quote: The receipt is public: &quot;Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,&quot; he said. … Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e116-joint-pretraining.py">checks/2026-12-25/e116-joint-pretraining.py</a></p>
+</details>
+<details>
+<summary>PASS · likely keep leading</summary>
+<p>Claim: likely keep leading</p>
+<p>Result: PASS</p>
+<p>Source quote: It &quot;doesn&#x27;t need to be a frontier general purpose model,&quot; Huang said - OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there - because Nvidia&#x27;s &quot;goal is to be close, but through that post-training to be super,&quot; where &quot;the general purpose model can&#x27;t compete&quot;.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e119-prediction-qualifier.py">checks/2026-12-25/e119-prediction-qualifier.py</a></p>
+</details>
+<details>
+<summary>PASS · twelve benchmarks</summary>
+<p>Claim: twelve benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e12-benchmark-count.py">checks/2026-12-25/e12-benchmark-count.py</a></p>
+</details>
+<details>
+<summary>PASS · arguing specialized post-training lets open models win in targeted fields and handle ninety-nine percent of cybersecurity defense</summary>
+<p>Claim: arguing specialized post-training lets open models win in targeted fields and handle ninety-nine percent of cybersecurity defense</p>
+<p>Result: PASS</p>
+<p>Source quote: It &quot;doesn&#x27;t need to be a frontier general purpose model,&quot; Huang said - OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there - because Nvidia&#x27;s &quot;goal is to be close, but through that post-training to be super,&quot; where &quot;the general purpose model can&#x27;t compete&quot;. … The same thesis anchors his cybersecurity doctrine: &quot;ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,&quot; Huang argued - &quot;One model attacking us should be defended by swarms of free models… you can&#x27;t have asymmetry unless one side of it is practically free&quot;.</p>
+<p>Huang’s recommendation, not a measured defense success rate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e120-post-training-and-defense.py">checks/2026-12-25/e120-post-training-and-defense.py</a></p>
+</details>
+<details>
+<summary>PASS · open models win in targeted fields</summary>
+<p>Claim: open models win in targeted fields</p>
+<p>Result: PASS</p>
+<p>Source quote: ANALYSIS The declaration turns Nvidia&#x27;s open-model work from a sideline into a stated ambition: define the frontier everywhere but language, and sit close enough in language that specialized post-training wins anyway.</p>
+<p>Strategic thesis in the report, not demonstrated results.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e121-targeted-models.py">checks/2026-12-25/e121-targeted-models.py</a></p>
+</details>
+<details>
+<summary>PASS · ninety-nine percent of cybersecurity defense</summary>
+<p>Claim: ninety-nine percent of cybersecurity defense</p>
+<p>Result: PASS</p>
+<p>Source quote: The same thesis anchors his cybersecurity doctrine: &quot;ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,&quot; Huang argued - &quot;One model attacking us should be defended by swarms of free models… you can&#x27;t have asymmetry unless one side of it is practically free&quot;.</p>
+<p>This is an attributed recommendation about cybersecurity work, not measured performance.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e122-cyber-defense-share.py">checks/2026-12-25/e122-cyber-defense-share.py</a></p>
+</details>
+<details>
+<summary>PASS · intelligence-community tracking hires</summary>
+<p>Claim: intelligence-community tracking hires</p>
+<p>Result: PASS</p>
+<p>Source quote: Nvidia will have a chief compliance officer whose organization &quot;reports directly to the board,&quot; Huang said, and has hired veterans of the intelligence community as employees &quot;for the very first time&quot; - &quot;a small team that&#x27;s gonna grow&quot; - to share information with the US government on end-use concerns. … Business Insider reported this month that Nvidia is building an intelligence team for chip tracking5.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e125-tracking-hires.py">checks/2026-12-25/e125-tracking-hires.py</a></p>
+</details>
+<details>
+<summary>PASS · congressional passage of three export-control bills by a unanimous Senate and a three hundred thirty-one to zero House vote</summary>
+<p>Claim: congressional passage of three export-control bills by a unanimous Senate and a three hundred thirty-one to zero House vote</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Congress sent three chip export-control bills to the president&#x27;s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e126-congress-passage.py">checks/2026-12-25/e126-congress-passage.py</a></p>
+</details>
+<details>
+<summary>PASS · three export-control bills</summary>
+<p>Claim: three export-control bills</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Congress sent three chip export-control bills to the president&#x27;s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e127-three-bills.py">checks/2026-12-25/e127-three-bills.py</a></p>
+</details>
+<details>
+<summary>PASS · a unanimous Senate</summary>
+<p>Claim: a unanimous Senate</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Congress sent three chip export-control bills to the president&#x27;s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e128-unanimous-senate.py">checks/2026-12-25/e128-unanimous-senate.py</a></p>
+</details>
+<details>
+<summary>PASS · a three hundred thirty-one to zero House vote</summary>
+<p>Claim: a three hundred thirty-one to zero House vote</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Congress sent three chip export-control bills to the president&#x27;s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e129-house-vote.py">checks/2026-12-25/e129-house-vote.py</a></p>
+</details>
+<details>
+<summary>PASS · eleven thousand three hundred fifty-nine tasks</summary>
+<p>Claim: eleven thousand three hundred fifty-nine tasks</p>
+<p>Result: PASS</p>
+<p>Source quote: We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e13-task-count.py">checks/2026-12-25/e13-task-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Huang said Nvidia will retain chip ownership through rentals</summary>
+<p>Claim: Huang said Nvidia will retain chip ownership through rentals</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;Wherever there are questions, we will retain ownership of our technology through the entire supply chain,&quot; he said. … ◆&quot;Rather than selling the product, we&#x27;re essentially going to be renting the product,&quot; Huang said of chips wherever end-use questions exist1.SINGLE SOURCE</p>
+<p>The statement is conditioned on end-use questions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e130-retained-ownership.py">checks/2026-12-25/e130-retained-ownership.py</a></p>
+</details>
+<details>
+<summary>PASS · On X, OccupytheWeb praised the strategy alongside an unsupported claim, uncorroborated by Vector Wire, that Nvidia owns HuggingFace</summary>
+<p>Claim: On X, OccupytheWeb praised the strategy alongside an unsupported claim, uncorroborated by Vector Wire, that Nvidia owns HuggingFace</p>
+<p>Result: PASS</p>
+<p>Source quote: This is another brilliant strategic move by Jensen on par with the development of CUDA. … AFFILIATION NOTE (scan): External commentator; post contains an unsupported assertion (&#x27;Nvidia owns HuggingFace&#x27;) not corroborated by the primary report.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e131-occupytheweb-reaction.py">checks/2026-12-25/e131-occupytheweb-reaction.py</a></p>
+</details>
+<details>
+<summary>PASS · an unsupported claim, uncorroborated by Vector Wire</summary>
+<p>Claim: an unsupported claim, uncorroborated by Vector Wire</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): External commentator; post contains an unsupported assertion (&#x27;Nvidia owns HuggingFace&#x27;) not corroborated by the primary report.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e132-ownership-caveat.py">checks/2026-12-25/e132-ownership-caveat.py</a></p>
+</details>
+<details>
+<summary>PASS · Nvidia owns HuggingFace</summary>
+<p>Claim: Nvidia owns HuggingFace</p>
+<p>Result: PASS</p>
+<p>Source quote: Nvidia owns HuggingFace. … AFFILIATION NOTE (scan): External commentator; post contains an unsupported assertion (&#x27;Nvidia owns HuggingFace&#x27;) not corroborated by the primary report.</p>
+<p>Only verifies that the X account made the unsupported assertion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e133-ownership-assertion.py">checks/2026-12-25/e133-ownership-assertion.py</a></p>
+</details>
+<details>
+<summary>PASS · its largest frontier-lab customers</summary>
+<p>Claim: its largest frontier-lab customers</p>
+<p>Result: PASS</p>
+<p>Source quote: If it holds, the near-frontier becomes a commodity layer Nvidia supplies - partially competing with the frontier labs that are also its biggest customers.</p>
+<p>This is Vector Wire’s characterization, not a documented customer ranking.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e136-largest-customers.py">checks/2026-12-25/e136-largest-customers.py</a></p>
+</details>
+<details>
+<summary>PASS · without custom fine-tuning</summary>
+<p>Claim: without custom fine-tuning</p>
+<p>Result: PASS</p>
+<p>Source quote: Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e14-no-fine-tuning.py">checks/2026-12-25/e14-no-fine-tuning.py</a></p>
+</details>
+<details>
+<summary>PASS · Leading ten of twelve benchmarks</summary>
+<p>Claim: Leading ten of twelve benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e141-ten-benchmarks.py">checks/2026-12-25/e141-ten-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty-three percent strict completion on multi-file administrative operations</summary>
+<p>Claim: twenty-three percent strict completion on multi-file administrative operations</p>
+<p>Result: PASS</p>
+<p>Source quote: A steeper cliff appeared on DAYJOB: Healthcare, where audited models satisfied 83% to 86% of single criteria, yet strict pass@1 topped out at 23.3% on Neon because every check per deliverable had to pass. … Containerized operations tasks (N=50N=50, three rollouts) require inspecting multi-file case folders and saving finished deliverables (appeals, reconciliations, trial forms) to disk.</p>
+<p>23.3% rounds to 23%; this applies to DAYJOB, not all administrative tasks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e143-rounded-strict-rate.py">checks/2026-12-25/e143-rounded-strict-rate.py</a></p>
+</details>
+<details>
+<summary>PASS · missed drug interactions</summary>
+<p>Claim: missed drug interactions</p>
+<p>Result: PASS</p>
+<p>Source quote: In our collaborators&#x27; evaluations, these failures spanned misquoted read counts and dates in genomics narratives, a 20.7-point viability overshoot across assays in MelanomaBox, and a dropped lithium-resumption step in Abridge, alongside recurring care-plan gaps (missed same-day obstetric assessment) and missed drug interactions in the Practo tasks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e144-missed-interactions.py">checks/2026-12-25/e144-missed-interactions.py</a></p>
+</details>
+<details>
+<summary>PASS · Until generalist models pass prospective trials with deterministic guardrails rather than grading well on static or simulated tests</summary>
+<p>Claim: Until generalist models pass prospective trials with deterministic guardrails rather than grading well on static or simulated tests</p>
+<p>Result: PASS</p>
+<p>Source quote: Strong benchmark scores do not establish readiness for direct diagnostic or acute-care use; clinical deployment requires deterministic safeguards, source checks, clinician review, prospective trials, and regulatory review.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e148-prospective-gates.py">checks/2026-12-25/e148-prospective-gates.py</a></p>
+</details>
+<details>
+<summary>PASS · On X, Google Chief Scientist Jeff Dean congratulated his former Gemini colleagues</summary>
+<p>Claim: On X, Google Chief Scientist Jeff Dean congratulated his former Gemini colleagues</p>
+<p>Result: PASS</p>
+<p>Source quote: @JeffDean: Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉 https://t.co/FJfkJD8Thp … AFFILIATION NOTE (scan): Google Chief Scientist / former Gemini colleague; company-affiliated voice, not independent evaluation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e15-dean-congratulations.py">checks/2026-12-25/e15-dean-congratulations.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s two hundred twenty-two cryptography notes</summary>
+<p>Claim: Anthropic&#x27;s two hundred twenty-two cryptography notes</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e150-anthropic-count.py">checks/2026-12-25/e150-anthropic-count.py</a></p>
+</details>
+<details>
+<summary>PASS · even setting aside unverified plagiarism rumors</summary>
+<p>Claim: even setting aside unverified plagiarism rumors</p>
+<p>Result: PASS</p>
+<p>Source quote: @Amy787: Anthropic steals Chinese researchers unpublished report - and says it made by &quot;Claude&quot;. … AFFILIATION NOTE (scan): Unverified third-party allegation on X; treat as unconfirmed claim rather than established fact.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e152-unverified-plagiarism.py">checks/2026-12-25/e152-unverified-plagiarism.py</a></p>
+</details>
+<details>
+<summary>PASS · decades-old conjectures</summary>
+<p>Claim: decades-old conjectures</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic Dumps 222 Cryptography Research Notes on GitHub, Claims Proofs of Decades-Old Open Problems</p>
+<p>This describes the headline category, not the age of every claim in the corpus.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e156-old-conjectures.py">checks/2026-12-25/e156-old-conjectures.py</a></p>
+</details>
+<details>
+<summary>PASS · a single commit</summary>
+<p>Claim: a single commit</p>
+<p>Result: PASS</p>
+<p>Source quote: The README calls the material &quot;rough notes and working ideas related to cryptography research,&quot; presented &quot;as is,&quot; and adds that &quot;Pull requests and issues will not be accepted.&quot; The repo went live Tuesday as a single &quot;Initial release&quot; commit, dual-licensed under MIT or CC0.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e157-single-commit.py">checks/2026-12-25/e157-single-commit.py</a></p>
+</details>
+<details>
+<summary>PASS · signed only by a model</summary>
+<p>Claim: signed only by a model</p>
+<p>Result: PASS</p>
+<p>Source quote: For the first time a frontier lab has signed a corpus of decades-old open-problem claims entirely to a model; the next move belongs to the experts who have to decide whether the Lean statements actually match the conjectures the notes say they settle. … Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p>Checks stated credit, not a technical commit signature.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e158-model-only-credit.py">checks/2026-12-25/e158-model-only-credit.py</a></p>
+</details>
+<details>
+<summary>PASS · Google Chief Scientist Jeff Dean</summary>
+<p>Claim: Google Chief Scientist Jeff Dean</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Google Chief Scientist / former Gemini colleague; company-affiliated voice, not independent evaluation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e16-dean-role.py">checks/2026-12-25/e16-dean-role.py</a></p>
+</details>
+<details>
+<summary>PASS · seven unnamed models</summary>
+<p>Claim: seven unnamed models</p>
+<p>Result: PASS</p>
+<p>Source quote: The seven added models were not named or described.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e165-unnamed-seven.py">checks/2026-12-25/e165-unnamed-seven.py</a></p>
+</details>
+<details>
+<summary>PASS · unnamed models and private test mixes</summary>
+<p>Claim: unnamed models and private test mixes</p>
+<p>Result: PASS</p>
+<p>Source quote: The seven added models were not named or described. … OECI mirrors the methodology of Epoch AI&#x27;s Capabilities Index, which combines many benchmark results into one score, but blends public tests with OpenAI&#x27;s own internal benchmarks.</p>
+<p>The test mix includes public tests; it is not exclusively private.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e166-private-test-mix.py">checks/2026-12-25/e166-private-test-mix.py</a></p>
+</details>
+<details>
+<summary>PASS · self-graded scorecards that do not even reconcile earlier numbers on the same page</summary>
+<p>Claim: self-graded scorecards that do not even reconcile earlier numbers on the same page</p>
+<p>Result: PASS</p>
+<p>Source quote: The signal: This is a company-reported claim of faster progress, not independently verified proof. … OpenAI&#x27;s own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.</p>
+<p>Company-reported does not mean all underlying tests are proprietary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e169-unreconciled-scorecard.py">checks/2026-12-25/e169-unreconciled-scorecard.py</a></p>
+</details>
+<details>
+<summary>PASS · the frontier labs writing Nvidia&#x27;s largest checks</summary>
+<p>Claim: the frontier labs writing Nvidia&#x27;s largest checks</p>
+<p>Result: PASS</p>
+<p>Source quote: If it holds, the near-frontier becomes a commodity layer Nvidia supplies - partially competing with the frontier labs that are also its biggest customers.</p>
+<p>Verifies the report’s characterization, not individual payments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e177-largest-checks.py">checks/2026-12-25/e177-largest-checks.py</a></p>
+</details>
+<details>
+<summary>PASS · Gemini four led ten of twelve suites</summary>
+<p>Claim: Gemini four led ten of twelve suites</p>
+<p>Result: PASS</p>
+<p>Source quote: At peak effort, the Gemini 4 family led 10 of 12 benchmarks spanning interactive software agents, long scanned charts, audio-visual telehealth, and medical imaging, while GPT-6 Astra held narrow leads on HealthBench Professional and AMIE Multimodal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e18-gemini-leads.py">checks/2026-12-25/e18-gemini-leads.py</a></p>
+</details>
+<details>
+<summary>PASS · ten of twelve suites</summary>
+<p>Claim: ten of twelve suites</p>
+<p>Result: PASS</p>
+<p>Source quote: Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e19-ten-of-twelve.py">checks/2026-12-25/e19-ten-of-twelve.py</a></p>
+</details>
+<details>
+<summary>PASS · unsolved newborn genome</summary>
+<p>Claim: unsolved newborn genome</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini 4 topped 10 of 12 medical benchmarks and identified a potentially diagnostic genetic variant in a newborn whose case had remained unsolved.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e22-unsolved-case.py">checks/2026-12-25/e22-unsolved-case.py</a></p>
+</details>
+<details>
+<summary>PASS · caught twenty-three of thirty planted prescription errors</summary>
+<p>Claim: caught twenty-three of thirty planted prescription errors</p>
+<p>Result: PASS</p>
+<p>Source quote: It also caught 23 of 30 deliberately planted prescription errors.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e23-detected-errors.py">checks/2026-12-25/e23-detected-errors.py</a></p>
+</details>
+<details>
+<summary>PASS · planted prescription errors</summary>
+<p>Claim: planted prescription errors</p>
+<p>Result: PASS</p>
+<p>Source quote: It also caught 23 of 30 deliberately planted prescription errors.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e24-planted-errors.py">checks/2026-12-25/e24-planted-errors.py</a></p>
+</details>
+<details>
+<summary>PASS · Neon led overall</summary>
+<p>Claim: Neon led overall</p>
+<p>Result: PASS</p>
+<p>Source quote: On the unweighted macro-average, Neon ranked first (67.0%) and Helium ranked second (65.1%), ahead of Claude Opus 5.5 and Astra, and all four Gemini 4 models posted higher peak means than Astra.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e27-neon-leads.py">checks/2026-12-25/e27-neon-leads.py</a></p>
+</details>
+<details>
+<summary>PASS · sixty-seven point zero five percent</summary>
+<p>Claim: sixty-seven point zero five percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini 4 Neon (xhigh) 67.05 69.67 … 12-bench macro (%)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e28-neon-score.py">checks/2026-12-25/e28-neon-score.py</a></p>
+</details>
+<details>
+<summary>PASS · two point six times lower estimated API cost than Opus five point five</summary>
+<p>Claim: two point six times lower estimated API cost than Opus five point five</p>
+<p>Result: PASS</p>
+<p>Source quote: At peak effort, Neon achieved a 2.6-fold lower estimated API cost than Opus 5.5 and also cost less than Astra.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e29-neon-cost.py">checks/2026-12-25/e29-neon-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · two point six times</summary>
+<p>Claim: two point six times</p>
+<p>Result: PASS</p>
+<p>Source quote: Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5&#x27;s accuracy at 6.1-fold lower cost.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e30-neon-cost-factor.py">checks/2026-12-25/e30-neon-cost-factor.py</a></p>
+</details>
+<details>
+<summary>PASS · estimated API cost</summary>
+<p>Claim: estimated API cost</p>
+<p>Result: PASS</p>
+<p>Source quote: At peak effort, Neon achieved a 2.6-fold lower estimated API cost than Opus 5.5 and also cost less than Astra.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e31-cost-estimate.py">checks/2026-12-25/e31-cost-estimate.py</a></p>
+</details>
+<details>
+<summary>PASS · Helium matched Opus five point five</summary>
+<p>Claim: Helium matched Opus five point five</p>
+<p>Result: PASS</p>
+<p>Source quote: Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5&#x27;s accuracy at 6.1-fold lower cost.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e32-helium-accuracy.py">checks/2026-12-25/e32-helium-accuracy.py</a></p>
+</details>
+<details>
+<summary>PASS · six point one times lower cost</summary>
+<p>Claim: six point one times lower cost</p>
+<p>Result: PASS</p>
+<p>Source quote: Under provisional pricing, Helium achieved a 6.1-fold lower cost than Opus 5.5 and a 2.8-fold lower cost than Astra.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e33-helium-cost.py">checks/2026-12-25/e33-helium-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · six point one times</summary>
+<p>Claim: six point one times</p>
+<p>Result: PASS</p>
+<p>Source quote: Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5&#x27;s accuracy at 6.1-fold lower cost.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e34-helium-factor.py">checks/2026-12-25/e34-helium-factor.py</a></p>
+</details>
+<details>
+<summary>PASS · on provisional pricing</summary>
+<p>Claim: on provisional pricing</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini 4 Helium uses provisional Gemini 4 Hydrogen-tier pricing ($1.50/$0.075/$7.50 per million tokens; Appendix C).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e35-provisional-price.py">checks/2026-12-25/e35-provisional-price.py</a></p>
+</details>
+<details>
+<summary>PASS · GPT-6 Astra led HealthBench Professional and AMIE Multimodal</summary>
+<p>Claim: GPT-6 Astra led HealthBench Professional and AMIE Multimodal</p>
+<p>Result: PASS</p>
+<p>Source quote: At peak effort, the Gemini 4 family led 10 of 12 benchmarks spanning interactive software agents, long scanned charts, audio-visual telehealth, and medical imaging, while GPT-6 Astra held narrow leads on HealthBench Professional and AMIE Multimodal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e37-astra-leads.py">checks/2026-12-25/e37-astra-leads.py</a></p>
+</details>
+<details>
+<summary>PASS · Opus five point five edged Neon on electrocardiograms</summary>
+<p>Claim: Opus five point five edged Neon on electrocardiograms</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini 4 leads audio-visual telehealth, Specialist Multimodal, and every MedGemma imaging dataset, with the widest gaps on telehealth and fundus grading, while GPT-6 Astra edges Carbon and Helium on AMIE Multimodal and Claude Opus 5.5 edges Neon on rendered 12-lead ECGs (all 18 settings in Table B.1).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e38-ecg-edge.py">checks/2026-12-25/e38-ecg-edge.py</a></p>
+</details>
+<details>
+<summary>PASS · Neon&#x27;s overall margin over Opus five point five was not statistically significant</summary>
+<p>Claim: Neon&#x27;s overall margin over Opus five point five was not statistically significant</p>
+<p>Result: PASS</p>
+<p>Source quote: Against Opus 5.5, Neon won 11 of 12 benchmarks, yet its overall margin was not statistically significant (p=0.10p=0.10) because one large loss on AMIE Multimodal offset the remaining gains.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e39-not-significant.py">checks/2026-12-25/e39-not-significant.py</a></p>
+</details>
+<details>
+<summary>PASS · simulated interviews</summary>
+<p>Claim: simulated interviews</p>
+<p>Result: PASS</p>
+<p>Source quote: Neon trailed Claude Opus 5.5 slightly on rendered 12-lead electrocardiograms, Neon and Gemini 4 Hydrogen closed simulated AMIE Multimodal interviews early, and strict pass@1 stayed low for every family on DAYJOB: Healthcare.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e41-simulated-interviews.py">checks/2026-12-25/e41-simulated-interviews.py</a></p>
+</details>
+<details>
+<summary>PASS · it swept all seven external suites</summary>
+<p>Claim: it swept all seven external suites</p>
+<p>Result: PASS</p>
+<p>Source quote: Across the seven independent external suites alone, Neon won every benchmark against Opus 5.5 (p=0.016p=0.016).</p>
+<p>The sweep is against Opus 5.5, not the full field.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e42-external-sweep.py">checks/2026-12-25/e42-external-sweep.py</a></p>
+</details>
+<details>
+<summary>PASS · all seven external suites</summary>
+<p>Claim: all seven external suites</p>
+<p>Result: PASS</p>
+<p>Source quote: Across the seven independent external suites alone, Neon won every benchmark against Opus 5.5 (p=0.016p=0.016).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e43-seven-suites.py">checks/2026-12-25/e43-seven-suites.py</a></p>
+</details>
+<details>
+<summary>PASS · Strict pass at one on multi-file administrative operations</summary>
+<p>Claim: Strict pass at one on multi-file administrative operations</p>
+<p>Result: PASS</p>
+<p>Source quote: On administrative and multi-file benchmarks, strict all-or-nothing pass@1 masked high accuracy on individual sub-checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e44-strict-metric.py">checks/2026-12-25/e44-strict-metric.py</a></p>
+</details>
+<details>
+<summary>PASS · Strict pass at one on multi-file administrative operations reached just twenty-three point three percent</summary>
+<p>Claim: Strict pass at one on multi-file administrative operations reached just twenty-three point three percent</p>
+<p>Result: PASS</p>
+<p>Source quote: A steeper cliff appeared on DAYJOB: Healthcare, where audited models satisfied 83% to 86% of single criteria, yet strict pass@1 topped out at 23.3% on Neon because every check per deliverable had to pass. … Containerized operations tasks (N=50N=50, three rollouts) require inspecting multi-file case folders and saving finished deliverables (appeals, reconciliations, trial forms) to disk.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e45-strict-rate.py">checks/2026-12-25/e45-strict-rate.py</a></p>
+</details>
+<details>
+<summary>PASS · equalizing cache assumptions narrowed Neon&#x27;s cost edge to one point nine times</summary>
+<p>Claim: equalizing cache assumptions narrowed Neon&#x27;s cost edge to one point nine times</p>
+<p>Result: PASS</p>
+<p>Source quote: Equalizing agentic cache rates narrows the peak-effort cost gap against Opus 5.5 to roughly 1.9-fold for Gemini 4 Neon and 4.3- to 4.4-fold for Gemini 4 Helium, and preserves the eight-point frontier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e46-cache-adjusted-edge.py">checks/2026-12-25/e46-cache-adjusted-edge.py</a></p>
+</details>
+<details>
+<summary>PASS · equalizing cache assumptions</summary>
+<p>Claim: equalizing cache assumptions</p>
+<p>Result: PASS</p>
+<p>Source quote: Because primary cost estimates paired a standardized Gemini 4 cache share with provider-logged external caching, we also tested equalized agentic prefix-cache rates at 96% or at Opus 5.5&#x27;s observed 85.7% mean (Appendix C).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e47-cache-assumptions.py">checks/2026-12-25/e47-cache-assumptions.py</a></p>
+</details>
+<details>
+<summary>PASS · offline Practo test</summary>
+<p>Claim: offline Practo test</p>
+<p>Result: PASS</p>
+<p>Source quote: Practo, which operates outpatient EHR and digital prescribing tools in India, ran an offline evaluation comparing Gemini 4 Argon with Gemini 3.1 Pro on two de-identified outpatient tasks, executing three independent runs per model and task with clinician grading.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e49-offline-practo.py">checks/2026-12-25/e49-offline-practo.py</a></p>
+</details>
+<details>
+<summary>PASS · missing seven errors</summary>
+<p>Claim: missing seven errors</p>
+<p>Result: PASS</p>
+<p>Source quote: On the e-prescription task, Gemini 4 Argon missed seven planted prescribing errors out of 30 checks across the three runs, including a QT-prolonging drug-drug interaction.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e51-seven-missed.py">checks/2026-12-25/e51-seven-missed.py</a></p>
+</details>
+<details>
+<summary>PASS · Six partner pilots</summary>
+<p>Claim: Six partner pilots</p>
+<p>Result: PASS</p>
+<p>Source quote: The six partner studies (Section 4) were small, exploratory pilots run offline or in research sandboxes on earlier Gemini 4 Argon (now deprecated) and Gemini 4 Carbon model variants, with Johns Hopkins evaluating Gemini 4 in an ongoing trial with blinded outcomes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e52-pilot-count.py">checks/2026-12-25/e52-pilot-count.py</a></p>
+</details>
+<details>
+<summary>PASS · on earlier Argon and Carbon variants</summary>
+<p>Claim: on earlier Argon and Carbon variants</p>
+<p>Result: PASS</p>
+<p>Source quote: The six partner studies (Section 4) were small, exploratory pilots run offline or in research sandboxes on earlier Gemini 4 Argon (now deprecated) and Gemini 4 Carbon model variants, with Johns Hopkins evaluating Gemini 4 in an ongoing trial with blinded outcomes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e53-earlier-variants.py">checks/2026-12-25/e53-earlier-variants.py</a></p>
+</details>
+<details>
+<summary>PASS · Six partner pilots on earlier Argon and Carbon variants uncovered data bugs and safety contradictions</summary>
+<p>Claim: Six partner pilots on earlier Argon and Carbon variants uncovered data bugs and safety contradictions</p>
+<p>Result: PASS</p>
+<p>Source quote: Across all six partner workflows, direct code execution and multi-source retrieval enabled Gemini 4 Argon and Gemini 4 Carbon to inspect raw genetics tables, sequencing alignments, compound libraries, and multi-note EHR charts firsthand. … Models surfaced upstream data anomalies, mapping artifacts, prescribing errors, and clinical safety contradictions before final conclusions were reached. … The six partner studies (Section 4) were small, exploratory pilots run offline or in research sandboxes on earlier Gemini 4 Argon (now deprecated) and Gemini 4 Carbon model variants, with Johns Hopkins evaluating Gemini 4 in an ongoing trial with blinded outcomes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e54-pilot-findings.py">checks/2026-12-25/e54-pilot-findings.py</a></p>
+</details>
+<details>
+<summary>PASS · audits flagged misquoted counts, a twenty-point-seven-point drug forecast overshoot, and an omitted lithium restart step</summary>
+<p>Claim: audits flagged misquoted counts, a twenty-point-seven-point drug forecast overshoot, and an omitted lithium restart step</p>
+<p>Result: PASS</p>
+<p>Source quote: In our collaborators&#x27; evaluations, these failures spanned misquoted read counts and dates in genomics narratives, a 20.7-point viability overshoot across assays in MelanomaBox, and a dropped lithium-resumption step in Abridge, alongside recurring care-plan gaps (missed same-day obstetric assessment) and missed drug interactions in the Practo tasks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e55-audit-findings.py">checks/2026-12-25/e55-audit-findings.py</a></p>
+</details>
+<details>
+<summary>PASS · a twenty-point-seven-point drug forecast overshoot</summary>
+<p>Claim: a twenty-point-seven-point drug forecast overshoot</p>
+<p>Result: PASS</p>
+<p>Source quote: It predicted 22.6% viability (90% predictive interval 15.8-31.4%), overshooting suppression by 20.7 percentage points and missing its own uncertainty interval.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e56-forecast-overshoot.py">checks/2026-12-25/e56-forecast-overshoot.py</a></p>
+</details>
+<details>
+<summary>PASS · an attribution row flared on X over Anthropic&#x27;s GitHub repository</summary>
+<p>Claim: an attribution row flared on X over Anthropic&#x27;s GitHub repository</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic Releases 222 Claude-Authored Cryptography Notes on GitHub Amid Attribution Backlash</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e57-attribution-row.py">checks/2026-12-25/e57-attribution-row.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s GitHub repository of two hundred twenty-two cryptography and complexity notes posted Tuesday</summary>
+<p>Claim: Anthropic&#x27;s GitHub repository of two hundred twenty-two cryptography and complexity notes posted Tuesday</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit. … The README calls the material &quot;rough notes and working ideas related to cryptography research,&quot; presented &quot;as is,&quot; and adds that &quot;Pull requests and issues will not be accepted.&quot; The repo went live Tuesday as a single &quot;Initial release&quot; commit, dual-licensed under MIT or CC0.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e58-repo-release.py">checks/2026-12-25/e58-repo-release.py</a></p>
+</details>
+<details>
+<summary>PASS · two hundred twenty-two cryptography and complexity notes</summary>
+<p>Claim: two hundred twenty-two cryptography and complexity notes</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e59-corpus-count.py">checks/2026-12-25/e59-corpus-count.py</a></p>
+</details>
+<details>
+<summary>PASS · posted Tuesday</summary>
+<p>Claim: posted Tuesday</p>
+<p>Result: PASS</p>
+<p>Source quote: The README calls the material &quot;rough notes and working ideas related to cryptography research,&quot; presented &quot;as is,&quot; and adds that &quot;Pull requests and issues will not be accepted.&quot; The repo went live Tuesday as a single &quot;Initial release&quot; commit, dual-licensed under MIT or CC0.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e60-tuesday-release.py">checks/2026-12-25/e60-tuesday-release.py</a></p>
+</details>
+<details>
+<summary>PASS · every one signed By Claude with no human author</summary>
+<p>Claim: every one signed By Claude with no human author</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p>This verifies displayed attribution, not the absence of human involvement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e61-signatures.py">checks/2026-12-25/e61-signatures.py</a></p>
+</details>
+<details>
+<summary>PASS · By Claude</summary>
+<p>Claim: By Claude</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e62-by-claude.py">checks/2026-12-25/e62-by-claude.py</a></p>
+</details>
+<details>
+<summary>PASS · with no human author</summary>
+<p>Claim: with no human author</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked &quot;By Claude&quot; with no human author on the commit.</p>
+<p>The source describes credit on the commit.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e63-no-human-credit.py">checks/2026-12-25/e63-no-human-credit.py</a></p>
+</details>
+<details>
+<summary>PASS · An unverified post</summary>
+<p>Claim: An unverified post</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Unverified third-party allegation on X; treat as unconfirmed claim rather than established fact.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e64-unverified-post.py">checks/2026-12-25/e64-unverified-post.py</a></p>
+</details>
+<details>
+<summary>PASS · alleging Anthropic copied an unpublished Chinese report and left the researchers&#x27; names inside</summary>
+<p>Claim: alleging Anthropic copied an unpublished Chinese report and left the researchers&#x27; names inside</p>
+<p>Result: PASS</p>
+<p>Source quote: @Amy787: Anthropic steals Chinese researchers unpublished report - and says it made by &quot;Claude&quot;. … But Claude even leaves the Chinese researchers names on the report. … AFFILIATION NOTE (scan): Unverified third-party allegation on X; treat as unconfirmed claim rather than established fact.</p>
+<p>Supports attribution of the allegation only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e67-copying-allegation.py">checks/2026-12-25/e67-copying-allegation.py</a></p>
+</details>
+<details>
+<summary>PASS · an unpublished Chinese report</summary>
+<p>Claim: an unpublished Chinese report</p>
+<p>Result: PASS</p>
+<p>Source quote: @Amy787: Anthropic steals Chinese researchers unpublished report - and says it made by &quot;Claude&quot;.</p>
+<p>Unverified allegation, not a verified description of a document.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e68-unpublished-report.py">checks/2026-12-25/e68-unpublished-report.py</a></p>
+</details>
+<details>
+<summary>PASS · AI Weekly noted the corpus pairs Lean proof files for open problems like the Aaronson-Ambainis conjecture, a Kolmogorov circuit lower bound, and graph isomorphism with analyses of Bitcoin&#x27;s post-quantum proposal and Zcash&#x27;s Tachyon redesign</summary>
+<p>Claim: AI Weekly noted the corpus pairs Lean proof files for open problems like the Aaronson-Ambainis conjecture, a Kolmogorov circuit lower bound, and graph isomorphism with analyses of Bitcoin&#x27;s post-quantum proposal and Zcash&#x27;s Tachyon redesign</p>
+<p>Result: PASS</p>
+<p>Source quote: The repo includes a claimed proof of the Aaronson-Ambainis conjecture, open since 2008, and note 139 claims a superlinear circuit lower bound that disproves a Kolmogorov conjecture whose previous bound &quot;stood near 3n for about thirty years,&quot; officechai reported. … A third claims graph isomorphism in n^O(log n) time, shaving a logarithm off the exponent in Babai&#x27;s quasipolynomial algorithm. … The proofs ship with Lean files intended to be machine-checked. … Note 000011 is a 17-chapter review of a proposed Bitcoin upgrade combining P-521 elliptic-curve signatures with a hash-based backup called SHRINCS, and it flags concrete breakage in payment channels: &quot;If they signed only for the ECC leaf and it is disabled, either party can freeze the other&#x27;s money,&quot; Bitcoin Magazine reported. … The same note works out that &quot;a block holds 4,728 payments made with today&#x27;s Taproot outputs, 3,361 payments through P-521 leaves and 321 through stateless SHRINCS backups.&quot; A second note, 000012, uses Zcash&#x27;s proposed Tachyon redesign as a stress test for replacing elliptic curves with hash- and lattice-based cryptography, opening by calling Zcash &quot;perhaps the most sophisticated cryptography ever deployed.&quot; … Two notes examine post-quantum upgrades to existing cryptocurrencies.</p>
+<p>Checks coverage of topics, not correctness of the claims.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e70-corpus-topics.py">checks/2026-12-25/e70-corpus-topics.py</a></p>
+</details>
+<details>
+<summary>PASS · ZEC twenty-two percent</summary>
+<p>Claim: ZEC twenty-two percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ZEC climbed 22.27% to $756.50 after trading below $600 earlier Tuesday, and bitcoin gained roughly 7% to an intraday high of $49,537 on Bitstamp, news.bitcoin.com reported.</p>
+<p>22.27% rounds to 22% at whole-percent precision.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e72-zec-move.py">checks/2026-12-25/e72-zec-move.py</a></p>
+</details>
+<details>
+<summary>PASS · bitcoin seven percent</summary>
+<p>Claim: bitcoin seven percent</p>
+<p>Result: PASS</p>
+<p>Source quote: ZEC climbed 22.27% to $756.50 after trading below $600 earlier Tuesday, and bitcoin gained roughly 7% to an intraday high of $49,537 on Bitstamp, news.bitcoin.com reported.</p>
+<p>Reported as an approximation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e73-bitcoin-move.py">checks/2026-12-25/e73-bitcoin-move.py</a></p>
+</details>
+<details>
+<summary>PASS · Tuesday before expert review</summary>
+<p>Claim: Tuesday before expert review</p>
+<p>Result: PASS</p>
+<p>Source quote: Crypto markets moved before the notes had been read. … ZEC climbed 22.27% to $756.50 after trading below $600 earlier Tuesday, and bitcoin gained roughly 7% to an intraday high of $49,537 on Bitstamp, news.bitcoin.com reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e74-market-timing.py">checks/2026-12-25/e74-market-timing.py</a></p>
+</details>
+<details>
+<summary>PASS · under MIT and CC0 licenses</summary>
+<p>Claim: under MIT and CC0 licenses</p>
+<p>Result: PASS</p>
+<p>Source quote: The contents are dual-licensed under MIT or CC0 1.0.</p>
+<p>Alternative licenses; third-party material keeps its own license.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e77-dual-license.py">checks/2026-12-25/e77-dual-license.py</a></p>
+</details>
+<details>
+<summary>PASS · unreviewed proofs</summary>
+<p>Claim: unreviewed proofs</p>
+<p>Result: PASS</p>
+<p>Source quote: The proofs ship with Lean files intended to be machine-checked. … None have been peer reviewed.</p>
+<p>The source describes proof claims without peer review, not verified proofs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e79-unreviewed-proofs.py">checks/2026-12-25/e79-unreviewed-proofs.py</a></p>
+</details>
+<details>
+<summary>PASS · Dealroom News reported early Friday on OpenAI&#x27;s December twenty-third update to its Jagged Frontier report, adding seven unnamed internal models to its OpenAI Capabilities Index</summary>
+<p>Claim: Dealroom News reported early Friday on OpenAI&#x27;s December twenty-third update to its Jagged Frontier report, adding seven unnamed internal models to its OpenAI Capabilities Index</p>
+<p>Result: PASS</p>
+<p>Source quote: NewsDec 25, 2026, 05:27 UTC … OpenAI on December 23 updated its &quot;Research acceleration: The jagged frontier&quot; report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities. … The seven added models were not named or described.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e82-dealroom-update.py">checks/2026-12-25/e82-dealroom-update.py</a></p>
+</details>
+<details>
+<summary>PASS · early Friday</summary>
+<p>Claim: early Friday</p>
+<p>Result: PASS</p>
+<p>Source quote: NewsDec 25, 2026, 05:27 UTC</p>
+<p>December 25, 2026 was Friday; early refers to UTC.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e83-early-friday.py">checks/2026-12-25/e83-early-friday.py</a></p>
+</details>
+<details>
+<summary>PASS · December twenty-third update</summary>
+<p>Claim: December twenty-third update</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI on December 23 updated its &quot;Research acceleration: The jagged frontier&quot; report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e84-update-date.py">checks/2026-12-25/e84-update-date.py</a></p>
+</details>
+<details>
+<summary>PASS · seven unnamed internal models</summary>
+<p>Claim: seven unnamed internal models</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI on December 23 updated its &quot;Research acceleration: The jagged frontier&quot; report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities. … The seven added models were not named or described.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e85-seven-models.py">checks/2026-12-25/e85-seven-models.py</a></p>
+</details>
+<details>
+<summary>PASS · unnamed internal models</summary>
+<p>Claim: unnamed internal models</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI on December 23 updated its &quot;Research acceleration: The jagged frontier&quot; report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities. … The seven added models were not named or described.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e86-unnamed-internal.py">checks/2026-12-25/e86-unnamed-internal.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI says its top score climbed roughly twenty-two points in twenty twenty-six after a nine-point gain in twenty twenty-five, while logged experiments per active experimenter reached two point eight three times the twenty twenty-five baseline and median daily API-valued usage cost fell forty-four percent as token use rose three percent</summary>
+<p>Claim: OpenAI says its top score climbed roughly twenty-two points in twenty twenty-six after a nine-point gain in twenty twenty-five, while logged experiments per active experimenter reached two point eight three times the twenty twenty-five baseline and median daily API-valued usage cost fell forty-four percent as token use rose three percent</p>
+<p>Result: PASS</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025. … Logged experiments per active experimenter reached 2.83 times the 2025 baseline, up from 1.68 times a month earlier. … Median daily usage valued at API list prices fell 44%, while median token use rose 3% - a drop OpenAI attributes to cheaper, more efficient models.</p>
+<p>The earlier gain was approximate, and the 3% is for median token use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e87-reported-metrics.py">checks/2026-12-25/e87-reported-metrics.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly twenty-two points in twenty twenty-six</summary>
+<p>Claim: roughly twenty-two points in twenty twenty-six</p>
+<p>Result: PASS</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e88-annual-gain.py">checks/2026-12-25/e88-annual-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly twenty-two points</summary>
+<p>Claim: roughly twenty-two points</p>
+<p>Result: PASS</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e89-about-twenty-two.py">checks/2026-12-25/e89-about-twenty-two.py</a></p>
+</details>
+<details>
+<summary>PASS · logged experiments per active experimenter reached two point eight three times the twenty twenty-five baseline</summary>
+<p>Claim: logged experiments per active experimenter reached two point eight three times the twenty twenty-five baseline</p>
+<p>Result: PASS</p>
+<p>Source quote: Logged experiments per active experimenter reached 2.83 times the 2025 baseline, up from 1.68 times a month earlier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e92-experiments-ratio.py">checks/2026-12-25/e92-experiments-ratio.py</a></p>
+</details>
+<details>
+<summary>PASS · two point eight three times the twenty twenty-five baseline</summary>
+<p>Claim: two point eight three times the twenty twenty-five baseline</p>
+<p>Result: PASS</p>
+<p>Source quote: Logged experiments per active experimenter reached 2.83 times the 2025 baseline, up from 1.68 times a month earlier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e93-baseline-factor.py">checks/2026-12-25/e93-baseline-factor.py</a></p>
+</details>
+<details>
+<summary>PASS · logged experiments per active experimenter</summary>
+<p>Claim: logged experiments per active experimenter</p>
+<p>Result: PASS</p>
+<p>Source quote: Logged experiments per active experimenter reached 2.83 times the 2025 baseline, up from 1.68 times a month earlier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e94-experiment-denominator.py">checks/2026-12-25/e94-experiment-denominator.py</a></p>
+</details>
+<details>
+<summary>PASS · median daily API-valued usage cost</summary>
+<p>Claim: median daily API-valued usage cost</p>
+<p>Result: PASS</p>
+<p>Source quote: Median daily usage valued at API list prices fell 44%, while median token use rose 3% - a drop OpenAI attributes to cheaper, more efficient models.</p>
+<p>An API list-price valuation, not a measure of actual spending.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e95-api-valuation.py">checks/2026-12-25/e95-api-valuation.py</a></p>
+</details>
+<details>
+<summary>PASS · median daily API-valued usage cost fell forty-four percent</summary>
+<p>Claim: median daily API-valued usage cost fell forty-four percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Median daily usage valued at API list prices fell 44%, while median token use rose 3% - a drop OpenAI attributes to cheaper, more efficient models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e96-usage-decline.py">checks/2026-12-25/e96-usage-decline.py</a></p>
+</details>
+<details>
+<summary>PASS · On X, Ramez Naam praised recent transparency across OpenAI, Anthropic, and DeepMind</summary>
+<p>Claim: On X, Ramez Naam praised recent transparency across OpenAI, Anthropic, and DeepMind</p>
+<p>Result: PASS</p>
+<p>Source quote: @ramez: Honestly, an incredible few months for increased transparency out of the leading AI companies. https://t.co/ZrTInb1Jli</p>
+<p>@ramez: Initial impressions of yesterday&#x27;s new OpenAI data combined with last week&#x27;s Anthropic data and previous GDM data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/e98-naam-praise.py">checks/2026-12-25/e98-naam-praise.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe1-medical-preprint.py">checks/2026-12-25/oe1-medical-preprint.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Vector Wire): Report on Jensen Huang&#x27;s No Priors podcast interview; single-source executive statements.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe11-nvidia-executive-source.py">checks/2026-12-25/oe11-nvidia-executive-source.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe2-medical-company-report.py">checks/2026-12-25/oe2-medical-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv HTML (Google DeepMind / partner evaluations)): Preprint case-study section detailing both capability signals and methodological limitations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe4-medical-pilot-limits.py">checks/2026-12-25/oe4-medical-pilot-limits.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (anthropics/crypto-notes)): Primary repository disclaimer; notes are presented as unpolished working ideas with issues and pull requests disabled.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe5-notes-preliminary.py">checks/2026-12-25/oe5-notes-preliminary.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (AI Weekly): Secondary trade report summarizing repository contents; notes that proof claims lack peer review.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe7-notes-peer-review.py">checks/2026-12-25/oe7-notes-peer-review.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Dealroom News): Company-reported internal benchmark curve; Dealroom notes outsiders cannot inspect the seven unnamed internal models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe8-index-company-report.py">checks/2026-12-25/oe8-index-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Dealroom News): Company-reported internal benchmark curve; Dealroom notes outsiders cannot inspect the seven unnamed internal models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/oe9-index-model-access.py">checks/2026-12-25/oe9-index-model-access.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Carry the limitation on independent peer-reviewed replication.</summary>
+<p>Claim: Carry the limitation on independent peer-reviewed replication.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/ot3-medical-replication.py">checks/2026-12-25/ot3-medical-replication.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Audit errors alone do not describe a methodological limitation of the partner studies.</summary>
+<p>Claim: Audit errors alone do not describe a methodological limitation of the partner studies.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (arXiv HTML (Google DeepMind / partner evaluations)): Preprint case-study section detailing both capability signals and methodological limitations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/ot4-partner-methods.py">checks/2026-12-25/ot4-partner-methods.py</a></p>
+</details>
+<details open>
+<summary>FAIL · A Google DeepMind preprint reports Gemini 4 led 10 of 12 medical benchmarks at lower API cost than Claude Opus 5.5, though the overall 12-suite margin was not statistically significant, administrative task completion reached 23.3 percent, and partner audits flagged factual slips</summary>
+<p>Claim: A Google DeepMind preprint reports Gemini 4 led 10 of 12 medical benchmarks at lower API cost than Claude Opus 5.5, though the overall 12-suite margin was not statistically significant, administrative task completion reached 23.3 percent, and partner audits flagged factual slips</p>
+<p>Result: FAIL</p>
+<p>Source quote: At peak effort, the Gemini 4 family led 10 of 12 benchmarks, as Gemini 4 Neon topped seven, Gemini 4 Carbon two, and Gemini 4 Helium one (Figure 1a).</p>
+<p>The summary conflates peak-effort family wins with model-specific estimated cost and statistical comparisons; 23.3% also applies to strict pass@1 on one benchmark.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t01-medical-summary.py">checks/2026-12-25/t01-medical-summary.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Gemini 4 led 10 of 12 medical benchmarks</summary>
+<p>Claim: Gemini 4 led 10 of 12 medical benchmarks</p>
+<p>Result: FAIL</p>
+<p>Source quote: Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort.</p>
+<p>The takeaway omits the peak-effort qualifier.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t02-medical-win-count.py">checks/2026-12-25/t02-medical-win-count.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Gemini 4 led 10 of 12 medical benchmarks at lower API cost than Claude Opus 5.5</summary>
+<p>Claim: Gemini 4 led 10 of 12 medical benchmarks at lower API cost than Claude Opus 5.5</p>
+<p>Result: FAIL</p>
+<p>Source quote: Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5&#x27;s accuracy at 6.1-fold lower cost.</p>
+<p>The reported cost is an estimated aggregate for specific variants; it is not a cost comparison attached to the family’s ten wins.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t03-medical-cost-comparison.py">checks/2026-12-25/t03-medical-cost-comparison.py</a></p>
+</details>
+<details open>
+<summary>FAIL · the overall 12-suite margin was not statistically significant</summary>
+<p>Claim: the overall 12-suite margin was not statistically significant</p>
+<p>Result: FAIL</p>
+<p>Source quote: Against Opus 5.5, Neon won 11 of 12 benchmarks, yet its overall margin was not statistically significant (p=0.10p=0.10) because one large loss on AMIE Multimodal offset the remaining gains.</p>
+<p>In context this substitutes the Gemini family for Neon; the test was for Neon versus Opus 5.5.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t04-overall-margin.py">checks/2026-12-25/t04-overall-margin.py</a></p>
+</details>
+<details open>
+<summary>FAIL · administrative task completion reached 23.3 percent</summary>
+<p>Claim: administrative task completion reached 23.3 percent</p>
+<p>Result: FAIL</p>
+<p>Source quote: A steeper cliff appeared on DAYJOB: Healthcare, where audited models satisfied 83% to 86% of single criteria, yet strict pass@1 topped out at 23.3% on Neon because every check per deliverable had to pass.</p>
+<p>23.3% is Neon’s strict pass@1 on DAYJOB: Healthcare, not a general administrative completion rate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t05-admin-completion.py">checks/2026-12-25/t05-admin-completion.py</a></p>
+</details>
+<details open>
+<summary>FAIL · OpenAI reported a 22-point jump on its internal capability index after adding seven unnamed internal models</summary>
+<p>Claim: OpenAI reported a 22-point jump on its internal capability index after adding seven unnamed internal models</p>
+<p>Result: FAIL</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p>The estimate is approximate and describes the 2026 change in the highest score, not an exact jump caused by adding the models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t07-openai-summary.py">checks/2026-12-25/t07-openai-summary.py</a></p>
+</details>
+<details open>
+<summary>FAIL · a 22-point jump on its internal capability index</summary>
+<p>Claim: a 22-point jump on its internal capability index</p>
+<p>Result: FAIL</p>
+<p>Source quote: On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025.</p>
+<p>The source says about 22 points and specifies the top score and year.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t08-openai-gain.py">checks/2026-12-25/t08-openai-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/ot1-medical-preprint.py">checks/2026-12-25/ot1-medical-preprint.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/ot2-medical-company-report.py">checks/2026-12-25/ot2-medical-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Dealroom News): Company-reported internal benchmark curve; Dealroom notes outsiders cannot inspect the seven unnamed internal models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/ot5-index-company-report.py">checks/2026-12-25/ot5-index-company-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Dealroom News): Company-reported internal benchmark curve; Dealroom notes outsiders cannot inspect the seven unnamed internal models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/ot6-index-model-access.py">checks/2026-12-25/ot6-index-model-access.py</a></p>
+</details>
+<details>
+<summary>PASS · partner audits flagged factual slips</summary>
+<p>Claim: partner audits flagged factual slips</p>
+<p>Result: PASS</p>
+<p>Source quote: Post-run audits of every tool call by Gamow Labs confirmed zero patient-ID leakage in both cases, while documenting biological limits and factual slips that require checks before clinical use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t06-partner-audits.py">checks/2026-12-25/t06-partner-audits.py</a></p>
+</details>
+<details>
+<summary>PASS · internal capability index</summary>
+<p>Claim: internal capability index</p>
+<p>Result: PASS</p>
+<p>Source quote: To see whether AI is speeding up progress itself, OpenAI tracks an internal version of Epoch AI&#x27;s capabilities index.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t09-internal-index.py">checks/2026-12-25/t09-internal-index.py</a></p>
+</details>
+<details>
+<summary>PASS · after adding seven unnamed internal models</summary>
+<p>Claim: after adding seven unnamed internal models</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI on December 23 updated its &quot;Research acceleration: The jagged frontier&quot; report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities. … The seven added models were not named or described.</p>
+<p>The models were added to the updated index; this does not show that their addition caused capability growth.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t10-seven-added.py">checks/2026-12-25/t10-seven-added.py</a></p>
+</details>
+<details>
+<summary>PASS · unnamed internal models</summary>
+<p>Claim: unnamed internal models</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI on December 23 updated its &quot;Research acceleration: The jagged frontier&quot; report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities. … The seven added models were not named or described.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t11-hidden-models.py">checks/2026-12-25/t11-hidden-models.py</a></p>
+</details>
+<details>
+<summary>PASS · a company-reported claim</summary>
+<p>Claim: a company-reported claim</p>
+<p>Result: PASS</p>
+<p>Source quote: The signal: This is a company-reported claim of faster progress, not independently verified proof.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t12-company-claim.py">checks/2026-12-25/t12-company-claim.py</a></p>
+</details>
+<details>
+<summary>PASS · Dealroom notes relies on uninspectable systems and proprietary tests alongside an unreconciled prior figure</summary>
+<p>Claim: Dealroom notes relies on uninspectable systems and proprietary tests alongside an unreconciled prior figure</p>
+<p>Result: PASS</p>
+<p>Source quote: The gain rests on models outsiders cannot inspect, dated by internal deployment rather than public release. … OECI mirrors the methodology of Epoch AI&#x27;s Capabilities Index, which combines many benchmark results into one score, but blends public tests with OpenAI&#x27;s own internal benchmarks. … OpenAI&#x27;s own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t13-dealroom-objections.py">checks/2026-12-25/t13-dealroom-objections.py</a></p>
+</details>
+<details>
+<summary>PASS · relies on uninspectable systems and proprietary tests</summary>
+<p>Claim: relies on uninspectable systems and proprietary tests</p>
+<p>Result: PASS</p>
+<p>Source quote: The gain rests on models outsiders cannot inspect, dated by internal deployment rather than public release. … OECI mirrors the methodology of Epoch AI&#x27;s Capabilities Index, which combines many benchmark results into one score, but blends public tests with OpenAI&#x27;s own internal benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t14-system-and-test-access.py">checks/2026-12-25/t14-system-and-test-access.py</a></p>
+</details>
+<details>
+<summary>PASS · an unreconciled prior figure</summary>
+<p>Claim: an unreconciled prior figure</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI&#x27;s own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/t15-prior-figure.py">checks/2026-12-25/t15-prior-figure.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://arxiv.org/abs/2612.38225, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://arxiv.org/abs/2612.38225, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/tc01-citation.py">checks/2026-12-25/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-25/audit/checks/2026-12-25/tc02-citation.py">checks/2026-12-25/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Playground</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

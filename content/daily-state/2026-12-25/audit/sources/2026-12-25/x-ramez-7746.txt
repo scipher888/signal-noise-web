@@ -1,0 +1,10 @@
+@ramez: Initial impressions of yesterday's new OpenAI data combined with last week's Anthropic data and previous GDM data. Blog post and pretty graphs coming soon. Much thanks to all the folks at all the labs who have released this. 
+
+Fyi @daveholtz @TomDavidsonX @tobyordoxford @testingham @BasilHalperin @Sam_McCandlish @alexolegimas @ben_j_todd
+
+And if someone can tell me who actually worked on his data releases inside of Anthropic and GDM, I'd love to thank them personally.
+
+AFFILIATION NOTE (scan): Independent commentator; affiliation not independently checked.
+
+REPLIES:
+

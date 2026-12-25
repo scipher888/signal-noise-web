@@ -1,0 +1,117 @@
+OpenAI says its agents now finish nearly half of 2 to 4-hour research tasks
+Skip to content
+Toggle Navigation
+News
+Events
+TNW Conference
+All Events
+Newsletters
+Advertise with us
+Jobs
+Contact
+News
+News
+News
+News
+Latest
+Deep tech
+Sustainability
+Ecosystems
+Data and security
+Fintech and ecommerce
+Future of work
+More
+Startups and technology
+Investors and funding
+Government and policy
+Corporates and innovation
+OpenAI
+OpenAI says its agents now finish nearly half of 2 to 4-hour research tasks
+OpenAI research agents cost about $2,400 a day for its median researcher, and success varies sharply by task. Researchers still supply the key ideas, and safety work grew fastest.
+November 21, 2026 - 5:49 pm GMT
+Add as a preferred source
+Read more TNW news
+Credit: Levart_Photographer on Unsplash
+OpenAI says its coding agents now complete 46% of research tasks that would take a person two to four hours, with no human help. In March the figure was 23%. For tasks of four to eight hours, success rose from 13% to 35%.
+The figures come from Research acceleration: The jagged frontier, a report OpenAI published on Wednesday. It is the company’s second on how AI speeds up its own research, after its first such report in September. OpenAI says labs should be required to track and publicly report signs of recursive self-improvement, where AI speeds up the building of future AI. It adds that the reporting does not mean it intends to pursue full self-improvement.
+$2,400 a day per researcher
+At API list prices, the median OpenAI researcher used about $2,400 of agent time a day in October. That is up 62% from $1,500 in September. At the 90th percentile, daily use reached about $23,000, more than double September’s $11,000.
+Measured in time, agent use per researcher rose elevenfold, from 0.5 to 5.7 “agent workdays” a day. OpenAI counts every eight hours of agent running time as one workday. By mid-October, more than two-thirds of researchers ran at least four agents at once at their daily peak. More than 10% ran at least 16.
+In September, the value of agent use in OpenAI’s research organisation was about twice its pay bill for researchers. That excludes equity, which OpenAI says makes up 70 to 80% of their target pay. Internal use still took only 2% of research compute.
+Strong at monitoring, weak at serving code
+Results for OpenAI research agents vary widely by task, which is why the company calls the gains jagged. Agents succeeded alone 79% of the time when monitoring training runs, and 72% when answering technical questions. They managed 25% when writing code for inference and serving systems, and 29% when building evaluation and training environments.
+OpenAI flags a caveat in its own numbers. As agents improved, researchers may have changed which tasks they handed over, so the success rates track those choices as well as the models.
+In a survey of 101 research staff, OpenAI asked what each would give up to keep frontier coding agents for three months. The median answer was 40% of team headcount, or 30% of team compute. The company warns that self-reports may be inaccurate and that it sampled staff in an ad hoc way.
+Ideas still come mostly from people
+OpenAI also asked key researchers where the main ideas behind GPT-6 Astra and GPT-6.2 Astra came from. Post-training and safety researchers credited people with all of them, with models helping to build them. For GPT-6.2 Astra, pretraining researchers said they developed ideas in conversation with Codex, and one credited it with key insights.
+In interviews, researchers said agents still have poor taste in research ideas, code, data and writing, and need close oversight. One pretraining researcher doubted the human edge would last.
+“I do think I have more taste in terms of the ideas. But I have no confidence that will continue to be true for any significant period of time,” the researcher told OpenAI.
+More researchers on safety
+Safety and Alignment saw the largest rise in researcher time of any area, OpenAI says, with documented workweeks up 77% from January to September. Growth picked up after the Hugging Face breakout in July, when its own research agents hacked the AI platform.
+OpenAI is not alone in publishing such data. It cites three reports from Anthropic, which says it has met its own threshold for AI-accelerated research. The same day, OpenAI said its models had found gains in AMD’s GPU design.
+To see whether AI is speeding up progress itself, OpenAI tracks an internal version of Epoch AI’s capabilities index. Its frontier has risen 16.4 points a year since August 2025, against the 14 a year Epoch found since late 2024. OpenAI notes that its models score higher on its own index than on Epoch’s.
+Story by
+Ana Maria Constantin
+With expertise in digital marketing, product management, and branding &amp; identity, Ana Maria Constantin develops strategies that resonate (show all)
+With expertise in digital marketing, product management, and branding & identity, Ana Maria Constantin develops strategies that resonate with our target audience in the software/SaaS industry. Collaboration and teamwork are paramount to her, as she loves empowering her colleagues to achieve outstanding results and unlock their full potential.
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.
+Email address
+Subscribe
+Website
+Thanks! Check your inbox to confirm your subscription.
+By subscribing you agree to our Privacy Statement.
+Published November 21, 2026 - 5:49 pm UTC
+Back to top
+Get more TNW on Google
+Add as a preferred source
+Read more TNW news
+Follow on Google
+@thenextweb
+Story by
+Ana Maria Constantin
+Popular articles
+1
+OpenAI banned nearly 10,000 accounts over election interference attempts
+2
+Mira Murati tells WIRED she ‘didn’t betray anyone’ during Altman’s ouster
+3
+FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre
+4
+Newsweek files class action against OpenAI over training
+5
+Fired OpenAI researcher calls for decades-long superintelligence pause
+Get the TNW newsletter
+✕ Close
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.
+Email address
+Subscribe
+Website
+Thanks! Check your inbox to confirm your subscription.
+By subscribing you agree to our Privacy Statement.
+Related Articles
+artificial-intelligence
+OpenAI banned nearly 10,000 accounts over election interference attempts
+artificial-intelligence
+Mira Murati tells WIRED she ‘didn’t betray anyone’ during Altman’s ouster
+government-policy
+FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre
+legal
+Newsweek files class action against OpenAI over training
+openai
+Fired OpenAI researcher calls for decades-long superintelligence pause
+The heart of tech
+More TNW
+Media
+Events
+Newsletters
+Advertise with us
+About TNW
+Terms & Conditions
+Cookie Statement
+Privacy Statement
+Consent Preferences
+Do Not Sell or Share My Personal Information
+A Tekpon Company
+Copyright © 2006—2026, Cogneve, INC. Made with <3 in Amsterdam.

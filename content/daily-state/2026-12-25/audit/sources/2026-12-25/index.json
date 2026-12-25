@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-25",
+ "bundle_sha256": "4868ca238053095d70411ed45661126bd5086b0ebfa1b15ece3fad34e8d2c9d5",
+ "sources": {
+  "primary-gemini4-medicine": {
+   "file": "primary-gemini4-medicine.txt",
+   "url": "https://arxiv.org/html/2612.38225",
+   "title": "Capabilities of Gemini 4 in Medicine \u2014 Partner Case Studies",
+   "kind": "primary",
+   "sha256": "83a18cf05b4b258f53ec0a8ac0df0413afcb70c957ab2d58b032b9a867b03601"
+  },
+  "x-jeffdean": {
+   "file": "x-jeffdean.txt",
+   "url": "https://x.com/JeffDean/status/2136253509662101849",
+   "title": "X post by @JeffDean (Jeff Dean)",
+   "kind": "x_post",
+   "sha256": "71f7c921b9e75e1bed595fc687c79267995635271c983579066033f04249ea28"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2136210189905023273",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "4363bff6de2f6b50ddd198a93fa14383d4849361838615d229a590457e76742e"
+  },
+  "primary-anthropic-crypto-notes": {
+   "file": "primary-anthropic-crypto-notes.txt",
+   "url": "https://aiweekly.co/alerts/anthropic-dumps-222-cryptography-research-notes-on-github-claims-proofs-of",
+   "title": "Anthropic Posts 222 Claude-Authored Crypto Notes to GitHub",
+   "kind": "primary",
+   "sha256": "6b816fae093a25b47ebe4898992513e74e1a6b289ffc69a3aea51c7f0d89cc86"
+  },
+  "x-amy787": {
+   "file": "x-amy787.txt",
+   "url": "https://x.com/Amy787/status/2136341533653909588",
+   "title": "X post by @Amy787 (Amy)",
+   "kind": "x_post",
+   "sha256": "46deac2cb55e694ef1fb086fb6d1d2009e4f8c531885d698bc58acfad7c6ff6f"
+  },
+  "primary-openai-rsi-oeci": {
+   "file": "primary-openai-rsi-oeci.txt",
+   "url": "https://thenextweb.com/news/openai-research-agents-46-percent-tasks-2400-a-day-jagged-frontier",
+   "title": "OpenAI says its agents now finish nearly half of 2 to 4-hour research tasks",
+   "kind": "primary",
+   "sha256": "9b1f3730023e8a4b3471adbb4462719079104938c2520613b699b91afe8b623c"
+  },
+  "x-deredleritt3r": {
+   "file": "x-deredleritt3r.txt",
+   "url": "https://x.com/deredleritt3r/status/2136184914081206324",
+   "title": "X post by @deredleritt3r (prinz)",
+   "kind": "x_post",
+   "sha256": "22406e9b085bef955fa16d822904471a7d920bbb3348f28de028c121e1961a73"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2136122206895718891",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "2aeece32b6cac09425a2d0b71910638667568b989c36afee1cadb338a830edab"
+  },
+  "primary-nvidia-frontier-model": {
+   "file": "primary-nvidia-frontier-model.txt",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "kind": "primary",
+   "sha256": "c4dc3c1e5f3b00929231eadf115b52e4014054b7c1500eb5555ac90d7bd66224"
+  },
+  "x-three_cube": {
+   "file": "x-three_cube.txt",
+   "url": "https://x.com/three_cube/status/2136223618300551659",
+   "title": "X post by @three_cube (OccupytheWeb)",
+   "kind": "x_post",
+   "sha256": "9a0cb29897946d8c7a3e78ae168aaeb39205538d1630602020e840f7107dd427"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-25/audit/sources/2026-12-25/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "5ff6c7a8a3ee6c0d53c56afa5c8a3a0bd91d80c2569a8945ca9a50c34acf36e8"
+  },
+  "primary-gemini4-medicine-abs": {
+   "file": "primary-gemini4-medicine-abs.txt",
+   "url": "https://arxiv.org/abs/2612.38225",
+   "title": "Capabilities of Gemini 4 in Medicine",
+   "kind": "primary",
+   "sha256": "5e696b0d610cef91dd887ea554157f165e51bc753d53eac85c0ace65d761c3c6"
+  },
+  "primary-anthropic-crypto-notes-github": {
+   "file": "primary-anthropic-crypto-notes-github.txt",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "title": "anthropics/crypto-notes README",
+   "kind": "primary",
+   "sha256": "dc917b44fd8c2e1bec2dbad3335a127f494595e381e5e906114c53385edf1c21"
+  },
+  "primary-openai-rsi-oeci-dealroom": {
+   "file": "primary-openai-rsi-oeci-dealroom.txt",
+   "url": "https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/",
+   "title": "OpenAI reports 22-point capability jump in 2026, citing seven hidden models",
+   "kind": "primary",
+   "sha256": "2808628491094ffbcaa34f076e029ac60ae85749f1218f93b4768b6ba3422d14"
+  },
+  "x-ramez-2697": {
+   "file": "x-ramez-2697.txt",
+   "url": "https://x.com/ramez/status/2136107176129122697",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "9075d97788b0bda316ab9b9ee5a4a9e24119e131c3a8eff19996d4aa6ae7d0e5"
+  },
+  "x-ramez-7746": {
+   "file": "x-ramez-7746.txt",
+   "url": "https://x.com/ramez/status/2136131238066847746",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "0964cd1a56f4979e9ca451dcf167f5e2598c1b1b71f9e5549da29415dfda6a49"
+  }
+ }
+}
