@@ -1,0 +1,90 @@
+Huang: Nvidia Will Now Be a Frontier AI Model Company — Vector Wire
+Skip to content
+VECTOR WIREAI INTELLIGENCE
+⌘K
+UTC
+Sign inSubscribeHomeAI NewsRoboticsEngineeringModelsModel PricingToolsFundingPolicyTalent MovesResearchAPI
+Models938Deals30d268Policy30d197, 36 pendingSources1,362
+Home
+21
+⋯
+AI Wire
+AI Desk
+BriefIn the Dec 22 Daily
+Tuesday, December 22, 2026·3 min read·IN THE DAILY← AI WIRE
+Jensen Huang says Nvidia will now be a frontier AI model company
+In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.
+By The AI Desk·Ed. U. Ahmad·3 min readPublished Dec 22, 2026, 16:13 UTCSourced from 6 outletsAdd to Preferred Sources2 commentsShare
+BY THE AI DESK·ED. U. AHMAD2BRIEFIndustrySOURCED FROM 6 OUTLETS
+In this briefThe factsAnalysisIn this story6
+Jensen Huang›
+No Priors
+Gavin Baker›
+Nemotron
+Cosmos
+Groot
+1No Priors: Jensen Huang's first interview since returning as Nvidia CEO (with Gavin Baker) ↗youtube.comMedium—
+2Nvidia’s Jensen Huang stresses US national security importance in letter to staff ↗scmp.comHigh12·22 06:00Z
+Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems1,2.
+The facts
+◆Nvidia “is gonna be a frontier AI model company,” already the frontier in physical AI, robotics and biology and now pushing for the frontier in language, Huang said1.SINGLE SOURCE
+◆Mistral 5 Nano and Flash, released Dec. 17, were pre-trained in partnership between the Mistral and Nvidia Nemotron teams on Nvidia’s DSX platform3.SINGLE SOURCE
+◆Nvidia has hired veterans of the US intelligence community as employees for the first time and will appoint a chief compliance officer reporting to the board1,5.SINGLE SOURCE
+◆“Rather than selling the product, we’re essentially going to be renting the product,” Huang said of chips wherever end-use questions exist1.SINGLE SOURCE
+“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.
+He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.
+3Mistral 5. Nano and Flash ↗mistral.aiHigh12·17 00:00Z
+The language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching the latest DeepSeek, GLM and Qwen models3[1].
+4Nvidia and SpaceXSI Join the Frontier Model Forum ↗frontiermodelforum.orgMedium12·21 19:10Z
+It “doesn’t need to be a frontier general purpose model,” Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4.
+The same thesis anchors his cybersecurity doctrine: “ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,” Huang argued — “One model attacking us should be defended by swarms of free models… you can’t have asymmetry unless one side of it is practically free”. He named CrowdStrike, Palo Alto Networks and Cisco as partners.
+5Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. ↗news.google.comMedium12·05 10:00Z
+The declaration comes amid a security rebuild. Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said, and has hired veterans of the intelligence community as employees “for the very first time” — “a small team that’s gonna grow” — to share information with the US government on end-use concerns. Business Insider reported this month that Nvidia is building an intelligence team for chip tracking5. Physical security escalates too: Nvidia now holds “assets that we will have to keep an eye on for decades, including all the way through its disposition”.
+On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world”[2].
+6Nvidia scandal propels Congress to crack down on chip exports ↗theverge.comHigh12·21 23:05Z
+The interview opened with the scandal. “I’ve made deep mistakes, deep personal mistakes in my life. I was unfaithful to my wife,” Huang said, adding that “because of who Nvidia is, my personal mistakes didn’t stay personal”; he later declared himself “100% back”. In a year-end letter to employees seen by the South China Morning Post, he apologized for “personal failings,” pledged tighter technology safeguards and called recent weeks “incredibly difficult” and “humbling”. On Monday, Congress sent three chip export-control bills to the president’s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].
+Succession got machinery too: Huang said he worked with the board to create an “interim chief operating team” — the sales force, the supply chain across chips and systems, and the chief financial officer — set in advance “in the event I’m hit by a bus, and recently it felt like I was”.
+ANALYSIS The declaration turns Nvidia’s open-model work from a sideline into a stated ambition: define the frontier everywhere but language, and sit close enough in language that specialized post-training wins anyway. If it holds, the near-frontier becomes a commodity layer Nvidia supplies — partially competing with the frontier labs that are also its biggest customers.
+“The pace of innovation at Nvidia is actually accelerating,” Huang said.
+Was this useful?21
+The day’s vector, in your inbox.
+Vector Wire Daily: one dispatch each publishing day.Vector Wire Daily
+Subscribe
+Preferred source
+Tell Google you want more Vector Wire — selected sources are surfaced in Top Stories, AI Mode and AI Overviews with a preferred badge.
+Or manage your preferred sources on Google →
+Editorial Notes ▸
+Sources consulted
+1
+No Priors: Jensen Huang's first interview since returning as Nvidia CEO (with Gavin Baker) ↗
+youtube.comMediumCITED—
+2
+Nvidia’s Jensen Huang stresses US national security importance in letter to staff ↗
+scmp.comHighCITED12·22 06:00Z4 more sources
+3
+Mistral 5. Nano and Flash ↗
+mistral.aiHighCITED12·17 00:00Z
+4
+Nvidia and SpaceXSI Join the Frontier Model Forum ↗
+frontiermodelforum.orgMediumCITED12·21 19:10Z
+5
+Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. ↗
+news.google.comMediumCITED12·05 10:00Z
+6
+Nvidia scandal propels Congress to crack down on chip exports ↗
+theverge.comHighCITED12·21 23:05Z
+Related coverage
+12·20Permissive 30B Agent Releases Undercut Mistral 5's $1B Enterprise Revenue Gate12·17Mistral AI previews Mistral 5 Flash and Nano open-weight models built with Nvidia Corp.12·17Google forces third-party AI agents onto Workspace MCP servers and caps data retention at 30 days12·22Mistral AI forms 12-scientist Mistral Discovery research team for open scientific models12·22Moonshot AI adds Kimi K3.2 Flash with planned $0.30 input pricing and domestic chip optimization
+Related coverageMore from AI Wire →
+Industry ProDec 20Permissive 30B Agent Releases Undercut Mistral 5's $1B Enterprise Revenue GateIndustry ProDec 17Mistral AI previews Mistral 5 Flash and Nano open-weight models built with Nvidia Corp.Industry ProDec 17Google forces third-party AI agents onto Workspace MCP servers and caps data retention at 30 daysIndustryDec 22Mistral AI forms 12-scientist Mistral Discovery research team for open scientific models
+VECTOR WIRE
+The news terminal for AI. Listen to everything; speak only what matters.
+support@vectorwire.ai
+The day's vector, in your inbox.
+Subscribe
+One dispatch · every publishing day · no noise
+EditorialAI NewsRoboticsEngineeringThe DailyThe VectorMethodology
+NewsroomThe AI DeskRobotics DeskDeal Flow DeskPro DeskPolicy DeskTalent DeskResearch DeskHow we workCorrections
+TerminalModelsAI LabsModel PricingPrice ListToolsFundingAI IPOsPolicyAI LawsTalent MovesTalent FlowResearchAPICompareBenchmarksEntity Index
+CompanyAboutAdvertiseAPI DocsAPI KeysPricingTermsPrivacyRefund
+© 2026 Vector Wire · VECTOR WIRE Terminal v2.0Every claim sourced · every source shownHomeNewsModelsSearchSections

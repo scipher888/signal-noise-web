@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-25",
+  "urls": [
+    "https://arxiv.org/abs/2612.38225",
+    "https://arxiv.org/html/2612.38225",
+    "https://x.com/JeffDean/status/2136253509662101849",
+    "https://x.com/kimmonismus/status/2136210189905023273",
+    "https://github.com/anthropics/crypto-notes",
+    "https://aiweekly.co/alerts/anthropic-dumps-222-cryptography-research-notes-on-github-claims-proofs-of",
+    "https://x.com/Amy787/status/2136341533653909588",
+    "https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/",
+    "https://thenextweb.com/news/openai-research-agents-46-percent-tasks-2400-a-day-jagged-frontier",
+    "https://x.com/deredleritt3r/status/2136184914081206324",
+    "https://x.com/ramez/status/2136107176129122697",
+    "https://x.com/ramez/status/2136131238066847746",
+    "https://x.com/ramez/status/2136122206895718891",
+    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "https://x.com/three_cube/status/2136223618300551659"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Google DeepMind Releases Capabilities of Gemini 4 in Medicine Preprint",
+      "outlets": [
+        "arXiv (Google DeepMind / Google Research)",
+        "arXiv HTML (Google DeepMind / partner evaluations)",
+        "X"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.38225",
+        "https://arxiv.org/html/2612.38225",
+        "https://x.com/JeffDean/status/2136253509662101849",
+        "https://x.com/kimmonismus/status/2136210189905023273"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Anthropic Releases 222 Claude-Authored Cryptography Notes on GitHub Amid Attribution Backlash",
+      "outlets": [
+        "GitHub (anthropics/crypto-notes)",
+        "AI Weekly",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/anthropics/crypto-notes",
+        "https://aiweekly.co/alerts/anthropic-dumps-222-cryptography-research-notes-on-github-claims-proofs-of",
+        "https://x.com/Amy787/status/2136341533653909588"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 3,
+      "title": "OpenAI Updates Jagged Frontier RSI Report With Internal OECI Capability Curve",
+      "outlets": [
+        "Dealroom News",
+        "TNW",
+        "X"
+      ],
+      "urls": [
+        "https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/",
+        "https://thenextweb.com/news/openai-research-agents-46-percent-tasks-2400-a-day-jagged-frontier",
+        "https://x.com/deredleritt3r/status/2136184914081206324",
+        "https://x.com/ramez/status/2136107176129122697",
+        "https://x.com/ramez/status/2136131238066847746",
+        "https://x.com/ramez/status/2136122206895718891"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "Jensen Huang Says Nvidia Will Become a Frontier AI Model Company and Rent Chips",
+      "outlets": [
+        "Vector Wire",
+        "X"
+      ],
+      "urls": [
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "https://x.com/three_cube/status/2136223618300551659"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

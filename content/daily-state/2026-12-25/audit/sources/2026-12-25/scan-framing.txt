@@ -1,0 +1,18 @@
+STORY: Google DeepMind Releases Capabilities of Gemini 4 in Medicine Preprint
+verification_status: company_reported
+framing (arXiv (Google DeepMind / Google Research)): Author/company-reported preprint with partner case studies; not independent peer-reviewed replication.
+framing (arXiv HTML (Google DeepMind / partner evaluations)): Preprint case-study section detailing both capability signals and methodological limitations.
+
+STORY: Anthropic Releases 222 Claude-Authored Cryptography Notes on GitHub Amid Attribution Backlash
+verification_status: preliminary
+framing (GitHub (anthropics/crypto-notes)): Primary repository disclaimer; notes are presented as unpolished working ideas with issues and pull requests disabled.
+framing (AI Weekly): Secondary trade report summarizing repository contents; notes that proof claims lack peer review.
+
+STORY: OpenAI Updates Jagged Frontier RSI Report With Internal OECI Capability Curve
+verification_status: company_reported
+framing (Dealroom News): Company-reported internal benchmark curve; Dealroom notes outsiders cannot inspect the seven unnamed internal models.
+framing (TNW): Baseline report context from November 2026 detailing task-level agent autonomy metrics and self-reported caveats.
+
+STORY: Jensen Huang Says Nvidia Will Become a Frontier AI Model Company and Rent Chips
+verification_status: company_reported
+framing (Vector Wire): Report on Jensen Huang's No Priors podcast interview; single-source executive statements.

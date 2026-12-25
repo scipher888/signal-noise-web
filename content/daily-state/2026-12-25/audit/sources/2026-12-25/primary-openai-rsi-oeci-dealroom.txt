@@ -1,0 +1,104 @@
+OpenAI reports 22-point capability jump in 2026, citing seven hidden models | Dealroom News
+Product
+Reports
+Resources
+Pricing
+Login
+Book a demoDemo
+News › OpenAI reports 22-point capability jump in 2026, citing seve…
+NewsDec 25, 2026, 05:27 UTC
+OpenAI reports 22-point capability jump in 2026, citing seven hidden models
+What's the deal? OpenAI on December 23 updated its "Research acceleration: The jagged frontier" report, adding seven previously unpublished internal models to OECI, its aggregate measure of model capabilities. On that basis, its highest score rose about 22 points in 2026, after gaining roughly 9 points in 2025. OpenAI concludes "the pace of capability improvements accelerated in 2026" on this metric.
+What's the endgame? OECI mirrors the methodology of Epoch AI's Capabilities Index, which combines many benchmark results into one score, but blends public tests with OpenAI's own internal benchmarks. The firm says its models rank higher against rivals on OECI than on Epoch's public leaderboard, partly because the two use different mixes of tests. The seven added models were not named or described.
+Why now? The interim update extends several charts through late November. Logged experiments per active experimenter reached 2.83 times the 2025 baseline, up from 1.68 times a month earlier. Median daily usage valued at API list prices fell 44%, while median token use rose 3% — a drop OpenAI attributes to cheaper, more efficient models.
+What could go wrong? The gain rests on models outsiders cannot inspect, dated by internal deployment rather than public release. OpenAI's own November figure estimated frontier growth of 16.4 OECI points a year since August 2025; that text still sits on the page, and the update does not reconcile it with the new numbers.
+The signal: This is a company-reported claim of faster progress, not independently verified proof. Epoch AI's public index, which reported frontier growth of about 14 points a year, offers a broader external comparison — while OpenAI's internal data captures a view that public-release tracking alone misses.
+Read more: openai.com
+Image credit: Generated with Gemini
+Knowledge graph
+Companies and investors this story names, and Dealroom research on the same subject.
+In this story
+OpenAI$202B raised·Signal 95Deep dive →
+AI →
+Funding, companies and investors in this sector.
+Go deeper
+The OpenAI Mafia & Future Founders
+Alumni-founded startups and 7,584 current operators at OpenAI. 19 verified alumni companies in this chart.
+Air Street Capital × Dealroom
+Data and analysis by Dealroom.co for the State of AI Report by Nathan Benaich and Air Street Capital, edition…
+OpenAI at a $1T IPO
+Four charts on a pro forma OpenAI IPO at $1T: its valuation since 2015, its annualised revenue, the valuation…
+Intelligence for tech ecosystems
+Want direct live access?
+The source of record on startups, founders and funding, plus the signals on who is rising next. For your team and your AI agents.
+Explore Platform
+Premium Access
+Source deals, spot trends, measure an ecosystem.
+API
+The same graph, inside your own systems.
+MCP server
+Dealroom in Claude, Cursor and VS Code.
+Live
+defence tech · Europe
+HQ EuropeSeries A+
+H
+Helsing
+Munich
+95
+Q
+Quantum Systems
+Munich
+91
+T
+Tekever
+Lisbon
+88
+2,431 companiesExport CSV ↓
+just founded · AI agents
+Founded <30dHas team
+S
+Stealth
+ex-DeepMind
+Day 6
+S
+Stealth
+ex-Stripe
+Day 11
+S
+Stealth
+ex-Revolut
+Day 19
+184 this weekSet alert ⚡
+climate tech · Series B+
+Stage B+Europe
+1
+1KOMMA5°
+Hamburg
+93
+E
+Enpal
+Berlin
+90
+A
+Aira
+Stockholm
+87
+1,908 companiesExport CSV ↓
+More top stories
+17h ago
+Altman urges new US agency to cap how smart AI can get
+8h ago
+Chart of the day: Aleph Alpha’s owners get a reported 10% of Cohere
+23h ago
+SpaceX nears $250B Nvidia chip buy as rebates top all other customers
+We use cookies for analytics and marketing, only with your consent. You can choose per category. See our cookie policy.
+Strictly necessary
+Security and remembering your choice. Always on.
+Analytics
+Google Analytics, to see how the site is used.
+Marketing
+HubSpot, to recognise returning visitors and link visits to our contact records.
+Save choices
+Reject all
+Choose
+Accept all

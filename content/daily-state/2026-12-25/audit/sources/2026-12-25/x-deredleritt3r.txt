@@ -1,0 +1,12 @@
+@deredleritt3r: My timelines shortened significantly yesterday, for two reasons.
+
+First, I expected OpenAI to be at a 6-week internal model release cadence (roughly the same as Anthropic).  Instead, we found out that OpenAI is at a 4-week internal model release cadence.
+
+Second, I am now nearly certain that arithmetic tensor geometry and Schanuel's conjecture results were each the product of just a few hours of thinking by OpenAI's latest internal model.*  Think about what it means that results of *this* magnitude were obtained not just fully autonomously, but seemingly without much effort.
+
+* Why I think so: Gacrux (precursor to GPT-Ada) became available internally on November 9.  These math results are dated December 9.  Assuming the same 4-week release cadence from Gacrux to the current internal model, there just would not have been enough time for OpenAI to obtain these results in a much more complicated way.  Contrast this to BSD, which was posted a full week later.
+
+AFFILIATION NOTE (scan): External commentator; inference about hours spent on math results is author's own deduction.
+
+REPLIES:
+

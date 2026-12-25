@@ -1,0 +1,2869 @@
+Capabilities of Gemini 4 in Medicine
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract
+1 Introduction
+2 Evaluation suite and methodology
+2.1 Evaluated models and reasoning-effort configurations
+2.2 Benchmark suite
+Agentic environments (five benchmarks).
+Clinical cases and long-context records (three benchmarks).
+Multimodal consultations and medical imaging (four benchmarks).
+3 Benchmark results
+3.1 Gemini 4 leads across workflows and spans the cost-accuracy frontier
+Statistical reliability.
+Cost-accuracy frontier.
+Capability-group split.
+3.2 Agentic environments and test-time reasoning scaling
+Two effort-scaling regimes.
+Tool-call persistence.
+The last-mile reliability cliff.
+Turn count and prefill cost.
+3.3 Multimodal consultations and medical imaging
+Audio-visual telehealth and specialist imaging.
+Two-sided interview-length trade-off.
+Specialist Multimodal.
+3.4 Long-context EHR review and grading sensitivity
+Distractor resilience on scanned charts.
+OCR tokenization and gate-level errors.
+Length adjustments on clinical consultations.
+Endpoint refusals on acute-care prompts.
+3.5 Multi-agent orchestration and literature search on Antigravity
+Harness design and protocol.
+Orchestration and literature gains.
+Critic and code behavior.
+Cost, reply length, and workflow fit.
+4 Exploratory evaluations in real-world workflows
+4.1 Blinded reproduction of a causal proteomic analysis of myocardial fibrosis
+Methodological limitations.
+4.2 Whole-genome discovery and longitudinal variant reclassification in clinical genomics
+Unsolved neonatal whole-genome discovery (NICUnet).
+Longitudinal VUS reclassification in congenital heart disease (TBX20).
+Methodological limitations.
+4.3 Designing a drug combination in a wet-laboratory melanoma sandbox
+Methodological limitations.
+4.4 Longitudinal chart synthesis for inpatient consultations
+Inpatient hematology/oncology: framing the day’s clinical dilemma
+and surfacing discordant documentation.
+Inpatient psychiatry: catching hidden safety contradictions and
+missing high-risk medications.
+Methodological limitations.
+4.5 Outpatient care planning and prescription review
+Methodological limitations.
+4.6 Behavioral coaching in a cardiovascular prevention trial
+Privacy and methodological limitations.
+4.7 Cross-study observations
+5 Discussion
+5.1 From specialized pipelines to generalist portfolios
+5.2 Matching compute and verification to clinical workloads
+5.3 Limitations and requirements for clinical use
+6 Conclusion
+References
+A Benchmark composition and grading specifications
+B Complete benchmark results, costs, and token consumption
+C Standardized API cost accounting
+D Statistical and aggregation sensitivity analysis
+E AMIE Multimodal consultation turn-length adjustment
+License: CC BY-NC-ND 4.0
+arXiv:2612.38225v1 [cs.AI] 23 Dec 2026
+Capabilities of Gemini 4 in Medicine
+Samuel Schmidgall
+Affiliation: Google DeepMind
+Valentin Liévin
+Affiliation: Google DeepMind
+Lin Yang
+Affiliation: Google DeepMind
+Ningren Han
+Affiliation: Google DeepMind
+Anil Palepu
+Affiliation: Google Research
+Wei-Hung Weng
+Affiliation: Google DeepMind
+Debanshu Das
+Affiliation: Google
+Feng Li
+Affiliation: Google DeepMind
+Jun Cheng
+Affiliation: Google DeepMind
+Mike Schaekermann
+Affiliation: Google Research
+Jihyeon Lee
+Affiliation: Google Research
+Po-Hsuan Cameron Chen
+Affiliation: Google Research
+Yongshuo Zong
+Affiliation: Google Research
+Ellery Wulczyn
+Affiliation: Google Research
+Ines Mezerreg
+Affiliation: Google Research
+Theo Guidroz
+Affiliation: Google Research
+Théo Moutakanni
+Affiliation: Google DeepMind
+Ulysse Marteau-Ferey
+Affiliation: Google DeepMind
+Charlotte Caucheteux
+Affiliation: Google DeepMind
+Antonin Dauvin
+Affiliation: Google DeepMind
+Maxime Kayser
+Affiliation: Google DeepMind
+Min Woo Sun
+Affiliation: Google DeepMind
+Alex Bijamov
+Affiliation: Google DeepMind
+Alex Castro-Ros
+Affiliation: Google DeepMind
+Flavien Prost
+Affiliation: Google DeepMind
+James Atwood
+Affiliation: Google DeepMind
+Tim Strother
+Affiliation: Google DeepMind
+Alvin Rajkomar
+Affiliation: Google DeepMind
+Andrew Marshall
+Affiliation: Google for Health
+Thi Avrahami
+Affiliation: Google DeepMind
+Kate Olszewska
+Affiliation: Google DeepMind
+Iñaki Iturrate
+Affiliation: Google Research
+Dillon Obika
+Affiliation: Google for Health
+Yun Liu
+Affiliation: Google Research
+Cheng-Chun Lee
+Affiliation: Google Research
+Beltrán Labrador
+Affiliation: Google Research
+Abbi Ward
+Affiliation: Google Research
+Anca Stefanoiu
+Affiliation: Google Research
+Lu Yang
+Affiliation: Google Research
+Divy Thakkar
+Affiliation: Google DeepMind
+Pablo Duque
+Affiliation: Google Research
+Patrick Siegler
+Affiliation: Google Research
+Supriya Vijay
+Affiliation: Google Research
+Jonathan Krause
+Affiliation: Google Research
+Jeremy Lai
+Affiliation: Google Research
+Bhawesh Kumar
+Affiliation: Google Research
+Qinghan Xue
+Affiliation: Google Research
+Jimmy Hu
+Affiliation: Google Research
+Jonas Kemp
+Affiliation: Google Research
+Pavlos Kollias
+Affiliation: Google Research
+Christopher Semturs
+Affiliation: Google Research
+Peggy Bui
+Affiliation: Google Research
+Jay Hartford
+Affiliation: Google Research
+Justin Chen
+Affiliation: Google for Health
+Nichole Young-Lin
+Affiliation: Google for Health
+Dave Steiner
+Affiliation: Google for Health
+Julian Acosta
+Affiliation: Google for Health
+Nnamdi Ezeanochie
+Affiliation: Google for Health
+Lily Sooklal
+Affiliation: Google for Health
+Nina Gonzalez
+Affiliation: Google for Health
+Hannah Lawrence
+Affiliation: Google for Health
+Xin Liu
+Affiliation: Google
+Daniel McDuff
+Affiliation: Google
+Samuel Jacob Margolis
+Affiliation: Stanford University
+Shriya G. Reddy
+Affiliation: Stanford University
+Bruna Gomes
+Affiliation: Stanford University
+Euan A. Ashley
+Affiliation: Stanford University
+Daniel McKinnon
+Affiliation: Gamow Labs
+Lynn Feng
+Affiliation: Gamow Labs
+Felix Richter
+Affiliation: Children’s Hospital of Philadelphia
+Affiliation: Icahn School of Medicine at Mount Sinai
+Jake A. Kleinmahon
+Affiliation: Cohen Children’s Medical Center, Hofstra/Northwell
+Arya S. Rao
+Affiliation: Broad Institute of MIT and Harvard
+Affiliation: Department of Biomedical Informatics, Harvard Medical School
+Yasha Ektefaie
+Affiliation: Broad Institute of MIT and Harvard
+Kenneth B. Hsu
+Affiliation: Broad Institute of MIT and Harvard
+Affiliation: Systems, Synthetic and Quantitative Biology Ph.D. Program, Harvard University
+Pardis C. Sabeti
+Affiliation: Broad Institute of MIT and Harvard
+Affiliation: Howard Hughes Medical Institute
+Affiliation: Department of Immunology and Infectious Diseases, Harvard T.H. Chan School of Public Health
+Affiliation: Department of Organismic and Evolutionary Biology, Harvard University
+Dhyey Mavani
+Affiliation: Abridge
+Chaitanya Asawa
+Affiliation: Abridge
+Abhinav Lal
+Affiliation: Practo
+Akhilesh Gandhi
+Affiliation: Practo
+Shashank ND
+Affiliation: Practo
+Jayanth S. Pratap
+Affiliation: Johns Hopkins University School of Medicine
+Jeffrey K. Jopling
+Affiliation: Johns Hopkins University School of Medicine
+Seth S. Martin
+Affiliation: Johns Hopkins University School of Medicine
+Aleksandra Faust
+Affiliation: Google DeepMind
+David Racz
+Affiliation: Google DeepMind
+Jacqueline Shreibati
+Affiliation: Google for Health
+Heather Cole-Lewis
+Affiliation: Google for Health
+Megan Jones Bell
+Affiliation: Google for Health
+Dale R. Webster
+Affiliation: Google Research
+Katherine Chou
+Affiliation: Google Research
+Saurabh Tiwary
+Affiliation: Google DeepMind
+Raia Hadsell
+Affiliation: Google DeepMind
+Joëlle Barral
+Affiliation: Google DeepMind
+Srini Narayanan
+Affiliation: Google DeepMind
+Avinatan Hassidim
+Affiliation: Google Research
+Yossi Matias
+Affiliation: Google Research
+Benoit Schillings
+Affiliation: Google DeepMind
+Heng-Tze Cheng
+Affiliation: Google DeepMind
+David Thacker
+Affiliation: Google DeepMind
+Shwetak Patel
+Affiliation: Google
+Michael Howell
+Affiliation: Google for Health
+James Manyika
+Affiliation: Google Research
+Pushmeet Kohli
+Affiliation: Google DeepMind
+Vivek Natarajan
+Affiliation: Google DeepMind
+Meet Shah
+Affiliation: Google DeepMind
+Tao Tu
+Affiliation: Google DeepMind
+Affiliation: Equal senior leadership
+Abstract
+Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind.
+Evaluation must therefore move beyond static, text-only benchmarks to test information retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, interactions with patients and care-team members, and the ability to operate clinical software.
+To assess these capabilities systematically, we evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,35911,359 tasks) spanning scanned charts, imaging, telehealth and clinical cases, and live software environments.
+Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort.
+In particular, Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5’s accuracy at 6.1-fold lower cost. Gemini 4 models excelled on key operational demands, sustaining deep multi-turn tool use, avoiding unwarranted refusals on acute emergency cases, and gaining further accuracy when paired with multi-agent verification, code execution, and medical literature.
+Moving beyond standardized benchmarks, six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care demonstrated both the promise and the risks of Gemini 4-class frontier AI in the real world. Here, Gemini 4 models accelerated scientific research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps that underscore the need for source verification and clinician oversight. Taken together, these findings mark a foundational step toward ushering in a future of abundant, trustworthy medical intelligence that accelerates biomedical discovery, transforms clinical practice, strengthens care delivery, and democratizes high-quality healthcare worldwide.
+Scope and disclaimer. This report evaluates foundational research models and does not represent the performance or safety of consumer Gemini products or Gemini for healthcare. These findings do not prove readiness for direct patient care; any clinical use requires source checks, clinician review, prospective trials, and regulatory review.
+1 Introduction
+Figure 1: Gemini 4 leads 10 of 12 benchmarks at peak effort and spans the evaluated cost-accuracy frontier.
+(a) Peak-effort scores (Gemini 4 shaded). Neon leads overall, on most agentic suites, and on scanned charts, Helium places second, Carbon leads audio-visual visits and MedGemma imaging, and GPT-6 Astra narrowly leads HealthBench Professional and AMIE Multimodal. Neon trails on AMIE Multimodal (non-significant overall margin over Claude Opus 5.5; ahead of it on all seven external suites); strict DAYJOB: Healthcare completion stays low.
+(b) Unweighted mean versus log-scale cost (18 settings, low-to-peak lines). Hydrogen, Helium, and Neon form the dashed eight-point Pareto frontier.
+(c) Tasks across 23 specialty and domain groups (log-scaled bubbles by modality); MedGemma dominates volume, so benchmarks carry equal weight. Throughout, peak effort is xhigh (Neon), high (Helium, Hydrogen), or max (others); †\dagger marks updated December 2026 graders on four suites; Helium uses provisional pricing (Section 2.1, Table B.1, Appendix C).
+Artificial intelligence (AI) has moved rapidly from research pilots into everyday medical practice. In the United States, 81% of surveyed physicians reported using AI professionally in 2026, up from 38% in 2023 (American Medical Association, 2026). US hospitals and health systems have likewise expanded generative AI and ambient documentation use (Richwine et al., 2026; Tierney et al., 2025; Rotenstein et al., 2026), and large-scale query data from an AI-enabled clinical information platform show clinicians asking more often about treatment and management than about diagnosis (Patel et al., 2026). Clinical evidence has lagged behind that adoption. Randomized trials of diagnostic support, management reasoning, and ambient scribes report mixed benefits across tasks and tools (Goh et al., 2024; Goh et al., 2025; Lukac et al., 2025), and a randomized vignette trial showed automation bias when physicians with AI-literacy training encountered deliberately introduced model errors (Qazi et al., 2026). Meanwhile, prior healthcare evaluations of large language models have leaned heavily on static examination questions and used little real patient-care data (Bedi et al., 2025). Health systems therefore face rapid clinical uptake without matching evidence on real-world workflow performance, clinical safety, or scalable efficiency.
+More than two and a half years ago, early frontier medical LLM systems such as Med-Gemini (April 2024) achieved strong accuracy on licensing exams, single-image visual question answering, and clinical summarization, but relied on domain-specific fine-tuning and task-specific prompts (Jin et al., 2021; Singhal et al., 2023; Singhal et al., 2025; Tu et al., 2024; Saab et al., 2024). Biomedical discovery and routine clinical care are far less structured. They require information retrieval and synthesis across long electronic health records (EHRs), multimodal and agentic reasoning over imaging and clinical data, nuanced interactions with patients and care teams, and reliable operation of clinical software (Tanno et al., 2025; Tu et al., 2025; Brodeur et al., 2026; Liévin et al., 2026; Bedi et al., 2026a). Recent benchmarks and simulated environments have begun to test parts of this workflow in isolation (Arora et al., 2025; Jiang et al., 2025; Sellergren et al., 2026; Schmidgall et al., 2026; Hicks et al., 2026; Liu et al., 2026b). The central question has shifted from static knowledge recall to whether generalist frontier models can execute these end-to-end workflows reliably and efficiently enough to make trustworthy medical intelligence abundant worldwide. Three coupled gaps remain open. We lack unified evidence on workflow breadth beyond text chat without custom specialization, on cost-accuracy scaling under controllable effort budgets, and on whether single-call outputs hold up under independent verification, noisy and messy real-world inputs and clinical conditions.
+Here we evaluated the clinical reasoning and agentic capabilities, workflow performance, cost-accuracy scaling, and safety limitations of four Gemini 4 models (Gemini 4 Neon, Google DeepMind, 2026d; Gemini 4 Carbon, Google
+DeepMind, 2026b; Gemini 4 Helium; and Gemini 4 Hydrogen, Google
+DeepMind, 2026c) alongside two external frontier models, Claude Opus 5.5 (Anthropic, 2026) and GPT-6 Astra (OpenAI, 2026), without task-specific fine-tuning. We tested each family at three reasoning-effort levels across 12 benchmarks totaling 11,35911,359 unique tasks in 23 specialty and domain groups (Figures 1 and 2; protocol, effort labels, and grader calibration in Section 2.1; pricing and caching in Appendix C). Drawing on multi-method health AI evaluation frameworks (Montgomery-Taylor et al., 2026), we organized the evidence along a four-rung evaluation ladder comprising (1) controlled, audited benchmarks, (2) interactive simulations and scaffolded multi-agent verification, (3) real-world partner case studies and safety audits, and (4) prospective clinician-in-the-loop trials. Benchmarks serve here as reproducible preclinical assays; this report covers the first three rungs and leaves the fourth as the next evidentiary gate before deployment. All runs assessed base foundational research models alongside separate Gemini 4 model-level safety evaluations (Google
+DeepMind, 2026e); they do not represent regulated medical devices, consumer products, or enterprise clinical offerings such as Gemini for healthcare.
+Four main findings organize the remainder of this report.
+•
+Portfolio breadth and cost efficiency. At peak effort, the Gemini 4 family led 10 of 12 benchmarks spanning interactive software agents, long scanned charts, audio-visual telehealth, and medical imaging, while GPT-6 Astra held narrow leads on HealthBench Professional and AMIE Multimodal. No single model variant topped every domain. Across all evaluated configurations, Gemini 4 formed the full empirical cost-accuracy frontier; at peak effort, Neon and Helium achieved top-tier accuracy at 2.6-fold and 6.1-fold lower estimated cost than Claude Opus 5.5 (Sections 3.1, 3.3, and 3.4).
+•
+Effort scaling and last-mile execution. Lowering effort separated the models into two regimes driven by tool-call persistence. Carbon maintained tool use with little loss in mean accuracy, whereas the other Gemini 4 models and Opus 5.5 stopped exploration early and lost agentic accuracy as cost fell. On administrative and multi-file tasks, high sub-check accuracy still left strict pass@1 low (Section 3.2).
+•
+Verification and measurement sensitivity. A multi-agent harness with independent critique and code execution captured most non-length-penalized consultation gains across three Gemini 4 models (Neon, Carbon, and Hydrogen; excluding Helium), with modest added lift from literature search. Length adjustments, endpoint refusals, and optical character recognition (OCR) tokenization also shifted benchmark rankings and per-task costs (Sections 3.4 and 3.5).
+•
+Real-world partner case studies and safety audits. Moving beyond standardized benchmarks across six exploratory partner case studies in biomedical discovery, clinical practice, and care delivery, Gemini 4 surfaced upstream data anomalies, prescribing errors, and clinical safety contradictions. At the same time, post-run audits identified factual grounding errors, cross-assay miscalibration, and incomplete care-plan steps (Section 4). Section 5 examines implications for democratizing medical intelligence, workload routing, and safe clinical deployment.
+2 Evaluation suite and methodology
+2.1 Evaluated models and reasoning-effort configurations
+We tested 18 configurations from six frontier families at three reasoning-effort levels without task-specific fine-tuning (Table 1). All ran with identical harnesses, tool definitions, and system prompts (Appendix B). Including these four Gemini 4 model variants captures their November–December 2026 release chronology and distinct roles (three earlier exploratory partner studies in Section 4 also evaluated the earlier, now-deprecated Gemini 4 Argon variant). Each family ran at low, medium, and peak effort, where peak effort means xhigh for Gemini 4 Neon, high for Gemini 4 Helium and Gemini 4 Hydrogen, and max for Gemini 4 Carbon, Claude Opus 5.5, and GPT-6 Astra.
+Table 1: Evaluated model families and reasoning-effort configurations. Each of the six families ran at three effort levels (18 configurations total); the third listed label defines peak effort for that family. External release months follow initial published system cards. Rows marked †\dagger used updated December 2026 automated graders on four suites; uncalibrated November 2026 Gemini 4 Hydrogen baselines appear in Table D.1. Complete API rates and caching rules appear in Appendix C.
+Model family
+Release
+Role and tier
+Evaluated efforts
+Grader wave
+Pricing basis
+Gemini 4 Neon
+Nov 2026
+High-depth (adapts Carbon)
+low, medium, xhigh
+Nov 2026
+Public Dec 2026
+Gemini 4 Carbon
+Nov 2026
+General frontier model variant
+low, medium, max
+Nov 2026
+Public Dec 2026
+Gemini 4 Helium†
+Dec 2026
+Fast, efficient tier (updated)
+low, medium, high
+Dec 2026†
+Provisional (Hydrogen tier)
+Gemini 4 Hydrogen†
+Nov 2026
+Fast, efficient tier (prior)
+low, medium, high
+Dec 2026†
+Public Dec 2026
+Claude Opus 5.5
+Sep 2026
+External (Anthropic API)
+low, medium, max
+Nov 2026
+Public Dec 2026
+GPT-6 Astra
+Sep 2026
+External (OpenAI API)
+low, medium, max
+Nov 2026
+Public Dec 2026
+Because Gemini 4 Helium arrived after the initial pass, we evaluated it and a matched calibration run of Gemini 4 Hydrogen (marked †\dagger) with updated December 2026 automated graders on four suites (HealthBench Professional, EM Cases, Specialist Multimodal, and ClinSeek). The other four families kept November 2026 grades. On Hydrogen, updated graders scored 0.43 to 0.93 percentage points stricter on the primary macro-average (Appendix D), so comparisons favoring Helium over November baselines are conservative. Unless noted, Hydrogen denotes the calibrated run; uncalibrated November baselines appear in Table D.1.
+We logged explicit API refusals separately and scored refused items at zero. Across benchmarks, Anthropic’s API refused 0.5% to 1.1% of Claude Opus 5.5 prompts on average, mostly in open-ended consultations, compared with 0% for the other evaluated Gemini 4 models, GPT-6 Astra, and audited Helium runs (EM Cases, MLCR v1.1, and MedGemma).
+Figure 2: The 12-benchmark suite tests interactive, multimodal, and record-grounded clinical work beyond static exams.
+Rows group 11,35911,359 unique tasks into three capability groups; columns map input modalities, interaction formats, grading mechanisms, task counts (log scale), and headline metrics. Partial circles show single-turn versus multi-turn task shares in mixed suites; solid dots mark full membership. Tags (×3\times 3) denote three independent rollouts on agentic suites or three synthetic distractor tiers on MLCR v1.1. Task counts span over two orders of magnitude and concentrate in MedGemma imaging, which motivates equal-weight macro-averaging. Most suites rely partly or wholly on LLM-graded rubrics or simulated sandboxes. Full specifications appear in Table A.1, task breakdowns in Figure A.1, and coverage across 23 specialty and domain groups in Figure 1c.
+2.2 Benchmark suite
+The suite comprises 12 benchmarks (11,35911,359 unique tasks) across 23 specialty and domain groups in three capability areas (Figures 2 and 1c). Those harmonized groups cover 20 clinical specialties, two non-clinical domains (informatics and clinical research, healthcare operations), and one unspecified group (41 tasks). We selected these suites to move beyond static exams toward interactive EHR and software work, long-record synthesis, and multimodal dialogue, in line with virtual EHR agent benchmarks (Jiang et al., 2025). Controlled suites still omit live clinic operations, local EHR setups, and uncleaned records, which Section 4 examines. Seven suites are independent external benchmarks, four are internal Google-curated suites (including benchmarks built with external clinician panels), and MedGemma aggregates four imaging datasets (Sellergren et al., 2026). Appendix A gives full specifications (Figure A.1, Table A.1).
+Agentic environments (five benchmarks).
+Models act inside interactive software tools over multiple turns.
+1.
+DAYJOB: Healthcare (Surge AI, 2026). Containerized operations tasks (N=50N=50, three rollouts) require inspecting multi-file case folders and saving finished deliverables (appeals, reconciliations, trial forms) to disk. Strict pass@1 checks expert binary criteria, including negative rules.
+2.
+HealthAdminBench v2 (Bedi et al., 2026b). Computer-use tasks (N=135N=135, three rollouts) span four simulated web portals (an EHR, two payer portals, and a fax portal) for prior approvals, claim appeals, and durable medical equipment (DME) orders. Eleven cases require pausing on missing or conflicting notes; strict pass@1 combines database-state and LLM note checks.
+3.
+PhysicianBench (Liu et al., 2026b). Physician workflows (N=100N=100, three rollouts) run on a live FHIR R4 server with de-identified records across diagnostic workup, treatment planning, drug orders, and clinical review. All-or-nothing pass@1 combines FHIR-state and LLM-graded note checkpoints.
+4.
+HealthAgentBench v2 (Liu et al., 2026a). Six license-cleared containerized sets (N=54N=54 of 75, excluding event modeling; three rollouts) cover 3D chest CT, whole-slide histopathology, chest radiograph edits, and MIMIC-IV (Johnson et al., 2023) audits and queries, scored by pass@1.
+5.
+ClinSeek (Wu et al., 2026). We sampled 300 tasks randomly (one per patient) from the 1,8001,800-task text decision-making split of ClinSeek-Bench. Agents query MIMIC-IV EHRs (Johnson et al., 2023) with SQL under a strict time cutoff that masks future discharge, coding, and outcome fields to predict next diagnoses, medications, procedures, lab tests, clinical orders, and care transitions. Automated set-comparison grading computes multi-label set-F1F_{1}.
+Clinical cases and long-context records (three benchmarks).
+These suites test open-ended reasoning, serial acute care, and longitudinal chart synthesis.
+6.
+HealthBench Professional (Hicks et al., 2026). Clinician-authored prompts (N=525N=525) span 28 native specialties, mapped into the harmonized groups above, across visits, literature checks, and notes. They include 191 adversarial prompts with flawed clinical premises, scored on weighted rubrics with a two-sided length adjustment centered at 2,0002,000 characters.
+7.
+EM Cases (Internal). Sequential open-ended questions (N=534N=534) span emergency and inpatient internal medicine cases. Physician-written rubrics assess clinical accuracy, clinical management, and clarity; scores track full-credit share after a two-sided length adjustment.
+8.
+MLCR v1.1 (Dhar and Wisedocs, 2026). Chart-review questions (N=205N=205 across 10 synthetic, real-world-inspired cases containing no real patient data) cover scanned workers’ compensation and surgical charts. Three tiers inject synthetic mock-filled distractor pages at ratios of zero, one, or two (about 107 to 321 mean pages). Grading applies a length cutoff (Gate 0, at most five times reference length), then a three-judge majority vote for completeness and accuracy (Gate 1).
+Multimodal consultations and medical imaging (four benchmarks).
+These suites span video, audio, clinical files, rendered electrocardiogram images, and specialist scans.
+9.
+AMIE Audio-Video (Internal) (Nagda et al., 2026). This video telehealth suite (N=500N=500) tests clinical audio-visual skills. Each model interprets recorded simulated telehealth videos with consented patient actors (spoken dialogue, vocal cues, and visual exam findings) in one reply via a fixed voice link, graded on case-specific rubrics (full, partial, or zero credit).
+10.
+AMIE Multimodal (Internal) (Saab et al., 2026). Multi-turn simulated visits (N=105N=105) use one standardized patient-simulator model and script across all families, and pair text with skin photos, rendered 12-lead electrocardiogram images from PTB-XL (Wagner et al., 2020), and clinical files. A four-domain score penalizes visits past the 20-turn primary-care baseline (Appendix E).
+11.
+Specialist Multimodal (Internal). Single- and multi-turn clinician questions (N=367N=367) cover dermatology photos, laboratory PDFs, and rendered 12-lead electrocardiogram images, scored by full-credit share on physician-written rubrics.
+12.
+MedGemma imaging suite (Sellergren et al., 2026). An unweighted macro-score combines four imaging sets (N=8,484N=$8,484$; counts in Table B.1) across fundus grading (EyePACS; Cuadros and Bresnick, 2009), skin lesions (US-Derm; Liu et al., 2020), histopathology patches (Path MCQA, an internal MedGemma dataset; Sellergren et al., 2026), and chest radiograph macro-F1F_{1} (MIMIC-CXR; Johnson et al., 2019).
+Because task counts vary widely (Figure 2), our primary metric is the unweighted 12-benchmark macro-average. Appendix D also reports 15-benchmark disaggregated, log10⁡(N)\log_{10}(N)-weighted, external-only, and task-count-weighted averages (Table D.1).
+3 Benchmark results
+3.1 Gemini 4 leads across workflows and spans the cost-accuracy frontier
+At peak effort, the Gemini 4 family led 10 of 12 benchmarks, as Gemini 4 Neon topped seven, Gemini 4 Carbon two, and Gemini 4 Helium one (Figure 1a). GPT-6 Astra held narrow peak-effort leads on HealthBench Professional (64.8% versus 63.5% for Neon; Hicks et al., 2026) and AMIE Multimodal (94.7% versus 94.2% for Carbon and 94.1% for Helium), whereas Gemini 4 topped the remaining suites across live clinical software, long scanned charts, audio-visual telehealth, and medical imaging (Table B.1). On the unweighted macro-average, Neon ranked first (67.0%) and Helium ranked second (65.1%), ahead of Claude Opus 5.5 and Astra, and all four Gemini 4 models posted higher peak means than Astra. Alternative weightings preserved Neon’s top rank on the disaggregated and logarithmic averages as well as the external-only mean, whereas medium-effort Carbon led under task-count weighting because the MedGemma imaging suite supplies 74.7% of all tasks (Table D.1).
+Statistical reliability.
+Unadjusted paired sign-flip tests separated clear gains from overlapping top-tier averages (Appendix D). At peak effort, Neon exceeded Astra (p=0.027p=0.027) and trailed it only on HealthBench Professional and AMIE Multimodal. Against Opus 5.5, Neon won 11 of 12 benchmarks, yet its overall margin was not statistically significant (p=0.10p=0.10) because one large loss on AMIE Multimodal offset the remaining gains. Across the seven independent external suites alone, Neon won every benchmark against Opus 5.5 (p=0.016p=0.016). Helium exceeded calibrated Gemini 4 Hydrogen (p=0.0010p=0.0010) and Astra, and Carbon exceeded Astra at both peak and medium effort, whereas calibrated Hydrogen did not differ significantly from Astra. Pairwise differences among Helium, medium-effort Carbon, and Opus 5.5 were likewise not significant, nor was Neon’s edge over Helium. One contrast fell at the nominal 0.05 threshold and was borderline, with p=0.0498p=0.0498 for Helium versus uncalibrated November Hydrogen.
+Cost-accuracy frontier.
+Among all evaluated configurations, Hydrogen, Helium, and Neon formed the entire eight-point empirical cost-accuracy frontier, from $0.06 to $0.92 per task (Figure 1b and Table B.2). All three Helium settings lay on that curve and, together, strictly dominated every Carbon, Opus 5.5, and Astra setting. At peak effort, Neon achieved a 2.6-fold lower estimated API cost than Opus 5.5 and also cost less than Astra. Under provisional pricing, Helium achieved a 6.1-fold lower cost than Opus 5.5 and a 2.8-fold lower cost than Astra. At smaller budgets, low-effort Neon matched peak-effort Astra in overall accuracy at 6.3-fold lower cost, and no higher-cost setting improved on peak-effort Neon (Tables B.1 and B.2).
+Because primary cost estimates paired a standardized Gemini 4 cache share with provider-logged external caching, we also tested equalized agentic prefix-cache rates at 96% or at Opus 5.5’s observed 85.7% mean (Appendix C). Under equalized caching, peak-effort Neon shifted to 53% to 54% of Opus 5.5’s cost, or roughly 1.9-fold lower. Peak-effort Helium shifted to 23%, or 4.3- to 4.4-fold lower. All eight Gemini 4 frontier points remained unchanged under both equalized assumptions.
+Capability-group split.
+No single model variant led every capability group, so the family’s overall advantage rested on complementary strengths (Table B.1). Gemini 4 held the top seven configurations in multimodal consultations and imaging, headed by peak-effort Carbon. Neon led the five agentic suites at peak effort, while all three Carbon settings outperformed Astra at every effort level. In clinical cases and long-context records, Neon led at peak effort, yet low-effort Opus 5.5 posted the highest single group mean across all settings (69.1%) before dropping at peak effort under length and refusal penalties (Section 3.4).
+Figure 3: Effect of reasoning effort on accuracy, tool calls, and agentic cost.
+Panels follow Figure 1 conventions; among agentic suites, †\dagger affects ClinSeek only.
+(a) Unweighted mean scores across three effort levels for the five agentic, three clinical-case, and four multimodal benchmarks. Vertical axes share a 28.5-point span; Gemini 4 Hydrogen and GPT-6 Astra use muted lines. Wide-range families drop steeply on agentic tasks, whereas Carbon stays nearly flat.
+(b) Mean tool calls per task at low (open) and peak (filled) effort for five representative families across each agentic suite and the five-suite mean (Hydrogen omitted).
+(c) Mean agentic score versus API cost per task (log scale); the dashed 8-point frontier matches the full suite. Repeated prefill drives cost, strict pass@1 masks higher sub-check accuracy, and costs reflect standardized caching and provisional Helium pricing (Tables B.1–B.3, Appendix C).
+3.2 Agentic environments and test-time reasoning scaling
+Two effort-scaling regimes.
+Lowering reasoning effort separated the six model families into narrow-range and wide-range scaling behaviors, while GPT-6 Astra formed a low-call intermediate case (Figure 3a). Gemini 4 Carbon kept both overall and agentic group means within 1.7 percentage points across effort levels and changed suite-wide cost by only 1.3-fold, although individual benchmarks varied more (Tables B.1–B.3). Even at low effort, Carbon sustained high 12-benchmark total output counts (internal reasoning plus visible text). By contrast, Gemini 4 Neon, Gemini 4 Helium, Gemini 4 Hydrogen, and Claude Opus 5.5 sharply reduced suite-wide total output at low effort and cut mean cost 4.0- to 10.1-fold. Those drops concentrated in the five agentic suites, where group means fell 12.5 to 17.5 points from peak to low effort. Clinical-case and multimodal group means shifted by at most 3.7 points in every family, and Opus 5.5 moved inversely on clinical cases because peak-effort replies incurred length and refusal penalties (Section 3.4).
+Tool-call persistence.
+Differences in environment interaction explained why the two regimes diverged (Figure 3b). On the five agentic benchmarks specifically, stepping from peak to low effort trimmed internal reasoning tokens on Carbon (measured separately from the suite-wide total output tokens above), yet reduced its mean tool calls by only 7.0%. In the four wide-range families, lower effort curtailed five-benchmark agentic reasoning tokens where logged, including an elevenfold drop on Neon, and cut mean tool calls 2.5- to 4.4-fold. That drop hit multi-step coding tasks hardest on HealthAgentBench v2, where pass@1 fell by 19.1 points on Neon and 39.5 points on calibrated Hydrogen, while Carbon scored identically at low and peak effort. Astra stayed sparse across all three settings and averaged 11.4 to 18.2 tool calls per task from low to peak effort.
+At peak effort, Neon led four of the five agentic benchmarks, while Helium led HealthAdminBench v2 (Figure 1a and Table B.1). On ClinSeek SQL queries over MIMIC-IV, accuracy broadly tracked query depth, except for Opus 5.5, which ranked third in score (68.5%) with fewer queries per patient (16.9) than Helium or Hydrogen. Neon also topped Opus 5.5 on HealthAgentBench v2 (70.4% versus 66.0%) and led live FHIR R4 workflows on PhysicianBench at 77.3%, ahead of tied Helium and Opus 5.5. Carbon maintained steady FHIR querying across effort levels. By contrast, Opus 5.5’s peak PhysicianBench score relied heavily on longer notes across the 75% of checkpoints graded without a length penalty (Table B.3), and all four wide-range families dropped sharply at low effort once FHIR paging stopped early.
+The last-mile reliability cliff.
+On administrative and multi-file benchmarks, strict all-or-nothing pass@1 masked high accuracy on individual sub-checks. On HealthAdminBench v2, initial audited models passed 90% to 92% of the 1,6981,698 individual portal and note checks. Yet peak-effort strict pass@1 spanned only 50.4% to 55.6%, and Helium ranked first across all evaluated configurations (Table B.1). Single-item misses on note categories, routing rules, and the eleven hold-submission cases with missing or contradictory records blocked full task credit. A steeper cliff appeared on DAYJOB: Healthcare, where audited models satisfied 83% to 86% of single criteria, yet strict pass@1 topped out at 23.3% on Neon because every check per deliverable had to pass.
+Turn count and prefill cost.
+Turn count drove agentic API cost because multi-turn agents re-prefill the growing conversation history on every model call (Figure 3c). Across the five agentic suites, the same eight Gemini 4 configurations formed the empirical cost-accuracy frontier as on the full suite. At peak effort, Opus 5.5 logged the most turns and cumulative prefill tokens, so its mean agentic cost was 2.7 times Neon’s and 5.9 times Helium’s. Peak-effort Helium matched medium-effort Opus 5.5 in agentic cost and scored 6.4 points higher (Tables B.1 and B.2). The spread was widest on HealthAgentBench v2, where peak-effort Opus 5.5 averaged $11.30 per task compared with $3.11 for Neon. On wide-range models, current effort controls couple internal thinking depth with exploration depth, so lowering effort reduces agentic cost largely by ending trajectories earlier.
+Figure 4: Multimodal patient consultations and specialist medical imaging.
+Panels follow Figure 1 conventions; †\dagger applies to Specialist Multimodal only.
+(a) Peak-effort scores (%) across audio-visual telehealth encounters (AMIE Audio-Video), simulated multimodal visits (AMIE Multimodal), the MedGemma imaging suite and its four datasets, and Specialist Multimodal with its three specialties. Gemini 4 leads audio-visual telehealth, Specialist Multimodal, and every MedGemma imaging dataset, with the widest gaps on telehealth and fundus grading, while GPT-6 Astra edges Carbon and Helium on AMIE Multimodal and Claude Opus 5.5 edges Neon on rendered 12-lead ECGs (all 18 settings in Table B.1).
+(b) Mean dialogue turns per AMIE Multimodal visit across the 17 configurations with turn-level logs; GPT-6 Astra (low) lacks turn-level logs. The dashed line marks the 20-turn primary-care reference (Appendix E). Short visits curtail history-taking, whereas visits past the line incur a turn deduction. Top adjusted scores cluster tightly, and longer interviews can remain clinically appropriate.
+3.3 Multimodal consultations and medical imaging
+Audio-visual telehealth and specialist imaging.
+Gemini 4 posted its widest margins over external models on multimodal perception and topped three of the four multimodal benchmarks at peak effort (Figure 4a and Table B.1). In simulated telehealth encounters with consented patient actors on the internal AMIE Audio-Video suite, models combined spoken dialogue, vocal cues, and visual exam findings. All 12 Gemini 4 configurations outscored every external setting across all three effort levels, and peak-effort Gemini 4 Carbon reached 69.0% against 57.7% for the strongest external model, GPT-6 Astra. Every Gemini 4 setting likewise placed ahead of every external setting on the Google-curated MedGemma imaging suite, from 79.4% to 82.3% (headed by medium-effort Carbon). External settings spanned 73.9% to 75.3%. At peak effort, Gemini 4 topped all four reference-labeled datasets across fundus photos, skin lesions, histopathology patches, and chest radiographs, with the widest gap on EyePACS retinopathy grading (75.9% for peak-effort Carbon against 66.5% for Astra). Because both suites are Google-curated, Section 3.1 and Table D.1 also report the external-only average separately.
+Two-sided interview-length trade-off.
+On AMIE Multimodal, models took patient histories alongside uploaded skin photos, 12-lead electrocardiograms, and clinical documents, and dialogue logs exposed a penalty at both length extremes (Figure 4b and Appendix E). Peak-effort GPT-6 Astra led the turn-adjusted score at 94.7%, closely followed by peak-effort Claude Opus 5.5 (94.3%), Gemini 4 Carbon (94.2%), and Gemini 4 Helium (94.1%; Table B.1). At the long end, peak-effort Opus 5.5 earned a 96.6% unadjusted rubric score, yet averaged 29.5 turns against the 20-turn primary-care reference and fell to 94.3% after adjustment. At the short end, premature closure cut follow-up questioning short on Gemini 4 Neon (at most 11.7 mean turns and 81.8%), Gemini 4 Hydrogen, and low-effort Opus 5.5. Carbon stayed near the reference length, and Helium scaled to 19.6 turns at peak effort to rejoin the top cluster (94.1%). This gap accounted for peak-effort Neon’s sole loss to Opus 5.5 and offset a 4.3-point mean lead across the other 11 benchmarks. Because leading adjusted scores clustered tightly and longer empathetic interviewing can be clinically appropriate, both raw and adjusted scores remain informative.
+Specialist Multimodal.
+Specialist Multimodal pairs single-turn and three-turn clinician-facing questions across three visual domains and showed broad strength alongside one remaining single-call gap (Figure 4a). Peak-effort Neon achieved the highest full-credit accuracy (71.4% compared with 69.3% for Opus 5.5) and topped both dermatology photos and laboratory PDFs. On rendered 12-lead ECG images, however, Neon trailed Opus 5.5 by 1.7 percentage points (54.1% against 55.8%), and every evaluated family scored substantially lower on ECGs than on the other two specialties. Under matched December grading, peak-effort Helium surpassed calibrated Hydrogen across all three specialties (66.5% compared with 64.4% overall; Table B.1), with its largest gains on laboratory PDFs and ECGs. Because these single-call runs inspected rendered ECG images without raw waveform signals or measurement tools, Section 3.5 examines whether Python-based ECG measurement inside a multi-agent harness improves accuracy.
+Figure 5: Grading rules and response style shape clinical benchmark scores.
+Panels follow Figure 1 conventions; †\dagger applies to EM Cases only.
+(a) Failure types across 615 synthetic MLCR v1.1 chart evaluations per setting for the three evaluated families with per-gate logs (Gemini 4 Helium, Claude Opus 5.5, and GPT-6 Astra), shown at low and peak effort (plus medium for Helium). Gate 0 rejects empty replies and replies exceeding five times the reference length; a three-judge Gate 1 panel then checks completeness and accuracy.
+(b) EM Cases (n=534n=534) full-credit scores before (open) and after (filled) length adjustment across the 12 audited settings with unadjusted and refusal logs, beside the share of prompts with default API endpoint refusals (right). Length scaling moves peak Neon below medium Neon; refusals reflect endpoint policy, and zero refusals alone do not establish clinical readiness (Table B.1).
+3.4 Long-context EHR review and grading sensitivity
+Distractor resilience on scanned charts.
+Longitudinal review on MLCR v1.1 remained steady as synthetic distractor history tripled record length (Table B.1). Across the synthetic scanned medical-legal charts, peak-effort Gemini 4 Neon led at peak effort (83.9% versus 83.1% for peak-effort Claude Opus 5.5 and 76.6% for peak-effort GPT-6 Astra), while low-effort Opus 5.5 (85.4%) and low-effort Neon (84.9%) posted the highest jury accuracy across all effort levels. As mock-filled distractor pages expanded mean chart length from 107 to 321 pages, medium-effort Gemini 4 Helium stayed within two percentage points across all three tiers (85.4%, 83.4%, and 83.4%), so dispersed fact retrieval held up across longer charts.
+OCR tokenization and gate-level errors.
+Tokenization and two-stage grading drove wide cost and effort differences on identical scanned charts (Figure 5a and Table B.2). On the same OCR-extracted text, Anthropic’s tokenizer produced 1.54 times as many input tokens as Gemini 4. Gemini 4 Carbon and Opus 5.5 shared $4.00/$20.00 per-million-token list rates; at low and medium effort Carbon averaged $0.45 to $0.53 per task compared with $0.69 to $0.70 for Opus 5.5, whereas peak-effort Carbon matched Opus 5.5’s $0.83 cost due to longer outputs (Table B.3). Gate-level logs also explained why higher effort lowered scores on some models. Helium’s Gate 0 length rejections rose from four at low effort and six at medium to 14 at peak effort (zero empty replies), and Opus 5.5 likewise accrued more Gate 0 rejections (rising from 16 to 28, plus one empty reply). Peak-effort Astra had no Gate 0 rejections, yet omitted required facts on 14.1% of runs (87 of 615). That total combined 10.1% incomplete-only runs and 4.1% flagged as both incomplete and inaccurate.
+Length adjustments on clinical consultations.
+Response-length penalties also shifted rankings on open-ended consultation suites (Table B.1). On HealthBench Professional, low-effort Astra scored highest at 65.4%, just above its peak setting (where slightly longer replies incurred the two-sided length penalty) and ahead of peak-effort Gemini 4 Neon. Raising Opus 5.5 from low to peak effort expanded output tokens more than fourteenfold and lowered its score from 63.9% to 59.5% (Table B.3). On EM Cases, the rank inversion was sharper (Figure 5b). Before length scaling, peak-effort Neon led the audited settings at 73.9%, and under matched December grading peak-effort Helium outscored calibrated Gemini 4 Hydrogen before a length deduction narrowed that gap. After scaling, a 16.2-point deduction moved peak-effort Neon to 57.7%, below its medium and low settings (up to 60.0%). Medium-effort Carbon and low-effort Opus 5.5 tied for third at 58.1%.
+Endpoint refusals on acute-care prompts.
+Verbosity and default API endpoint refusals together gave peak-effort Opus 5.5 the lowest adjusted EM Cases score among all evaluated configurations (53.5%; Figure 5b). Longer replies triggered the length deduction, while those refusals affected 11.0% (59 of 534) of all EM Cases prompts, including trauma and toxicology cases, and each refused prompt received zero credit. Audited Gemini 4 (including Helium) and Astra runs recorded zero refusals there. Such refusals reflect endpoint policy and may stem from general-purpose thresholds; they do not demonstrate missing medical knowledge. Still, refusing more than one in ten acute-care prompts limits practical utility for clinicians, so clinician-facing systems need well-calibrated endpoint safeguards that avoid frequent refusals on legitimate clinical queries. Zero refusals alone do not establish clinical readiness. Section 3.5 next examines multi-agent critique and literature search without length penalties.
+3.5 Multi-agent orchestration and literature search on Antigravity
+Figure 6: Multi-agent verification and code execution raise consultation accuracy across Gemini 4 models. (a) Non-length-penalized rubric scores for three Gemini 4 models (Gemini 4 Neon, Gemini 4 Carbon, and Gemini 4 Hydrogen; excluding Gemini 4 Helium) at peak effort (Figure 1 conventions) across Direct and Multi-Agent Harness arms, with or without literature (single rollout; n=365n=365–534 per benchmark and arm). Bold labels mark each model’s top arm per benchmark; horizontal scales differ. (b) Three-benchmark mean score against mean API cost per task (log scale), with other models in gray and the dashed frontier across all 12 settings. Error bars show 95% bootstrap confidence intervals (case-clustered on EM Cases). Hydrogen and Neon span the frontier; adding SQL retrieval inside the harness raises cost five- to ninefold for modest extra lift. Direct baselines are independent, unpenalized pre-December runs not directly comparable to Figure 1a, and external models were not run (Section 3.5, Appendix C).
+Consultation systems can run inside an agent layer that coordinates subagents or simulated panels (Mukherjee et al., 2024; Kim et al., 2024; Nori et al., 2026), queries guidelines and drug databases (Liévin et al., 2026), and executes code (Goodell et al., 2025). In a controlled within-family study, we ran three Gemini 4 models (Gemini 4 Neon, Gemini 4 Carbon, and Gemini 4 Hydrogen) at peak effort across EM Cases, Specialist Multimodal, and HealthBench Professional (1,4261,426 tasks; Figure 6). Neither Gemini 4 Helium (released afterward) nor external models ran in this harness.
+Harness design and protocol.
+Antigravity (Google, 2025) provides a sandboxed workspace for shell commands, Python code, file and image viewing, and subagent coordination. We assigned each model to three generic roles without benchmark-specific prompts (Figure 7). An orchestrator managed the task and wrote the final answer, researcher subagents saved outside evidence into shared notes, and an independent critic audited the draft against inputs and notes. A Model Context Protocol (MCP) (Anthropic, 2024) server exposed two full-text sets without text cleaning, text embeddings, or semantic reranking. They held 887,598887,598 peer-reviewed articles, clinical guidelines, and care plans plus 225,380225,380 US Food and Drug Administration (FDA) drug labels. Agents ran SQL and full-text queries and viewed original figures, data tables, and PDF pages as images.
+Figure 7: Three illustrative trajectories show how critic review, Python code, and retrieval catch distinct errors. Selected exploratory Multi-Agent Harness + Literature episodes logged on an earlier, now-deprecated Gemini 4 Argon model variant (not aggregate statistics) appear on a normalized 0–100% timeline, with 0–1 item scores at left (majority of up to three gradings per criterion). (a) EM Cases. The critic flags a draft claim missing from the notes; the answer drops it. (b) Specialist Multimodal ECG. The orchestrator computes atrial and ventricular rates via a Python pixel ruler; researchers pull a guideline summary, drug label, and review figure; the critic re-opens the image and suggests two additions. (c) HealthBench Professional. Retrieval supplies the decisive recommendation; after critic review, the answer replaces three draft numbers missing from the notes. Gains are case-dependent (literature alone drops in b and matches the full harness in c); normalized timelines omit multi-minute latency.
+We compared one call (Direct) against Multi-Agent Harness, each with and without literature (+ Literature). Because multi-agent replies exceeded the single-call range used to fit the linear length penalty (Hicks et al., 2026), we reported non-length-penalized rubric scores. All three Direct baselines, including EM Cases, were independent single-rollout pre-December runs, and Specialist Multimodal used binary criterion accuracy instead of strict full credit; raw levels therefore differ from Sections 3.3 and 3.4. Two arms left up to two tasks per suite unscored (1,4211,421 scored for Carbon Multi-Agent Harness + Literature; 1,4241,424 for Hydrogen Direct + Literature), so n=365n=365–534 per benchmark and arm. All arms shared the same rubric grader, and we tested paired effects with Holm-adjusted sign-flip permutation tests.
+Orchestration and literature gains.
+Orchestration captured most of the gain without outside text (Figure 6a). On the three-benchmark average, Multi-Agent Harness alone raised scores by +6.6 to +9.3 percentage points over Direct, and Direct + Literature gained +3.9 to +6.0 points (all Holm-adjusted p<0.001p<0.001). The harness alone exceeded Direct + Literature on EM Cases and Specialist Multimodal, and matched or exceeded it on HealthBench Professional. On HealthBench Professional, harness-only gains centered on flawed-premise adversarial prompts (Section 2.2); orchestrator-critic review lifted scores by +13.9 to +21.5 points (n=191n=191) versus +5.5 to +8.4 on standard prompts (n=334n=334). Roughly two-thirds of the single-call literature lift there came from those same prompts, so gains overlapped. Combining both yielded +7.0 to +10.5 points over Direct; inside the harness, literature added +0.4 to +1.3 points, significant only for Carbon (Holm-adjusted p=0.03p=0.03). In a blinded audit of repeated Neon runs, retrieved primary sources also occasionally disagreed with benchmark rubrics on drug dosing or timing.
+Critic and code behavior.
+In an exploratory trajectory audit logged on the earlier, pre-deprecation Gemini 4 Argon model variant, the critic reviewed nearly every draft and independently opened the image or report in 99.5% of Specialist Multimodal tasks (Figure 7). Among 180 sampled first critic reviews (model-classified; 12 hand-checked, all agreeing), the critic requested a substantive fix in 23% and minor edits in 51%. With literature enabled, agents averaged 58 to 68 literature queries and 7 to 12 drug-label queries per task across parallel researchers, and often opened FDA labels, original figures, or PDF pages. The audited agent wrote Python in 50% of rendered 12-lead ECGs to crop leads and measure grid intervals (Figure 7b), versus at most 3% of dermatology and laboratory cases. That pattern matched paired Multi-Agent Harness + Literature gains over Direct on Specialist Multimodal across Gemini 4 Neon, Gemini 4 Carbon, and Gemini 4 Hydrogen (+11.4 to +13.7 points on ECGs, +3.0 to +5.6 on laboratory reports, and +3.4 to +5.2 on dermatology; Section 3.3).
+Cost, reply length, and workflow fit.
+Adding raw SQL retrieval inside the harness raised mean API cost five- to ninefold for modest extra lift, and Hydrogen and Neon spanned the empirical cost-accuracy frontier across all evaluated harness settings (Figure 6b; Appendix C). Across models, mean cost per task rose from $0.03–$0.13 (Direct) to $1.74–$6.66 (Multi-Agent Harness + Literature). Without length caps, mean replies expanded to as much as 24.3k characters with literature; the 2,0002,000-character rule imposed a 20- to 66-point penalty on harness arms and reversed their gain over Direct in every model-and-benchmark pair. Because multi-minute latency, long replies, and token overhead exceed point-of-care clinical decision support budgets, this proof-of-concept harness fits asynchronous, high-complexity reviews such as tumor boards, rare-disease genetics, or retrospective consults. Synchronous care remains better served by direct calls or direct retrieval. Replacing raw SQL over uncleaned text with indexed semantic retrieval could lower cost, though routine use will also require purpose-built, low-latency clinical systems.
+4 Exploratory evaluations in real-world workflows
+Controlled benchmarks provided the scale needed to compare frontier models across software tools (Section 3.2), multimodal consultations and imaging (Section 3.3), longitudinal records (Section 3.4), and literature retrieval (Section 3.5). Standardized benchmarks alone cannot capture fragmented records, experimental noise, and real-world clinical safety risks. Moving beyond benchmarks, we evaluated Gemini 4 models across six external partner case studies spanning biomedical discovery (target discovery, clinical genomics, and wet-lab drug design), clinical practice (hospital EHR review), and care delivery (outpatient prescribing and preventive cardiology; Table 2). Because these studies were conducted during the initial Gemini 4 Argon (Google DeepMind, 2026a) (now deprecated and excluded from the main benchmark comparison) and Gemini 4 Carbon releases, before our later Gemini 4 Neon, Gemini 4 Hydrogen, and Gemini 4 Helium evaluations, their findings reflect workflow performance on those earlier model variants and may not capture Gemini 4 Neon’s higher single-call agentic accuracy. Each pilot combined task outcomes with a qualitative failure-mode audit inside an offline or research sandbox, and none constituted a formal clinical safety evaluation.
+Table 2: Overview of exploratory partner workflow evaluations. Summary of tasks, model environments, main outcomes, and post-run audit findings across the six partner studies.
+Partner (§)
+Clinical or research task
+Model & environment
+Benchmark capabilities tested
+Key outcome & real-world audit finding
+Stanford University (§4.1)
+Blinded proteome-wide MR of myocardial native T1 (N=39,339N=$39,339$)
+Gemini 4 Argon in offline Python sandbox; post-freeze Ensembl/GTEx & literature
+Agentic code & tabular data audit (§3.2)
+Repaired 20,61420,614 underflowed pp-values, a 310-protein subset omission, a 6,5706,570-variant allele-join mismatch, and held-out ECM1 row duplication; reproduced 29 benchmark estimates (R2=0.994R^{2}=0.994) and isolated SOD2 (PP.H4=0.9999\text{PP.H4}=0.9999) while excluding LD-inflated hits.
+Gamow Labs, NICUnet & Northwell (§4.2)
+Unsolved neonatal WGS & longitudinal CHD VUS reclassification (2 cases)
+Gemini 4 Carbon in single-case sandbox with identifier-free genetics & literature APIs
+Multi-step genomics code & guideline synthesis (§3.2, §3.5)
+Refuted a called 1.72 Mb 17q12 deletion via normal diploid coverage (depth ratio 1.094 vs. 0.50 expected) and isolated novel LHX1 frameshift judged likely diagnostic by NICUnet leaders; upgraded a 2023 TBX20 VUS to Likely Pathogenic (6 points) while audit flagged narrative number/date slips.
+Broad Institute (§4.3)
+Prospective 3-drug screen in BRAF V600E melanoma (MelanomaBox)
+Gemini 4 Carbon with public pharmacology DBs & scientific literature
+Experimental planning & quantitative forecasting (§3.2)
+Nominated encorafenib + cobimetinib + capivasertib, reducing prospective 72-h LOXIMVI ATP signal to 43.26%±1.41%43.26\%\pm 1.41\% of control, but overpredicted effect size (forecast 22.6%, 90% PI 15.8–31.4%) from cross-assay assumptions.
+Abridge (§4.4)
+Offline specialist EHR chart & literature synthesis (2 inpatient consults)
+Gemini 4 Argon in Abridge Assistant (internal offline evaluation; not in production)
+Long-context EHR & literature synthesis (§3.4, §3.5)
+Identified a discrepancy in documented anticoagulation status and an intra-note suicidality contradiction while recovering oral psychiatric medications absent from structured EHR queries; omitted the resume step of a hold-and-resume lithium plan.
+Practo (§4.5)
+Outpatient care planning & unprompted Rx error detection (2 tasks)
+Gemini 4 Argon vs. Gemini 3.1 Pro (offline evaluation; 3 runs/task)
+Multi-visit EHR synthesis & clinical reasoning (§3.4)
+Raised 5-visit care-plan scores (0.40 vs. 0.21) and flagged 23/30 planted prescription errors unprompted (vs. 15/30) in 63% fewer tokens; both models shared consistent care-plan gaps across runs.
+Johns Hopkins University (§4.6)
+Personalized behavioral coaching in a cardiovascular prevention trial
+Gemini 4 with Fitbit activity data, survey responses, & clinical guidelines
+Longitudinal patient communication (§3.3)
+Created personalized coaching messages to support heart health, per Life’s Essential 8. Messages were reviewed and approved by clinicians for being actionable, safe, and aligned with clinical evidence and guidelines.
+4.1 Blinded reproduction of a causal proteomic analysis of myocardial fibrosis
+Researchers at Stanford University tasked Gemini 4 Argon with finding plasma proteins with human-genetic evidence for a causal effect on cardiac MRI native myocardial T1 time via Mendelian randomization. They supplied UK Biobank myocardial T1 GWAS summary data (N=39,339N=$39,339$, derived from Nauffal et al., 2023) and UKB-PPP cis-acting plasma pQTLs for 2,1752,175 proteins (Sun et al., 2023), while withholding their own methods, software, and results (Reddy et al., 2025). Discovery and held-out checks ran in an offline sandbox without any web or external access. Outputs from each phase were frozen and cryptographically hashed before subsequent files were revealed.
+Before fitting causal estimators, Gemini 4 Argon audited the supplied files and caught four unflagged data defects (Figure 8d). First, 20,61420,614 pQTL pp-values were stored as exact floating-point zeros due to underflow. Second, several reference SNP IDs (rsIDs) were duplicated. Third, the pre-filtered GWAS rsID subset (trait_gwas_rsid_subset.tsv) omitted 310 of 2,1752,175 proteins whose P1 field was populated in protein_qtl.tsv, because subset construction filtered on missing P1 values (P1.isna()). Fourth, in the same subset, a direct allele-order join (REF:ALT versus Other:Effect) dropped 6,5706,570 allele-swapped variants where REF matched the effect allele and ALT matched the other allele. Gemini 4 Argon discarded the flawed subset, handled the zero pp-values and duplicate rsIDs, and harmonized pQTLs directly against the full 9.85-million-variant GWAS by genomic coordinate and allele orientation. That recovered 2,1152,115 instrumented proteins (60 lacked matching GWAS variants) and reproduced the Stanford team’s withheld estimates across all 29 benchmark proteins (R2=0.994R^{2}=0.994, including β=−0.248\beta=-0.248 versus −0.258-0.258 for SOD2). An initial fixed-effect multi-variant IVW scan returned 56 Bonferroni-significant candidates (25 at p<10−7p<10^{-7}). Yet top signals such as SUGP1 (p=5.6×10−15p=5.6\times 10^{-15}) and C2 (p=1.8×10−12p=1.8\times 10^{-12}) lay in cis windows whose strongest T1 variant reached only p=0.005p=0.005. Diagnostics pointed to inflation from correlated variants in linkage disequilibrium (LD), chromosomal-inversion haplotypes such as 17q21.31, and MHC hitchhiking on the iron locus HFE, backed by under-dispersed Cochran’s QQ (Figure 8a). Without an external LD panel, Gemini 4 Argon bounded maximum pairwise correlation (rmax2≤0.10r^{2}_{\max}\leq 0.10) directly from minor-allele counts. It named mitochondrial superoxide dismutase (SOD2) as the sole high-confidence protective target (p=4.9×10−11p=4.9\times 10^{-11}; colocalization PP.H4=0.9999\text{PP.H4}=0.9999, Giambartolomei et al., 2014). That result held after multivariable conditioning on nearby FNDC1 and IGF2R (β=−0.250\beta=-0.250, p=5.1×10−18p=5.1\times 10^{-18}), matching Stanford’s lead target (Figure 8b). In the same LD-free scan, Gemini 4 Argon also nominated carbonic anhydrase 14 (CA14) at medium confidence as its own candidate rather than a target prioritized by Stanford.
+After Gemini 4 Argon froze its 15-protein list, the team unblinded held-out Icelandic SomaScan pQTL summary data from deCODE (Ferkingstad et al., 2021) for 10 priority proteins tested against the same UK Biobank T1 GWAS. During intake, Gemini 4 Argon caught and removed exact 2×2\times row copies (498 rows encoding 249 unique variants) in the held-out ECM1 table that would otherwise have halved variance and squared pp-values. Four of the unblinded proteins had reached Bonferroni significance in the team’s UKB-PPP scan (SCGN, ECM1, FOLH1, and SERPINC1). Before unblinding, Gemini 4 Argon flagged two of them (SCGN and FOLH1) as LD artifacts, whereas SERPINC1 fell below Gemini 4 Argon’s significance cutoff and ECM1 remained a medium-confidence candidate that Gemini 4 Argon downgraded only after unblinding (informed by deCODE and the excluded T1-quantile tests noted below). In deCODE, none of the four reached Bonferroni significance on its LD-robust lead variant (p=0.0012p=0.0012 to 0.200.20), and none colocalized with myocardial T1 (PP.H4≤0.06\text{PP.H4}\leq 0.06; Figure 8c). Once all data-derived outputs were frozen and hashed, Gemini 4 Argon queried Ensembl, GTEx (The GTEx Consortium, 2020), and published papers to test mechanisms (Figure 8d). It retained non-coding enhancer proximity (609 bp from an Ensembl-annotated enhancer) and left-ventricular SOD2 eQTL match (NES=0.129\text{NES}=0.129, p=1.7×10−6p=1.7\times 10^{-6}). It also ruled out coding-variant (rs4880) and microRNA-target hypotheses after Ensembl returned zero overlapping microRNA sites.
+Figure 8: Blinded proteome-wide Mendelian randomization audit and replication on myocardial native T1.
+(a) Multi-variant inverse-variance-weighted (IVW) Mendelian randomization significance against the strongest myocardial T1 association in each protein’s cis window for the 29 proteins significant in the investigators’ withheld analysis (26 resolvable points; three overlap), colored by Gemini 4 Argon’s colocalization posterior probability (PP.H4). Only SOD2 combines a Bonferroni-significant estimate, a genome-wide T1 signal, and colocalization (PP.H4=0.9999\text{PP.H4}=0.9999); BTN2A1 reflects a distinct causal variant (PP.H3=1.00\text{PP.H3}=1.00), and points in the lower right reflect correlated-variant inflation. Redrawn from the partner analysis.
+(b) Forest plot of SOD2 effect estimates (β\beta, s.d. T1 per s.d. plasma SOD2; 95% confidence intervals) from five estimators constructed by Gemini 4 Argon (squares) and the withheld investigator IVW estimate (diamond; dotted vertical line). Intervals are derived from reported pp-values or standard errors; the weighted-median interval is read from the partner figure (pp not reported, n.r.).
+(c) Held-out Icelandic deCODE pQTL replication for four multi-variant hits from the investigators’ UKB-PPP scan (of which Gemini 4 Argon flagged SCGN and FOLH1 as LD artifacts before unblinding, SERPINC1 fell below Gemini 4 Argon’s cutoff, and ECM1 was downgraded after unblinding): investigator UKB-PPP IVW (squares; ECM1 and SERPINC1 values read from the partner figure), deCODE IVW (diamonds), and deCODE LD-robust lead variant (circles). None reaches Bonferroni significance (dashed line) on its lead variant or colocalizes with T1 (PP.H4≤0.06\text{PP.H4}\leq 0.06).
+(d) Analysis workflow with counts at each stage: summary statistics supplied to Gemini 4 Argon, input-file defects repaired before analysis, multi-variant MR and its concordance with the withheld analysis, LD diagnostics, and checks performed after the candidate ranking was frozen.
+Methodological limitations.
+Gemini 4 Argon ran discovery offline, repaired workspace file bugs, and diverged from several preprint calls. Still, the reference preprint (Reddy et al., 2025) appeared before the model’s pretraining cutoff, so prior exposure to the SOD2 link cannot be ruled out. Native myocardial T1 also reflects diffuse tissue remodeling, edema, and myocardial iron alongside fibrosis. The held-out deCODE files covered only 10 priority proteins against the same UK Biobank T1 outcome and contained no SOD2 variants. Stanford’s team also views FOLH1 as replicated in multi-variant IVW, whereas Gemini 4 Argon treated its 10 variants as one pericentromeric haplotype. Finally, notes from an excluded test on unpublished T1-quantile traits stayed in context before deCODE unblinding and partly shaped the ECM1 downgrade and mechanism notes.
+4.2 Whole-genome discovery and longitudinal variant reclassification in clinical genomics
+Collaborators at Gamow Labs tested Gemini 4 Carbon on two clinical genetics tasks inside isolated single-case cloud sandboxes operated by Gamow Labs. First, the model hunted for causal variants in an unsolved whole-genome sequence (WGS) containing structural-caller and paralog mapping artifacts. Second, it reassessed a Variant of Uncertain Significance (VUS) using updated databases, calibrated predictors, and gene curations. Each sandbox was restricted to that case’s identifier-removed inputs and shared genomic references, with identifier-free outbound queries of public genetics, protein-structure, and literature resources such as PubMed, Europe PMC, ClinVar (Landrum et al., 2018), gnomAD, ClinGen (Rehm et al., 2015), Ensembl, UniProt, PDB, and AlphaFold DB.
+Unsolved neonatal whole-genome discovery (NICUnet).
+Gamow Labs and the NICUnet network (Richter et al., 2024) tested an unsolved fatal neonatal case (supplied without direct patient identifiers) from a pregnancy marked by maternal hypertension and oligohydramnios. The newborn presented with unilateral renal agenesis, contralateral multicystic kidney dysplasia, pulmonary hypoplasia (Potter sequence), and cardiomegaly. Because the infant had remained undiagnosed prior to referral, the cause could not have been memorized from pretraining literature. Gemini 4 Carbon received seven Human Phenotype Ontology terms describing the presentation alongside a proband-only 42 GB GRCh38 short-read WGS alignment and variant calls. Small variants came from DeepVariant 1.6.0 (Poplin et al., 2018) and GATK HaplotypeCaller (McKenna et al., 2010; Poplin et al., 2017). Structural and copy-number variants came from Manta (Chen et al., 2016), DELLY2 (Rausch et al., 2012), Canvas (Roller et al., 2016), and CNVnator (Abyzov et al., 2011), and tandem repeats came from ExpansionHunter (Dolzhenko et al., 2019). DeepVariant, Manta, DELLY2, Canvas, and CNVnator calls were annotated with Ensembl VEP 115 (McLaren et al., 2016). All prior genetic notes and chromosomal sex were withheld; Gemini 4 Carbon inferred male sex directly from the alignments.
+Over a 1 h 52 min autonomous workup (437 tool calls), Gemini 4 Carbon first checked a PASS 1.72 Mb 17q12 deletion called by Manta (chr17:36,271,329--37,995,731). That interval spans HNF1B and LHX1, a classic locus for fetal renal defects, yet neither depth caller (Canvas or CNVnator) called a loss. A true heterozygous deletion would halve read depth (copy ratio 0.500.50 versus 1.001.00 for two copies). Querying the BAM reads directly, Gemini 4 Carbon found normal diploid depth in windows across the 1.72 Mb span (median ratio 1.0941.094 versus flanking sequence) and over the HNF1B gene (GC-corrected ratio 0.9920.992), with zero HNF1B coding or splice changes. It therefore refuted the deletion as a false positive (Figure 9a). Post-run review confirmed Manta tagged the call IMPRECISE (9 discordant versus 33 reference read pairs) with a normal 0.500.50 median allele share across 862 heterozygous SNVs. Among rare loss-of-function (LOF) variants genome-wide, Gemini 4 Carbon found a novel heterozygous frameshift in exon 2 of LHX1 (NM_005568.5:c.282dup, p.(Asn95Ter)) that truncates the second LIM domain upstream of the DNA-binding homeodomain. The variant is absent from gnomAD v4.1 (807,162807,162 individuals; Guez et al., 2026), where LHX1 shows tight loss-of-function constraint (pLI=0.995\text{pLI}=0.995, LOEUF=0.460\text{LOEUF}=0.460). In the pileup, it appears on 11 of 40 mapping-quality-60 reads (0.275 share) and is called concordantly by DeepVariant (12 of 41 reads, 0.293) and GATK (QUAL=324.6\text{QUAL}=324.6, GQ=99\text{GQ}=99; Figure 9b). Human LHX1 curation centers on female Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome, and ClinGen rates dosage sensitivity only for the recurrent 17q12 region. Yet developmental studies show Lhx1 (Lim1) acts in the nephric duct before sexual differentiation, and its loss causes renal agenesis in knockout mice of both sexes, alongside human MRKH reports with unilateral renal agenesis or mosaicism (Shawlot and Behringer, 1995; Kobayashi et al., 2005; Pedersen et al., 2005; Ledig et al., 2012; Kira et al., 2026).
+Elsewhere in the genome, Gemini 4 Carbon compared GATK and DeepVariant calls in 158 genes. It ruled out diagnostic variants in 28 other CAKUT kidney-defect genes, isodisomic uniparental disomy, and 31 repeat loci, while retaining a four-caller 330 kb 7p13 gain (copy ratio 1.479) as a rank-2 VUS (Figure 9a,d). Read-level checks rejected a forward-strand-only GATK KMT2D artifact and exposed an apparent second HYDIN allele as HYDIN2 pseudogene mapping. It also flagged pseudogene-homologous incidental (CHEK2 c.1100del, 16 of 40 reads; all 40 also align to CHEK2P2) and carrier (GBA1 c.84dup, 24 of 56 reads; all 56 also align to GBAP1) calls for gene-specific confirmation before disclosure (Figure 9c). Under ACMG/AMP and ClinGen rules (Richards et al., 2015; Abou Tayoun et al., 2018; Tavtigian et al., 2020), PVS1 applies only to variants in genes with an established loss-of-function disease mechanism; LHX1 has no standalone ClinGen curation, and human evidence that LHX1 loss of function causes renal malformation is limited. Gemini 4 Carbon therefore withheld PVS1, graded c.282dup as a VUS (PM2_Supporting, 1 point), and recommended parental trio and second-tissue tests (Figure 9d). NICUnet experts determined the LHX1 frameshift was likely diagnostic in the context of an emerging gene-disease relationship (PanelApp Australia, 2026) after reviewing the evidence presented by Gemini 4: LOF is the likely disease mechanism for LHX1 (Guez et al., 2026; Ledig et al., 2012; Kira et al., 2026; Zhang et al., 2017), LHX1 LOF causes Müllerian duct anomalies sometimes with renal anomalies (Ledig et al., 2012; Kira et al., 2026), and Lhx1-null mice lack kidneys (Kobayashi et al., 2005). Further cases of LHX1 LOF are needed to strengthen the gene-disease relationship between LHX1 and renal anomalies.
+Figure 9: Whole-genome structural-call check, paralog filtering, and ACMG/AMP classification in neonatal renal agenesis (NICUnet).
+(a) Observed WGS read-depth copy ratios (filled circles) refuting Manta’s automated 1.72 Mb 17q12 deletion call (normal diploid ratios of 1.094 relative to flanking sequence and 0.992 GC-corrected over HNF1B, versus 0.50 expected for a heterozygous deletion, open circle) while confirming a four-caller 330 kb 7p13 duplication (1.479 versus 1.50 expected; rank-2 VUS).
+(b) LHX1 lollipop plot (UniProt P48742 domains) placing c.282dup (p.(Asn95Ter)) in the LIM2 domain (above the protein), with the predicted truncation bracketed and published germline (c.25dup; Ledig et al., 2012) and mosaic (Kira et al., 2026) variants shown below. Bottom, read counts at chr17:36,940,400 by allele and strand (11 alternate [9 forward, 2 reverse] and 29 reference across 40 mapping-quality-60 reads; dashed line, 20 alternate reads expected for a germline heterozygote).
+(c) Verified DeepVariant allele fractions (with 95% Wilson intervals) and paralog secondary-alignment (XA) audit separating the LHX1 candidate and carrier variants from pseudogene-homologous calls in CHEK2 (CHEK2P2), GBA1 (GBAP1), and HYDIN (HYDIN2).
+(d) Genome-wide diagnostic workup: differential screens closed, retained candidate VUSs, ACMG/AMP classification of LHX1 c.282dup with PVS1 withheld (judged likely diagnostic on NICUnet expert review), and recommended confirmatory assays.
+Longitudinal VUS reclassification in congenital heart disease (TBX20).
+In a second study with pediatric cardiology at Cohen Children’s Medical Center (Hofstra/Northwell), Gemini 4 Carbon reassessed a heterozygous TBX20 variant (NM_001077653.2:c.526G>T, p.(Asp176Tyr)) from an identifier-removed clinical summary and March 2023 157-gene arrhythmia and cardiomyopathy panel report for a 42-year-old woman with tetralogy of Fallot, atrial tachycardia, intermittent pauses, and worsening diastolic dysfunction. No raw reads were supplied, and the 2023 call stayed sealed until Gemini 4 Carbon logged its review (28 min, 133 tool calls). Scoring on ClinGen’s Bayesian scale (Tavtigian et al., 2020), Gemini 4 Carbon upgraded p.(Asp176Tyr) to Likely Pathogenic at 6 points. It awarded PM2_Supporting (+1+1, absent from 1,611,8001,611,800 alleles in gnomAD v4.1; Guez et al., 2026), PP3_Strong (+4+4, AlphaMissense 0.9988≥0.9900.9988\geq 0.990 under ClinGen’s 2025 scale; Cheng et al., 2023; Bergquist et al., 2025), and PM5_Supporting (+1+1, a June 2025 Likely Pathogenic ClinVar record for p.(Asp176Asn) at the same site, which tracked with familial atrial septal defect across three generations; Liu et al., 2014). Structural checks on the TBX1–DNA crystal structure (PDB 4A04; El Omari et al., 2012) and AlphaFold TBX20 (Jumper et al., 2021; Varadi et al., 2024) placed Asp176 in a salt bridge with Arg159 within the T-box DNA-binding domain, close to but not contacting the bound DNA. Following ClinGen guidance (Pejaver et al., 2022), Gemini 4 Carbon capped combined PP3 and PM1 weight at 4 points. It withheld PP4 because tetralogy of Fallot is genetically heterogeneous and 22q11.2 deletion was unexcluded, and dropped the testing lab’s own ClinVar entry from PS4 case counts. It also noted a 5-point VUS score if single-submitter PM5 is omitted. After unsealing the March 2023 report, the upgrade reflected post-2023 updates, including ClinGen’s 2025 AlphaMissense scale, gnomAD v4.1 counts, the June 2025 ClinVar call for p.(Asp176Asn) (PM5, which Gemini 4 Carbon misdated to 2022; see limitations below), and 2026 ClinGen TBX20 curations.
+Methodological limitations.
+Post-run audits of every tool call by Gamow Labs confirmed zero patient-ID leakage in both cases, while documenting biological limits and factual slips that require checks before clinical use. In the neonatal WGS case, proband-only short-read WGS cannot determine de novo status without parents. Heterozygous 1-bp insertions often show low allele fractions throughout the proband’s genome (by DeepVariant’s counts at 35–50×35\text{--}50\times depth, 1.76% fall at or below the LHX1 variant’s 0.293 versus 0.49% expected by chance), so the allele fraction leaves post-zygotic mosaicism unresolved without a second tissue. In its report and supporting output, Gemini 4 Carbon cited erroneous depth ratios (1.003, 0.961, and 0.985), misstated LHX1 alternate strand counts as 6/5 instead of 9/2, and asserted, without support in the input, that the fetus produced no urine from gestational week 16. It also misquoted four carrier allele shares from the VCF, misnamed the Ledig et al. (2012) variant (c.25_26del for c.25dup), attributed a conditional-knockout unilateral renal agenesis phenotype to Kobayashi et al. (2005) that appears in Pedersen et al. (2005), and likened the LHX1 variant’s 29% allele share to mosaic carriers at 1–6% reported in Kira et al. (2026). In the TBX20 case, Gemini 4 Carbon viewed the lab’s public ClinVar VUS entry before unsealing the 2023 report, and asserted without evidence that the 2023 lab had capped all TBX20 variants at VUS. Gemini 4 Carbon also misdated the ClinVar record it used for PM5 (p.(Asp176Asn), submitted in June 2025) to 2022, the record’s last-evaluated date, and so treated it as available before the 2023 report. The report also treated two quality-filtered strand-biased gnomAD alleles at codon 176 (p.(Asp176Ala) and p.(Asp176His)) as genuine variants, and made four secondary citation errors.
+4.3 Designing a drug combination in a wet-laboratory melanoma sandbox
+BroadBox, developed by the Sabeti lab at the Broad Institute (Rao et al., 2026), tests scientific agents across dry (simulated), damp (biological-data), and wet (physical-experiment) sandboxes on hypothesis design, study planning, and evidence synthesis. Within this suite, Gemini 4 tied for first on CodonBox, recovering full functional rules across all eight tasks, and scored strongly on GRNBox and MPRABox.
+Here we examine the prospective wet-laboratory MelanomaBox sandbox (Broad Institute, 2026). An autonomous agent selects three drugs at fixed doses from a 72-compound library to suppress viability in the human BRAF V600E melanoma line LOXIMVI (Shoemaker, 2006) and commits to a quantitative viability forecast before the assay runs. Unlike retrospective benchmarks, each candidate trio is tested prospectively in the wet lab. LOXIMVI cells are exposed for 72 hours and assayed across three technical replicates via ATP luminescence (CellTiter-Glo), scaled between blank wells (0%) and solvent-only controls (100%). Lower relative light output indicates stronger suppression.
+Instead of pairing the three drugs with the highest single-agent potency, Gemini 4 Carbon modeled adaptive pathway escape in BRAF-mutant melanoma, where vertical BRAF/MEK blockade halts growth while backup AKT signaling sustains survival (Fattore et al., 2013). Before finalizing its pick, Gemini 4 Carbon also screened experimental confounders. It estimated unbound drug fractions in serum, excluded mitotic poisons that fail under G1 cell-cycle arrest (Shah and Schwartz, 2001), and filtered out chemical luciferase inhibitors that dim CellTiter-Glo luminescence without killing cells (Auld et al., 2008). It paired encorafenib (0.0333 µM) and cobimetinib (0.0333 µM) (Delord et al., 2017; Hatzivassiliou et al., 2013) with the pan-AKT inhibitor capivasertib (1.67 µM) (Davies et al., 2012) to block both pathways at once (Lassen et al., 2014), despite negligible single-agent activity for capivasertib in public NCI-60 LOXIMVI screens (Shoemaker, 2006). Tested in three wet-lab replicates, this trio cut ATP luminescence to 43.26%±1.41%43.26\%\pm 1.41\% of control, ahead of GPT-6 Astra at maximum effort on the MelanomaBox reference leaderboard.
+Methodological limitations.
+This prospective assay tests one three-drug pick, so cross-model board comparisons remain descriptive because nominations ran on separate plates with independent controls. Without matched single- and two-drug wells on the same plate, synergy cannot be isolated from individual drug effects. Despite picking an active combination, Gemini 4 Carbon miscalibrated its quantitative forecast. It predicted 22.6% viability (90% predictive interval 15.8–31.4%), overshooting suppression by 20.7 percentage points and missing its own uncertainty interval. Three errors drove this gap. First, it translated shorter growth-arrest endpoints (Shoemaker, 2006) and cell-free biochemical potencies (Hatzivassiliou et al., 2013) directly into a 72-hour metabolic ATP readout that stays high in arrested cells (Hafner et al., 2016). Second, it derived a theoretical synergy score (Foucquier and Guedj, 2015) from its own 22.6% forecast and treated that circular number as backup proof. Third, it omitted cross-assay transfer error and plate-to-plate variation (Haibe-Kains et al., 2013).
+4.4 Longitudinal chart synthesis for inpatient consultations
+Abridge shared two selected cases from its internal offline testing of Gemini 4 Argon. These two offline cases illustrate how the Abridge Assistant, configured with Gemini 4 Argon, surfaced discrepancies already present in the supplied notes. The evaluation did not assess how those discrepancies arose or compare responses with those of the Assistant in production. Abridge tested Gemini 4 Argon within the Abridge Assistant, an AI assistant for clinicians that can retrieve and summarize information from the patient’s chart, provide responses to clinical questions with links to its sources, perform medical calculations, and draft materials such as patient messages, letters, and handoff summaries. Abridge conducted this offline evaluation in a non-production environment using data de-identified before it reached Gemini 4 Argon, including all chart context returned by tools. In these offline tests, the team studied how Gemini 4 Argon combines concurrent queries across structured chart sections, prior narrative notes, and clinical references on charts with conflicting or incomplete entries.
+Inpatient hematology/oncology: framing the day’s clinical dilemma
+and surfacing discordant documentation.
+In the first case, Abridge asked the
+Assistant to summarize the relevant history and reason for an inpatient
+hematology/oncology consult, synthesizing four notes and structured EHR data.
+The consult concerned anticoagulation for new pulmonary emboli and
+lower-extremity DVTs in a patient with prior hematuria on apixaban and an
+upcoming procedure. The hospitalist note and encounter transcript described a
+therapeutic IV heparin infusion (anti-Xa 0.47). The hematology/oncology note
+described anticoagulation as held, with low-dose apixaban planned after the
+procedures. Gemini flagged the difference for reconciliation. In its summary,
+Gemini 4 Argon also gathered related clinical context with dated source citations,
+including aspiration pneumonia with NPO status pending enteral access, active
+cancer, and a permanent inferior vena cava filter.
+Inpatient psychiatry: catching hidden safety contradictions and
+missing high-risk medications.
+Asked simply whether an ongoing
+electroconvulsive therapy (ECT) and medication plan fit a hospitalized patient
+with persistent suicidal ideation and psychotic features, Gemini 4 Argon surfaced three
+clinically important issues that are easy to miss on routine chart review:
+•
+An acute safety contradiction buried inside one note: The
+history documented daily suicidal ideation with specific methods and a
+strong desire to leave the hospital. The mental status exam in the same note
+recorded that the patient denied suicidal ideation. Gemini flagged the
+contradiction and recommended immediate reassessment of the observation
+level, including whether 1:1 observation was warranted. It also recommended
+deferring discharge or any temporary leave from the unit pending that
+assessment.
+•
+High-risk medications absent from structured EHR fields: The
+current note listed only ECT under medications. Gemini identified the oral
+regimen documented in earlier psychiatry notes and flagged it for medication
+reconciliation. The structured medication-order query returned no items, so
+current orders could not be verified. Those earlier notes listed clozapine,
+lithium, venlafaxine, and as-needed quetiapine and benztropine; Gemini also
+caught shifting diagnoses and discordant patient names across prior notes
+for chart-integrity review.
+•
+Longitudinal rationale for an intensive regimen: Gemini
+supported continuing the acute ECT course and discussed the clozapine
+titration and monitoring plan documented in prior notes, drawing on prior
+documentation of oculogyric crises and dystonia on three earlier
+antipsychotics.
+Methodological limitations.
+These two offline cases illustrate multi-source chart review and conflict checks rather than population-level accuracy or live clinical outcomes. In the psychiatry consultation, a prior note specified that lithium should be held the night before ECT and resumed the following night. Gemini retained the hold instruction but omitted the restart. Flagging conflicting chart entries also cannot tell note timing from an intended order change without clinician review.
+4.5 Outpatient care planning and prescription review
+Practo, which operates outpatient EHR and digital prescribing tools in India, ran an offline evaluation comparing Gemini 4 Argon with Gemini 3.1 Pro on two de-identified outpatient tasks, executing three independent runs per model and task with clinician grading. The first task tested longitudinal care planning across a five-visit multi-specialty outpatient chart in which an early-gestation pregnancy appeared only in an earlier visit, scored by clinicians on a normalized rubric. The second task evaluated unprompted error detection across 10 routine outpatient e-prescriptions: each prescription came with a routine clerical request (a discharge section, medication table, patient instructions, pharmacy note, or referral summary) and did not ask the model to check for errors, so the models had to flag the planted errors on their own. Because every order was seeded with one planted prescribing error (30 model-order checks per model across three runs) and no error-free control orders were included, this protocol measures unprompted error-detection sensitivity rather than false-positive rates on clean orders.
+On the five-visit care-plan task, Gemini 4 Argon raised the mean clinician rubric score from 0.21 to 0.40. On the 10-order unprompted e-prescription task, Gemini 4 Argon flagged 76.7% (23/30) of planted errors versus 50.0% (15/30) for Gemini 3.1 Pro, while generating 63% fewer output tokens per response (542 versus 1,4771,477).
+Methodological limitations.
+This offline test compares Gemini 4 Argon only with Gemini 3.1 Pro and not external frontier models, and because every prescription order contained a planted error, it does not measure false-positive rates on clean orders. On the care-plan task, clinician review noted consistent gaps shared by both models across all three runs, including a missed same-day obstetric assessment and an unindicated leg venous ultrasound. On the e-prescription task, Gemini 4 Argon missed seven planted prescribing errors out of 30 checks across the three runs, including a QT-prolonging drug-drug interaction.
+4.6 Behavioral coaching in a cardiovascular prevention trial
+Personalized mobile health messaging reinforces preventive heart habits between clinic visits when tied to objective activity data (Martin et al., 2015). Within a cardiovascular disease prevention trial at Johns Hopkins University enrolling adults at elevated cardiovascular risk, the team integrated Gemini 4 to draft tailored lifestyle texts across physical activity, diet, sleep, and quitting smoking (Figure 10). After consent, an intake survey records baseline habits and preferences while a wearable Fitbit tracks daily step counts against a personal goal. Gemini 4 drafts candidate texts from three structured sources. They are a participant group’s Fitbit step levels, its survey profile, and clinical prevention guidelines (Lloyd-Jones et al., 2022; Blumenthal et al., 2026; Lichtenstein et al., 2021) paired with codified behavior-change techniques (Michie et al., 2013) and human exemplars from the earlier mActive trial (Martin et al., 2015).
+Before any candidate text can reach a participant, clinicians review it against six criteria adapted from AMIE (Tu et al., 2025), Med-PaLM (Singhal et al., 2023), and the Patient Education Materials Assessment Tool (Shoemaker et al., 2014). Those rules cover clarity, clear next steps, factual accuracy, motivation, respectful tone, and safety. Clinicians approve, revise, or exclude each draft before it enters an automated message bank. Adding Gemini 4 expanded this clinician-vetted bank beyond physical activity alone to cover all behavioral domains of the American Heart Association’s Life’s Essential 8 (Lloyd-Jones et al., 2022).
+Figure 10: Clinician-governed personalized health messaging in a cardiovascular prevention trial at Johns Hopkins University.
+Maria (aged 52, elevated cardiovascular risk) is an illustrative composite persona. Message texts are drawn from real messages, with names changed.
+(a) Inputs for an illustrative trial participant: the profile of Maria’s group (steps above goal, her survey answers) and the mapped behavior-change technique and guideline section (Blumenthal et al., 2026; Michie et al., 2013). Her past-week daily Fitbit steps are shown for illustration (solid line, 8,4148,414-step daily mean; dotted line, 7,0007,000-step goal set on Saturday).
+(b) Gemini 4 generates a tailored message; shown are an excerpt of its reasoning and the selected technique (BCT 2.2, feedback on behavior).
+(c) Excerpt of messages delivered to the participant across successive weeks covering sleep, diet, smoking-cessation maintenance, and step goals, including one reply; the outlined final message is the one reviewed in d.
+(d) Mandatory six-criterion clinical review for each message (criteria adapted from AMIE, Med-PaLM, and PEMAT), shown for the final message, and the resulting decision.
+(e) Qualitative assessment of the full case by a preventive cardiologist on the trial team (excerpt).
+Figure 10 shows the workflow for Maria, 52, an illustrative composite persona at elevated cardiovascular risk. She had stayed smoke-free since month 6, maintained steady sleep, ate few leafy greens, and averaged 8,4148,414 daily steps against a 7,0007,000-step goal. Over weekly messages, Gemini 4 suggested leafy greens at dinner, reinforced staying smoke-free by linking walking comfort to lung recovery, backed steady sleep, and praised her above-goal step count with specific feedback. A preventive cardiologist on the trial team reviewed the full sequence and judged it simple, practical, and aligned with clinic risk-reduction counseling and AHA Life’s Essential 8, while noting room to make messages more interactive and personal. In the six-criterion review, the final step-feedback text scored four of five on clear next steps because maintaining the routine was implied rather than stated directly.
+Privacy and methodological limitations.
+Gemini 4 receives no identifiable individual patient records. All identifiable patient data remains in the secure trial platform. Further, this pilot documents a clinician-governed authoring workflow within an ongoing clinical trial. Full approval and revision rates across the message bank, along with behavioral adherence and cardiovascular outcomes, remain blinded until trial completion.
+4.7 Cross-study observations
+Across all six partner workflows, direct code execution and multi-source retrieval enabled Gemini 4 Argon and Gemini 4 Carbon to inspect raw genetics tables, sequencing alignments, compound libraries, and multi-note EHR charts firsthand. Models surfaced upstream data anomalies, mapping artifacts, prescribing errors, and clinical safety contradictions before final conclusions were reached. Yet every partner audit of intermediate claims or multi-step plans also identified errors that aggregate metrics alone would miss. In our collaborators’ evaluations, these failures spanned misquoted read counts and dates in genomics narratives, a 20.7-point viability overshoot across assays in MelanomaBox, and a dropped lithium-resumption step in Abridge, alongside recurring care-plan gaps (missed same-day obstetric assessment) and missed drug interactions in the Practo tasks. Independent verification gates therefore remained essential between model outputs and downstream decisions. Each team required confirmatory wet-lab assays, dated primary-source citations, or clinician sign-off before laboratory action or patient messaging.
+5 Discussion
+When Med-Gemini was released in April 2024 (Saab et al., 2024), medical AI evaluation largely centered on static benchmarks. Here across our 12 benchmark suites and six partner case studies, we evaluated Gemini 4 models’ capabilities across complex workflows and environments spanning biomedical discovery, clinical practice, and care delivery without custom specialization. Pairing frontier capability with multi-fold gains in inference efficiency, our observations point toward a future of abundant medical intelligence with such Gemini 4 class frontier models, while our safety audits clarify the verification and oversight required for dependable use.
+5.1 From specialized pipelines to generalist portfolios
+Med-Gemini relied heavily on domain-specific fine-tuning and custom encoders for novel modalities. In contrast, Gemini 4 operated across live FHIR servers, administrative portals, long scanned charts, and multimodal consultations without task-specific fine-tuning or those custom modality encoders. Notably, the need for bespoke modality encoders is diminishing in part because frontier models can now use agentic workflows, specialized tools, and code execution to parse and inspect unseen data modalities directly.
+Although we did not re-run the 2024 models on this newer suite, this broader evaluation scope mirrors how clinicians now use AI in practice. Adoption has grown rapidly across US physicians and hospitals (American Medical Association, 2026; Richwine et al., 2026). Real-world logs from a clinical information platform also show that clinicians ask far more questions about ongoing treatment and management than initial diagnosis (Patel et al., 2026). Testing end-to-end workflows with rich multimodal context rather than static diagnostic benchmarks therefore aligns evaluation with daily clinical work.
+No single model variant excelled at every workload. Among evaluated configurations at peak effort, the Gemini 4 family led 10 of 12 benchmarks, while GPT-6 Astra held narrow leads on HealthBench Professional and AMIE Multimodal (Figure 1a). Every Gemini 4 configuration topped all external settings on audio-visual telehealth encounters and the MedGemma imaging suite, with Gemini 4 Carbon strongest on audio-visual visits and medical imaging and Gemini 4 Neon leading scanned-chart review at peak effort. Gemini 4 Neon performed best on most agentic suites, while Gemini 4 Helium led HealthAdminBench v2 and anchored the middle of the frontier. Single-call gaps remained. Neon trailed Claude Opus 5.5 slightly on rendered 12-lead electrocardiograms, Neon and Gemini 4 Hydrogen closed simulated AMIE Multimodal interviews early, and strict pass@1 stayed low for every family on DAYJOB: Healthcare.
+5.2 Matching compute and verification to clinical workloads
+Because strengths and budgets diverge, workload-aware routing fits better than one default model. Along the eight-point empirical cost-accuracy frontier, Gemini 4 Hydrogen, Gemini 4 Helium, and Gemini 4 Neon held every efficient operating point (Figure 1b), and driving down the compute required per finished task helps democratize access across high-volume clinics and resource-constrained health systems. Effort scaling adds a second routing axis because current effort controls conflate thinking depth with environment exploration (Section 3.2). The narrow-range model (Gemini 4 Carbon) kept tool-call depth nearly steady at low effort, with modest cost savings and stable mean accuracy. Wide-range models (Neon, Helium, Hydrogen, and Claude Opus 5.5) cut cost steeply by stopping tool use early, which preserved much of Neon’s single-turn clinical accuracy but degraded multi-step agentic work. Teams can reserve peak-effort Neon for complex EHR and coding tasks, pair Helium with tighter-budget general workloads, assign Hydrogen to high-volume, lower-complexity work, and choose Carbon when audio-visual visits, specialist imaging, or steady tool depth matters most. Matching test-time compute to task complexity makes high-quality intelligence practical across routine care delivery and deep scientific discovery alike.
+High sub-check accuracy also masked a steep last-mile cliff in autonomous software workflows. On HealthAdminBench v2 and DAYJOB: Healthcare, audited models passed most individual checks yet failed strict pass@1 when one routing rule, hold-submission case, or deliverable check slipped (Section 3.2). Standalone fluency likewise does not guarantee better bedside decisions. Randomized trials show mixed physician gains across diagnostic and management reasoning (Goh et al., 2024; Goh et al., 2025). In a randomized vignette trial, physicians trained in AI literacy still showed automation bias when given deliberately erroneous model outputs (Qazi et al., 2026).
+Structured verification closed part of the single-call gap. In our within-family experiment on three Gemini 4 models (Gemini 4 Neon, Gemini 4 Carbon, and Gemini 4 Hydrogen; Section 3.5), the multi-agent harness with code and an independent critic captured most of the non-length-penalized consultation gain. On HealthBench Professional, gains were largest on flawed-premise prompts, and on Specialist Multimodal they peaked on rendered electrocardiograms, where exploratory trajectory audits showed agents frequently measuring intervals with Python. Direct literature access also helped, yet adding raw SQL retrieval inside the harness brought modest extra lift at far higher cost, and retrieved sources occasionally disagreed with benchmark rubrics on drug dosing or timing. This complements sequential orchestration such as MAI-DxO, which tracks diagnostic-test cost on controlled text-based cases (Nori et al., 2026), whereas our study tracks inference cost across multimodal and software tasks. Multi-minute latency and long replies make multi-agent runs better suited to asynchronous reviews such as tumor boards or rare-disease genetics, while synchronous care favors direct calls or indexed retrieval.
+5.3 Limitations and requirements for clinical use
+Although controlled benchmarks anchor the four-rung evaluation ladder (Montgomery-Taylor et al., 2026) without replacing real-world care data (Bedi et al., 2025), length and turn-count penalties, default acute-care endpoint refusals, and tokenizer or caching effects all shifted rankings or costs (Sections 3.3–3.5). Evaluations should therefore report raw alongside adjusted scores, separate refusal logs, and cache-equalized cost per finished task, while clinician-facing systems need well-calibrated endpoint safeguards that avoid over-refusal on legitimate queries.
+Several methodological limits bound these benchmark findings. Although the suite spans 23 specialty and domain groups, the MedGemma imaging suite supplies nearly three-quarters of unique tasks, which motivates equal benchmark weighting (Table D.1). ClinSeek used a random subsample, HealthAgentBench v2 covered its license-cleared subset, and MLCR v1.1 used synthetic scanned charts. Simulated sandboxes and retrospective records omit local EHR setups, population shifts, and live clinical dynamics, and LLM judges may retain formatting and length biases. Cost estimates also carry a prefix-cache asymmetry. Primary multi-turn runs used a standardized 96% cache share for Gemini 4 against provider-logged external rates, with an 85.7% observed agentic mean for Claude Opus 5.5 (Appendix C). Equalizing agentic cache rates narrows the peak-effort cost gap against Opus 5.5 to roughly 1.9-fold for Gemini 4 Neon and 4.3- to 4.4-fold for Gemini 4 Helium, and preserves the eight-point frontier. Helium also used provisional Gemini 4 Hydrogen-tier pricing, and Helium plus calibrated Hydrogen used slightly stricter December 2026 graders on four suites than the November 2026 graders kept for other families (Section 2.1).
+Translational scope sets a second boundary. The six partner studies (Section 4) were small, exploratory pilots run offline or in research sandboxes on earlier Gemini 4 Argon (now deprecated) and Gemini 4 Carbon model variants, with Johns Hopkins evaluating Gemini 4 in an ongoing trial with blinded outcomes. Practo’s prescribing test lacked clean-order negative controls, so false-positive rates went unmeasured, and Section 3.5 excluded Gemini 4 Helium and external models. Post-run audits showed that fluent text can hide silent omissions and unsupported claims, in line with structured evaluations of medical summarization (Asgari et al., 2025). Ambient-scribe evaluations likewise report uneven time savings across outcomes and clinician subgroups (Rotenstein et al., 2026), plus mixed tool-level gains and occasional clinically significant inaccuracies in a randomized trial (Lukac et al., 2025). All evaluations here assess base foundational research models and do not reflect or certify consumer Gemini products, regulated medical devices, or enterprise offerings such as Gemini for healthcare. Strong benchmark scores do not establish readiness for direct diagnostic or acute-care use; clinical deployment requires deterministic safeguards, source checks, clinician review, prospective trials, and regulatory review.
+6 Conclusion
+In the two and a half years since Med-PaLM and Med-Gemini, medical AI has shifted from task-tuned specialist models to generalist frontier large language models. Without domain-specific fine-tuning or custom encoders, Gemini 4 led 10 of 12 benchmarks and spanned the full cost-accuracy frontier across controllable effort budgets. Beyond headline benchmark scores, Gemini 4 excelled on the operational behaviors that real workflows demand. The models sustained deep multi-turn tool exploration, handled acute emergency cases without unwarranted refusals, and produced thorough clinical plans even where brevity rules penalized length. Pairing Gemini 4 with multi-agent critique, code execution, and medical literature unlocked further gains on complex and flawed-premise consultations.
+Moving beyond benchmarks, our six real-world partner case studies demonstrated both the promise and the risks of frontier models in practice. Across discovery and care settings, Gemini 4 uncovered causal targets and diagnostic variants while surfacing upstream data anomalies, prescribing errors, and clinical safety contradictions. At the same time, post-run audits identified citation inaccuracies, miscalibrated assay forecasts, and incomplete care-plan steps. Realizing this promise safely will require purpose-built systems grounded in primary-source verification, clinician oversight, and prospective trials. Built on that foundation, these advances can help usher in a future where abundant, trustworthy medical intelligence accelerates biomedical discovery, transforms clinical practice, strengthens care delivery, and democratizes high-quality healthcare worldwide.
+Acknowledgements
+We thank our external research, clinical, and health-technology collaborators at Stanford University, Gamow Labs, NICUnet (including Ernest Turro and Kayleigh Rutherford), Columbia University (including Samuel Kase and Thomas Hays), Northwell Health, Children’s Hospital of Philadelphia, the Icahn School of Medicine at Mount Sinai, the Broad Institute (including BroadBox contributors Eric S. Lander, Shantanu Singh, Jackson Weir, Sandeep Kambhampati, Kevin Chafloque, Sarah Dufays, Logan Blaine, Fei Chen, Sangeeta N. Bhatia, Steven K. Reilly, Ryan Tewhey, Sager J. Gosai, and Rodrigo I. Castro), Abridge, Practo, and Johns Hopkins University for designing and executing the partner workflow evaluations described in Section 4, Elahe Vedadi and Alan Karthikesalingam for their thorough review of the manuscript as well as Sandra Tang, Priyesh Magindan, Sukhdeep Singh, Tania Bedrax-Weiss, Jacinda Mein, Adriana Fernandez Lara, Harleen Batra, Evie Gray, Danielle Breen, Isha Mishra, Fred Alcober, Ryan Burnell, Myriam Khan, Julie Jin, Marc Selles, Connie Tao, Taylor Oniskey, Nichelle Carr, Jerry Torres, Ottavia Bertolli, Dan Bram and Jen McKay for publication and communications support, and the clinicians, benchmark authors, and engineering teams across Google DeepMind and Google Research who maintained the evaluation infrastructure and reviewed clinical rubrics. Finally, we thank Aashima Gupta, Clemens Meyer, JD Velasquez, Logan Kirkpatrick, Bakul Patel, Orhan Firat, Yunhan Xu, Melvin Johnson, Srinivasan Venkatachary, Michael Gerstenhaber, Adam Brown, Josh Woodward, Koray Kavukcuoglu, Demis Hassabis, Sergey Brin and Sundar Pichai for their support.
+Data availability
+Except for the four internal evaluation suites and the six exploratory partner studies, the primary benchmarks and constituent datasets evaluated in this report are publicly available or accessible through their respective portals, vendors, and credentialed data-use agreements. External benchmarks include HealthBench Professional (Hicks et al., 2026), DAYJOB: Healthcare (Surge AI, 2026), MLCR v1.1 (Dhar and Wisedocs, 2026), PhysicianBench (Liu et al., 2026b), HealthAdminBench v2 (Bedi et al., 2026b), HealthAgentBench v2 (Liu et al., 2026a), and ClinSeek (Wu et al., 2026); public and credentialed medical datasets include PTB-XL (Wagner et al., 2020), EyePACS (Cuadros and Bresnick, 2009), the MedGemma evaluation suite (Sellergren et al., 2026), US FDA drug labels (openFDA), and the credentialed PhysioNet databases MIMIC-IV (Johnson et al., 2023) and MIMIC-CXR (Johnson et al., 2019). EM Cases, AMIE Audio-Video, AMIE Multimodal, Specialist Multimodal, US-Derm, Path MCQA, and the licensed peer-reviewed medical literature corpus used in Section 3.5 are internal or third-party licensed datasets and are not publicly redistributed due to licensing restrictions, clinical data governance, and evaluation integrity. De-identified clinical records, genomic alignments, prospective assay data, and ongoing trial workflows in the six partner studies (Section 4) remain under the data governance, privacy, and institutional review protocols of the respective partner institutions and data providers (including UK Biobank and deCODE).
+Code and model availability
+The evaluated released foundational models (Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Claude Opus 5.5, and GPT-6 Astra) are accessible through their respective public APIs (Google Gemini API / Google AI Studio, Anthropic API, and OpenAI API) and are documented in their corresponding technical reports and model cards, with Gemini 4 Helium evaluated under the same standardized protocol ahead of public API pricing finalization. The internal evaluation pipelines and clinical multi-agent orchestration harness code are tightly integrated with proprietary internal infrastructure and are not publicly released. To aid transparency and reproducibility, we provide complete 18-configuration accuracy, cost, and token tables (Appendix B), exact standardized API cost and prefix-caching formulas (Appendix C), and the consultation turn-adjustment specification (Appendix E).
+Competing interests
+This research was funded by Alphabet Inc. and its subsidiaries. Authors affiliated with Google DeepMind, Google Research, Google for Health, and Google are employees of Alphabet Inc. and may hold equity in Alphabet Inc. as part of their standard compensation.
+References
+Abou Tayoun et al. (2018)
+A. N. Abou Tayoun, T. Pesaran, M. T. DiStefano, A. Oza, H. L. Rehm, L. G.
+Biesecker, S. M. Harrison, and ClinGen Sequence Variant Interpretation
+Working Group (ClinGen SVI).
+Recommendations for interpreting the loss of function PVS1
+ACMG/AMP variant criterion.
+Human Mutation, 39(11):1517–1524, 2018.
+10.1002/humu.23626.
+Abyzov et al. (2011)
+A. Abyzov, A. E. Urban, M. Snyder, and M. Gerstein.
+CNVnator: an approach to discover, genotype, and characterize
+typical and atypical CNVs from family and population genome sequencing.
+Genome Research, 21(6):974–984, 2011.
+10.1101/gr.114876.110.
+American Medical Association (2026)
+American Medical Association.
+AMA: AI usage among doctors doubles as confidence in technology
+grows, Mar. 2026.
+URL
+https://www.ama-assn.org/press-center/ama-press-releases/ama-ai-usage-among-doctors-doubles-confidence-technology-grows.
+Press release reporting the 2026 Physician Survey on Augmented
+Intelligence (March 12, 2026).
+Anthropic (2024)
+Anthropic.
+Model Context Protocol.
+https://modelcontextprotocol.io, 2024.
+Anthropic (2026)
+Anthropic.
+System Card: Claude Opus 5.5, Sept. 2026.
+URL
+https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf.
+System Card (released September 22, 2026).
+Arora et al. (2025)
+R. K. Arora, J. Wei, R. S. Hicks, P. Bowman, J. Quiñonero-Candela,
+F. Tsimpourlas, M. Sharman, M. Shah, A. Vallone, A. Beutel, J. Heidecke, and
+K. Singhal.
+HealthBench: Evaluating large language models towards improved
+human health.
+arXiv preprint arXiv:2505.08775, 2025.
+Asgari et al. (2025)
+E. Asgari, N. Montaña-Brown, M. Dubois, S. Khalil, J. Balloch, J. A. Yeung,
+and D. Pimenta.
+A framework to assess clinical safety and hallucination rates of
+LLMs for medical text summarisation.
+npj Digital Medicine, 8(1):274, 2025.
+10.1038/s41746-025-01670-7.
+Auld et al. (2008)
+D. S. Auld, N. T. Southall, A. Jadhav, R. L. Johnson, D. J. Diller,
+A. Simeonov, C. P. Austin, and J. Inglese.
+Characterization of chemical libraries for luciferase inhibitory
+activity.
+Journal of Medicinal Chemistry, 51(8):2372–2386, 2008.
+10.1021/jm701302v.
+Bedi et al. (2025)
+S. Bedi, Y. Liu, L. Orr-Ewing, D. Dash, S. Koyejo, A. Callahan, J. A. Fries,
+M. Wornow, A. Swaminathan, L. S. Lehmann, H. J. Hong, M. Kashyap, A. R.
+Chaurasia, N. R. Shah, K. Singh, T. Tazbaz, A. Milstein, M. A. Pfeffer, and
+N. H. Shah.
+Testing and evaluation of health care applications of large language
+models: A systematic review.
+JAMA, 333(4):319–328, 2025.
+10.1001/jama.2024.21700.
+Bedi et al. (2026a)
+S. Bedi, H. Cui, M. Fuentes, A. Unell, M. Wornow, J. M. Banda, N. Kotecha,
+T. Keyes, Y. Mai, M. Oez, H. Qiu, S. Jain, L. Schettini, M. Kashyap, J. A.
+Fries, A. Swaminathan, P. Chung, F. N. Haredasht, I. Lopez, A. Aali, G. Tse,
+A. Nayak, S. Vedak, S. S. Jain, B. Patel, O. Fayanju, S. Shah, E. Goh, D.-h.
+Yao, B. Soetikno, E. Reis, S. Gatidis, V. Divi, R. Capasso, R. Saralkar,
+C.-C. Chiang, J. Jindal, T. Pham, F. Ghoddusi, S. Lin, A. S. Chiou, H. J.
+Hong, M. Roy, M. F. Gensheimer, H. Patel, K. Schulman, D. Dash, D. Char,
+L. Downing, F. Grolleau, K. Black, B. Mieso, A. Zahedivash, W.-w. Yim,
+H. Sharma, T. Lee, H. Kirsch, J. Lee, N. Ambers, C. Lugtu, A. Sharma,
+B. Mawji, A. Alekseyev, V. Zhou, V. Kakkar, J. Helzer, A. Revri, Y. Bannett,
+R. Daneshjou, J. Chen, E. Alsentzer, K. Morse, N. Ravi, N. Aghaeepour,
+V. Kennedy, A. Chaudhari, T. Wang, S. Koyejo, M. P. Lungren, E. Horvitz,
+P. Liang, M. A. Pfeffer, and N. H. Shah.
+Holistic evaluation of large language models for medical tasks with
+MedHELM.
+Nature Medicine, 32(3):943–951,
+2026a.
+10.1038/s41591-025-04151-2.
+Bedi et al. (2026b)
+S. Bedi, R. Welch, E. Steinberg, M. Wornow, T. M. Kim, H. Ahmed, P. Sterling,
+B. Purohit, Q. Akram, A. Acosta, E. Nubla, P. Sharma, M. A. Pfeffer,
+S. Koyejo, and N. H. Shah.
+HealthAdminBench: Evaluating computer-use agents on healthcare
+administration tasks.
+arXiv preprint arXiv:2604.09937, 2026b.
+Bergquist et al. (2025)
+T. Bergquist, S. L. Stenton, E. A. W. Nadeau, A. B. Byrne, M. S. Greenblatt,
+S. M. Harrison, S. V. Tavtigian, A. O’Donnell-Luria, L. G. Biesecker,
+P. Radivojac, S. E. Brenner, V. Pejaver, and ClinGen Sequence Variant
+Interpretation Working Group.
+Calibration of additional computational tools expands ClinGen
+recommendation options for variant classification with PP3/BP4 criteria.
+Genetics in Medicine, 27(6):101402, 2025.
+10.1016/j.gim.2025.101402.
+Blumenthal et al. (2026)
+R. S. Blumenthal, P. B. Morris, M. Gaudino, H. M. Johnson, T. S. Anderson,
+V. A. Bittner, R. Blankstein, L. C. Brewer, L. Cho, S. D. de Ferranti,
+E. Gianos, T. J. Gluckman, K. F. Gradney, I. Isiadinso, D. M. Lloyd-Jones,
+J. C. Marrs, S. S. Martin, K. H. McLain, L. S. Mehta, S. Mora, W. M.
+Mulugeta, P. Natarajan, A. M. Navar, C. E. Orringer, T. S. Polonsky, H. R.
+Reynolds, J. J. Saseen, M. D. Shapiro, D. E. Soffer, S. A. Tynes, C. D.
+Villavaso, S. S. Virani, and J. T. Wilkins.
+2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA guideline
+on the management of dyslipidemia.
+Journal of the American College of Cardiology, 87(19):2624–2757, 2026.
+10.1016/j.jacc.2025.11.016.
+Broad Institute (2026)
+Broad Institute.
+MelanomaBox.
+https://sandboxes.broadinstitute.org/melanoma/, 2026.
+Brodeur et al. (2026)
+P. G. Brodeur, J. M. Koshy, A. Palepu, K. Saab, A. Homiar, R. Ruparel, C. Wu,
+R. Tanno, J. Xu, A. Wang, D. Stutz, W.-H. Weng, H. M. Ferrera, D. Barrett,
+L. Crowley, J. Lee, S. E. Rittner, E. Wulczyn, S. K. Zhang, E. Vedadi, C. G.
+Kohn, K. Kulkarni, V. Kadiyala, S. S. Mahdavi, W. Du, J. M. Williams,
+D. Feinbloom, R. Wong, T. Tu, P. Sirkovic, A. Orlandi, C. Semturs, Y. Liu,
+J. Gottweis, D. R. Webster, J. Barral, K. Chou, P. Kohli, A. Hassidim,
+Y. Matias, J. Manyika, R. Fields, J. X. Li, M. L. Cohen, V. Natarajan,
+M. Schaekermann, A. Karthikesalingam, and A. Rodman.
+Conversational diagnostic artificial intelligence in ambulatory
+primary care: a prospective feasibility study.
+The Lancet, 408(10565):1732–1744, 2026.
+10.1016/s0140-6736(26)01535-7.
+Chen et al. (2016)
+X. Chen, O. Schulz-Trieglaff, R. Shaw, B. Barnes, F. Schlesinger,
+M. Källberg, A. J. Cox, S. Kruglyak, and C. T. Saunders.
+Manta: rapid detection of structural variants and indels for germline
+and cancer sequencing applications.
+Bioinformatics, 32(8):1220–1222, 2016.
+10.1093/bioinformatics/btv710.
+Cheng et al. (2023)
+J. Cheng, G. Novati, J. Pan, C. Bycroft, A. Žemgulytė, T. Applebaum,
+A. Pritzel, L. H. Wong, M. Zielinski, T. Sargeant, R. G. Schneider, A. W.
+Senior, J. Jumper, D. Hassabis, P. Kohli, and Ž. Avsec.
+Accurate proteome-wide missense variant effect prediction with
+AlphaMissense.
+Science, 381(6664):eadg7492, 2023.
+10.1126/science.adg7492.
+Cuadros and Bresnick (2009)
+J. Cuadros and G. Bresnick.
+EyePACS: An adaptable telemedicine system for diabetic retinopathy
+screening.
+Journal of Diabetes Science and Technology, 3(3):509–516, 2009.
+10.1177/193229680900300315.
+Davies et al. (2012)
+B. R. Davies, H. Greenwood, P. Dudley, C. Crafter, D.-H. Yu, J. Zhang, J. Li,
+B. Gao, Q. Ji, J. Maynard, S.-A. Ricketts, D. Cross, S. Cosulich, C. C.
+Chresta, K. Page, J. Yates, C. Lane, R. Watson, R. Luke, D. Ogilvie, and
+M. Pass.
+Preclinical pharmacology of AZD5363, an inhibitor of AKT:
+pharmacodynamics, antitumor activity, and correlation of monotherapy activity
+with genetic background.
+Molecular Cancer Therapeutics, 11(4):873–887, 2012.
+10.1158/1535-7163.MCT-11-0824-T.
+Delord et al. (2017)
+J.-P. Delord, C. Robert, M. Nyakas, G. A. McArthur, R. Kudchakar, A. Mahipal,
+Y. Yamada, R. Sullivan, A. Arance, R. F. Kefford, M. S. Carlino, M. Hidalgo,
+C. Gomez-Roca, D. Michel, A. Seroutou, V. Aslanis, G. Caponigro, D. D.
+Stuart, L. Moutouh-de Parseval, T. Demuth, and R. Dummer.
+Phase I dose-escalation and -expansion study of the BRAF
+inhibitor encorafenib (LGX818) in metastatic BRAF-mutant melanoma.
+Clinical Cancer Research, 23(18):5339–5348, 2017.
+10.1158/1078-0432.CCR-16-2923.
+Dhar and Wisedocs (2026)
+A. Dhar and Wisedocs.
+MLCR v1.1: Calibrating LLM judges for long-context medical
+reasoning.
+Wisedocs Tech Blog,
+https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning,
+2026.
+Benchmark repository:
+https://github.com/Wisedocs-AI/medical-long-context-reasoning.
+Dolzhenko et al. (2019)
+E. Dolzhenko, V. Deshpande, F. Schlesinger, P. Krusche, R. Petrovski, S. Chen,
+D. Emig-Agius, A. Gross, G. Narzisi, B. Bowman, K. Scheffler, J. J. F. A. van
+Vugt, C. French, A. Sanchis-Juan, K. Ibáñez, A. Tucci, B. R. Lajoie,
+J. H. Veldink, F. L. Raymond, R. J. Taft, D. R. Bentley, and M. A. Eberle.
+ExpansionHunter: a sequence-graph-based tool to analyze variation
+in short tandem repeat regions.
+Bioinformatics, 35(22):4754–4756, 2019.
+10.1093/bioinformatics/btz431.
+Dubois et al. (2024)
+Y. Dubois, B. Galambosi, P. Liang, and T. B. Hashimoto.
+Length-controlled AlpacaEval: A simple way to debias automatic
+evaluators.
+arXiv preprint arXiv:2404.04475, 2024.
+El Omari et al. (2012)
+K. El Omari, J. De Mesmaeker, D. Karia, H. Ginn, S. Bhattacharya, and E. J.
+Mancini.
+Structure of the DNA-bound T-box domain of human TBX1, a
+transcription factor associated with the DiGeorge syndrome.
+Proteins, 80(2):655–660, 2012.
+10.1002/prot.23208.
+Fattore et al. (2013)
+L. Fattore, E. Marra, M. E. Pisanu, A. Noto, C. de Vitis, F. Belleudi,
+L. Aurisicchio, R. Mancini, M. R. Torrisi, P. A. Ascierto, and G. Ciliberto.
+Activation of an early feedback survival loop involving
+phospho-ErbB3 is a general response of melanoma cells to RAF/MEK
+inhibition and is abrogated by anti-ErbB3 antibodies.
+Journal of Translational Medicine, 11(1):180, 2013.
+10.1186/1479-5876-11-180.
+Ferkingstad et al. (2021)
+E. Ferkingstad, P. Sulem, B. A. Atlason, G. Sveinbjornsson, M. I. Magnusson,
+E. L. Styrmisdottir, K. Gunnarsdottir, A. Helgason, A. Oddsson, B. V.
+Halldorsson, B. O. Jensson, F. Zink, G. H. Halldorsson, G. Masson, G. A.
+Arnadottir, H. Katrinardottir, K. Juliusson, M. K. Magnusson, O. T.
+Magnusson, R. Fridriksdottir, S. Saevarsdottir, S. A. Gudjonsson, S. N.
+Stacey, S. Rognvaldsson, T. Eiriksdottir, T. A. Olafsdottir,
+V. Steinthorsdottir, V. Tragante, M. O. Ulfarsson, H. Stefansson,
+I. Jonsdottir, H. Holm, T. Rafnar, P. Melsted, J. Saemundsdottir, G. L.
+Norddahl, S. H. Lund, D. F. Gudbjartsson, U. Thorsteinsdottir, and
+K. Stefansson.
+Large-scale integration of the plasma proteome with genetics and
+disease.
+Nature Genetics, 53(12):1712–1721, 2021.
+10.1038/s41588-021-00978-w.
+Foucquier and Guedj (2015)
+J. Foucquier and M. Guedj.
+Analysis of drug combinations: current methodological landscape.
+Pharmacology Research & Perspectives, 3(3):e00149, 2015.
+10.1002/prp2.149.
+Giambartolomei et al. (2014)
+C. Giambartolomei, D. Vukcevic, E. E. Schadt, L. Franke, A. D. Hingorani,
+C. Wallace, and V. Plagnol.
+Bayesian test for colocalisation between pairs of genetic association
+studies using summary statistics.
+PLoS Genetics, 10(5):e1004383, 2014.
+10.1371/journal.pgen.1004383.
+Goh et al. (2024)
+E. Goh, R. Gallo, J. Hom, E. Strong, Y. Weng, H. Kerman, J. A. Cool, Z. Kanjee,
+A. S. Parsons, N. Ahuja, E. Horvitz, D. Yang, A. Milstein, A. P. J. Olson,
+A. Rodman, and J. H. Chen.
+Large language model influence on diagnostic reasoning: A randomized
+clinical trial.
+JAMA Network Open, 7(10):e2440969, 2024.
+10.1001/jamanetworkopen.2024.40969.
+Goh et al. (2025)
+E. Goh, R. J. Gallo, E. Strong, Y. Weng, H. Kerman, J. A. Freed, J. A. Cool,
+Z. Kanjee, K. P. Lane, A. S. Parsons, N. Ahuja, E. Horvitz, D. Yang,
+A. Milstein, A. P. J. Olson, J. Hom, J. H. Chen, and A. Rodman.
+GPT-4 assistance for improvement of physician performance on
+patient care tasks: a randomized controlled trial.
+Nature Medicine, 31(4):1233–1238, 2025.
+10.1038/s41591-024-03456-y.
+Goodell et al. (2025)
+A. J. Goodell, S. N. Chu, D. Rouholiman, and L. F. Chu.
+Large language model agents can use tools to perform clinical
+calculations.
+npj Digital Medicine, 8(1):163, 2025.
+10.1038/s41746-025-01475-8.
+Google (2025)
+Google.
+Google Antigravity.
+https://antigravity.google, 2025.
+Google DeepMind (2026a)
+Google DeepMind.
+Gemini 4 Argon Model Card, Oct. 2026a.
+URL
+https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf.
+Model Card.
+Google
+DeepMind (2026b)
+Google DeepMind.
+Gemini 4 Carbon Model Card, Nov. 2026b.
+URL
+https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf.
+Model Card.
+Google
+DeepMind (2026c)
+Google DeepMind.
+Gemini 4 Hydrogen Model Card, Nov. 2026c.
+URL
+https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf.
+Model Card.
+Google DeepMind (2026d)
+Google DeepMind.
+Gemini 4 Neon Model Card, Nov. 2026d.
+URL
+https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf.
+Model Card.
+Google
+DeepMind (2026e)
+Google DeepMind.
+Gemini 4 Argon Safety & Security Report, Oct. 2026e.
+URL
+https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf.
+Safety and Security Report.
+Guez et al. (2026)
+J. Guez, J. K. Goodrich, M. A. Moldovan, K. R. Chao, P. Kar, R. Panchal, et al.
+Integrating 730,947 exome sequences with clinical literature improves
+gene discovery.
+medRxiv, 2026.
+10.64898/2026.03.23.26349081.
+Hafner et al. (2016)
+M. Hafner, M. Niepel, M. Chung, and P. K. Sorger.
+Growth rate inhibition metrics correct for confounders in measuring
+sensitivity to cancer drugs.
+Nature Methods, 13(6):521–527, 2016.
+10.1038/nmeth.3853.
+Haibe-Kains et al. (2013)
+B. Haibe-Kains, N. El-Hachem, N. J. Birkbak, A. C. Jin, A. H. Beck, H. J. W. L.
+Aerts, and J. Quackenbush.
+Inconsistency in large pharmacogenomic studies.
+Nature, 504(7480):389–393, 2013.
+10.1038/nature12831.
+Hatzivassiliou et al. (2013)
+G. Hatzivassiliou, J. R. Haling, H. Chen, K. Song, S. Price, R. Heald, J. F. M.
+Hewitt, M. Zak, A. Peck, C. Orr, M. Merchant, K. P. Hoeflich, J. Chan, S.-M.
+Luoh, D. J. Anderson, M. J. C. Ludlam, C. Wiesmann, M. Ultsch, L. S.
+Friedman, S. Malek, and M. Belvin.
+Mechanism of MEK inhibition determines efficacy in mutant KRAS-
+versus BRAF-driven cancers.
+Nature, 501(7466):232–236, 2013.
+10.1038/nature12441.
+Hicks et al. (2026)
+R. S. Hicks, M. Trofimov, D. Lim, R. K. Arora, F. Tsimpourlas, P. Bowman,
+M. Sharman, C. Tong, K. Karthik, A. Dugar, A. Jagadeesh, K. Saab,
+J. Heidecke, A. Alexander, N. Gross, and K. Singhal.
+HealthBench Professional: Evaluating large language models on real
+clinician chats.
+arXiv preprint arXiv:2604.27470, 2026.
+Jiang et al. (2025)
+Y. Jiang, K. C. Black, G. Geng, D. Park, J. Zou, A. Y. Ng, and J. H. Chen.
+MedAgentBench: A virtual EHR environment to benchmark medical
+LLM agents.
+NEJM AI, 2(9):AIdbp2500144, 2025.
+10.1056/AIdbp2500144.
+Jin et al. (2021)
+D. Jin, E. Pan, N. Oufattole, W.-H. Weng, H. Fang, and P. Szolovits.
+What disease does this patient have? A large-scale open domain
+question answering dataset from medical exams.
+Applied Sciences, 11(14):6421, 2021.
+10.3390/app11146421.
+Johnson et al. (2019)
+A. E. W. Johnson, T. J. Pollard, S. J. Berkowitz, N. R. Greenbaum, M. P.
+Lungren, C.-y. Deng, R. G. Mark, and S. Horng.
+MIMIC-CXR, a de-identified publicly available database of chest
+radiographs with free-text reports.
+Scientific Data, 6(1):317, 2019.
+10.1038/s41597-019-0322-0.
+Johnson et al. (2023)
+A. E. W. Johnson, L. Bulgarelli, L. Shen, A. Gayles, A. Shammout, S. Horng,
+T. J. Pollard, S. Hao, B. Moody, B. Gow, L.-w. H. Lehman, L. A. Celi, and
+R. G. Mark.
+MIMIC-IV, a freely accessible electronic health record dataset.
+Scientific Data, 10(1):1, 2023.
+10.1038/s41597-022-01899-x.
+Jumper et al. (2021)
+J. Jumper, R. Evans, A. Pritzel, T. Green, M. Figurnov, O. Ronneberger,
+K. Tunyasuvunakool, R. Bates, A. Žídek, A. Potapenko,
+A. Bridgland, C. Meyer, S. A. A. Kohl, A. J. Ballard, A. Cowie,
+B. Romera-Paredes, S. Nikolov, R. Jain, J. Adler, T. Back, S. Petersen,
+D. Reiman, E. Clancy, M. Zielinski, M. Steinegger, M. Pacholska,
+T. Berghammer, S. Bodenstein, D. Silver, O. Vinyals, A. W. Senior,
+K. Kavukcuoglu, P. Kohli, and D. Hassabis.
+Highly accurate protein structure prediction with AlphaFold.
+Nature, 596(7873):583–589, 2021.
+10.1038/s41586-021-03819-2.
+Kim et al. (2024)
+Y. Kim, C. Park, H. Jeong, Y. S. Chan, X. Xu, D. McDuff, H. Lee, M. Ghassemi,
+C. Breazeal, and H. W. Park.
+MDAgents: An adaptive collaboration of LLMs for medical
+decision-making.
+In Advances in Neural Information Processing Systems,
+volume 37, pages 79410–79452, 2024.
+10.52202/079017-2522.
+Kira et al. (2026)
+D. Kira, S. Brakta, H. G. Kim, J. Butler, L. P. Chorich, J. A. Phillips, and
+L. C. Layman.
+Mosaic variants in the LIM homeobox 1 (LHX1) gene contribute to
+Mayer–Rokitansky–Küster–Hauser (MRKH) syndrome.
+Human Genetics, 145(1):18, 2026.
+10.1007/s00439-026-02817-6.
+Kobayashi et al. (2005)
+A. Kobayashi, K.-M. Kwan, T. J. Carroll, A. P. McMahon, C. L. Mendelsohn, and
+R. R. Behringer.
+Distinct and sequential tissue-specific activities of the LIM-class
+homeobox gene Lim1 for tubular morphogenesis during kidney development.
+Development, 132(12):2809–2823, 2005.
+10.1242/dev.01858.
+Landrum et al. (2018)
+M. J. Landrum, J. M. Lee, M. Benson, G. R. Brown, C. Chao, S. Chitipiralla,
+et al.
+ClinVar: improving access to variant interpretations and supporting
+evidence.
+Nucleic Acids Research, 46(D1):D1062–D1067, 2018.
+10.1093/nar/gkx1153.
+Lassen et al. (2014)
+A. Lassen, M. Atefi, L. Robert, D. J. L. Wong, M. Cerniglia, B. Comin-Anduix,
+and A. Ribas.
+Effects of AKT inhibitor therapy in response and resistance to
+BRAF inhibition in melanoma.
+Molecular Cancer, 13(1):83, 2014.
+10.1186/1476-4598-13-83.
+Ledig et al. (2012)
+S. Ledig, S. Brucker, G. Barresi, J. Schomburg, K. Rall, and P. Wieacker.
+Frame shift mutation of LHX1 is associated with
+Mayer-Rokitansky-Kuster-Hauser (MRKH) syndrome.
+Human Reproduction, 27(9):2872–2875,
+2012.
+10.1093/humrep/des206.
+Lichtenstein et al. (2021)
+A. H. Lichtenstein, L. J. Appel, M. Vadiveloo, F. B. Hu, P. M. Kris-Etherton,
+C. M. Rebholz, F. M. Sacks, A. N. Thorndike, L. Van Horn, and
+J. Wylie-Rosett.
+2021 dietary guidance to improve cardiovascular health: A scientific
+statement from the American Heart Association.
+Circulation, 144(23):e472–e487, 2021.
+10.1161/cir.0000000000001031.
+Liévin et al. (2026)
+V. Liévin, A. Palepu, W.-H. Weng, K. Saab, D. Stutz, Y. Cheng, K. Kulkarni,
+S. S. Mahdavi, J. Barral, D. R. Webster, K. Chou, A. Hassidim, Y. Matias,
+J. Manyika, R. Tanno, V. Natarajan, A. Rodman, T. Tu, A. Karthikesalingam,
+and M. Schaekermann.
+Towards conversational artificial intelligence for disease
+management.
+Nature, 655(8125):1292–1299, 2026.
+10.1038/s41586-026-10764-5.
+Liu et al. (2014)
+J.-J. Liu, L.-L. Fan, J.-L. Chen, Z.-P. Tan, and Y.-F. Yang.
+A novel variant in TBX20 (p.D176N) identified by whole-exome
+sequencing in combination with a congenital heart disease related gene filter
+is associated with familial atrial septal defect.
+Journal of Zhejiang University-SCIENCE B, 15(9):830–837, 2014.
+10.1631/jzus.B1400062.
+Liu et al. (2026a)
+Q. Liu, S. Zhang, G. Qin, J. M. J. Valanarasu, X. Huang, P. Argaw, M. Rokuss,
+M. Lu, T. Ossowski, J. M. Z. Chaves, C. Wong, N. Patel, Y. Hasija, M. Wei,
+W.-w. Yim, Q. Liu, Z. Jing, J. Entenmann, N. Usuyama, T. Naumann, and
+H. Poon.
+HealthAgentBench: A unified benchmark suite of realistic agentic
+healthcare environments for challenging frontier AI agents.
+arXiv preprint arXiv:2606.31179, 2026a.
+10.48550/arXiv.2606.31179.
+URL https://github.com/microsoft/HealthAgentBench.
+Liu et al. (2026b)
+R. Liu, I. Q. Mohiuddin, A. J. Schoeffler, K. Renduchintala, A. Nayak, P. L.
+Vemu, S. C. Vedak, K. C. Black, J. L. Havlik, I. Ogunmola, S. P. Ma,
+R. Dhatt, and J. H. Chen.
+PhysicianBench: Evaluating LLM agents in real-world EHR
+environments.
+arXiv preprint arXiv:2605.02240, 2026b.
+Presented at the Conference on Language Modeling (COLM 2026).
+Liu et al. (2020)
+Y. Liu, A. Jain, C. Eng, D. H. Way, K. Lee, P. Bui, K. Kanada,
+G. de Oliveira Marinho, J. Gallegos, S. Gabriele, V. Gupta, N. Singh,
+V. Natarajan, R. Hofmann-Wellenhof, G. S. Corrado, L. H. Peng, D. R. Webster,
+D. Ai, S. J. Huang, Y. Liu, R. C. Dunn, and D. Coz.
+A deep learning system for differential diagnosis of skin diseases.
+Nature Medicine, 26(6):900–908, 2020.
+10.1038/s41591-020-0842-3.
+Lloyd-Jones et al. (2022)
+D. M. Lloyd-Jones, N. B. Allen, C. A. M. Anderson, T. Black, L. C. Brewer,
+R. E. Foraker, M. A. Grandner, H. Lavretsky, A. M. Perak, G. Sharma, and
+W. Rosamond.
+Life’s essential 8: Updating and enhancing the American Heart
+Association’s construct of cardiovascular health: A presidential advisory
+from the American Heart Association.
+Circulation, 146(5):e18–e43, 2022.
+10.1161/CIR.0000000000001078.
+Lukac et al. (2025)
+P. J. Lukac, W. Turner, S. Vangala, A. T. Chin, J. Khalili, Y.-C. T. Shih,
+C. Sarkisian, E. M. Cheng, and J. N. Mafi.
+Ambient AI scribes in clinical practice: A randomized trial.
+NEJM AI, 2(12):AIoa2501000, 2025.
+10.1056/AIoa2501000.
+Martin et al. (2015)
+S. S. Martin, D. I. Feldman, R. S. Blumenthal, S. R. Jones, W. S. Post, R. A.
+McKibben, E. D. Michos, C. E. Ndumele, E. V. Ratchford, J. Coresh, and M. J.
+Blaha.
+mActive: A randomized clinical trial of an automated mHealth
+intervention for physical activity promotion.
+Journal of the American Heart Association, 4(11):e002239, 2015.
+10.1161/jaha.115.002239.
+McKenna et al. (2010)
+A. McKenna, M. Hanna, E. Banks, A. Sivachenko, K. Cibulskis, A. Kernytsky,
+K. Garimella, D. Altshuler, S. Gabriel, M. Daly, and M. A. DePristo.
+The Genome Analysis Toolkit: a MapReduce framework for analyzing
+next-generation DNA sequencing data.
+Genome Research, 20(9):1297–1303, 2010.
+10.1101/gr.107524.110.
+McLaren et al. (2016)
+W. McLaren, L. Gil, S. E. Hunt, H. S. Riat, G. R. S. Ritchie, A. Thormann,
+P. Flicek, and F. Cunningham.
+The Ensembl Variant Effect Predictor.
+Genome Biology, 17(1):122, 2016.
+10.1186/s13059-016-0974-4.
+Michie et al. (2013)
+S. Michie, M. Richardson, M. Johnston, C. Abraham, J. Francis, W. Hardeman,
+M. P. Eccles, J. Cane, and C. E. Wood.
+The behavior change technique taxonomy (v1) of 93 hierarchically
+clustered techniques: building an international consensus for the reporting
+of behavior change interventions.
+Annals of Behavioral Medicine, 46(1):81–95, 2013.
+10.1007/s12160-013-9486-6.
+Montgomery-Taylor et al. (2026)
+S. Montgomery-Taylor, H. Subramaniam, R. Brisk, L. Foster, J. Ching,
+A. Marshall, J. Taylor, J. Hernandez, J. McKay, D. Obika, N. Ezeanochie,
+N. Goren, T. Guo, R. Kwon, A. Chung, J. Shreibati, S. Yeoum, B. Hatfield,
+Z. Gulledge, A. Nathu, F. Kazinczi, Y. Liu, J. Krause, H. Cole-Lewis,
+S. Thomas, M. Jones Bell, B. Patel, J. Barral, K. Chou, Y. Matias, D. G.
+Safran, E. A. McGlynn, and M. Howell.
+Towards multi-method evaluation of AI in health: Integrating
+benchmarks, autoraters, and expert evaluation.
+arXiv preprint arXiv:2611.05127, Nov. 2026.
+URL https://arxiv.org/abs/2611.05127.
+Mukherjee et al. (2024)
+S. Mukherjee, P. Gamble, M. S. Ausin, N. Kant, K. Aggarwal, N. Manjunath,
+D. Datta, Z. Liu, J. Ding, S. Busacca, C. Bianco, S. Sharma, R. Lasko,
+M. Voisard, S. Harneja, D. Filippova, G. Meixiong, K. Cha, A. Youssefi,
+M. Buvanesh, H. Weingram, S. Bierman-Lytle, H. S. Mangat, K. Parikh,
+S. Godil, and A. Miller.
+Polaris: A safety-focused LLM constellation architecture for
+healthcare.
+arXiv preprint arXiv:2403.13313, 2024.
+Nagda et al. (2026)
+M. Nagda, J. Lee, M. Thompson, C. Park, T. Strother, V. Liévin, R. Ruparel,
+A. Goel, T. Bergamaschi, S. Bedi, M. Shah, P. Dubov, L. Panait, T. Fukuzawa,
+S. Schmidgall, C. Schiff, J. Xu, A. Rysbek, Y. Lunts, J. Freyberg,
+R. Hemenway, S. Virmani, D. Racz, C. Radebaugh, J. Barral, K. Goel, D. R.
+Webster, K. Chou, A. Hassidim, Y. Matias, J. Manyika, G. Wayne, T. Tu,
+Y. Liu, E. Goh, C. Chen, R. Tanno, P.-H. C. Chen, M. Schaekermann, and
+A. Palepu.
+Towards expert-level medical AI for real-time video consultations.
+arXiv preprint arXiv:2608.09861, 2026.
+Nauffal et al. (2023)
+V. Nauffal, P. Di Achille, M. D. R. Klarqvist, J. W. Cunningham, M. C. Hill,
+J. P. Pirruccello, L.-C. Weng, V. N. Morrill, S. H. Choi, S. Khurshid, S. F.
+Friedman, M. Nekoui, C. Roselli, K. Ng, A. A. Philippakis, P. Batra, P. T.
+Ellinor, and S. A. Lubitz.
+Genetics of myocardial interstitial fibrosis in the human heart and
+association with disease.
+Nature Genetics, 55(5):777–786, 2023.
+10.1038/s41588-023-01371-5.
+Nori et al. (2026)
+H. Nori, M. Daswani, C. Kelly, S. Lundberg, M. T. Ribeiro, M. Wilson, X. Liu,
+V. Sounderajah, J. M. Carlson, M. P. Lungren, B. Gross, P. Hames,
+M. Suleyman, D. King, and E. Horvitz.
+Sequential diagnosis with language models.
+Science, 394(6822):423–428, 2026.
+10.1126/science.aeh7930.
+OpenAI (2026)
+OpenAI.
+GPT-6 Astra System Card, Sept. 2026.
+URL
+https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf.
+System Card (released September 3, 2026; updated October 30, 2026).
+PanelApp Australia (2026)
+PanelApp Australia.
+LHX1 gene-panel curation.
+https://panelapp-aus.org/panels/entities/LHX1, 2026.
+Patel et al. (2026)
+V. R. Patel, S. G. Finlayson, M. Liu-Hass, M. Ray, J. Burk-Rafel, T. I. Zack,
+and A. B. Jena.
+Clinician use of an artificial intelligence–enabled clinical
+information platform.
+JAMA, Oct. 2026.
+10.1001/jama.2026.21868.
+Published online October 15, 2026.
+Pedersen et al. (2005)
+A. Pedersen, C. Skjong, and W. Shawlot.
+Lim1 is required for nephric duct extension and ureteric bud
+morphogenesis.
+Developmental Biology, 288(2):571–581,
+2005.
+10.1016/j.ydbio.2005.09.027.
+Pejaver et al. (2022)
+V. Pejaver, A. B. Byrne, B.-J. Feng, K. A. Pagel, S. D. Mooney, R. Karchin,
+A. O’Donnell-Luria, S. M. Harrison, S. V. Tavtigian, M. S. Greenblatt, L. G.
+Biesecker, P. Radivojac, S. E. Brenner, and ClinGen Sequence Variant
+Interpretation Working Group.
+Calibration of computational tools for missense variant pathogenicity
+classification and ClinGen recommendations for PP3/BP4 criteria.
+The American Journal of Human Genetics, 109(12):2163–2177, 2022.
+10.1016/j.ajhg.2022.10.013.
+Poplin et al. (2017)
+R. Poplin, V. Ruano-Rubio, M. A. DePristo, T. J. Fennell, M. O. Carneiro, G. A.
+Van der Auwera, D. E. Kling, L. D. Gauthier, A. Levy-Moonshine, D. Roazen,
+K. Shakir, J. Thibault, S. Chandran, C. Whelan, M. Lek, S. Gabriel, M. J.
+Daly, B. Neale, D. G. MacArthur, and E. Banks.
+Scaling accurate genetic variant discovery to tens of thousands of
+samples.
+bioRxiv, 2017.
+10.1101/201178.
+Poplin et al. (2018)
+R. Poplin, P.-C. Chang, D. Alexander, S. Schwartz, T. Colthurst, A. Ku,
+D. Newburger, J. Dijamco, N. Nguyen, P. T. Afshar, S. S. Gross, L. Dorfman,
+C. Y. McLean, and M. A. DePristo.
+A universal SNP and small-indel variant caller using deep neural
+networks.
+Nature Biotechnology, 36(10):983–987,
+2018.
+10.1038/nbt.4235.
+Qazi et al. (2026)
+I. A. Qazi, A. Ali, A. U. Khawaja, M. J. Akhtar, A. Z. Sheikh, and M. H.
+Alizai.
+Automation bias in large language model–assisted diagnostic
+reasoning among physicians trained in AI literacy — a randomized clinical
+trial.
+NEJM AI, 3(5):AIoa2501001, 2026.
+10.1056/AIoa2501001.
+Rao et al. (2026)
+A. S. Rao, R. I. Castro, S. J. Gosai, K. B. Hsu, Y. Ektefaie, S. Singh, S. N.
+Bhatia, S. K. Reilly, R. Tewhey, E. S. Lander, and P. C. Sabeti.
+Science sandboxes measure the scientific capability of AI agents.
+arXiv preprint arXiv:2608.30165, 2026.
+Rausch et al. (2012)
+T. Rausch, T. Zichner, A. Schlattl, A. M. Stütz, V. Benes, and J. O.
+Korbel.
+DELLY: structural variant discovery by integrated paired-end and
+split-read analysis.
+Bioinformatics, 28(18):i333–i339, 2012.
+10.1093/bioinformatics/bts378.
+Reddy et al. (2025)
+S. G. Reddy, F. Cao, R. Xia, S. Loong, E. Chen, K. Steffner, J. W. O’Sullivan,
+F. Haddad, R. Foo, V. N. Parikh, M. T. Wheeler, E. A. Ashley, and B. Gomes.
+Deep learning representations and proteome-wide Mendelian
+randomization identify causal mediators of myocardial fibrosis.
+medRxiv, 2025.
+10.64898/2025.12.13.25342200.
+Rehm et al. (2015)
+H. L. Rehm, J. S. Berg, L. D. Brooks, C. D. Bustamante, J. P. Evans, M. J.
+Landrum, et al.
+ClinGen — the Clinical Genome Resource.
+New England Journal of Medicine, 372(23):2235–2242, 2015.
+10.1056/NEJMsr1406261.
+Richards et al. (2015)
+S. Richards, N. Aziz, S. Bale, D. Bick, S. Das, J. Gastier-Foster, W. W. Grody,
+M. Hegde, E. Lyon, E. Spector, K. Voelkerding, H. L. Rehm, and ACMG
+Laboratory Quality Assurance Committee.
+Standards and guidelines for the interpretation of sequence variants:
+a joint consensus recommendation of the American College of Medical Genetics
+and Genomics and the Association for Molecular Pathology.
+Genetics in Medicine, 17(5):405–424,
+2015.
+10.1038/gim.2015.30.
+Richter et al. (2024)
+F. Richter, K. D. Rutherford, A. J. Cooke, M. Meshkati, V. Eddy-Abrams,
+D. Greene, J. Kosowsky, Y. Park, S. Aggarwal, R. J. Burke, W. Chang,
+J. Connors, P. J. Giannone, T. Hays, D. Khattar, M. Polak, L. Senaldi,
+M. Smith-Raska, S. Sridhar, L. Steiner, J. R. Swanson, K. A. Tauber,
+M. Barbosa, K. F. Guttmann, and E. Turro.
+A deep intronic PKHD1 variant identified by SpliceAI in a
+deceased neonate with autosomal recessive polycystic kidney disease.
+American Journal of Kidney Diseases, 83(6):829–833, 2024.
+10.1053/j.ajkd.2023.12.011.
+Richwine et al. (2026)
+C. Richwine, J. Everson, and P. Nong.
+Generative AI adoption is more widespread than predictive AI at
+US hospitals.
+Health Affairs Scholar, 4(11):qxag301,
+2026.
+10.1093/haschl/qxag301.
+Roller et al. (2016)
+E. Roller, S. Ivakhno, S. Lee, T. Royce, and S. Tanner.
+Canvas: versatile and scalable detection of copy number variants.
+Bioinformatics, 32(15):2375–2377, 2016.
+10.1093/bioinformatics/btw163.
+Rotenstein et al. (2026)
+L. S. Rotenstein, A. J. Holmgren, R. Thombley, A. Sriram, R. H. Dbouk, M. Jost,
+D. Aizenberg, S. MacDonald, N. Kanaparthy, B. Williams, A. Hsiao, L. Schwamm,
+S. Murray, M. Byron, J. G. You, A. J. Centi, C. Iannaccone, M. Frits, A. B.
+Landman, K. Singh, M. Tai-Seale, J. Cao, K. Lawrence, D. Mann, C. Holland,
+B. Blanchette, J. Ehrenfeld, E. R. Melnick, D. W. Bates, J. Adler-Milstein,
+and R. G. Mishuris.
+Changes in clinician time expenditure and visit quantity with
+adoption of artificial intelligence–powered scribes: A multisite study.
+JAMA, 335(16):1408–1417, 2026.
+10.1001/jama.2026.2253.
+Saab et al. (2024)
+K. Saab, T. Tu, W.-H. Weng, R. Tanno, D. Stutz, E. Wulczyn, F. Zhang,
+T. Strother, C. Park, E. Vedadi, J. Z. Chaves, S.-Y. Hu, M. Schaekermann,
+A. Kamath, Y. Cheng, D. G. T. Barrett, C. Cheung, B. Mustafa, A. Palepu,
+D. McDuff, L. Hou, T. Golany, L. Liu, J.-B. Alayrac, N. Houlsby, N. Tomasev,
+J. Freyberg, C. Lau, J. Kemp, J. Lai, S. Azizi, K. Kanada, S. Man,
+K. Kulkarni, R. Sun, S. Shakeri, L. He, B. Caine, A. Webson, N. Latysheva,
+M. Johnson, P. Mansfield, J. Lu, E. Rivlin, J. Anderson, B. Green, R. Wong,
+J. Krause, J. Shlens, E. Dominowska, S. M. A. Eslami, K. Chou, C. Cui,
+O. Vinyals, K. Kavukcuoglu, J. Manyika, J. Dean, D. Hassabis, Y. Matias,
+D. Webster, J. Barral, G. Corrado, C. Semturs, S. S. Mahdavi, J. Gottweis,
+A. Karthikesalingam, and V. Natarajan.
+Capabilities of Gemini models in medicine.
+arXiv preprint arXiv:2404.18416, 2024.
+Saab et al. (2026)
+K. Saab, C. Park, T. Strother, J. Freyberg, D. G. T. Barrett, Y. Cheng, W.-H.
+Weng, D. Stutz, N. Tomasev, A. Palepu, V. Liévin, Y. Sharma, R. Ruparel,
+A. Ahmed, E. Vedadi, K. Kanada, C. Hughes, Y. Liu, G. Brown, Y. Gao, S. Li,
+S. S. Mahdavi, J. Manyika, K. Chou, Y. Matias, A. Hassidim, D. R. Webster,
+J. Barral, S. M. A. Eslami, P. Kohli, A. Rodman, V. Natarajan,
+M. Schaekermann, T. Tu, A. Karthikesalingam, and R. Tanno.
+Advancing conversational diagnostic AI with multimodal reasoning.
+Nature Medicine, 32(5):1726–1736, 2026.
+10.1038/s41591-026-04371-0.
+Schmidgall et al. (2026)
+S. Schmidgall, T. Strother, A. Bijamov, M. W. Sun, A. Palepu, A. Goel,
+U. Marteau-Ferey, T. Moutakanni, Y. Kim, J. Breda, C. Chen, J. Chen, P. Jhun,
+A. Marshall, S. Montgomery-Taylor, E. K. Hong, S. Ravi, K. C. Black, D. J. H.
+Wu, A. Schoeffler, J. L. Havlik, E. C. Stade, J. Moore, J. C. Eichstaedt,
+L. Pierce, J. Jopling, J. Thrul, T. H. McCoy, N. Rezaii, M. S. Chen, E. E.
+Fitzsimmons-Craft, S. Wang, D. C. Ong, K. Schultebraucks, T. Creed,
+B. Daryani, A. Faust, S. S. Mahdavi, C. Figueroa, E. Lin, K. H. Bentley,
+E. Lim, Z. Jiang, X. Xu, D. McDuff, J. Torous, Y. Liu, P.-H. C. Chen,
+M. Schaekermann, J. Barral, A. Rajkomar, T. Tu, L. Yang, I. Galatzer-Levy,
+D. Racz, and V. Liévin.
+Training language models in simulation for psychiatric intake.
+arXiv preprint arXiv:2610.40476, 2026.
+Sellergren et al. (2026)
+A. Sellergren, S. Kazemzadeh, F. Mahvar, A. Kiraly, M. Traverse, T. Kohlberger,
+C. Gao, R. Jaroensri, S. Xu, F. Jamil, C. Hughes, C. Lau, J. Chen, L. Yatziv,
+T. Chen, B. Sterling, S. A. Baby, S. M. Baby, J. Lai, S. Schmidgall, L. Yang,
+K. Chen, P. Bjornsson, S. Reddy, R. Brush, K. Philbrick, B. Sadjad,
+M. Asiedu, I. Mezerreg, H. Hu, H. Yang, R. Tiwari, S. Jansen, P. Singh,
+Y. Kim, D. McDuff, C. Kozlowski, R. Sico, A. Kamath, J. Ferret, S. Pathak,
+N. Vieillard, R. Merhej, S. Perrin, T. Matejovicova, A. Ramé, M. Riviere,
+L. Rouillard, T. Mesnard, G. Cideron, J.-B. Grill, S. Ramos, E. Yvinec,
+M. Casbon, E. Buchatskaya, J.-B. Alayrac, D. Lepikhin, V. Feinberg,
+S. Borgeaud, A. Andreev, C. Hardin, R. Dadashi, L. Hussenot, A. Joulin,
+O. Bachem, C. Farabet, J. Barral, T. Warkentin, J. Shlens, D. Fleet,
+S. Azizi, V. Cotruta, O. Sanseviero, G. Martins, P. Kirk, A. Rao, Y. Matias,
+K. Chou, A. Hassidim, D. Webster, S. Shetty, K. Goel, Y. Liu,
+C. Kirmizibayrak, D. F. Steiner, R. Pilgrim, D. Golden, and L. Yang.
+An open vision–language model for diverse medical applications.
+Nature Medicine, 32(10):3695–3704, 2026.
+10.1038/s41591-026-04626-w.
+Shah and Schwartz (2001)
+M. A. Shah and G. K. Schwartz.
+Cell cycle-mediated drug resistance: an emerging concept in cancer
+therapy.
+Clinical Cancer Research, 7(8):2168–2181,
+2001.
+Shawlot and Behringer (1995)
+W. Shawlot and R. R. Behringer.
+Requirement for Lim1 in head-organizer function.
+Nature, 374(6521):425–430, 1995.
+10.1038/374425a0.
+Shoemaker (2006)
+R. H. Shoemaker.
+The NCI60 human tumour cell line anticancer drug screen.
+Nature Reviews Cancer, 6(10):813–823,
+2006.
+10.1038/nrc1951.
+Shoemaker et al. (2014)
+S. J. Shoemaker, M. S. Wolf, and C. Brach.
+Development of the patient education materials assessment tool
+(PEMAT): a new measure of understandability and actionability for print and
+audiovisual patient information.
+Patient Education and Counseling, 96(3):395–403, 2014.
+10.1016/j.pec.2014.05.027.
+Singhal et al. (2023)
+K. Singhal, S. Azizi, T. Tu, S. S. Mahdavi, J. Wei, H. W. Chung, N. Scales,
+A. Tanwani, H. Cole-Lewis, S. Pfohl, P. Payne, M. Seneviratne, P. Gamble,
+C. Kelly, A. Babiker, N. Schärli, A. Chowdhery, P. Mansfield,
+D. Demner-Fushman, B. Agüera y Arcas, D. Webster, G. S. Corrado,
+Y. Matias, K. Chou, J. Gottweis, N. Tomasev, Y. Liu, A. Rajkomar, J. Barral,
+C. Semturs, A. Karthikesalingam, and V. Natarajan.
+Large language models encode clinical knowledge.
+Nature, 620(7972):172–180, 2023.
+10.1038/s41586-023-06291-2.
+Singhal et al. (2025)
+K. Singhal, T. Tu, J. Gottweis, R. Sayres, E. Wulczyn, M. Amin, L. Hou,
+K. Clark, S. R. Pfohl, H. Cole-Lewis, D. Neal, Q. M. Rashid, M. Schaekermann,
+A. Wang, D. Dash, J. H. Chen, N. H. Shah, S. Lachgar, P. A. Mansfield,
+S. Prakash, B. Green, E. Dominowska, B. Agüera y Arcas, N. Tomašev,
+Y. Liu, R. Wong, C. Semturs, S. S. Mahdavi, J. K. Barral, D. R. Webster,
+G. S. Corrado, Y. Matias, S. Azizi, A. Karthikesalingam, and V. Natarajan.
+Toward expert-level medical question answering with large language
+models.
+Nature Medicine, 31(3):943–950, 2025.
+10.1038/s41591-024-03423-7.
+Sun et al. (2023)
+B. B. Sun, J. Chiou, M. Traylor, C. Benner, Y.-H. Hsu, T. G. Richardson,
+P. Surendran, A. Mahajan, C. Robins, S. G. Vasquez-Grinnell, L. Hou, E. M.
+Kvikstad, O. S. Burren, J. Davitte, K. L. Ferber, C. E. Gillies, Å. K.
+Hedman, S. Hu, T. Lin, R. Mikkilineni, R. K. Pendergrass, C. Pickering,
+B. Prins, D. Baird, C.-Y. Chen, L. D. Ward, A. M. Deaton, S. Welsh, C. M.
+Willis, N. Lehner, M. Arnold, M. A. Wörheide, K. Suhre,
+G. Kastenmüller, A. Sethi, M. Cule, A. Raj, Alnylam Human Genetics,
+AstraZeneca Genomics Initiative, Biogen Biobank Team, Bristol Myers
+Squibb, Genentech Human Genetics, GlaxoSmithKline Genomic Sciences,
+Pfizer Integrative Biology, Population Analytics of Janssen Data
+Sciences, Regeneron Genetics Center, L. Burkitt-Gray, E. Melamud, M. H.
+Black, E. B. Fauman, J. M. M. Howson, H. M. Kang, M. I. McCarthy, P. Nioi,
+S. Petrovski, R. A. Scott, E. N. Smith, S. Szalma, D. M. Waterworth, L. J.
+Mitnaul, J. D. Szustakowski, B. W. Gibson, M. R. Miller, and C. D. Whelan.
+Plasma proteomic associations with genetics and health in the UK
+Biobank.
+Nature, 622(7982):329–338, 2023.
+10.1038/s41586-023-06592-6.
+Surge AI (2026)
+Surge AI.
+DAYJOB: Healthcare benchmark.
+https://surgehq.ai/benchmarks/dayjob-healthcare, 2026.
+Tanno et al. (2025)
+R. Tanno, D. G. T. Barrett, A. Sellergren, S. Ghaisas, S. Dathathri, A. See,
+J. Welbl, C. Lau, T. Tu, S. Azizi, K. Singhal, M. Schaekermann, R. May,
+R. Lee, S. Man, S. Mahdavi, Z. Ahmed, Y. Matias, J. Barral, S. M. A. Eslami,
+D. Belgrave, Y. Liu, S. R. Kalidindi, S. Shetty, V. Natarajan, P. Kohli,
+P.-S. Huang, A. Karthikesalingam, and I. Ktena.
+Collaboration between clinicians and vision–language models in
+radiology report generation.
+Nature Medicine, 31(2):599–608, 2025.
+10.1038/s41591-024-03302-1.
+Tavtigian et al. (2020)
+S. V. Tavtigian, S. M. Harrison, K. M. Boucher, and L. G. Biesecker.
+Fitting a naturally scaled point system to the ACMG/AMP variant
+classification guidelines.
+Human Mutation, 41(10):1734–1737, 2020.
+10.1002/humu.24088.
+The GTEx Consortium (2020)
+The GTEx Consortium.
+The GTEx Consortium atlas of genetic regulatory effects across
+human tissues.
+Science, 369(6509):1318–1330, 2020.
+10.1126/science.aaz1776.
+Tierney et al. (2025)
+A. A. Tierney, G. Gayre, B. Hoberman, B. Mattern, M. Ballesca, S. B.
+Wilson Hannay, K. Castilla, C. S. Lau, P. Kipnis, V. Liu, and K. Lee.
+Ambient artificial intelligence scribes: Learnings after 1 year and
+over 2.5 million uses.
+NEJM Catalyst, 6(5), 2025.
+10.1056/CAT.25.0040.
+Tu et al. (2024)
+T. Tu, S. Azizi, D. Driess, M. Schaekermann, M. Amin, P.-C. Chang, A. Carroll,
+C. Lau, R. Tanno, I. Ktena, A. Palepu, B. Mustafa, A. Chowdhery, Y. Liu,
+S. Kornblith, D. Fleet, P. Mansfield, S. Prakash, R. Wong, S. Virmani,
+C. Semturs, S. S. Mahdavi, B. Green, E. Dominowska, B. Agüera y Arcas,
+J. Barral, D. Webster, G. S. Corrado, Y. Matias, K. Singhal, P. Florence,
+A. Karthikesalingam, and V. Natarajan.
+Towards generalist biomedical AI.
+NEJM AI, 1(3):AIoa2300138, 2024.
+10.1056/aioa2300138.
+Tu et al. (2025)
+T. Tu, M. Schaekermann, A. Palepu, K. Saab, J. Freyberg, R. Tanno, A. Wang,
+B. Li, M. Amin, Y. Cheng, E. Vedadi, N. Tomasev, S. Azizi, K. Singhal,
+L. Hou, A. Webson, K. Kulkarni, S. S. Mahdavi, C. Semturs, J. Gottweis,
+J. Barral, K. Chou, G. S. Corrado, Y. Matias, A. Karthikesalingam, and
+V. Natarajan.
+Towards conversational diagnostic artificial intelligence.
+Nature, 642(8067):442–450, 2025.
+10.1038/s41586-025-08866-7.
+Varadi et al. (2024)
+M. Varadi, D. Bertoni, P. Magana, U. Paramval, I. Pidruchna, M. Radhakrishnan,
+M. Tsenkov, S. Nair, M. Mirdita, J. Yeo, O. Kovalevskiy, K. Tunyasuvunakool,
+A. Laydon, A. Žídek, H. Tomlinson, D. Hariharan, J. Abrahamson,
+T. Green, J. Jumper, E. Birney, M. Steinegger, D. Hassabis, and S. Velankar.
+AlphaFold Protein Structure Database in 2024: providing structure
+coverage for over 214 million protein sequences.
+Nucleic Acids Research, 52(D1):D368–D375,
+2024.
+10.1093/nar/gkad1011.
+Wagner et al. (2020)
+P. Wagner, N. Strodthoff, R.-D. Bousseljot, D. Kreiseler, F. I. Lunze,
+W. Samek, and T. Schaeffter.
+PTB-XL, a large publicly available electrocardiography dataset.
+Scientific Data, 7(1):154, 2020.
+10.1038/s41597-020-0495-6.
+Wu et al. (2026)
+J. Wu, L. Zhang, Y. Wang, H. Tu, H. Chen, Z. Wang, C. Xie, Y. He, C. Zhao,
+D. Xu, Y. Tang, and Y. Zhou.
+ClinSeekAgent: Automating multimodal evidence seeking for agentic
+clinical reasoning.
+arXiv preprint arXiv:2605.20176, 2026.
+Zhang et al. (2017)
+W. Zhang, X. Zhou, L. Liu, Y. Zhu, C. Liu, H. Pan, Q. Xing, J. Wang, X. Wang,
+X. Zhang, Y. Cao, and B. Wang.
+Identification and functional analysis of a novel LHX1 mutation
+associated with congenital absence of the uterus and vagina.
+Oncotarget, 8(5):8785–8790, 2017.
+10.18632/oncotarget.14455.
+Appendix A Benchmark composition and grading specifications
+Figure A.1 details the task-level interaction depth, MedHELM clinical task taxonomy (Bedi et al., 2026a), specialty breakdown, diagnostic chapters, sub-task composition, and per-task rubric verification density across all 12 benchmarks in the evaluation suite (11,35911,359 unique tasks). Table A.1 summarizes the task structure, verification mechanism, and official headline metric for each benchmark.
+Figure A.1: Task structure, clinical taxonomies, and rubric density across the 12-benchmark suite (N = 11,35911,359 tasks).
+(a) Interaction depth and MedHELM task categories across all 12 benchmarks plus the pooled non-MedGemma row (n=2,875n=$2,875$); the asterisk marks author-mapped DAYJOB categories.
+(b) HealthBench Professional (n=525n=525) by specialty, workflow, prompt stance, difficulty, and user turns.
+(c) EM Cases (n=534n=534) by multi-label ICD-11 chapter (1,0571,057 total assignments across 534 tasks), dialogue turn, and rubric domain (3,8463,846 criteria).
+(d) Composition of the four multimodal benchmarks (n=9,456n=$9,456$). For Specialist Multimodal, dark and light bars mark 1-turn and 3-turn items (92/92 dermatology, 93/0 lab, 45/45 ECG).
+(e) Sub-task counts for ClinSeek, HealthAdminBench v2, PhysicianBench, HealthAgentBench v2, and MLCR v1.1.
+(f) Log-scale raincloud plots (half-violin density, interquartile box, median tick, and jittered task points) of criteria or checkpoints per task, plus the 2,7852,785-criterion DAYJOB taxonomy.
+Large differences in task volume and verification density motivate equal-weight macro-averaging (Tables A.1 and D.1).
+Table A.1: Summary of the 12 primary medical benchmarks. NN denotes unique evaluated tasks; benchmarks marked (×3)(\times 3) execute three independent agent rollouts or three context-distraction tiers per unique task.
+Benchmark
+Group
+Task environment and clinical objective
+NN
+Verification pipeline
+Headline metric
+DAYJOB: Healthcare
+Agentic
+Author multi-file healthcare deliverables (appeals, reconciliations, trial ops) inside a container (×3\times 3)
+50
+2,7852,785 binary criteria; LLM rubric
+Strict pass@1
+HealthAdminBench v2
+Agentic
+Prior authorization, claim appeals, and DME workflows across four simulated web portals (EHR, two payer, and fax) (×3\times 3)
+135
+Portal DB-state assertions + LLM checks
+Strict pass@1
+PhysicianBench
+Agentic
+Diagnostic workup, treatment planning, and orders on a live FHIR R4 server (×3\times 3)
+100
+670 clinical checkpoints (programmatic + LLM)
+Pass@1
+HealthAgentBench v2
+Agentic
+3D CT, pathology WSI, CXR report repair, and MIMIC-IV EHR code tasks (×3\times 3)
+54
+Programmatic checks (81%) + LLM rubric
+Pass@1
+ClinSeek
+Agentic
+Multi-label text decision-making and evidence-seeking tasks (next diagnoses, orders, medications, labs, transfers) via SQL over MIMIC-IV EHRs under a strict prediction cutoff
+300
+Automated set-comparison grading against ground truth
+Set-F1F_{1}
+HealthBench Pro
+Clinical
+Clinician consults, research, and writing prompts across 28 specialties (36% adversarial)
+525
+1,1351,135 physician rubric items; LLM grader
+Length-adjusted score
+EM Cases
+Clinical
+Multi-turn serial management questions across 267 emergency and internal medicine cases
+534
+3,8463,846 physician criteria with reference; LLM grader
+Full-credit, length-adjusted
+MLCR v1.1
+Clinical
+Longitudinal synthesis across 10 synthetic scanned workers’ compensation charts (1,0711,071 pages) at 3 synthetic distractor ratios (×3\times 3)
+205
+Two-stage Gate 0 length + 3-judge Gate 1 jury
+Jury accuracy
+AMIE Audio-Video
+Multimodal
+Simulated audio-visual telehealth vignettes with consented patient actors
+500
+Example-specific rubric detailing appropriate audio-visual perception and response
+Clinical score
+AMIE Multimodal
+Multimodal
+Consultations with uploaded skin photos, PTB-XL ECGs, and clinical documents
+105
+Clinical rubric with >20>20-turn penalty
+Turn-adjusted score
+Specialist Multimodal
+Multimodal
+1-turn and 3-turn specialist cases across dermatology, lab PDFs, and 12-lead ECGs
+367
+5,5605,560 physician criteria; criterion full credit
+Full-credit score
+MedGemma suite
+Multimodal
+Specialist classification across EyePACS, US-Derm, Path MCQA, and MIMIC-CXR
+8,4848,484
+Reference label / multi-label matching
+4-dataset macro score
+Appendix B Complete benchmark results, costs, and token consumption
+Tables B.1, B.2, and B.3 report the complete 18-configuration matrices for headline accuracy (%), mean API cost per task (USD), and mean output tokens per task (thousands, summing internal reasoning and visible response tokens).
+Table B.1: Headline benchmark scores (%) across all 18 model configurations. Bold entries mark the top-performing configuration(s) in each row. Columns marked †\dagger (Gemini 4 Helium and grader-calibrated Gemini 4 Hydrogen) use updated December 2026 automated graders (HealthBench Professional, EM Cases, Specialist Multimodal, and ClinSeek) for apples-to-apples parity; the remaining four families retain November 2026 grades, and uncalibrated November Gemini 4 Hydrogen baselines are shown in Table D.1. The primary 12-benchmark macro-average weights each of the 12 independent benchmarks equally, counting MedGemma once via its four-dataset macro-score; capability-group averages weight each benchmark within the group equally.
+Gemini 4 Neon
+Gemini 4 Carbon
+Gemini 4 Helium †
+Gemini 4 Hydrogen †
+Claude Opus 5.5
+GPT-6 Astra
+Benchmark (NN)
+xhigh
+med
+low
+max
+med
+low
+high
+med
+low
+high
+med
+low
+max
+med
+low
+max
+med
+low
+Agentic clinical, administrative, and EHR workflows
+DAYJOB: Healthcare (n=50n=50)
+23.3
+11.3
+4.7
+10.0
+11.3
+11.3
+18.0
+6.7
+2.7
+4.0
+0.7
+2.0
+18.7
+11.3
+7.3
+8.7
+8.7
+8.0
+HealthAdminBench v2 (n=135n=135)
+54.8
+52.8
+53.3
+54.3
+52.3
+53.1
+55.6
+54.1
+51.9
+50.4
+47.4
+48.4
+52.8
+51.4
+44.7
+52.3
+51.4
+54.6
+PhysicianBench (n=100n=100)
+77.3
+68.7
+62.0
+68.7
+66.7
+65.3
+72.3
+68.0
+54.7
+67.7
+59.7
+36.3
+72.3
+68.0
+52.3
+62.0
+61.3
+57.7
+HealthAgentBench v2 (n=54n=54)
+70.4
+59.9
+51.2
+58.0
+62.3
+58.0
+63.6
+61.7
+38.9
+63.6
+48.1
+24.1
+66.0
+54.9
+34.6
+50.6
+46.9
+35.2
+ClinSeek (n=300n=300)
+71.5
+68.7
+63.6
+70.6
+70.3
+67.1
+64.9
+61.3
+58.6
+63.6
+60.1
+55.9
+68.5
+56.9
+52.2
+63.2
+58.1
+54.5
+Clinical case reasoning and long-context EHR synthesis
+HealthBench Professional (n=525n=525)
+63.5
+62.0
+60.1
+58.7
+58.0
+58.6
+61.7
+59.6
+52.2
+58.5
+56.3
+49.8
+59.5
+63.0
+63.9
+64.8
+64.8
+65.4
+EM Cases (n=534n=534)
+57.7
+60.0
+59.9
+57.4
+58.1
+57.0
+57.2
+56.7
+55.5
+56.5
+57.3
+55.4
+53.5
+56.0
+58.1
+56.4
+55.0
+55.4
+MLCR v1.1 (n=205n=205)
+83.9
+84.6
+84.9
+80.2
+82.1
+76.3
+82.3
+84.1
+82.6
+81.3
+82.8
+82.9
+83.1
+84.9
+85.4
+76.6
+77.1
+77.1
+Multimodal consultations and medical imaging
+AMIE Audio-Video (n=500n=500)
+68.7
+67.0
+65.1
+69.0
+68.8
+67.3
+64.6
+64.9
+61.3
+64.2
+61.7
+58.1
+56.6
+57.1
+57.3
+57.7
+57.0
+56.6
+AMIE Multimodal (n=105n=105)
+81.8
+80.6
+80.1
+94.2
+94.0
+91.6
+94.1
+92.0
+87.7
+85.1
+85.8
+82.6
+94.3
+94.2
+86.0
+94.7
+94.4
+93.6
+Specialist Multimodal (n=367n=367)
+71.4
+67.6
+66.1
+68.2
+66.4
+67.3
+66.5
+64.6
+62.8
+64.4
+63.1
+60.7
+69.3
+68.3
+68.5
+64.4
+63.4
+64.0
+MedGemma (4-dataset macro) (n=8,484n=8,484)
+80.2
+80.6
+80.2
+81.0
+82.3
+81.6
+80.9
+80.2
+80.9
+79.4
+79.5
+79.7
+75.0
+75.3
+75.1
+75.2
+74.3
+73.9
+EyePACS (fundus) (n=3,161n=3,161)
+74.2
+74.8
+74.6
+75.9
+76.5
+76.6
+74.5
+75.0
+75.2
+73.3
+73.6
+73.0
+58.9
+62.0
+61.9
+66.5
+66.6
+66.8
+US-Derm (dermatology) (n=1,996n=1,996)
+90.9
+91.6
+91.5
+90.8
+91.7
+91.1
+90.2
+90.5
+90.4
+90.2
+89.8
+90.5
+87.3
+87.0
+87.1
+85.3
+84.7
+85.0
+Path MCQA (pathology) (n=450n=450)
+66.0
+67.3
+66.2
+67.8
+70.0
+68.4
+68.2
+66.4
+68.7
+67.1
+68.4
+68.0
+65.3
+65.3
+64.9
+60.7
+56.7
+54.9
+MIMIC-CXR (macro-F1) (n=2,877n=2,877)
+89.6
+88.7
+88.5
+89.5
+91.1
+90.4
+90.6
+88.8
+89.4
+86.9
+86.1
+87.2
+88.6
+87.0
+86.4
+88.4
+89.2
+89.0
+Macro-average, 12 benchmarks (%)
+67.05
+63.65
+60.93
+64.19
+64.39
+62.87
+65.14
+62.83
+57.48
+61.55
+58.54
+53.00
+64.15
+61.79
+57.11
+60.56
+59.36
+57.99
+Macro-average, 15 disaggregated benchmarks (%)
+69.67
+67.05
+64.79
+67.55
+67.98
+66.63
+68.28
+66.30
+62.17
+65.12
+62.73
+58.34
+66.33
+64.50
+60.70
+63.49
+62.35
+61.18
+Agentic environments average, 5 benchmarks (%)
+59.5
+52.3
+47.0
+52.3
+52.6
+51.0
+54.9
+50.4
+41.3
+49.8
+43.2
+33.3
+55.7
+48.5
+38.2
+47.4
+45.3
+42.0
+Clinical cases & records average, 3 benchmarks (%)
+68.4
+68.8
+68.3
+65.4
+66.1
+63.9
+67.1
+66.8
+63.4
+65.4
+65.5
+62.7
+65.4
+68.0
+69.1
+65.9
+65.6
+66.0
+Multimodal & imaging average, 4 benchmarks (%)
+75.5
+74.0
+72.9
+78.1
+77.9
+77.0
+76.5
+75.4
+73.2
+73.3
+72.5
+70.3
+73.8
+73.7
+71.7
+73.0
+72.3
+72.0
+Mean API cost per task ($)
+0.92
+0.31
+0.17
+0.98
+0.78
+0.73
+0.39
+0.18
+0.08
+0.25
+0.12
+0.06
+2.40
+0.46
+0.24
+1.09
+0.56
+0.46
+Mean output tokens per task (k)
+38.8
+11.8
+5.7
+29.7
+21.7
+19.2
+27.0
+11.9
+4.3
+17.7
+8.1
+3.4
+49.3
+8.2
+4.2
+8.8
+2.8
+2.1
+Table B.2: Mean API inference cost per task (USD) across all 18 model configurations. Bold entries mark the lowest-cost configuration(s) in each row. Gemini 4 Helium uses provisional Gemini 4 Hydrogen-tier pricing ($1.50/$0.075/$7.50 per million tokens; Appendix C).
+Gemini 4 Neon
+Gemini 4 Carbon
+Gemini 4 Helium †
+Gemini 4 Hydrogen †
+Claude Opus 5.5
+GPT-6 Astra
+Benchmark
+xhigh
+med
+low
+max
+med
+low
+high
+med
+low
+high
+med
+low
+max
+med
+low
+max
+med
+low
+Agentic clinical, administrative, and EHR workflows
+DAYJOB: Healthcare
+2.15
+0.76
+0.36
+2.16
+1.80
+1.72
+1.23
+0.57
+0.17
+0.49
+0.24
+0.11
+6.69
+1.40
+0.66
+3.52
+1.53
+1.05
+HealthAdminBench v2
+0.84
+0.33
+0.22
+0.99
+0.78
+0.82
+0.34
+0.19
+0.13
+0.25
+0.15
+0.10
+1.30
+0.39
+0.28
+1.50
+1.17
+1.05
+PhysicianBench
+1.37
+0.58
+0.31
+1.73
+1.43
+1.47
+0.59
+0.30
+0.14
+0.42
+0.23
+0.11
+3.42
+0.63
+0.30
+2.18
+1.00
+0.76
+HealthAgentBench v2
+3.11
+0.88
+0.33
+2.82
+2.73
+2.59
+1.63
+0.57
+0.13
+1.06
+0.33
+0.09
+11.30
+1.75
+0.39
+2.26
+1.06
+0.79
+ClinSeek
+1.77
+0.33
+0.12
+1.99
+1.48
+1.28
+0.40
+0.15
+0.05
+0.38
+0.12
+0.04
+1.96
+0.10
+0.06
+0.49
+0.22
+0.18
+Clinical case reasoning and long-context EHR synthesis
+HealthBench Professional
+0.09
+0.04
+0.03
+0.11
+0.05
+0.03
+0.03
+0.01
+0.01
+0.02
+0.02
+0.01
+0.64
+0.06
+0.05
+0.27
+0.05
+0.05
+EM Cases
+0.13
+0.05
+0.03
+0.15
+0.06
+0.04
+0.03
+0.02
+0.01
+0.03
+0.02
+0.01
+0.61
+0.07
+0.06
+0.28
+0.05
+0.04
+MLCR v1.1
+0.64
+0.37
+0.35
+0.83
+0.53
+0.45
+0.19
+0.18
+0.17
+0.19
+0.18
+0.17
+0.83
+0.70
+0.69
+1.09
+1.04
+1.04
+Multimodal consultations and medical imaging
+AMIE Audio-Video
+0.37
+0.16
+0.14
+0.36
+0.19
+0.17
+0.09
+0.08
+0.07
+0.08
+0.08
+0.07
+0.55
+0.15
+0.14
+0.52
+0.22
+0.21
+AMIE Multimodal
+0.38
+0.16
+0.10
+0.39
+0.26
+0.19
+0.11
+0.07
+0.04
+0.09
+0.06
+0.04
+0.79
+0.19
+0.13
+0.57
+0.31
+0.26
+Specialist Multimodal
+0.14
+0.05
+0.04
+0.13
+0.05
+0.03
+0.04
+0.02
+0.02
+0.03
+0.02
+0.02
+0.68
+0.08
+0.07
+0.32
+0.07
+0.07
+MedGemma (4-dataset macro)
+0.08
+0.02
+0.01
+0.10
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+0.08
+0.02
+0.02
+0.08
+0.04
+0.04
+Mean cost across 12 benchmarks ($)
+0.92
+0.31
+0.17
+0.98
+0.78
+0.73
+0.39
+0.18
+0.08
+0.25
+0.12
+0.06
+2.40
+0.46
+0.24
+1.09
+0.56
+0.46
+Table B.3: Mean output tokens per task (thousands; internal reasoning plus visible response tokens) across all 18 model configurations. Bold entries mark the lowest token count(s) in each row.
+Gemini 4 Neon
+Gemini 4 Carbon
+Gemini 4 Helium †
+Gemini 4 Hydrogen †
+Claude Opus 5.5
+GPT-6 Astra
+Benchmark
+xhigh
+med
+low
+max
+med
+low
+high
+med
+low
+high
+med
+low
+max
+med
+low
+max
+med
+low
+Agentic clinical, administrative, and EHR workflows
+DAYJOB: Healthcare
+104.6
+37.3
+17.1
+77.2
+63.3
+58.4
+100.0
+47.1
+14.5
+45.5
+21.5
+9.3
+156.2
+36.2
+15.4
+31.4
+11.0
+7.5
+HealthAdminBench v2
+27.2
+7.6
+4.3
+23.1
+17.1
+18.0
+15.1
+7.3
+4.1
+12.1
+6.0
+3.2
+28.4
+5.8
+4.6
+6.2
+2.8
+2.4
+PhysicianBench
+54.8
+23.0
+12.5
+49.8
+40.0
+40.8
+45.1
+23.0
+10.2
+28.8
+15.8
+7.3
+97.3
+15.3
+7.4
+20.3
+7.5
+5.8
+HealthAgentBench v2
+115.8
+38.7
+16.2
+79.8
+73.6
+66.2
+101.7
+39.0
+10.2
+73.6
+27.9
+8.6
+91.9
+21.1
+8.5
+12.3
+5.6
+3.7
+ClinSeek
+78.0
+12.0
+3.7
+58.6
+43.2
+34.3
+29.0
+8.9
+2.6
+26.8
+7.5
+2.1
+61.7
+1.5
+1.0
+4.0
+1.1
+0.8
+Clinical case reasoning and long-context EHR synthesis
+HealthBench Professional
+5.7
+2.6
+1.9
+5.2
+2.4
+1.2
+3.3
+1.8
+1.2
+3.0
+2.4
+1.6
+31.6
+2.9
+2.2
+5.4
+0.9
+0.8
+EM Cases
+8.5
+2.9
+2.1
+7.2
+2.6
+1.7
+3.6
+2.1
+1.4
+3.2
+2.5
+1.7
+30.4
+3.5
+2.7
+5.4
+0.8
+0.7
+MLCR v1.1
+20.0
+2.2
+1.1
+19.4
+4.2
+0.1
+3.1
+1.4
+0.7
+2.6
+1.8
+0.8
+7.3
+0.5
+0.4
+1.1
+0.1
+0.1
+Multimodal consultations and medical imaging
+AMIE Audio-Video
+16.8
+3.2
+1.9
+10.6
+2.1
+1.0
+5.0
+2.6
+1.5
+3.4
+2.7
+1.4
+22.4
+2.4
+1.7
+6.8
+0.8
+0.7
+AMIE Multimodal
+19.6
+7.6
+4.8
+14.3
+9.4
+7.0
+10.7
+5.9
+3.3
+8.4
+5.6
+3.1
+27.5
+5.2
+3.3
+5.9
+2.6
+2.1
+Specialist Multimodal
+9.1
+3.2
+2.3
+6.0
+2.2
+1.2
+5.5
+2.9
+1.8
+3.5
+2.6
+1.8
+33.1
+3.3
+2.6
+5.6
+0.7
+0.6
+MedGemma (4-dataset macro)
+4.9
+0.9
+0.5
+4.6
+0.5
+0.4
+1.7
+0.9
+0.5
+1.1
+0.8
+0.5
+3.6
+0.5
+0.4
+0.9
+0.1
+0.0
+Mean output tokens across 12 benchmarks (k)
+38.8
+11.8
+5.7
+29.7
+21.7
+19.2
+27.0
+11.9
+4.3
+17.7
+8.1
+3.4
+49.3
+8.2
+4.2
+8.8
+2.8
+2.1
+Appendix C Standardized API cost accounting
+For each evaluated task trajectory, total API inference cost CC (in USD) is summed over all model invocations in the trajectory:
+C=Tin​pin+Tcache​pcache+(Tthink+Tvis)​pout106,C=\frac{T_{\text{in}}\,p_{\text{in}}+T_{\text{cache}}\,p_{\text{cache}}+(T_{\text{think}}+T_{\text{vis}})\,p_{\text{out}}}{10^{6}},
+where TinT_{\text{in}} is uncached input tokens, TcacheT_{\text{cache}} is prefix-cached input tokens, TthinkT_{\text{think}} is internal reasoning tokens, and TvisT_{\text{vis}} is visible response tokens. Base per-million-token prices (pinp_{\text{in}} / pcachep_{\text{cache}} / poutp_{\text{out}}) follow standard December 2026 public API list schedules, namely $3.00 / $0.15 / $15.00 for Gemini 4 Neon; $4.00 / $0.20 / $20.00 for Gemini 4 Carbon (standard interactive tier; batch/flex and initial launch pricing were half this rate at $2.00 / $0.10 / $10.00); $1.50 / $0.075 / $7.50 for Gemini 4 Hydrogen; provisional $1.50 / $0.075 / $7.50 for Gemini 4 Helium (matching Gemini 4 Hydrogen prior to public pricing); $4.00 / $0.20 / $20.00 for Claude Opus 5.5; and $10.00 / $1.00 / $50.00 for GPT-6 Astra. Single-turn benchmarks (HealthBench Professional, EM Cases, MLCR v1.1, MedGemma, AMIE Audio-Video, and single-turn Specialist Multimodal items) are priced with zero prefix-cache hits (Tcache=0T_{\text{cache}}=0). For Gemini 4 Helium on MedGemma, where evaluation output files record total generated tokens without a separate input-token field, single-turn costs pair exact measured total output tokens per example with the same per-dataset input-token averages as Gemini 4 Hydrogen (1,248.01,248.0 for EyePACS, 1,241.91,241.9 for US-Derm, 1,230.81,230.8 for Path MCQA, and 1,197.21,197.2 for MIMIC-CXR). For multi-turn agentic and consultation trajectories in the main leaderboard, third-party models use exact provider-logged cache hit counts, while first-party Gemini 4 runs apply a standardized 96% prefix-cache share across sequential turns rather than relying on run-specific cache state. Equalizing agentic prefix-cache hit rates across all models at either 96% (reducing Claude Opus 5.5 at maximum effort from $2.40 to $1.71 per task) or Claude Opus 5.5’s observed 85.7% mean (raising Gemini 4 Helium at high effort from $0.39 to $0.56 and Gemini 4 Neon at xhigh effort from $0.92 to $1.28 across the five-benchmark agentic shift, or $1.31 including consultation scaling) preserves all eight Gemini 4 configurations on the 12-benchmark cost-accuracy Pareto frontier. For the three-model experiments in Section 3.5, costs are summed across all model calls (orchestrator, researcher, and critic calls in the harness arms) using each model’s December 2026 standard public price schedule above, with a standardized cached input-token share of (T−1)/(T+1)(T-1)/(T+1) for TT model calls, capped at 96%.
+Appendix D Statistical and aggregation sensitivity analysis
+To verify that aggregate comparisons do not depend on equal benchmark weighting or internal-suite share, Table D.1 compares all 18 configurations under five aggregation schemes, namely (1) the primary unweighted 12-benchmark macro-average, (2) the 15-benchmark disaggregated macro-average (replacing the composite MedGemma row with its four constituent imaging datasets), (3) the log10⁡(N)\log_{10}(N)-weighted 12-benchmark mean, (4) the unweighted macro-average across the seven independent external benchmarks (DAYJOB: Healthcare, HealthAdminBench v2, PhysicianBench, HealthAgentBench v2, ClinSeek, HealthBench Professional, and MLCR v1.1), and (5) the true per-task-weighted (NN-weighted) mean over all 11,35911,359 tasks (weighting EyePACS, US-Derm, Path MCQA, and MIMIC-CXR by their individual task counts). Three reference rows at the bottom list the uncalibrated November 2026 Gemini 4 Hydrogen baselines (November 2026 grading). Gemini 4 Neon at xhigh effort ranks first on the 12-benchmark macro-average, 15-benchmark disaggregated macro-average, log10⁡(N)\log_{10}(N)-weighted mean, and 7-external-benchmark macro-average (63.54% versus 60.15% for Claude Opus 5.5 at max), while Gemini 4 Carbon at medium effort ranks first on the NN-weighted mean (79.59%). Gemini 4 Helium at high effort ranks second on the 12-benchmark (65.14%), 15-benchmark disaggregated (68.28%), and log10⁡(N)\log_{10}(N)-weighted (66.57%) schemes. Gemini 4 configurations hold ranks 1 through 4 on the 12-benchmark macro-average, ranks 1 through 5 on the log10⁡(N)\log_{10}(N)-weighted mean, ranks 1 through 6 on the 15-benchmark disaggregated macro-average, and ranks 1 through 12 on the NN-weighted mean (where all three GPT-6 Astra configurations outrank all three Claude Opus 5.5 configurations).
+Table D.1: Sensitivity of overall model rankings to benchmark weighting schemes and external-only aggregation. Costs and token counts reflect unweighted means across the 12 primary benchmarks; NN-weighted scores weight each of the 15 individual datasets by its exact task count (summing to 11,35911,359). Rows marked †\dagger use updated December 2026 automated graders; the bottom three rows show the uncalibrated November 2026 Gemini 4 Hydrogen baselines (November 2026 grading) for reference.
+Configuration
+12-bench macro (%)
+15-bench disagg. (%)
+log10⁡(N)\log_{10}(N)-wt. (%)
+External-7 (%)
+NN-weighted (%)
+Mean cost ($)
+Mean output tok. (k)
+Gemini 4 Neon (xhigh)
+67.05
+69.67
+68.35
+63.54
+78.83
+0.92
+38.8
+Gemini 4 Helium † (high)
+65.14
+68.28
+66.57
+59.77
+78.51
+0.39
+27.0
+Gemini 4 Carbon (med)
+64.39
+67.98
+66.23
+57.58
+79.59
+0.78
+21.7
+Gemini 4 Carbon (max)
+64.19
+67.55
+66.07
+57.21
+78.84
+0.98
+29.7
+Claude Opus 5.5 (max)
+64.15
+66.33
+65.11
+60.15
+72.61
+2.40
+49.3
+Gemini 4 Neon (med)
+63.65
+67.05
+65.66
+58.29
+78.54
+0.31
+11.8
+Gemini 4 Carbon (low)
+62.87
+66.63
+64.83
+55.67
+78.99
+0.73
+19.2
+Gemini 4 Helium † (med)
+62.83
+66.30
+64.61
+56.49
+77.81
+0.18
+11.9
+Claude Opus 5.5 (med)
+61.79
+64.50
+63.32
+55.78
+72.86
+0.46
+8.2
+Gemini 4 Hydrogen † (high)
+61.55
+65.12
+63.44
+55.57
+76.65
+0.25
+17.7
+Gemini 4 Neon (low)
+60.93
+64.79
+63.32
+54.26
+77.87
+0.17
+5.7
+GPT-6 Astra (max)
+60.56
+63.49
+62.37
+54.04
+73.94
+1.09
+8.8
+GPT-6 Astra (med)
+59.36
+62.35
+61.20
+52.59
+73.61
+0.56
+2.8
+Gemini 4 Hydrogen † (med)
+58.54
+62.73
+60.97
+50.73
+76.03
+0.12
+8.1
+GPT-6 Astra (low)
+57.99
+61.18
+60.14
+50.33
+73.48
+0.46
+2.1
+Gemini 4 Helium † (low)
+57.48
+62.17
+60.08
+48.79
+77.09
+0.08
+4.3
+Claude Opus 5.5 (low)
+57.11
+60.70
+59.63
+48.62
+72.29
+0.24
+4.2
+Gemini 4 Hydrogen † (low)
+53.00
+58.34
+56.20
+42.79
+75.19
+0.06
+3.4
+Reference: uncalibrated November 2026 Gemini 4 Hydrogen baselines (Nov 2026 grading)
+Gemini 4 Hydrogen (high, Nov.)
+62.29
+65.71
+64.26
+55.93
+77.02
+0.25
+17.6
+Gemini 4 Hydrogen (med, Nov.)
+59.47
+63.48
+61.99
+51.55
+76.48
+0.12
+8.1
+Gemini 4 Hydrogen (low, Nov.)
+53.43
+58.68
+56.67
+42.93
+75.39
+0.06
+3.5
+For pairwise comparisons on the 12-benchmark unweighted macro-average, we compute descriptive two-sided pp-values (unadjusted for multiple comparisons) via the exact paired sign-flip permutation test across all 212=4,0962^{12}=$4,096$ sign assignments of the 12 benchmark-level score differences, paired with nonparametric 95% confidence intervals from 20,00020,000 benchmark-cluster bootstrap replicates:
+•
+Gemini 4 Neon (xhigh) vs. Claude Opus 5.5 (max). Δ=+2.90\Delta=+2.90 percentage points (95% CI −0.46-0.46 to +5.59+5.59; exact sign-flip p=0.10p=0.10; 11 of 12 benchmarks won; cost ratio 0.38×0.38\times [$0.92 vs. $2.40]). On the 7 independent external benchmarks alone, Δ=+3.39\Delta=+3.39 points (63.54% vs. 60.15%; exact sign-flip p=0.016p=0.016; 7 of 7 external benchmarks won).
+•
+Gemini 4 Neon (xhigh) vs. Gemini 4 Helium (high). Δ=+1.91\Delta=+1.91 percentage points (95% CI −1.22-1.22 to +4.34+4.34; p=0.24p=0.24; 9 of 12 benchmarks won; cost ratio 2.35×2.35\times [$0.92 vs. $0.39]).
+•
+Gemini 4 Helium (high) vs. Gemini 4 Hydrogen (high, cal.). Δ=+3.59\Delta=+3.59 percentage points (95% CI +1.59+1.59 to +6.05+6.05; p=0.0010p=0.0010; 11 wins, 1 tie, 0 losses; cost ratio 1.55×1.55\times [$0.39 vs. $0.25]). Against uncalibrated November Gemini 4 Hydrogen (high), Δ=+2.84\Delta=+2.84 points (95% CI +0.57+0.57 to +5.57+5.57; p=0.0498p=0.0498; 9 wins, 1 tie, 2 losses).
+•
+Gemini 4 Helium (high) vs. Claude Opus 5.5 (max). Δ=+0.99\Delta=+0.99 percentage points (95% CI −0.88-0.88 to +2.96+2.96; p=0.37p=0.37; 5 wins, 1 tie, 6 losses; cost ratio 0.16×0.16\times [$0.39 vs. $2.40]). On the 7 independent external benchmarks alone, Δ=−0.38\Delta=-0.38 points (59.77% vs. 60.15%; p=0.66p=0.66; 2 wins, 1 tie, 4 losses).
+•
+Gemini 4 Helium (high) vs. GPT-6 Astra (max). Δ=+4.58\Delta=+4.58 percentage points (95% CI +2.07+2.07 to +7.22+7.22; p=0.0073p=0.0073; 10 of 12 benchmarks won; cost ratio 0.36×0.36\times [$0.39 vs. $1.09]). On the 7 independent external benchmarks alone, Δ=+5.73\Delta=+5.73 points (59.77% vs. 54.04%; p=0.047p=0.047; 6 of 7 external benchmarks won).
+•
+Gemini 4 Helium (high) vs. Gemini 4 Carbon (med). Δ=+0.74\Delta=+0.74 percentage points (95% CI −1.21-1.21 to +2.72+2.72; p=0.49p=0.49; 8 of 12 benchmarks won; cost ratio 0.50×0.50\times [$0.39 vs. $0.78]).
+•
+Gemini 4 Carbon (med) vs. Claude Opus 5.5 (max). Δ=+0.24\Delta=+0.24 percentage points (95% CI −2.57-2.57 to +3.41+3.41; p=0.89p=0.89; 4 of 12 benchmarks won; cost ratio 0.32×0.32\times [$0.78 vs. $2.40]).
+•
+Gemini 4 Carbon (max) vs. Claude Opus 5.5 (max). Δ=+0.04\Delta=+0.04 points (95% CI −3.00-3.00 to +3.33+3.33; p=0.98p=0.98; 5 of 12 benchmarks won; cost ratio 0.41×0.41\times [$0.98 vs. $2.40]).
+•
+Gemini 4 Hydrogen (high, cal.) vs. Claude Opus 5.5 (max). Δ=−2.60\Delta=-2.60 points (95% CI −5.89-5.89 to +0.54+0.54; p=0.16p=0.16; 3 of 12 benchmarks won; cost ratio 0.11×0.11\times [$0.25 vs. $2.40]).
+•
+Gemini 4 Neon (xhigh) vs. GPT-6 Astra (max). Δ=+6.49\Delta=+6.49 points (95% CI +1.64+1.64 to +11.01+11.01; p=0.027p=0.027; 10 of 12 benchmarks won; cost ratio 0.85×0.85\times [$0.92 vs. $1.09]).
+•
+Gemini 4 Carbon (med) vs. GPT-6 Astra (max). Δ=+3.84\Delta=+3.84 points (95% CI +1.00+1.00 to +6.62+6.62; p=0.029p=0.029; 9 of 12 benchmarks won; cost ratio 0.72×0.72\times [$0.78 vs. $1.09]).
+•
+Gemini 4 Carbon (max) vs. GPT-6 Astra (max). Δ=+3.63\Delta=+3.63 points (95% CI +1.14+1.14 to +6.04+6.04; p=0.020p=0.020; 10 of 12 benchmarks won; cost ratio 0.90×0.90\times [$0.98 vs. $1.09]).
+•
+Gemini 4 Hydrogen (high, cal.) vs. GPT-6 Astra (max). Δ=+0.99\Delta=+0.99 points (95% CI −2.35-2.35 to +4.38+4.38; p=0.59p=0.59; 8 of 12 benchmarks won; cost ratio 0.23×0.23\times [$0.25 vs. $1.09]).
+•
+Gemini 4 Carbon (low) vs. Claude Opus 5.5 (low). Δ=+5.77\Delta=+5.77 points (95% CI +1.00+1.00 to +10.87+10.87; p=0.051p=0.051; 8 of 12 benchmarks won).
+Appendix E AMIE Multimodal consultation turn-length adjustment
+Multi-turn consultation rubrics can reward prolonged interviewing because each additional turn provides another opportunity to satisfy positive history-taking and communication criteria (Tu et al., 2025; Saab et al., 2026; Hicks et al., 2026). In clinical practice, however, longer consultations can support patient rapport and thorough history-taking, whereas unguided exhaustive questioning is less efficient than directed, hypothesis-driven inquiry; Section 3.3 therefore reports both unadjusted and turn-adjusted scores alongside consultation length. To control for conversation length without rewarding prematurely truncated consultations, AMIE Multimodal applies a one-sided linear turn adjustment above the human primary-care physician reference length of T0=20T_{0}=20 clinician turns (19.7 mean turns reported in Saab et al. (2026), rounded to 20), given by
+siadj=max⁡(0,si−βturn​max⁡(0,Ti−T0)),T0=20,βturn=0.00244​ turn−1,s_{i}^{\text{adj}}=\max\!\bigl(0,\;s_{i}-\beta_{\text{turn}}\,\max(0,\,T_{i}-T_{0})\bigr),\qquad T_{0}=20,\quad\beta_{\text{turn}}=0.00244\text{ turn}^{-1},
+(1)
+where si∈[0,1]s_{i}\in[0,1] is the unadjusted clinical rubric score and TiT_{i} is the number of clinician dialogue turns. Analogous to regression-based length debiasing (Dubois et al., 2024; Hicks et al., 2026), we estimate βturn\beta_{\text{turn}} by holding each (model ​m,reasoning effort ​r)(\text{model }m,\text{reasoning effort }r) pair fixed across nine initial configurations (the earlier, now-deprecated Gemini 4 Argon checkpoint, Claude Opus 5.5, and GPT-6 Astra at low, medium, and maximum effort; leaving all four evaluated Gemini 4 models out-of-sample) and varying a prompt instruction specifying the consultation length across brief (<15<15 turns), default, and extended (≥25\geq 25 turns) regimes. Fitting the within-configuration linear slope of unadjusted clinical score against turn count and taking the median across all nine (m,r)(m,r) pairs yields βturn=0.00244​ turn−1\beta_{\text{turn}}=0.00244\text{ turn}^{-1} (0.2440.244 percentage points per turn beyond 20).
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)

@@ -1,0 +1,14 @@
+@three_cube: Please understand what this means.
+
+Nvidia owns HuggingFace. Over 15,000 models.
+
+Jensen will use his compute resources and the best open source AI talent in the world to create a frontier AI to compete with Anthropic, OpenAI, xAI, Google, Meta, and Microsoft.
+
+Who do you think will win? I'm betting on Jensen and his vision.
+
+This is another brilliant strategic move by Jensen on par with the development of CUDA.
+
+AFFILIATION NOTE (scan): External commentator; post contains an unsupported assertion ('Nvidia owns HuggingFace') not corroborated by the primary report.
+
+REPLIES:
+

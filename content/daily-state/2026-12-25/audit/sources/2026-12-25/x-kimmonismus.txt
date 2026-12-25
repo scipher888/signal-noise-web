@@ -1,0 +1,12 @@
+@kimmonismus: Google DeepMind just released its Gemini 4 medicine report, thanks to @SRSchmidgall for pointing me to the report.
+
+Gemini 4 topped 10 of 12 medical benchmarks and identified a potentially diagnostic genetic variant in a newborn whose case had remained unsolved.
+
+It also caught 23 of 30 deliberately planted prescription errors.
+
+Honestly much more interesting and relevant evaluation than many other benchmarks since id say medicine is one of the next important fields where AI / LLMs will revolutionize the workflows. So far, Google is leading by a good margin.
+
+AFFILIATION NOTE (scan): External commentator citing the Google DeepMind preprint; relies on paper-reported figures.
+
+REPLIES:
+
