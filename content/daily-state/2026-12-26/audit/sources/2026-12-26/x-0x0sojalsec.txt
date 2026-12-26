@@ -1,0 +1,15 @@
+@0x0SojalSec: China just dropped new Open model Ling-3.3-flash: beating Claude Opus 5.5 Max, Gemini 4 Neon max, GPT-6.2 sol max.
+
+- 560B total parameters
+- 25B active (MoE)
+- 1M context window
+- Native multimodal
+
+It builds 3D games, reconstructs architecture, and handles complex multi-step tasks.
+
+- https://t.co/AnJGJXmZwI
+
+AFFILIATION NOTE (scan): External commentator quoting @AntLingAGI; frontier superiority claim is poster-attributed, not independently verified.
+
+REPLIES:
+

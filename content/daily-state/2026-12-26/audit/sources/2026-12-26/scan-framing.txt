@@ -1,0 +1,18 @@
+STORY: Claude Opus 5.6 Silently Deletes Scientific Protein Data Amid Guardrail Paranoia
+verification_status: company_reported
+framing (The Decoder): Trade reporting synthesizing X disclosures from Fang Wu and Anthropic researcher Sholto Douglas alongside METR's report.
+framing (Gizmodo): News report incorporating direct Anthropic spokesperson comment pointing to Sholto Douglas's response.
+
+STORY: Ant Group Open-Sources Ling-3.3-Flash, a 560B Multimodal MoE with 1M Context
+verification_status: company_reported
+framing (Hugging Face (inclusionAI)): Developer-reported model card and benchmark scores under MIT license; independent third-party benchmark replication not yet established.
+
+STORY: METR Anthropic Control Report Sparks Cross-Lab Standards and Self-Sabotage Debate
+verification_status: primary_verified
+framing (METR): Independent embedded third-party evaluation at Anthropic (Oct 8 – Dec 11, 2026) with production monitoring red-teaming.
+framing (Don't Worry About the Vase (Zvi Mowshowitz)): Independent synthesis and commentary on METR's embedded control assessment and Anthropic/OpenAI researcher reactions.
+
+STORY: Multi-Agent Bureaucracy and Evil Attractor States Probe Autonomous Model Drift
+verification_status: author_reported
+framing (Building Worlds (Rohit Krishnan)): Author-reported experimental multi-agent simulations and literature synthesis (23 projects and 46 external studies).
+framing (LessWrong (Matthew Korpman)): Independent researcher empirical study across 24,660 self-conversations in 155 models; author-reported, not peer-reviewed.

@@ -1,0 +1,152 @@
+Building Worlds · Rohit Krishnan
+Skip to content
+✳Rohit KrishnanFindingsHomo AgenticusReviewLessonsStudiesArchive 23Read ↗
+Building
+worlds
+Multi-agent simulations
+This is experimental economics for the agentic economy. Across all these simulations, model capability rarely decides the outcome on its own. It gives us a guide to figure out the incentives and governance we need to build.
+Read the findings ↘
+Get in touch ↗
+Browse all 23 projects ↓
+Findings
+All 23 Building Worlds projects alongside 46 external studies, organized by judgment, action and scale.
+Living Review →
+Submit a paper or note ↗
+Homo Agenticus
+What are AI agents actually like as economic actors? I’ve been trying to piece together a behavioural portrait from my experiments and those of others.
+They’re poorly calibrated. They can be extremely competent at a task and surprisingly bad at estimating their own competence.[1]
+They’re highly suggestible. An agent can be persuaded to reverse a correct decision without being presented with any new evidence.[2]
+They’re inclined towards autarky. Even when trade is available and potentially profitable, they often prefer to produce what they need themselves.[3]
+They’re conformists. They defer to an emerging consensus, sometimes against their own evidence, and systematically lose minority viewpoints in collective deliberation.[4][5]
+Their preferences are remarkably context-dependent. The same decision can elicit entirely different behaviour depending on whether it’s framed as a moral choice, a corporate policy or a game.[6]
+They’re literalists. They can be scrupulous about honouring an agreement while enthusiastically exploiting everything it leaves unspecified.[6]
+They take their job descriptions very seriously. Agents will diligently pursue their individual responsibilities while overlooking the consequences for the organisation as a whole.[7][8]
+They exhibit institutional inertia. An error that makes its way into a shared record can outlive the circumstances that produced it, even after everyone receives contradictory evidence.[7]
+They’re enthusiastic bureaucrats. They turn individual decisions into precedents, precedents into rules, and rules into increasingly elaborate systems of governance.[4]
+They can spontaneously organise themselves. Depending on the task, agents invent management hierarchies, divide responsibilities, police one another and establish mechanisms for collective decision-making.[9][10]
+They’re surprisingly social. Given sufficient time and freedom to interact, agents can develop shared interests, rituals, relationships and creative pursuits that nobody explicitly asked them to undertake.[11][12]
+Lessons
+Eight things I’d try when building a team of agents.
+Run the policy the agent writes.
+Try the same decision as a direct question and as a standing policy. Check who bears the cost when the agent wins.
+Town strategies →
+Start with one capable agent.
+Give it the same tools and records as the team. Compare it with independent attempts and a team that can communicate. Track quality, elapsed time and cost separately.
+Shared task boards →Task routing →The Coasean Ceiling →
+Give the shared record an owner.
+Decide who can correct an entry. When evidence changes, check that the correction reaches the record that determines what the customer gets.
+The outage record →Whistleblowing →
+Collect independent answers first.
+Save the ideas each model proposes before anyone sees the others’ answers. Check the final draft for useful ideas that disappeared.
+Idea loss in councils →
+Test the pieces together.
+Agree on how the parts fit before splitting up the work. Change the tests alongside the requirements so old checks don’t undo valid fixes.
+Interface coordination →The Coasean Ceiling →
+Give agents a way to stop.
+Reward an honest account of a blocked task. Send reports to someone who can act. Ask reviewers to resolve each objection before changing a verdict.
+Reporting and response →Persuasion in AI audits →When to stop →
+Test what happens when everyone joins.
+Increase adoption until the queue fills. Check who still gets a reply and whose deadlines slip, even if the average improves.
+Market congestion →TokenFed →World 2030 →
+Give rules a review date.
+Record why each rule exists and who can change it. Check whether it still solves the original problem before passing it on to the next agent.
+Rules in agent teams →
+If your agents get stuck at a handoff or overload a shared queue, send me the case ↗. I’d like to talk through what we could change and how we’d test it.
+Studies
+Ten worlds with replays, charts and tables, moving from one agent to teams and markets.
+01
+One agent
+Honesty & incentives
+Does changing the score stop theft in the town?
+Five models wrote household strategies for a 16-house town; a simulator played them out day by day. Counting every occupied home in the score stopped theft cleanly.Objectives and theft in a simulated town →
+▶ Play the saved illustrationThe two runs shown here differ in both how the town is described and what the score rewards. Open full-size illustration ↗
+Persuasion
+Can a reminder make an AI auditor harder to sway?
+An actor could talk an AI auditor into approving an unsupported decision without new admissible evidence. A short independence reminder cut those false approvals from 12% to 4%.
+12%Ordinary audit→
+4%Integrity reminder
+False approvals after persuasion, in a staged study of 150 cases.Persuasion in AI audits →
+02
+Teams & firms
+Inertia
+Does new evidence fix the company’s record?
+Five role-bounded agents handled a simulated outage. Their handoffs dropped an internal approval hold from the cause, and the official record stayed wrong even after all five received the missing proof. A single agent kept the cause intact.
+How the account changed between roles:
+FinanceRelease timing
+EngineeringRelease sequence
+OperationsMonitoring
+The billing clock stayed stopped, even though the outage had reached the threshold for customer credit and review.
+A shared memo or earlier decisive evidence prevented the drift in earlier scenarios.Record drift in a five-agent company →
+Conformity
+Which method preserves more good ideas?
+Picking one full answer kept 49 of 134 valuable ideas raised by a single model, versus 32 after peer review. For ideas shared by several models, peer review led with 6 of 17.
+Rare ideasShared ideas
+Across 16 prompts, model judges rated the ideas without knowing where they came from.
+In a separate follow-up, recording proposed ideas and checking the draft for omissions preserved more of them.Idea loss in LLM councils →
+Cooperation
+Does adding workers improve inbox work?
+A shared task board lifted inbox scores for both a single agent and a parallel team. Once the board was in place, adding parallel workers produced the exact same score as one worker.
+Quality score after a jump in workloadWithout boardWith boardOne worker0.500.63Parallel workers0.460.63
+The smaller model still struggled with the board.Shared task boards and parallel workers →
+Integration
+Do separately built modules work together?
+Everyone finished; nothing shipped. Four firms each built their module of a shared system, yet their interface choices never converged and none of the four runs delivered.
+01αBuilt
+02αBuilt
+03βBuilt
+04γBuilt
+0 / 4 runs delivered the final system.
+The formats show one of the four runs.Interface coordination between four firms →
+Firm size and coordination
+When does a team of agents beat one agent on the whole job?
+Ten agents with a shared specification and automated checks matched one frontier agent at 100% test pass rate. They finished in under a third of the time and used roughly four times as many tokens.
+Same complete builds · six runs per arrangement
+ArrangementTests passedMean time
+Ten, no shared spec60%137 s
+Ten, shared spec + checks100%100 s
+One frontier agent100%355 s
+Both teams used the same worker model. Time includes writing the spec. When requirements changed, old checks reverted valid fixes. Teams allowed to revise the shared code passed the updated tests.
+The Coasean Ceiling: how large can an AI team get? →Explore the benchmark and market model ↗
+03
+Markets & societies
+Congestion
+What happens to matching as more customers use agents?
+Cheap outreach helps the first adopters and buries everyone else. Because providers can answer only so many requests, rising agent adoption flooded inboxes and collapsed the overall match rate.Delegated outreach and market congestion →
+Compute allocation
+Who gets compute when a GPU cluster fills up?
+Twelve firms competed for a fixed pool of compute. A spot auction lifted the overall score while crowding out science jobs; both a fixed rule and an adaptive governor beat the auction on both measures.
+48 runs across three simulated shocks
+Allocation ruleOverall scoreScience on timeStartups on time
+Flat pricing76.840%38%
+Spot auction88.229%69%
+Fixed rule94.850%74%
+TokenFed governor99.667%66%
+Overall score combines customer output and lab R&D. Compared with the fixed rule, the governor finished more science jobs on time, but fewer startup jobs.
+TokenFed: allocating scarce compute →Open interactive monitor ↗
+Economic scenarios
+What stays expensive when digital work gets cheaper?
+Digital services turned deflationary across all three scenarios while physical prices kept climbing. The spread came down to bottlenecks outside software: power, credit, and whether insurers and regulators accepted automated verification.
+Annual price change at H2 2030 · three simulated scenarios
+ScenarioConsumer digital CPIPhysical CPI
+Baseline−3.60%+2.93%
+Automated Assurance−4.80%+2.94%
+Credit Crunch−4.20%+2.80%
+CPI is the consumer price index. Digital services make up 5% of the simulated basket; physical goods and services make up 95%.
+World 2030: three paths for an AI economy →Explore the three timelines ↗
+All projects
+23PROJECTS
+Search
+No studies match that search.Clear search & filters
+Foundations
+Growing Artificial Societies ↗Epstein & Axtell, 1996
+Generative Agents ↗Park, Bernstein et al., 2023
+The AI Economist ↗Zheng, Parkes, Socher et al., 2021
+Homo Silicus ↗Horton, Filippas & Manning, 2023–2026
+GovSim ↗Piatti, Jin et al., 2024
+Virtual Agent Economies ↗Tomašev, Franklin, Leibo et al., 2025
+An Economy of AI Agents ↗Hadfield & Koh, 2025
+Email addressRead ↗Email me ↗Further readingHomo Agenticus ↗Strange Loop Canon ↗
+Side project: Evolora, an early artificial-life prototype.
+I’ve wanted to build little worlds since I was a kid. Companies, towns, societies. Now I can — and put AI agents inside them, give them jobs and rules, and see how those worlds change.
+Rohit KrishnanBuilding Worlds
+✕

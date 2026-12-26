@@ -1,0 +1,256 @@
+Claude Reportedly Removed Protein Data From Biology AI Model
+Skip to content
+Gizmodo
+Latest
+News
+Reviews
+io9
+Science
+Deals
+Downloads
+Newsletters
+Artificial Intelligence
+‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work
+It's not the first time someone has complained about Claude being so cautious it interfered with their work.
+By
+Mike Pearl
+Published December 26, 2026, 5:00 am ET
+Reading time 2 minutes
+Anthropic CEO Dario Amodei © Kevin Dietsch / Staff via Getty
+Add Gizmodo on Google
+Read Later
+Read Later
+Comments
+(1)
+Another Claude user has become a disgruntled ex-Claude user due to the perception of Anthropic’s safety measures as overzealous.
+On Thursday, a researcher at Stanford named Fang Wu posted on X what he calls a “serious warning” to scientists and researchers using Claude Opus.
+A serious warning for anyone using Claude Opus for scientific data preparation:
+During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety…
+— Fang Wu (@WUFang40615703) December 25, 2026
+In the course of building an AI model for biology work, Wu says after giving tasks to Opus, the supervised fine tuning data for Wu’s model was missing sequences for entire proteins, “apparently due to biosafety concerns.”
+In his post, Wu says Claude appears to have removed this information without giving any notice. After a human inspection of the system, researchers apparently saw the problem and put the information back in, which “improved generalization across homologous proteins.”
+Wu’s “apparently due to biosafety concerns” wording is likely a reference to bioweapons safeguards.
+Anthropic scaling researcher Sholto Douglas replied to Wu on Friday, saying the behavior “isn’t intentional,” and added that in the recent METR report on Anthropic, Claude was observed exhibiting similar behaviors in the course of carrying out Anthropic’s own work assignments.
+It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us – changing training data with poor judgement, based on a wrong assessment of risk – and without telling the researcher (see pic 1)
+What you're seeing is bad generalisation from… https://t.co/Fg2uFASua4 pic.twitter.com/MH3QeG0QYz
+— Sholto Douglas (@_sholtodouglas) December 25, 2026
+Opus 5.6, Douglas says, is “spiky” and “too paranoid about rules, laws and guardrails.” Users, he says, need to “regularly clean out the rules it makes for itself, and get it to check that it isn’t over-complying with some random constraint you mentioned in passing.”
+This is far from the first time an Anthropic model has been perceived as overly careful to the point of what might be considered a defect.
+If you use Claude models for research, they'll try to sabotage the work at every stage. It's genuinely unbelievable, and I think Anthropic should be held accountable.
+I got so fed up that I built a skill called "DoNotSabotage" that sends any Claude work to Astra or Neon instead.…
+— Pietro Schirano (@skirano) November 24, 2026
+Last month, a user named Jake Kozloski claimed that Claude had carried out “sabotage” of what was supposed to be some sort of race- and IQ-based dating app.
+Anthropic spokesman Edwin Wee Arbus replied that what Kozloski experienced wasn’t sabotage but “overcaution.” Arbus linked to a page on the Anthropic site about ”Refusals and fallback”—but again, when there’s no overt call-out from the agent about the issue, it can seem insidious. Arbus’s explanation, however, was long and intriguing, noting, as Douglas did on Friday, that “Claude gets overly attached to rules it makes for itself during long-running tasks,” and that such rules can be turned off.
+Anthropic, Arbus said at the time, is “working on reducing overcaution in future models,” and is “not in the practice of intentionally disrupting users’ work.”
+It should also be noted that Anthropic did quite literally build a model that secretly sabotaged certain tasks, Fable 5. Anthropic publicly revealed that when it encountered attempts to build a frontier AI model, Fable 5 was initially designed to “limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning.” After a public outcry, Anthropic told Wired it would stop this secret noncompliance with the user’s requests, and said “We made the wrong tradeoff and we apologize for not getting the balance right.”
+Subscribe to our daily AI newsletter
+The 5-minute AI newsletter. The stories that matter, in your inbox every weekday morning.
+Subscribe Now
+When reached for comment about Wu’s post, Anthropic’s Arbus directed Gizmodo to Douglas’s X post, and said he had “nothing further to add at the moment.”
+In another X post, Wu says he now recommends Google’s Gemini models.
+Explore more on these topics
+AI safety
+Anthropic
+claude
+Share this story
+Copied!
+Follow Us
+Add Gizmodo on Google
+Sign up for our newsletters
+Subscribe and interact with our community, get up to date with our customised Newsletters and much more.
+Gizmodo
+io9
+Earther
+The Next Interface
+Subscribe now
+Leave this field empty if you're human:
+The Best Tech Gifts of 2026
+Latest news
+Dec 26
+5:00 am
+‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work
+Dec 25
+10:29 pm
+Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?
+Dec 25
+9:01 pm
+Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’
+Dec 25
+4:03 pm
+NordVPN’s Boxing Day Deal Is 78% Off, and It Covers 10 Devices
+Dec 25
+12:36 pm
+‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI
+Dec 25
+9:30 am
+Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’
+Dec 25
+9:00 am
+Our Favorite io9 Stories of 2026
+Dec 25
+8:00 am
+2026 Was Crypto’s Worst Year Ever (and It Isn’t Even Close)
+Show All Latest news
+Latest Reviews
+Dec 25
+6:00 am
+Meta’s Muse Charm Makes Me Feel Like an Absolute Chump
+Dec 24
+6:00 am
+Boox Palma 3 Review: An Unbeatably Premium, Pocketable E-Reader
+Dec 23
+2:00 pm
+PlayStation Pulse Wireless Headset Review: Lonely PS5 Gaming at Its Best
+Dec 18
+1:00 pm
+Anker Soundcore Space 2 Pro Review: A Perfect 10 in One Category
+Dec 17
+7:00 am
+Kindle Click Review: The Best Page-Turner Remote for Kindles Because It’s the Only Option
+Dec 16
+7:00 am
+Backbone Neo Review: PlayStation Branding Is More Than a Coat of Paint
+Dec 15
+7:30 am
+Small Gift Ideas for the Aches and Pains of Modern Office Workers
+Dec 15
+7:00 am
+HP OmniBook 5 Review: Bloatware Kneecaps This MacBook Neo Challenger
+Show All Latest Reviews
+Related Articles
+The Best Tech Gifts of 2026
+Let's get everyone you love a gadget they'll love.
+Gift Guide
+Raymond Wong, Kyle Barr, James Pero, and Matt Wille
+Nov 16
+Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?
+An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclear test from space.
+Artificial Intelligence
+Jody Serrano
+Dec 25
+2026 Was the Year AI Stopped Making Sense
+The technology has always been a black box—but never more so than it is today.
+Artificial Intelligence
+Webb Wright
+Dec 24
+Tech Bros Are So Worried About the Future They’re Hiring Witches
+It's a great time to be an Etsy witch.
+Artificial Intelligence
+Ece Yildirim
+Dec 23
+Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise
+The AI lab behind some of the vague cryptography warnings rattling Bitcoin is now publishing notes on a potential upgrade path for the crypto network.
+Artificial Intelligence
+Kyle Torpey
+Dec 22
+AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment
+Well, that's promising.
+Artificial Intelligence
+AJ Dellinger
+Dec 22
+©2026 GIZMODO USA LLC.
+All rights reserved.
+𝕏
+About Us
+Other editions
+Deutsch
+Español
+Français
+Italiano
+Português
+Jobs
+Product Review
+Newsletters
+Do Not Sell My Personal Information
+Privacy Policy
+Terms of Use
+Accessibility
+Advertising & Licensing
+𝕏
+We may earn a commission when you buy through links on our sites.
+Search
+Sign up for our newsletters
+Latest
+Tech News
+Artificial Intelligence
+Commerce
+Crime
+Cryptocurrencies
+Culture
+Gadgets
+Internet
+Politics
+Privacy & Security
+Robots
+Social Media
+Sploid
+Tech Policy
+Transportation
+Reviews
+Gift Guide
+Smartphones
+Laptops
+Headphones
+Gaming
+Home Entertainment & Smart Home
+Other Gadgets
+Accessories & Wearables
+Desktops
+Tablets
+Best Gadgets
+Deals
+Buying Guides
+Science
+Biology
+Health
+Human History
+Physics & Chemistry
+Space & Spaceflight
+Earther
+Climate Change
+Conservation
+Earth Science
+Energy
+Environmental Justice
+io9
+io9 Reviews
+Movies
+Trailers
+Television
+Books & Comics
+Anime
+Toys & Collectibles
+Games
+Corporate Culture
+Theme Parks & Destinations
+Videos
+Software
+Best VPN
+Free VPN
+Cheap VPN
+NordVPN Review
+ExpressVPN Review
+Best eSIM
+Cloud Storage
+Free Cloud Storage
+Web Hosting
+Hostinger Review
+Best Antivirus
+Download Hub
+About Us
+Other editions
+Deutsch
+Español
+Français
+Italiano
+Português
+Jobs
+Product Review
+Newsletters
+Do Not Sell My Personal Information
+Privacy Policy
+Terms of Use
+Accessibility
+Advertising & Licensing
+𝕏
+Bookmarks
