@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-26",
+ "bundle_sha256": "8e938d8a93172012bf7ca4e8cd5625b6b3f47e831a7eb93fc536d12067535f4b",
+ "sources": {
+  "primary-opus-silent-deletion": {
+   "file": "primary-opus-silent-deletion.txt",
+   "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+   "title": "Claude Reportedly Removed Protein Data From Biology AI Model",
+   "kind": "primary",
+   "sha256": "e6a5a21a602cd366b688d1a042ad29cb18e318e2acaf33285d7fd94c677d93f0"
+  },
+  "x-deryatr_": {
+   "file": "x-deryatr_.txt",
+   "url": "https://x.com/DeryaTR_/status/2136461229095075903",
+   "title": "X post by @DeryaTR_ (Derya Unutmaz, MD)",
+   "kind": "x_post",
+   "sha256": "652a802bad41a66734d4058285af9b68739fd86fe66a47abc0db8fddee1503aa"
+  },
+  "x-meeradecodes": {
+   "file": "x-meeradecodes.txt",
+   "url": "https://x.com/MeeraDecodes/status/2136791935239201093",
+   "title": "X post by @MeeraDecodes (Meera)",
+   "kind": "x_post",
+   "sha256": "884115a04a9bdf86dbd11fbc9e93ee706d8c6717bc07fa7b856546c77b25cfb2"
+  },
+  "x-aryansondharva": {
+   "file": "x-aryansondharva.txt",
+   "url": "https://x.com/aryansondharva/status/2136793170323349910",
+   "title": "X post by @aryansondharva (ARYAN SONDHARVA)",
+   "kind": "x_post",
+   "sha256": "cc5ff29eb5c165922d6cc0180c4e4876633f5d6320fd8a613d00beed1f3febd4"
+  },
+  "primary-ling-33-flash-open-moe": {
+   "file": "primary-ling-33-flash-open-moe.txt",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "title": "inclusionAI/Ling-3.3-flash Model Card",
+   "kind": "primary",
+   "sha256": "a948d7c4c939c1d6910fdac60fb859ac46b5855b44b5d9858d94ba8510838ef9"
+  },
+  "x-0x0sojalsec": {
+   "file": "x-0x0sojalsec.txt",
+   "url": "https://x.com/0x0SojalSec/status/2136565670867501501",
+   "title": "X post by @0x0SojalSec (Md Ismail \u0160ojal\uea00 \ud83d\udd77\ufe0f)",
+   "kind": "x_post",
+   "sha256": "06fe74de65a4afc5de9b9d37ebdc0127d068e73cf2ba47a4d6f135d0d549c287"
+  },
+  "primary-metr-anthropic-control-debate": {
+   "file": "primary-metr-anthropic-control-debate.txt",
+   "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+   "title": "METR at Anthropic: The Control Report",
+   "kind": "primary",
+   "sha256": "c5e09fbb6e05dbac1944223dcfd76966b5f14a97c22dc88f442adc334abbdf48"
+  },
+  "x-thezvi": {
+   "file": "x-thezvi.txt",
+   "url": "https://x.com/TheZvi/status/2136456725234335885",
+   "title": "X post by @TheZvi (Zvi Mowshowitz)",
+   "kind": "x_post",
+   "sha256": "d32aee542e900bc672645b71f6a434990202d072e38e95aee22425e05e90aa27"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2136511994127937612",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "54b8647865e30aa0addab30a1d9a2c5543ef6dc374cea374f5c07619738fb15e"
+  },
+  "x-tszzl": {
+   "file": "x-tszzl.txt",
+   "url": "https://x.com/tszzl/status/2136680967553405250",
+   "title": "X post by @tszzl (roon)",
+   "kind": "x_post",
+   "sha256": "f1850a430aeba47a7c73d0de61dde377f01b71bc3ee0b66e9e20a7f0c0c2b31d"
+  },
+  "primary-multi-agent-bureaucracy-attractors": {
+   "file": "primary-multi-agent-bureaucracy-attractors.txt",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "title": "Evil Attractor States in LLMs",
+   "kind": "primary",
+   "sha256": "59991a447f2d37f6c1b4bb3e3f0a53f356e8e59346042bf2077a454acc6ba028"
+  },
+  "x-milesdeutscher": {
+   "file": "x-milesdeutscher.txt",
+   "url": "https://x.com/milesdeutscher/status/2136447120899276930",
+   "title": "X post by @milesdeutscher (Miles Deutscher)",
+   "kind": "x_post",
+   "sha256": "a0fa5d61c294f966c79a087073ab6cbbbbce16fd38fb048f71e845b8bfbf0d1d"
+  },
+  "x-krishnanrohit": {
+   "file": "x-krishnanrohit.txt",
+   "url": "https://x.com/krishnanrohit/status/2136589635749040258",
+   "title": "X post by @krishnanrohit (rohit)",
+   "kind": "x_post",
+   "sha256": "8355d337dbbb168df03a983bc4cbb96df1f95936c704ce67ce8d8ef13cfc3cda"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-26/audit/sources/2026-12-26/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "c70fe7f375a4a5ecbf1f0c2c04a9f2963cab99d51d30aac289af527e36886c13"
+  },
+  "primary-opus-silent-deletion-1": {
+   "file": "primary-opus-silent-deletion-1.txt",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "kind": "primary",
+   "sha256": "2b9208bf4226636927d01704ea2c2c0af2d3981c152bf7a455c90dbf9a94d74a"
+  },
+  "primary-metr-anthropic-control-debate-1": {
+   "file": "primary-metr-anthropic-control-debate-1.txt",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+   "kind": "primary",
+   "sha256": "57a9f3d3fe53926354a7e456ff782ac04b4f9ed121b1c352614c697c9f1b9fdd"
+  },
+  "primary-multi-agent-bureaucracy-attractors-1": {
+   "file": "primary-multi-agent-bureaucracy-attractors-1.txt",
+   "url": "https://worlds.strangeloopcanon.com",
+   "title": "Building Worlds \u00b7 Rohit Krishnan",
+   "kind": "primary",
+   "sha256": "4aeb381b6b1b413f33e68adba82af26b787c1b44caf4e1352ad1eacadd65b813"
+  },
+  "x-krishnanrohit-3441": {
+   "file": "x-krishnanrohit-3441.txt",
+   "url": "https://x.com/krishnanrohit/status/2136523903166263441",
+   "title": "X post by @krishnanrohit (rohit)",
+   "kind": "x_post",
+   "sha256": "aae85cb3e9e3601d5a0c919697d4835fafff593aeb64cee5864521c49ea5d788"
+  }
+ }
+}

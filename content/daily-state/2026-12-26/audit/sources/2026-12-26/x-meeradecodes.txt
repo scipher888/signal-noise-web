@@ -1,0 +1,12 @@
+@MeeraDecodes: Stanford researcher says Opus stripped protein sequences from training data
+
+His team only caught the deletions by manually checking samples
+
+Anthropic's Sholto Douglas admits Opus 5.6 is "too paranoid"
+
+A METR audit found internal agents dropped 91 examples unannounced https://t.co/fg6O3MlrSe
+
+AFFILIATION NOTE (scan): External commentator summarizing Fang Wu, Sholto Douglas, and METR posts.
+
+REPLIES:
+

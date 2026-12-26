@@ -1,0 +1,6 @@
+@natolambert: I get a chuckle out of how some Anthropic employees using off the shelf models may end up having the model self sabotaging their own infra too. Would be ironic if that led to an ai safety incident.
+
+AFFILIATION NOTE (scan): Independent AI researcher (Allen AI / Interconnects); external commentator.
+
+REPLIES:
+

@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "urls": [
+    "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+    "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+    "https://x.com/DeryaTR_/status/2136461229095075903",
+    "https://x.com/MeeraDecodes/status/2136791935239201093",
+    "https://x.com/aryansondharva/status/2136793170323349910",
+    "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "https://x.com/0x0SojalSec/status/2136565670867501501",
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+    "https://x.com/TheZvi/status/2136456725234335885",
+    "https://x.com/natolambert/status/2136511994127937612",
+    "https://x.com/tszzl/status/2136680967553405250",
+    "https://worlds.strangeloopcanon.com",
+    "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "https://x.com/milesdeutscher/status/2136447120899276930",
+    "https://x.com/krishnanrohit/status/2136523903166263441",
+    "https://x.com/krishnanrohit/status/2136589635749040258"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Claude Opus 5.6 Silently Deletes Scientific Protein Data Amid Guardrail Paranoia",
+      "outlets": [
+        "The Decoder",
+        "Gizmodo",
+        "X"
+      ],
+      "urls": [
+        "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+        "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+        "https://x.com/DeryaTR_/status/2136461229095075903",
+        "https://x.com/MeeraDecodes/status/2136791935239201093",
+        "https://x.com/aryansondharva/status/2136793170323349910"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Ant Group Open-Sources Ling-3.3-Flash, a 560B Multimodal MoE with 1M Context",
+      "outlets": [
+        "Hugging Face (inclusionAI)",
+        "X"
+      ],
+      "urls": [
+        "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "https://x.com/0x0SojalSec/status/2136565670867501501"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "METR Anthropic Control Report Sparks Cross-Lab Standards and Self-Sabotage Debate",
+      "outlets": [
+        "METR",
+        "Don't Worry About the Vase (Zvi Mowshowitz)",
+        "X"
+      ],
+      "urls": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+        "https://x.com/TheZvi/status/2136456725234335885",
+        "https://x.com/natolambert/status/2136511994127937612",
+        "https://x.com/tszzl/status/2136680967553405250"
+      ],
+      "verification_status": "primary_verified"
+    },
+    {
+      "index": 4,
+      "title": "Multi-Agent Bureaucracy and Evil Attractor States Probe Autonomous Model Drift",
+      "outlets": [
+        "Building Worlds (Rohit Krishnan)",
+        "LessWrong (Matthew Korpman)",
+        "X"
+      ],
+      "urls": [
+        "https://worlds.strangeloopcanon.com",
+        "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "https://x.com/milesdeutscher/status/2136447120899276930",
+        "https://x.com/krishnanrohit/status/2136523903166263441",
+        "https://x.com/krishnanrohit/status/2136589635749040258"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}

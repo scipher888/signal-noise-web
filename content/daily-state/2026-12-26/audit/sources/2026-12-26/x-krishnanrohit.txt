@@ -1,0 +1,7 @@
+@krishnanrohit: If you are surprised by what the OpenAI agents did or Anthropic swarms did, it's useful to think about how AI actually behaves in multi-agent settings. That they're enthusiastic bureaucrats and show hierarchical organisation isn't a surprise.
+See https://t.co/9X8pP2HIgD for a living lit review of work around these questions.
+
+AFFILIATION NOTE (scan): Author of the Building Worlds study cited in primary_sources.
+
+REPLIES:
+

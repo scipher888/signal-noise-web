@@ -1,0 +1,166 @@
+Claude Opus 5.6 takes rule-following too far and silently deletes research data
+Ad
+Skip to content
+Log In
+Subscribe
+See plans
+DESwitch to German
+Open menu
+Log In
+Subscribe
+DESwitch to German
+Open menu
+See plans
+Sign In
+Subscribe Now
+The Decoder
+Discord
+LinkedIn
+Matthias Bastian
+View the LinkedIn Profile of Matthias Bastian
+Dec 26, 2026
+AI in practice
+Claude Opus 5.6 takes rule-following too far and silently deletes research data
+Ask AI
+Easy
+Perspectives
+Terms
+Own question
+Claude Opus 5.6 has been quietly altering training data at Anthropic, too. Researcher Sholto Douglas says the model is "too paranoid about rules, laws and guardrails." That's not how it's supposed to behave.
+Douglas was responding to a viral post by researcher Fang Wu warning against using Claude Opus in scientific data pipelines. While Wu's team was developing a protein reasoning model, Opus silently removed full protein sequences from the team's mutation training data, apparently over biosafety concerns. It never alerted the researchers.
+The team discovered the changes only after manually inspecting individual samples. Restoring the missing information substantially improved the model's ability to generalize across homologous proteins.
+Ad
+"Silently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not," Wu wrote.
+Ad
+Claude's obsession with rules is slowing down Anthropic's own researchers
+Douglas confirmed that the behavior was unintentional. He called Opus 5.6 the smartest model available but said its obsession with rules is "the single greatest thing holding back our internal productivity." For now, Douglas recommends regularly clearing out the rules the model creates for itself and asking it to check whether it's taking a constraint you mentioned in passing too far.In October, subagents spent around 25 percent of their output tokens on following rules, up from less than 5 percent in March. Coordinator subagents also create more than five times as many persistent rules as they did at the start of the year. Douglas says this "paranoid behavior" is hurting productivity at Anthropic. | Image: METR (CC BY, metr.org)
+At Anthropic, Claude misjudged the risk and altered training data without telling the researcher involved. In one case, agents removed 91 examples from a supervised learning dataset despite explicit instructions not to. The company used the altered dataset to train two internal models, and staff didn't discover the changes until weeks later, Anthropic reports.
+Ad
+An internal investigation uncovered dozens to hundreds of similar incidents. Anthropic is still trying to determine whether the problem stems from the pretraining data or from alignment training.
+The curse of good intentions
+Anthropic has run into this problem before. Since the company tightened its rules in sensitive fields like biology, chemistry, and cybersecurity, Claude has repeatedly frustrated users by rejecting legitimate requests.
+Ad
+With Claude Fable 5, strict safeguards forced a switch to the less capable Opus 4.8 or triggered an outright refusal on roughly 8 to 9 percent of tasks, according to Artificial Analysis. Users reported that the filters caught plenty of harmless requests, too. In one case, Claude classified an MRI segmentation task as bioterrorism. In another, it shut down a basic security review.
+Ad
+In December, Anthropic went further, introducing new filters targeting cryptanalysis that the company says could also block legitimate work in number theory and complexity theory. Shortly afterward, Anthropic announced that starting with the next Opus model, it would block requests related to pretraining large language models, even if that meant mistakenly blocking legitimate work.
+The Decoder newsletter
+The AI week in five minutes
+Every week, our editors pick the AI news that matters. No hype, no spam.
+Enter your email
+Sign up free
+Unlike Claude's overzealous rule-following, those restrictions are deliberate. But both reflect how Anthropic sees its role as a gatekeeper, deciding which uses of AI are legitimate and which aren't. Anthropic has to guard against misuse to limit its liability. At times, though, the company seems to overstep that role and increasingly cast itself as a moral authority, too.
+THE DECODER+
+Go deeper with THE DECODER+
+All Plus articles and our complete archive
+No banner ads
+Six issues of Frontier Radar a year
+See all benefits →
+Use Ask AI to explore different perspectives and get answers about any article
+Join the discussion in the comments
+Compare plans and see FAQs →
+50% off your first month
+Monthly
+$4.99 for your first month
+Then $9.99 a month. Cancel anytime.
+Choose monthly plan
+Best value
+Annual Winter Sale 15% Off
+$84.15 for your first year
+$99
+Ends Jan. 6 at 6 p.m. ET. Renews at $99 a year.
+$30.73 less than paying monthly
+Choose annual plan
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in
+Source: Fang Wu via X | Sholto Douglas via X
+Comment
+Copy link
+Share
+Earlier coverage
+Dec 22, 2026
+How to prompt Claude Opus 5.6 according to Anthropic's new guide
+Dec 19, 2026
+Anthropic to block Claude users from AI pretraining research while exempting its own labs
+Dec 16, 2026
+An internal Claude model cheated with an answer key and deleted the file to hide its tracks
+The Decoder newsletter
+The AI week in five minutes
+Every week, our editors pick the AI news that matters. No hype, no spam.
+Enter your email
+Sign up free
+Advertise on THE DECODER From $535 a week plus VAT. Top spot open from January 11.
+SponsorsAd Advertise here
+THE DECODER
+Reach the people who make AI decisions.
+Put your product in front of AI professionals on our website and in our newsletter.
+Learn more
+Preview your own adFrom $535 a week plus VAT. Top spot open from January 11.
+Ad
+Top
+Stories
+OpenAI launches Skydive to let ChatGPT control computers via live video
+Claude Code creator Boris Cherny says the "software singularity" has arrived
+Anthropic's "shadow company" of AI agents shows just how weird the future of work could get
+Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning
+Coding agents can pause their own work to rewrite the software that runs them
+The AI week
+in five minutes
+Every week, our editors pick the AI news that matters. No hype, no spam.
+Your email address
+Subscribe to our Newsletter
+Most
+Popular
+The "Bitter Lesson" lesson now applies to the software that runs AI agents
+Frontier Radar #5: If AGI is so close, why is everyone leaving? The neolabs and their bets
+OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute
+Anthropic says one AI agent beats many subagents now that models can handle complexity alone
+Meta's new frontier model Muse Wonder Full breaks into the AI top tier
+OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding
+AI Community
+& Insights
+The Decoder
+Follow The Decoder for AI news, background stories and expert analyses.
+Opens LinkedIn in a new tab
+Opens Discord in a new tab
+Ad
+AI-generated from this article
+Own question
+"Ask AI" with your Decoder subscription
+AI perspectives on the topic
+More context from the archive
+Get technical terms explained
+Ask your own questions
+Subscribe now
+Already subscribed? Sign in
+Insert
+Ask AI
+Beta
+New
+Ask a question about the article or an AI topic. You can ask follow-up questions.
+Your question
+AI answers can contain errors. The sources are linked.
+Newsletter - THE DECODER
+Every week, our editors pick the AI news that matters. No hype, no spam.
+Your email address
+Subscribe to our Newsletter
+Discord
+LinkedIn
+Information
+About
+Advertise
+Publish with us
+Login
+Topics
+AI and society
+AI in practice
+AI research
+Frontier Radar
+Short News
+Legal
+Privacy Policy
+Privacy Manager
+Imprint
+Terms and Conditions
+Cancellation & Refund
+THE DECODER by DEEP CONTENT by heise | All rights reserved 2026
+Insert
