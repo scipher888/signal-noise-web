@@ -19,7 +19,9 @@
     "sources_sha256": "01ac2807495da37b6a35a01d0cc3fd49ff150d4e53730b33e99f97de0294a84d",
     "neon_run_sha256": "92895ff6f3cd8a1f7d3f6fcf6dc5d33d4eed20d63a2e7c6d4df52897a0bd1c07",
     "episode_sha256": "dd97243f612ac0606131d4871c2694c26a76d7554a4999058297086fa3310dcd",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "317204e97c320e6bb6da64f10f57db8e2f3948d98197e97d3a9d4071d0c76b84",
+    "audit_short_sha256": "d2b5e9e41e634169855b58a79433f2a2aff2711027f9861a2b49916a306215b6"
   },
   "headline": "Claude Deletes Protein Data as Agent Control Gaps Widen"
 }

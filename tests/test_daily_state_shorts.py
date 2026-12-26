@@ -354,11 +354,16 @@ class HostedShortsTest(unittest.TestCase):
 
 
 class PublishedShortsTest(unittest.TestCase):
-    """The live repo: 2026-11-25 leads with both hosted shorts; older pages are untouched."""
+    """The live repo: latest hosted edition leads with both shorts; pruned/older pages fall back."""
 
-    def test_2026_11_25_page(self):
-        loaded = daily_state.load_edition(str(ROOT), "2026-11-25")
-        self.assertEqual(set(loaded["shorts"]), {"daily", "audit"})
+    def test_2026_11_25_pruned_and_latest_hosted_page(self):
+        pruned = daily_state.load_edition(str(ROOT), "2026-11-25")
+        self.assertEqual(pruned["shorts"], {})
+        self.assertNotIn("<video", pruned["html"])
+        loaded = next(
+            e for e in reversed(daily_state.load_editions(str(ROOT)))
+            if {"daily", "audit"}.issubset(e.get("shorts", {}))
+        )
         page = loaded["html"]
         self.assertLess(page.index("daily-short.mp4"), page.index("audit-short.mp4"))
         self.assertEqual(page.count(HOUSE), 1)
