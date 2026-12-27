@@ -1,0 +1,22 @@
+@XFreeze: Grok 4.8 has already outperformed Anthropic's Claude Opus 5.5 and is just 2.6 points behind Google's Gemini 4 Neon on the Artificial Analysis Intelligence Index
+
+And these results are already outdated. SpaceX has made MANY improvements to the model since these benchmarks were run
+
+Elon Musk just shared the scores for SpaceX's 1.8 TRILLION parameter looped model:
+
+• Grok 4.8 — 56.8
+• Claude Opus 5.5 — 55.1
+• Grok 4.7 — 34.4
+
+That's a massive 65% increase in benchmark score over Grok 4.7, jumping from #26 to #6 in a single release
+
+Elon also revealed that Grok 4.8 is now beating Gemini 4 Neon on several individual benchmarks
+
+So the Grok 4.8 you'll actually get to use should be even better than what this chart shows
+
+And the 3.6 TRILLION parameter looped model, twice the size, is already training
+
+AFFILIATION NOTE (scan): Pro-xAI/SpaceX fan account; relies solely on Musk's unverified pre-release chart.
+
+REPLIES:
+

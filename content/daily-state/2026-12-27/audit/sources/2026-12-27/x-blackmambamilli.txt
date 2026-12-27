@@ -1,0 +1,20 @@
+@BlackMambaMilli: If $NVDA goes full open source, OpenAI and Anthropic just became the next BlackBerry
+
+I’ll explain why 
+
+$NVDA open sources the stack → developers flood in → demand for NVIDIA chips explodes → OpenAI and Anthropic become optional
+
+People don’t care if Claude is 5% smarter than an open model if the open one is free
+
+It’s the same mechanism for cheap knockoffs. People will always choose the $20 headphones that do 95% of what the $300 ones do
+
+$NVDA doesn’t even need to sell the models
+
+They just open source the entire stack while other people build on it and keep selling the only chips that can run it at scale
+
+Honestly Jensen is a genius
+
+AFFILIATION NOTE (scan): Independent market commentator; analytical opinion rather than empirical evidence.
+
+REPLIES:
+

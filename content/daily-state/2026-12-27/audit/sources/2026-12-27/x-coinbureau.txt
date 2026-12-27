@@ -1,0 +1,28 @@
+@coinbureau: 🇨🇳JUST IN: Chinese tech firms are starting to BAN Anthropic, the company that banned China from Claude first.
+
+Alipay owner Ant Group has released a new AI model with one unusual rule: Anthropic can't use it.
+
+The license is called "MIT + NO CLAUDE", and it shuts out:
+
+Anthropic and its affiliates
+
+Its employees and contractors
+
+Claude, Claude Code and ClaudeBot
+
+At least 2 more Chinese firms have restricted Anthropic's access to their content and models, per IT Home.
+
+It started on December 18, when Anthropic said its next Opus model will stop helping outsiders with research on training new AI models.
+
+Anthropic's own internal models are exempt from that rule.
+
+One day later, a developer published the "NO CLAUDE" license, and it spread fast on GitHub.
+
+Anthropic already blocks users in mainland China, Hong Kong and Macau from Claude.
+
+Now the ban goes both ways.
+
+AFFILIATION NOTE (scan): Crypto/tech news aggregator; summarizes IT Home and GitHub reports.
+
+REPLIES:
+

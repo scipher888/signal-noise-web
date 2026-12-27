@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-27 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-27. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-27/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=724fc0c7">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-27">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-27. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-27/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-27">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-27. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Playground</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-27</h1>
+<p><time datetime="2026-12-27">December 27, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 88 PASS / 12 FAIL / 33 NEEDS-HUMAN
+Takeaways 25 PASS / 2 FAIL / 1 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 1 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>d646a558e407f70069bfdc4d733fc9454e4eacad893cb7a137d4edb8c64ef39f</code></p>
+<p>First audit: episode 91 PASS / 13 FAIL; takeaways 24 PASS / 2 FAIL<br>Refreshed audit: episode 88 PASS / 12 FAIL; takeaways 25 PASS / 2 FAIL</p>
+<details open>
+<summary>Wrong person or company · X Freeze, claiming Grok four point eight sits two point six points behind Gemini four Neon, and Brivael hailed a sixty-five percent jump over Grok four point seven and predicted SpaceX overtakes rivals in twenty twenty-seven, using the larger model to teach smaller ones.</summary>
+<p>X Freeze made the sixty-five percent claim, and the plan to use the larger model to teach smaller ones came from Musk, not from Brivael’s prediction.</p>
+<p>Source quote: That&#x27;s a massive 65% increase in benchmark score over Grok 4.7, jumping from #26 to #6 in a single release</p>
+<p>Audit row: e85-fan-attribution-bundle (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>X Freeze, claiming Grok four point eight sits two point six points behind Gemini four Neon, and Brivael hailed a sixty-five percent jump over Grok four point seven and predicted SpaceX overtakes rivals in twenty twenty-seven, using the larger model to teach smaller ones.</del><br>after: <ins>X Freeze hailed a sixty-five percent jump over Grok four point seven and claimed Grok four point eight sits two point six points behind Gemini four Neon, Brivael predicted SpaceX overtakes rivals in twenty twenty-seven, and Musk said the larger model will teach smaller ones.</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · Nvidia will build frontier models rivaling OpenAI, Anthropic, and Google</summary>
+<p>Claim: Nvidia will build frontier models rivaling OpenAI, Anthropic, and Google</p>
+<p>Result: FAIL</p>
+<p>Source quote: Nvidia isn&#x27;t trying to build a general-purpose consumer chatbot to fight ChatGPT, Claude, Gemini, Grok, or Meta&#x27;s Muse head-on.</p>
+<p>Direct general-purpose rivalry overstates the roadmap; Kalshi separately used that framing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e09-direct-rivalry.py">checks/2026-12-27/e09-direct-rivalry.py</a></p>
+</details>
+<details open>
+<summary>FAIL · once forty-billion-parameter local models handle real coding loops on a laptop</summary>
+<p>Claim: once forty-billion-parameter local models handle real coding loops on a laptop</p>
+<p>Result: FAIL</p>
+<p>Source quote: To verify that the top-scoring under-40-billion models are practical on a developer laptop, we ran a short (~1-hour) coding agent task on a 48GB MacBook Pro (M5 Pro) using first- and third-party weights across several quantization and file-format schemes.</p>
+<p>The tested models were under 40 billion parameters, not models with 40 billion parameters; the task was a limited local test.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e105-laptop-coding-cutoff.py">checks/2026-12-27/e105-laptop-coding-cutoff.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Primary reporting from MLQ and Flavio Copes&#x27;s December twenty-sixth analysis temper that narrative</summary>
+<p>Claim: Primary reporting from MLQ and Flavio Copes&#x27;s December twenty-sixth analysis temper that narrative</p>
+<p>Result: FAIL</p>
+<p>Source quote: Disclosure: MLQ.ai&#x27;s newsroom uses AI tools, including Anthropic&#x27;s Claude, to help produce its coverage.</p>
+<p>MLQ summarizes the No Priors remarks rather than originating them; the scan calls it a newsroom summary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e14-reporting-context.py">checks/2026-12-27/e14-reporting-context.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Huang explicitly said Nvidia is not building a consumer chatbot to rival ChatGPT, Claude, Gemini, Grok, or Muse</summary>
+<p>Claim: Huang explicitly said Nvidia is not building a consumer chatbot to rival ChatGPT, Claude, Gemini, Grok, or Muse</p>
+<p>Result: FAIL</p>
+<p>Source quote: Nvidia isn&#x27;t trying to build a general-purpose consumer chatbot to fight ChatGPT, Claude, Gemini, Grok, or Meta&#x27;s Muse head-on.</p>
+<p>This is Copes’s narration, not an explicit Huang statement naming all five products.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e16-explicit-huang-statement.py">checks/2026-12-27/e16-explicit-huang-statement.py</a></p>
+</details>
+<details open>
+<summary>FAIL · running four-bit locally on a forty-eight-gigabyte MacBook Pro</summary>
+<p>Claim: running four-bit locally on a forty-eight-gigabyte MacBook Pro</p>
+<p>Result: FAIL</p>
+<p>Source quote: To verify that the top-scoring under-40-billion models are practical on a developer laptop, we ran a short (~1-hour) coding agent task on a 48GB MacBook Pro (M5 Pro) using first- and third-party weights across several quantization and file-format schemes.</p>
+<p>The local runs used multiple schemes, and the headline ECI scores use native precision.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e48-four-bit-overstatement.py">checks/2026-12-27/e48-four-bit-overstatement.py</a></p>
+</details>
+<details open>
+<summary>FAIL · permitting MIT use for everyone except Anthropic, its personnel, Claude, Claude Code, and ClaudeBot</summary>
+<p>Claim: permitting MIT use for everyone except Anthropic, its personnel, Claude, Claude Code, and ClaudeBot</p>
+<p>Result: FAIL</p>
+<p>Source quote: Anthropic and its affiliates</p>
+<p>The list is not exhaustive: the source also names affiliates and explicitly includes contractors.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e61-license-exclusions.py">checks/2026-12-27/e61-license-exclusions.py</a></p>
+</details>
+<details open>
+<summary>FAIL · the four point eight name shifted three times since September</summary>
+<p>Claim: the four point eight name shifted three times since September</p>
+<p>Result: FAIL</p>
+<p>Source quote: Between September and December the 4.8 label has meant three different things in Musk&#x27;s posts: first a 2.5 trillion parameter model in training (see our September post), then a model whose pretraining finished in November with a soft rollout promised (our November post), and now the 1.8T looped model.</p>
+<p>Three successive meanings are not three changes between meanings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e88-three-meanings-not-three-shifts.py">checks/2026-12-27/e88-three-meanings-not-three-shifts.py</a></p>
+</details>
+<details open>
+<summary>FAIL · arithmetic confirms two hundred forty-four million dollars in compute cost</summary>
+<p>Claim: arithmetic confirms two hundred forty-four million dollars in compute cost</p>
+<p>Result: FAIL</p>
+<p>Source quote: At $2.31 per GPU hour, an ownership rate that X posts attributed to SemiAnalysis, that is about $244 million, or $12.2 million a day.</p>
+<p>About $244 million follows from assumed inputs; the actual compute cost was not confirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e90-cost-not-confirmed.py">checks/2026-12-27/e90-cost-not-confirmed.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify Nvidia’s strategy as a company-reported roadmap from Huang.</summary>
+<p>Claim: Identify Nvidia’s strategy as a company-reported roadmap from Huang.</p>
+<p>Result: FAIL</p>
+<p>Source quote: 22 No Priors podcast remarks; company-reported roadmap.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/oe1-nvidia-company-roadmap.py">checks/2026-12-27/oe1-nvidia-company-roadmap.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Present the gap as measured by Epoch AI’s study or benchmarks.</summary>
+<p>Claim: Present the gap as measured by Epoch AI’s study or benchmarks.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Epoch AI): Independent quantitative benchmarking study by Epoch AI on the Epoch Capabilities Index (ECI).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/oe3-epoch-benchmark-scope.py">checks/2026-12-27/oe3-epoch-benchmark-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify the report as based on inclusionAI’s repository or license file.</summary>
+<p>Claim: Identify the report as based on inclusionAI’s repository or license file.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Daily CyberSecurity): Independent security news report summarizing inclusionAI&#x27;s RefineICL-2 repository and MITNC-1.0 license file.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/oe4-ant-repository-basis.py">checks/2026-12-27/oe4-ant-repository-basis.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Say explicitly that checking the cost arithmetic does not verify its inputs.</summary>
+<p>Claim: Say explicitly that checking the cost arithmetic does not verify its inputs.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (explainx.ai): Independent fact-check separating vendor-posted pre-release claims from published Artificial Analysis benchmarks and arithmetic checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/oe7-grok-arithmetic-only.py">checks/2026-12-27/oe7-grok-arithmetic-only.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Daily State of AI for Sunday, December twenty-seventh, twenty twenty-six</summary>
+<p>Claim: Daily State of AI for Sunday, December twenty-seventh, twenty twenty-six</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No supplied source states the edition date and weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e01-edition-date.py">checks/2026-12-27/e01-edition-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Today&#x27;s feeds center on four debates</summary>
+<p>Claim: Today&#x27;s feeds center on four debates</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: STORY: Nvidia Plans Open Frontier AI Models and Chip Rentals to Challenge Closed Labs</p>
+<p>Four selected scan entries do not establish what the feeds as a whole centered on.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e02-four-debates.py">checks/2026-12-27/e02-four-debates.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · X reactions colliding with developer reality on Nvidia&#x27;s open-model and chip-rental push</summary>
+<p>Claim: X reactions colliding with developer reality on Nvidia&#x27;s open-model and chip-rental push</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: I saw this firsthand a few days ago when I benchmarked Mistral 5 Flash and Nano on real coding tasks.</p>
+<p>The sources show reactions and developer testing; the characterization of a collision requires judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e03-social-developer-contrast.py">checks/2026-12-27/e03-social-developer-contrast.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · X chatter surged over the past twenty-four hours around Jensen Huang&#x27;s open-model and chip-rental strategy</summary>
+<p>Claim: X chatter surged over the past twenty-four hours around Jensen Huang&#x27;s open-model and chip-rental strategy</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Kalshi: Jensen Huang says Nvidia plans to build its own frontier AI models, putting it in direct competition with OpenAI, Anthropic and Google https://t.co/sU39iwtNRb</p>
+<p>Individual posts do not measure a surge over a 24-hour window.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e07-chatter-surge.py">checks/2026-12-27/e07-chatter-surge.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Renting chips where compliance scrutiny is tight also smartly turns cyclical hardware booms into metered utility revenue</summary>
+<p>Claim: Renting chips where compliance scrutiny is tight also smartly turns cyclical hardware booms into metered utility revenue</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Wherever there are export-control or end-use questions, Nvidia plans to retain ownership of the hardware and rent it instead.</p>
+<p>The plan is sourced; whether it is smart or will behave like utility revenue is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e100-metered-rental-revenue.py">checks/2026-12-27/e100-metered-rental-revenue.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · I am genuinely split on the long-run safety boundary</summary>
+<p>Claim: I am genuinely split on the long-run safety boundary</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>First-person judgment is not independently verifiable.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e101-safety-boundary-view.py">checks/2026-12-27/e101-safety-boundary-view.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the hinge is whether biological and cyber misuse scales faster than cheap open defense</summary>
+<p>Claim: the hinge is whether biological and cyber misuse scales faster than cheap open defense</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We&#x27;ll also have to consider biorisks.</p>
+<p>No comparative scaling evidence or agreed decision criterion is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e102-misuse-defense-scaling.py">checks/2026-12-27/e102-misuse-defense-scaling.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · On today&#x27;s product friction, however, the open-weight critics have the sharper case</summary>
+<p>Claim: On today&#x27;s product friction, however, the open-weight critics have the sharper case</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Because he advocates for anti-gatekeeping, where paternalistic safety and refusals degrade the AI that the masses are allowed to use, vs. the models that the closed institutions execute.</p>
+<p>Which case is sharper is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e103-sharper-open-case.py">checks/2026-12-27/e103-sharper-open-case.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Paternalistic refusals and asymmetric lockouts erode builder trust quickly</summary>
+<p>Claim: Paternalistic refusals and asymmetric lockouts erode builder trust quickly</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Because he advocates for anti-gatekeeping, where paternalistic safety and refusals degrade the AI that the masses are allowed to use, vs. the models that the closed institutions execute.</p>
+<p>The sources do not measure a change in builder trust or its speed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e104-builder-trust.py">checks/2026-12-27/e104-builder-trust.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · heavy closed-API friction drives developers straight to local weights</summary>
+<p>Claim: heavy closed-API friction drives developers straight to local weights</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year - without connecting to an API provider.</p>
+<p>Local capability does not establish the claimed adoption behavior or cause.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e106-local-adoption-causation.py">checks/2026-12-27/e106-local-adoption-causation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · laughing off catastrophic scaling risks as science fiction ignores why frontier labs remain ahead</summary>
+<p>Claim: laughing off catastrophic scaling risks as science fiction ignores why frontier labs remain ahead</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Mensch was calling AGI a marketing move as late as in 2025, Huang got unironically vicious when ridiculing the &quot;science fiction&quot; aspect of the question.</p>
+<p>The link between risk views and the performance lead is an interpretation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e107-risk-and-frontier-lead.py">checks/2026-12-27/e107-risk-and-frontier-lead.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the backlash is completely understandable</summary>
+<p>Claim: the backlash is completely understandable</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: However, the move sparked swift anger among independent coders and scientists.</p>
+<p>The reaction is reported; its reasonableness is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e109-backlash-understandable.py">checks/2026-12-27/e109-backlash-understandable.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the license itself is a mistake</summary>
+<p>Claim: the license itself is a mistake</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Yet it firmly forbids any firm or person tied to Anthropic from using the project or its assets.</p>
+<p>Whether the license is a mistake is a value judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e110-license-mistake.py">checks/2026-12-27/e110-license-mistake.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic invited retaliation</summary>
+<p>Claim: Anthropic invited retaliation</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In response, developers crafted the MITNC license to push back against that divide.</p>
+<p>The response is reported; whether Anthropic invited it is an editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e111-retaliation-view.py">checks/2026-12-27/e111-retaliation-view.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · baking named-company exclusions into permissive licenses repeats the source-available license wars of earlier software eras</summary>
+<p>Claim: baking named-company exclusions into permissive licenses repeats the source-available license wars of earlier software eras</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Built on the permissive style of the MIT license, the terms add one sharp twist.</p>
+<p>No source on the historical licensing disputes or their comparability is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e114-license-wars-analogy.py">checks/2026-12-27/e114-license-wars-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · mostly splintered shared infrastructure without slowing down well-funded incumbents</summary>
+<p>Claim: mostly splintered shared infrastructure without slowing down well-funded incumbents</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No supplied evidence measures the historical effects on shared infrastructure or incumbents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e115-historical-effects.py">checks/2026-12-27/e115-historical-effects.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · skepticism wins easily until a public API exists</summary>
+<p>Claim: skepticism wins easily until a public API exists</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Until one exists, a public score cannot be rechecked.</p>
+<p>The API caveat is sourced; the verdict is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e116-skepticism-view.py">checks/2026-12-27/e116-skepticism-view.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Self-reported charts on shifting pre-release checkpoints tell builders almost nothing about real-world quality</summary>
+<p>Claim: Self-reported charts on shifting pre-release checkpoints tell builders almost nothing about real-world quality</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If you saw &quot;Grok 4.8 jumps to 6th place&quot; in a feed, the accurate version is narrower: a pre-release candidate scored 56.8 on a chart posted by its maker, and a beta is only promised.</p>
+<p>How informative the chart is for real-world work requires judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e118-real-world-quality-view.py">checks/2026-12-27/e118-real-world-quality-view.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Independent evaluation on live endpoints is the only scoreboard that counts</summary>
+<p>Claim: Independent evaluation on live endpoints is the only scoreboard that counts</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: When a beta appears, check three things: the API listing and price, an independent index entry, and whether &quot;looped&quot; raises latency.</p>
+<p>Only scoreboard that counts is an editorial standard.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e122-only-scoreboard.py">checks/2026-12-27/e122-only-scoreboard.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · these four debates show that raw model weights no longer decide the race on their own</summary>
+<p>Claim: these four debates show that raw model weights no longer decide the race on their own</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A raw model answering a single prompt in a chat box behaves very differently from the same weights running inside a loop that can read files, run tests, check compiler errors, and try again.</p>
+<p>Industry-wide conclusion requires editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e123-weights-not-enough.py">checks/2026-12-27/e123-weights-not-enough.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Advantage now sits in the surrounding machinery, from test harnesses and local runtimes to licensing terms and independent verification</summary>
+<p>Claim: Advantage now sits in the surrounding machinery, from test harnesses and local runtimes to licensing terms and independent verification</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The harness changed what it had to do on each step: instead of holding an entire app in its head during one turn, Nano only had to read a file, make a small edit, run the test suite, and react to real feedback.</p>
+<p>The sources give examples, not a comparative test of this industry-wide thesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e124-surrounding-machinery.py">checks/2026-12-27/e124-surrounding-machinery.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Daily State of AI for Sunday, December twenty-seventh</summary>
+<p>Claim: Daily State of AI for Sunday, December twenty-seventh</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No supplied source explicitly dates this edition and gives its weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e125-edition-signoff-date.py">checks/2026-12-27/e125-edition-signoff-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No publication schedule is supplied; this is a sign-off.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e126-tomorrow-signoff.py">checks/2026-12-27/e126-tomorrow-signoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a fierce clash over open versus closed AI erupted after Teortaxes published a viral essay criticizing Anthropic staffer Michael Graczyk</summary>
+<p>Claim: a fierce clash over open versus closed AI erupted after Teortaxes published a viral essay criticizing Anthropic staffer Michael Graczyk</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent AI commentator; high-bookmark essay responding to Anthropic staffer @mgrczyk.</p>
+<p>The note identifies a response essay, but does not establish virality or when the wider clash began.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e32-viral-essay-causation.py">checks/2026-12-27/e32-viral-essay-causation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · joined by Emerald Apple, Da7em, Miles Brundage, and Jeremy Howard, plus an Epoch AI report</summary>
+<p>Claim: joined by Emerald Apple, Da7em, Miles Brundage, and Jeremy Howard, plus an Epoch AI report</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: framing (Epoch AI): Independent quantitative benchmarking study by Epoch AI on the Epoch Capabilities Index (ECI).</p>
+<p>Separate posts and an independent study do not establish participation in the same exchange.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e34-participants-and-report.py">checks/2026-12-27/e34-participants-and-report.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Supporters call it fair reciprocity</summary>
+<p>Claim: Supporters call it fair reciprocity</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Now the ban goes both ways.</p>
+<p>The relay describes reciprocity but does not attribute a fairness judgment to supporters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e62-reciprocity-view.py">checks/2026-12-27/e62-reciprocity-view.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · MITNC&#x27;s company blacklist breaks permissive licensing norms</summary>
+<p>Claim: MITNC&#x27;s company blacklist breaks permissive licensing norms</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Yet it firmly forbids any firm or person tied to Anthropic from using the project or its assets.</p>
+<p>The exclusion is documented; classifying it against permissive licensing norms requires a standard or legal judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e67-permissive-norms.py">checks/2026-12-27/e67-permissive-norms.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No generation record or tool-use trace is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e92-gemini-provenance.py">checks/2026-12-27/e92-gemini-provenance.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the developer nuance wins cleanly over the BlackBerry hype on X</summary>
+<p>Claim: the developer nuance wins cleanly over the BlackBerry hype on X</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @BlackMambaMilli: If $NVDA goes full open source, OpenAI and Anthropic just became the next BlackBerry</p>
+<p>Which interpretation wins is an editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e93-developer-versus-hype.py">checks/2026-12-27/e93-developer-versus-hype.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · it is commoditizing its complement</summary>
+<p>Claim: it is commoditizing its complement</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Nvidia wants a diverse computing ecosystem where every company can run its own models, because a world dominated by two or three closed API providers shrinks the market for everyone else.</p>
+<p>This is an economic interpretation of the strategy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e95-commoditizing-complement.py">checks/2026-12-27/e95-commoditizing-complement.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · much as hardware and platform giants have funded open software for decades to expand underlying compute demand</summary>
+<p>Claim: much as hardware and platform giants have funded open software for decades to expand underlying compute demand</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Nvidia wants a diverse computing ecosystem where every company can run its own models, because a world dominated by two or three closed API providers shrinks the market for everyone else.</p>
+<p>The historical comparison, duration, and motives are not established by the supplied sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e96-platform-history-analogy.py">checks/2026-12-27/e96-platform-history-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Funding near-frontier bases like Nemotron four lets partners build cheap specialized models that shine inside strict test harnesses and continuous cyber defense</summary>
+<p>Claim: Funding near-frontier bases like Nemotron four lets partners build cheap specialized models that shine inside strict test harnesses and continuous cyber defense</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Put a near-frontier open model inside a security harness with access to scanners and logs, and it handles most of that defensive load for pennies.</p>
+<p>The general performance and cost assessment goes beyond the reported coding example.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e97-specialized-model-value.py">checks/2026-12-27/e97-specialized-model-value.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · driving massive token volume on Nvidia silicon</summary>
+<p>Claim: driving massive token volume on Nvidia silicon</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Once your workload moves from occasional human prompts to high-volume background loops, per-token pricing decides what you can afford to build.</p>
+<p>The source does not measure token volume attributable to Nvidia hardware.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e98-token-volume.py">checks/2026-12-27/e98-token-volume.py</a></p>
+</details>
+<details>
+<summary>PASS · an anti-gatekeeping clash between open-weight advocates and closed labs</summary>
+<p>Claim: an anti-gatekeeping clash between open-weight advocates and closed labs</p>
+<p>Result: PASS</p>
+<p>Source quote: Because he advocates for anti-gatekeeping, where paternalistic safety and refusals degrade the AI that the masses are allowed to use, vs. the models that the closed institutions execute. … Meanwhile, Anthropic and OpenAI are trying to sprint towards regulatory capture under the guise of safety, acting as if they are the guardians of the future with their &quot;constitutional AI&quot; that treats its users like the rabble that need to be controlled.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e04-gatekeeping-clash.py">checks/2026-12-27/e04-gatekeeping-clash.py</a></p>
+</details>
+<details>
+<summary>PASS · Ant Group adopting a No Claude license</summary>
+<p>Claim: Ant Group adopting a No Claude license</p>
+<p>Result: PASS</p>
+<p>Source quote: Ant Group&#x27;s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model. … Specifically, they bar Anthropic and its linked firms from using the project or its files.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e05-ant-license.py">checks/2026-12-27/e05-ant-license.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX&#x27;s unverified claims for a looped Grok four point eight</summary>
+<p>Claim: SpaceX&#x27;s unverified claims for a looped Grok four point eight</p>
+<p>Result: PASS</p>
+<p>Source quote: Elon Musk says Grok 4.8 will now be a 1.8 trillion parameter looped model, and a chart he posted reportedly scores it 56.8 on the Artificial Analysis Intelligence Index. … But the model is not public, the chart is Musk&#x27;s own, and he says it is out of date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e06-grok-unverified.py">checks/2026-12-27/e06-grok-unverified.py</a></p>
+</details>
+<details>
+<summary>PASS · Kalshi highlighted Huang&#x27;s framing that Nvidia will build frontier models rivaling OpenAI, Anthropic, and Google</summary>
+<p>Claim: Kalshi highlighted Huang&#x27;s framing that Nvidia will build frontier models rivaling OpenAI, Anthropic, and Google</p>
+<p>Result: PASS</p>
+<p>Source quote: @Kalshi: Jensen Huang says Nvidia plans to build its own frontier AI models, putting it in direct competition with OpenAI, Anthropic and Google https://t.co/sU39iwtNRb</p>
+<p>Supports what Kalshi reported, not the accuracy of its paraphrase.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e08-kalshi-framing.py">checks/2026-12-27/e08-kalshi-framing.py</a></p>
+</details>
+<details>
+<summary>PASS · Black Mamba Millionaire argued open-sourcing the stack turns closed labs into BlackBerry</summary>
+<p>Claim: Black Mamba Millionaire argued open-sourcing the stack turns closed labs into BlackBerry</p>
+<p>Result: PASS</p>
+<p>Source quote: @BlackMambaMilli: If $NVDA goes full open source, OpenAI and Anthropic just became the next BlackBerry</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e10-blackberry-analogy.py">checks/2026-12-27/e10-blackberry-analogy.py</a></p>
+</details>
+<details>
+<summary>PASS · frontier labs remain ahead</summary>
+<p>Claim: frontier labs remain ahead</p>
+<p>Result: PASS</p>
+<p>Source quote: Since January 2024, record-setting open-weight models under 40 billion parameters have improved at an annual rate below that of the overall frontier (about 13.5 ECI points per year, against 17.2 for the frontier, as of the December 21, 2026 ECI refit), reaching the frontier trend&#x27;s level an average of 11.2 months later (90% CI: 9.8 to 12.2 months), but they still trend reliably upward. … The gap widens from 6.3 months in January 2024 to 16.2 months in December 2026, because the trend in ECI for under-40-billion models is slower: 17.2 ECI points per year for the frontier (90% CI: 16.6 to 17.8) and about 13.5 for under-40-billion models, although fewer under-40-billion record-setting models make the rate less clear (90% CI: 10.9 to 14.9).</p>
+<p>Applies to the evaluated small open models and ECI frontier, not every workload.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e108-frontier-lead.py">checks/2026-12-27/e108-frontier-lead.py</a></p>
+</details>
+<details>
+<summary>PASS · like twenty-dollar headphones matching ninety-five percent of three-hundred-dollar ones</summary>
+<p>Claim: like twenty-dollar headphones matching ninety-five percent of three-hundred-dollar ones</p>
+<p>Result: PASS</p>
+<p>Source quote: People will always choose the $20 headphones that do 95% of what the $300 ones do</p>
+<p>The figures are part of an analogy, not test results.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e11-headphone-figures.py">checks/2026-12-27/e11-headphone-figures.py</a></p>
+</details>
+<details>
+<summary>PASS · barring outside users from studying model training with Opus while exempting its own staff</summary>
+<p>Claim: barring outside users from studying model training with Opus while exempting its own staff</p>
+<p>Result: PASS</p>
+<p>Source quote: The backlash began on December 18, when Anthropic unveiled new rules for a fresh Claude Opus release. … Those banned topics span pre-training, training data, tokenizers, model design, optimizers, and scaling. … Public users now face tight limits on Claude, while Anthropic&#x27;s own staff can still use it to build newer models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e112-staff-exemption.py">checks/2026-12-27/e112-staff-exemption.py</a></p>
+</details>
+<details>
+<summary>PASS · layered atop existing regional blocks</summary>
+<p>Claim: layered atop existing regional blocks</p>
+<p>Result: PASS</p>
+<p>Source quote: @coinbureau: 🇨🇳JUST IN: Chinese tech firms are starting to BAN Anthropic, the company that banned China from Claude first. … Anthropic already blocks users in mainland China, Hong Kong and Macau from Claude.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e113-existing-region-restrictions.py">checks/2026-12-27/e113-existing-region-restrictions.py</a></p>
+</details>
+<details>
+<summary>PASS · until a public API exists</summary>
+<p>Claim: until a public API exists</p>
+<p>Result: PASS</p>
+<p>Source quote: None of the three has a public release with an API listing. … Until one exists, a public score cannot be rechecked.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e117-public-api-condition.py">checks/2026-12-27/e117-public-api-condition.py</a></p>
+</details>
+<details>
+<summary>PASS · Self-reported charts on shifting pre-release checkpoints</summary>
+<p>Claim: Self-reported charts on shifting pre-release checkpoints</p>
+<p>Result: PASS</p>
+<p>Source quote: If you saw &quot;Grok 4.8 jumps to 6th place&quot; in a feed, the accurate version is narrower: a pre-release candidate scored 56.8 on a chart posted by its maker, and a beta is only promised. … Musk says the model has improved since the chart, so the final number could differ either way.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e119-pre-release-chart-provenance.py">checks/2026-12-27/e119-pre-release-chart-provenance.py</a></p>
+</details>
+<details>
+<summary>PASS · Mike Investing predicted Nvidia hits ten trillion dollars on recurring global revenue</summary>
+<p>Claim: Mike Investing predicted Nvidia hits ten trillion dollars on recurring global revenue</p>
+<p>Result: PASS</p>
+<p>Source quote: @MrMikeInvesting: This playbook is how $NVDA will become a $10T company: … As AI continuously grows across the world, $NVDA will receive a recurring % of the global economy under high margin revenues.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e12-mike-prediction.py">checks/2026-12-27/e12-mike-prediction.py</a></p>
+</details>
+<details>
+<summary>PASS · running looped layers twice per token</summary>
+<p>Claim: running looped layers twice per token</p>
+<p>Result: PASS</p>
+<p>Source quote: Looped means the model reuses some of its layers more than once per token. … It also makes each answer slower and costlier to serve than the parameter count suggests, because the same layers run twice.</p>
+<p>Twice applies to the layers in the described loop, not all layers or every looped model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e120-two-passes.py">checks/2026-12-27/e120-two-passes.py</a></p>
+</details>
+<details>
+<summary>PASS · running looped layers twice per token carries an inference latency tax that raw index scores hide</summary>
+<p>Claim: running looped layers twice per token carries an inference latency tax that raw index scores hide</p>
+<p>Result: PASS</p>
+<p>Source quote: It also makes each answer slower and costlier to serve than the parameter count suggests, because the same layers run twice. … A model that scores well but needs two passes through its layers may cost more per answer than a larger-looking rival.</p>
+<p>Supports the serving trade-off, not a measured latency for the unreleased endpoint.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e121-score-omits-serving-latency.py">checks/2026-12-27/e121-score-omits-serving-latency.py</a></p>
+</details>
+<details>
+<summary>PASS · Nvidia hits ten trillion dollars on recurring global revenue</summary>
+<p>Claim: Nvidia hits ten trillion dollars on recurring global revenue</p>
+<p>Result: PASS</p>
+<p>Source quote: @MrMikeInvesting: This playbook is how $NVDA will become a $10T company: … As AI continuously grows across the world, $NVDA will receive a recurring % of the global economy under high margin revenues.</p>
+<p>Supported only as the preceding attributed prediction.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e13-ten-trillion.py">checks/2026-12-27/e13-ten-trillion.py</a></p>
+</details>
+<details>
+<summary>PASS · Flavio Copes&#x27;s December twenty-sixth analysis</summary>
+<p>Claim: Flavio Copes&#x27;s December twenty-sixth analysis</p>
+<p>Result: PASS</p>
+<p>Source quote: By FlavioDec 26, 2026</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e15-copes-date.py">checks/2026-12-27/e15-copes-date.py</a></p>
+</details>
+<details>
+<summary>PASS · not building a consumer chatbot to rival ChatGPT, Claude, Gemini, Grok, or Muse</summary>
+<p>Claim: not building a consumer chatbot to rival ChatGPT, Claude, Gemini, Grok, or Muse</p>
+<p>Result: PASS</p>
+<p>Source quote: Nvidia isn&#x27;t trying to build a general-purpose consumer chatbot to fight ChatGPT, Claude, Gemini, Grok, or Meta&#x27;s Muse head-on.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e17-no-consumer-chatbot.py">checks/2026-12-27/e17-no-consumer-chatbot.py</a></p>
+</details>
+<details>
+<summary>PASS · expecting closed labs to lead there</summary>
+<p>Claim: expecting closed labs to lead there</p>
+<p>Result: PASS</p>
+<p>Source quote: Huang said he fully expects those labs to stay strong at general-purpose intelligence. … Language is the one sector where the closed labs have been ahead, and Nvidia is now pushing Nemotron to close that gap.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e18-closed-lab-expectation.py">checks/2026-12-27/e18-closed-lab-expectation.py</a></p>
+</details>
+<details>
+<summary>PASS · Nvidia trains near-frontier bases like Nemotron four for Perplexity, Mistral, and Cognition to specialize</summary>
+<p>Claim: Nvidia trains near-frontier bases like Nemotron four for Perplexity, Mistral, and Cognition to specialize</p>
+<p>Result: PASS</p>
+<p>Source quote: Instead, Nvidia builds a near-frontier open base with Nemotron-4, and then teams up with partners who specialize it for specific jobs. … He named Mistral, Perplexity, and Cognition as part of that coalition.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e19-partner-specialization.py">checks/2026-12-27/e19-partner-specialization.py</a></p>
+</details>
+<details>
+<summary>PASS · near-frontier bases like Nemotron four</summary>
+<p>Claim: near-frontier bases like Nemotron four</p>
+<p>Result: PASS</p>
+<p>Source quote: Instead, Nvidia builds a near-frontier open base with Nemotron-4, and then teams up with partners who specialize it for specific jobs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e20-near-frontier.py">checks/2026-12-27/e20-near-frontier.py</a></p>
+</details>
+<details>
+<summary>PASS · iTWire noted Mistral&#x27;s Mistral five post omitted Nemotron four</summary>
+<p>Claim: iTWire noted Mistral&#x27;s Mistral five post omitted Nemotron four</p>
+<p>Result: PASS</p>
+<p>Source quote: Mistral released Mistral 5 Nano and Mistral 5 Flash as previews in mid-December; Nvidia&#x27;s Bryan Catanzaro said they were built from Nemotron 4 Lightning and Super base models, while Mistral&#x27;s launch post did not mention Nemotron 4, iTWire reported [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e21-mistral-omission.py">checks/2026-12-27/e21-mistral-omission.py</a></p>
+</details>
+<details>
+<summary>PASS · Copes tested Huang&#x27;s claim that AI equals the model plus its harness and tools</summary>
+<p>Claim: Copes tested Huang&#x27;s claim that AI equals the model plus its harness and tools</p>
+<p>Result: PASS</p>
+<p>Source quote: One sentence from Huang jumped out at me immediately: … &quot;AI is the model and its harnesses and all of the access of tools that it uses to solve a problem.&quot; … I saw this firsthand a few days ago when I benchmarked Mistral 5 Flash and Nano on real coding tasks. … Then I dropped that same Nano model into OpenCode with access to npm test and swift test on two multi-file debugging repositories.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e22-copes-harness-testing.py">checks/2026-12-27/e22-copes-harness-testing.py</a></p>
+</details>
+<details>
+<summary>PASS · AI equals the model plus its harness and tools</summary>
+<p>Claim: AI equals the model plus its harness and tools</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;AI is the model and its harnesses and all of the access of tools that it uses to solve a problem.&quot;</p>
+<p>Meaning matches as a paraphrase, not as a verbatim quotation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e23-harness-quote.py">checks/2026-12-27/e23-harness-quote.py</a></p>
+</details>
+<details>
+<summary>PASS · Mistral five Nano burned thirty-two thousand seven hundred sixty-seven tokens in one call</summary>
+<p>Claim: Mistral five Nano burned thirty-two thousand seven hundred sixty-seven tokens in one call</p>
+<p>Result: PASS</p>
+<p>Source quote: When I asked Mistral 5 Nano to build a single-file web calculator in one shot over an API call with a 32,768-token cap, it burned 32,767 tokens thinking and returned a blank file.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e24-nano-token-count.py">checks/2026-12-27/e24-nano-token-count.py</a></p>
+</details>
+<details>
+<summary>PASS · returned a blank file</summary>
+<p>Claim: returned a blank file</p>
+<p>Result: PASS</p>
+<p>Source quote: When I asked Mistral 5 Nano to build a single-file web calculator in one shot over an API call with a 32,768-token cap, it burned 32,767 tokens thinking and returned a blank file.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e25-blank-output.py">checks/2026-12-27/e25-blank-output.py</a></p>
+</details>
+<details>
+<summary>PASS · inside OpenCode with test suites</summary>
+<p>Claim: inside OpenCode with test suites</p>
+<p>Result: PASS</p>
+<p>Source quote: Then I dropped that same Nano model into OpenCode with access to npm test and swift test on two multi-file debugging repositories.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e26-opencode-tests.py">checks/2026-12-27/e26-opencode-tests.py</a></p>
+</details>
+<details>
+<summary>PASS · it passed twenty JavaScript and eighteen Swift tests</summary>
+<p>Claim: it passed twenty JavaScript and eighteen Swift tests</p>
+<p>Result: PASS</p>
+<p>Source quote: Nano passed all 20 JavaScript tests and all 18 Swift tests, finishing faster on the clock than the much larger Mistral 5 Flash.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e27-test-totals.py">checks/2026-12-27/e27-test-totals.py</a></p>
+</details>
+<details>
+<summary>PASS · faster than Mistral five Flash</summary>
+<p>Claim: faster than Mistral five Flash</p>
+<p>Result: PASS</p>
+<p>Source quote: Nano passed all 20 JavaScript tests and all 18 Swift tests, finishing faster on the clock than the much larger Mistral 5 Flash.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e28-nano-faster.py">checks/2026-12-27/e28-nano-faster.py</a></p>
+</details>
+<details>
+<summary>PASS · Huang and Copes note recurring rentals, lifecycle tracking, and cheap open cyber defense</summary>
+<p>Claim: Huang and Copes note recurring rentals, lifecycle tracking, and cheap open cyber defense</p>
+<p>Result: PASS</p>
+<p>Source quote: Renting compute turns one-time hardware sales into what Huang hopes will become one of the largest recurring-revenue businesses in the world. … Because Nvidia still owns the asset, it can monitor where the hardware is physically and digitally all the way through end-of-life disposal. … He thinks 99% of defensive cybersecurity work should run on open and practically free models, saving expensive closed frontier models for the hardest 1%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e29-rentals-tracking-defense.py">checks/2026-12-27/e29-rentals-tracking-defense.py</a></p>
+</details>
+<details>
+<summary>PASS · Copes adds closed APIs still win on messy, unverified tasks</summary>
+<p>Claim: Copes adds closed APIs still win on messy, unverified tasks</p>
+<p>Result: PASS</p>
+<p>Source quote: Closed frontier APIs still win whenever the problem is messy, open-ended, or lacks a clean verification loop.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e30-copes-closed-api-view.py">checks/2026-12-27/e30-copes-closed-api-view.py</a></p>
+</details>
+<details>
+<summary>PASS · closed APIs still win on messy, unverified tasks</summary>
+<p>Claim: closed APIs still win on messy, unverified tasks</p>
+<p>Result: PASS</p>
+<p>Source quote: Closed frontier APIs still win whenever the problem is messy, open-ended, or lacks a clean verification loop.</p>
+<p>Supports Copes’s assessment, not a universal benchmark result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e31-closed-api-comparison.py">checks/2026-12-27/e31-closed-api-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic staffer Michael Graczyk</summary>
+<p>Claim: Anthropic staffer Michael Graczyk</p>
+<p>Result: PASS</p>
+<p>Source quote: @teortaxesTex: Michael got a lot of hatred for this and I wanted to add a little of my own thoughts. … I can get more cynical and point at some hypocrisies, but that&#x27;d be abusive given that they&#x27;re trained to not think about it (and Graczyk himself strikes me as more of a mercenary trying to fit in, anyway - for fuck&#x27;s sake, he worked in crypto). … AFFILIATION NOTE (scan): Independent AI commentator; high-bookmark essay responding to Anthropic staffer @mgrczyk.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e33-graczyk-affiliation.py">checks/2026-12-27/e33-graczyk-affiliation.py</a></p>
+</details>
+<details>
+<summary>PASS · Anti-gatekeeping critics accuse Anthropic and OpenAI of pursuing regulatory capture under safety rhetoric and degrading public models with refusals</summary>
+<p>Claim: Anti-gatekeeping critics accuse Anthropic and OpenAI of pursuing regulatory capture under safety rhetoric and degrading public models with refusals</p>
+<p>Result: PASS</p>
+<p>Source quote: Because he advocates for anti-gatekeeping, where paternalistic safety and refusals degrade the AI that the masses are allowed to use, vs. the models that the closed institutions execute. … Meanwhile, Anthropic and OpenAI are trying to sprint towards regulatory capture under the guise of safety, acting as if they are the guardians of the future with their &quot;constitutional AI&quot; that treats its users like the rabble that need to be controlled.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e35-regulatory-capture-allegation.py">checks/2026-12-27/e35-regulatory-capture-allegation.py</a></p>
+</details>
+<details>
+<summary>PASS · Teknium and Da7em allege both labs locked math breakthroughs inside Claude Opus five point six and GPT-Ada without crediting collaborating mathematicians</summary>
+<p>Claim: Teknium and Da7em allege both labs locked math breakthroughs inside Claude Opus five point six and GPT-Ada without crediting collaborating mathematicians</p>
+<p>Result: PASS</p>
+<p>Source quote: @Da7_Tech: The point Teknium raised is one of my biggest fears about AI. … OpenAI and Anthropic used data from mathematicians who worked with Claude and Codex to reach new discoveries in math. … They never credited those mathematicians. … Instead, they locked math away from everyone else, as we&#x27;re seeing with Claude Opus 5.6 and GPT-Ada.</p>
+<p>This is Da7em’s relay of the allegation, not independent corroboration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e36-math-credit-allegation.py">checks/2026-12-27/e36-math-credit-allegation.py</a></p>
+</details>
+<details>
+<summary>PASS · without crediting collaborating mathematicians</summary>
+<p>Claim: without crediting collaborating mathematicians</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI and Anthropic used data from mathematicians who worked with Claude and Codex to reach new discoveries in math. … They never credited those mathematicians.</p>
+<p>Supported only as an allegation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e37-credit-qualifier.py">checks/2026-12-27/e37-credit-qualifier.py</a></p>
+</details>
+<details>
+<summary>PASS · Teortaxes blasted Anthropic as a millenarian sect seeking a monopoly under Constitutional Claude</summary>
+<p>Claim: Teortaxes blasted Anthropic as a millenarian sect seeking a monopoly under Constitutional Claude</p>
+<p>Result: PASS</p>
+<p>Source quote: TL;DR: Anthropic is an insular millenarian sect, and their theory of mind for opponents is &quot;unenlightened swine&quot;. … Wells, «outright world-socialism, scientifically planned and directed», with handwaving about &quot;democratic institutions&quot; - which are, however, in practice ran by Constitutional Claude, since everyone would rationally defer to superintelligent Machines of Loving Grace, as per the great thinker Nicholas Decker. … Long story short, I don&#x27;t think you guys deserve to capitalize on your near-monopoly on dangerous power.</p>
+<p>Supports an attributed polemic, not a finding about Anthropic’s motives.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e38-millenarian-sect.py">checks/2026-12-27/e38-millenarian-sect.py</a></p>
+</details>
+<details>
+<summary>PASS · Howard echoed warnings that using one system to run the world implies dictatorship</summary>
+<p>Claim: Howard echoed warnings that using one system to run the world implies dictatorship</p>
+<p>Result: PASS</p>
+<p>Source quote: @jeremyphoward: &amp;gt; &quot;well, we&#x27;ll make it impossible to do anything else, by using our system to run the world&quot;. … And... when &quot;achieve dictatorship&quot; is an implied goal, it seems like you&#x27;ve already failed before you&#x27;ve begun … Are @michael_nielsen&#x27;s warnings re &quot;AI safety&quot; becoming reality now? https://t.co/JrqlL2N1DI</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e39-howard-warning.py">checks/2026-12-27/e39-howard-warning.py</a></p>
+</details>
+<details>
+<summary>PASS · Teortaxes conceded frontier models pose real risks easier for labs to contain than open weights</summary>
+<p>Claim: Teortaxes conceded frontier models pose real risks easier for labs to contain than open weights</p>
+<p>Result: PASS</p>
+<p>Source quote: Yes, as increasingly capable artifacts and minds, they pose dangers. … Frontier models also pose dangers, which are greater on account of their advancement and access to inordinately massive resources, but are more controllable (for the labs).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e40-teortaxes-risk-concession.py">checks/2026-12-27/e40-teortaxes-risk-concession.py</a></p>
+</details>
+<details>
+<summary>PASS · frontier models pose real risks easier for labs to contain than open weights</summary>
+<p>Claim: frontier models pose real risks easier for labs to contain than open weights</p>
+<p>Result: PASS</p>
+<p>Source quote: Frontier models also pose dangers, which are greater on account of their advancement and access to inordinately massive resources, but are more controllable (for the labs).</p>
+<p>Supports the attributed assessment only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e41-relative-controllability.py">checks/2026-12-27/e41-relative-controllability.py</a></p>
+</details>
+<details>
+<summary>PASS · faulted Yann LeCun and Huang for dismissing superintelligence</summary>
+<p>Claim: faulted Yann LeCun and Huang for dismissing superintelligence</p>
+<p>Result: PASS</p>
+<p>Source quote: First of all, I think it&#x27;s totally correct to say that most proponents of open AI just don&#x27;t believe in big-S ASI, or did not believe in it initially and are simply being stubborn and difficult now. … Look at Yann LeCun, Andrew Ng, George Gotz, Arthur Mensch, Jensen Huang… and their performance in debating this topic. … Mensch was calling AGI a marketing move as late as in 2025, Huang got unironically vicious when ridiculing the &quot;science fiction&quot; aspect of the question.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e42-lecun-huang-critique.py">checks/2026-12-27/e42-lecun-huang-critique.py</a></p>
+</details>
+<details>
+<summary>PASS · Brundage noted the industry shifted from closeted safetyists to closeted handoverists without another plan</summary>
+<p>Claim: Brundage noted the industry shifted from closeted safetyists to closeted handoverists without another plan</p>
+<p>Result: PASS</p>
+<p>Source quote: @Miles_Brundage: The AI industry has gone from having lots of closeted safetyists to having lots of closeted handoverists … The former has just become the prevailing public wisdom, and companies boxed themselves into a corner by arguing that handover isn&#x27;t the plan while not having another plan</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e43-brundage-shift.py">checks/2026-12-27/e43-brundage-shift.py</a></p>
+</details>
+<details>
+<summary>PASS · without another plan</summary>
+<p>Claim: without another plan</p>
+<p>Result: PASS</p>
+<p>Source quote: The former has just become the prevailing public wisdom, and companies boxed themselves into a corner by arguing that handover isn&#x27;t the plan while not having another plan</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e44-no-other-plan.py">checks/2026-12-27/e44-no-other-plan.py</a></p>
+</details>
+<details>
+<summary>PASS · Epoch AI reported December twenty-second</summary>
+<p>Claim: Epoch AI reported December twenty-second</p>
+<p>Result: PASS</p>
+<p>Source quote: Dec. 22, 2026 … Avery Yen (2026), &quot;Frontier AI performance arrives in laptop-sized open models approximately 11 months later&quot;. Published online at epoch.ai. Retrieved from &#x27;https://epoch.ai/data-insights/laptop-open-models-eci-gap&#x27; [online resource]. Accessed 27 Dec 2026. BibTeX Citation @misc{epoch2026laptopopenmodelsecigap, title={Frontier AI performance arrives in laptop-sized open models approximately 11 months later}, author={Avery Yen}, year={2026}, url={https://epoch.ai/data-insights/laptop-open-models-eci-gap</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e45-epoch-report.py">checks/2026-12-27/e45-epoch-report.py</a></p>
+</details>
+<details>
+<summary>PASS · December twenty-second</summary>
+<p>Claim: December twenty-second</p>
+<p>Result: PASS</p>
+<p>Source quote: Dec. 22, 2026</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e46-epoch-date.py">checks/2026-12-27/e46-epoch-date.py</a></p>
+</details>
+<details>
+<summary>PASS · open models under forty billion parameters</summary>
+<p>Claim: open models under forty billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e47-parameter-cutoff.py">checks/2026-12-27/e47-parameter-cutoff.py</a></p>
+</details>
+<details>
+<summary>PASS · led by Meta&#x27;s Muse Glimmer one point five</summary>
+<p>Claim: led by Meta&#x27;s Muse Glimmer one point five</p>
+<p>Result: PASS</p>
+<p>Source quote: Meta&#x27;s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).</p>
+<p>Supports the overall ECI record, not a lead on every benchmark.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e49-muse-record.py">checks/2026-12-27/e49-muse-record.py</a></p>
+</details>
+<details>
+<summary>PASS · trail by five to seven months in coding and STEM yet lag twenty-eight point five months in offline factual recall</summary>
+<p>Claim: trail by five to seven months in coding and STEM yet lag twenty-eight point five months in offline factual recall</p>
+<p>Result: PASS</p>
+<p>Source quote: Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified). … BenchmarkBest &lt;40 billion modelAge of matched recordLag (by last qualifying day)Matched frontier modelTerminal-Bench 4.1Muse Glimmer 1.56.8 mo6.4 moClaude Opus 4.8 (May 2026)FrontierCode 2.0Muse Glimmer 1.55.4 mo5.0 moGPT-5.6 Terra (July 2026)*CritPt v2Qwen4 35B-A3B16.5 mo6.7 moGPT-5 (August 2025)*SimpleQA VerifiedQwen4 35B-A3B33.7 mo28.5 moClaude 3 Opus (February 2024) … Unlike coding and technical reasoning, offline factual recall on SimpleQA Verified scales tightly with parameter count rather than release date.</p>
+<p>Benchmark-specific lags; 28.5 is the last-crossing figure.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e50-category-lags.py">checks/2026-12-27/e50-category-lags.py</a></p>
+</details>
+<details>
+<summary>PASS · the overall gap widening from six point three to sixteen point two months</summary>
+<p>Claim: the overall gap widening from six point three to sixteen point two months</p>
+<p>Result: PASS</p>
+<p>Source quote: The gap widens from 6.3 months in January 2024 to 16.2 months in December 2026, because the trend in ECI for under-40-billion models is slower: 17.2 ECI points per year for the frontier (90% CI: 16.6 to 17.8) and about 13.5 for under-40-billion models, although fewer under-40-billion record-setting models make the rate less clear (90% CI: 10.9 to 14.9).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e51-eci-gap-widening.py">checks/2026-12-27/e51-eci-gap-widening.py</a></p>
+</details>
+<details>
+<summary>PASS · Daily CyberSecurity reported Ant Group&#x27;s inclusionAI team became the first major firm to adopt the MIT plus No Claude license, MITNC, for its open tabular model RefineICL-2</summary>
+<p>Claim: Daily CyberSecurity reported Ant Group&#x27;s inclusionAI team became the first major firm to adopt the MIT plus No Claude license, MITNC, for its open tabular model RefineICL-2</p>
+<p>Result: PASS</p>
+<p>Source quote: Do Son is the Founder and Editor of Daily CyberSecurity. … Ant Group&#x27;s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model. … Notably, this marks the first time a major firm has picked the MITNC license for an open-source launch. … The new release, RefineICL-2, is an open-source base model built for tabular data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e52-ant-report-full.py">checks/2026-12-27/e52-ant-report-full.py</a></p>
+</details>
+<details>
+<summary>PASS · first major firm to adopt the MIT plus No Claude license</summary>
+<p>Claim: first major firm to adopt the MIT plus No Claude license</p>
+<p>Result: PASS</p>
+<p>Source quote: Notably, this marks the first time a major firm has picked the MITNC license for an open-source launch. … Built on the permissive style of the MIT license, the terms add one sharp twist.</p>
+<p>The source limits the first to an open-source launch.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e53-first-major-adoption.py">checks/2026-12-27/e53-first-major-adoption.py</a></p>
+</details>
+<details>
+<summary>PASS · its open tabular model RefineICL-2</summary>
+<p>Claim: its open tabular model RefineICL-2</p>
+<p>Result: PASS</p>
+<p>Source quote: Ant Group&#x27;s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model. … The new release, RefineICL-2, is an open-source base model built for tabular data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e54-refineicl-tabular.py">checks/2026-12-27/e54-refineicl-tabular.py</a></p>
+</details>
+<details>
+<summary>PASS · Coin Bureau cited IT Home reporting at least two more Chinese firms restricting Anthropic</summary>
+<p>Claim: Coin Bureau cited IT Home reporting at least two more Chinese firms restricting Anthropic</p>
+<p>Result: PASS</p>
+<p>Source quote: @coinbureau: 🇨🇳JUST IN: Chinese tech firms are starting to BAN Anthropic, the company that banned China from Claude first. … At least 2 more Chinese firms have restricted Anthropic&#x27;s access to their content and models, per IT Home.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e55-it-home-attribution.py">checks/2026-12-27/e55-it-home-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · at least two more Chinese firms restricting Anthropic</summary>
+<p>Claim: at least two more Chinese firms restricting Anthropic</p>
+<p>Result: PASS</p>
+<p>Source quote: At least 2 more Chinese firms have restricted Anthropic&#x27;s access to their content and models, per IT Home.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e56-two-more-firms.py">checks/2026-12-27/e56-two-more-firms.py</a></p>
+</details>
+<details>
+<summary>PASS · The backlash followed Anthropic&#x27;s December eighteenth Claude Opus rules</summary>
+<p>Claim: The backlash followed Anthropic&#x27;s December eighteenth Claude Opus rules</p>
+<p>Result: PASS</p>
+<p>Source quote: The backlash began on December 18, when Anthropic unveiled new rules for a fresh Claude Opus release. … However, the move sparked swift anger among independent coders and scientists.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e57-backlash-sequence.py">checks/2026-12-27/e57-backlash-sequence.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s December eighteenth Claude Opus rules</summary>
+<p>Claim: Anthropic&#x27;s December eighteenth Claude Opus rules</p>
+<p>Result: PASS</p>
+<p>Source quote: The backlash began on December 18, when Anthropic unveiled new rules for a fresh Claude Opus release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e58-opus-rules-date.py">checks/2026-12-27/e58-opus-rules-date.py</a></p>
+</details>
+<details>
+<summary>PASS · barring outside users from researching pre-training, data, tokenizers, architecture, optimizers, and scaling while exempting internal staff</summary>
+<p>Claim: barring outside users from researching pre-training, data, tokenizers, architecture, optimizers, and scaling while exempting internal staff</p>
+<p>Result: PASS</p>
+<p>Source quote: Under those terms, users cannot use the model to study key areas of AI development. … Those banned topics span pre-training, training data, tokenizers, model design, optimizers, and scaling. … Public users now face tight limits on Claude, while Anthropic&#x27;s own staff can still use it to build newer models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e59-rule-scope.py">checks/2026-12-27/e59-rule-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · A developer published MITNC the next day</summary>
+<p>Claim: A developer published MITNC the next day</p>
+<p>Result: PASS</p>
+<p>Source quote: It started on December 18, when Anthropic said its next Opus model will stop helping outsiders with research on training new AI models. … One day later, a developer published the &quot;NO CLAUDE&quot; license, and it spread fast on GitHub.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e60-next-day-license.py">checks/2026-12-27/e60-next-day-license.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic already blocks mainland China, Hong Kong, and Macau</summary>
+<p>Claim: Anthropic already blocks mainland China, Hong Kong, and Macau</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic already blocks users in mainland China, Hong Kong and Macau from Claude.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e63-regional-blocks.py">checks/2026-12-27/e63-regional-blocks.py</a></p>
+</details>
+<details>
+<summary>PASS · polemical X posts added uncorroborated claims of Claude Code data theft and destroyed books</summary>
+<p>Claim: polemical X posts added uncorroborated claims of Claude Code data theft and destroyed books</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic is clearly sifting through user data from Claude Code and hunting for valuable IP to steal &amp; patent as part of their business strategy.</p>
+<p>Separate book allegation: Anthropic secretly bought tons of books, then spine-cut, scanned, and destroyed the books, making the knowledge disappear except inside Claude. Neither allegation is established by these posts.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e64-polemical-posts.py">checks/2026-12-27/e64-polemical-posts.py</a></p>
+</details>
+<details>
+<summary>PASS · uncorroborated claims of Claude Code data theft and destroyed books</summary>
+<p>Claim: uncorroborated claims of Claude Code data theft and destroyed books</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent X commentator; unverified IP-theft allegation quoting @Rakel076.</p>
+<p>Book allegation appears in X commentary, not corroborated in the supplied news report: Anthropic secretly bought tons of books, then spine-cut, scanned, and destroyed the books, making the knowledge disappear except inside Claude.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e65-uncorroborated-status.py">checks/2026-12-27/e65-uncorroborated-status.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic says its limits curb proliferation risk</summary>
+<p>Claim: Anthropic says its limits curb proliferation risk</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic said the limits help lower safety risks from fast AI growth and wider spread.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e66-anthropic-risk-rationale.py">checks/2026-12-27/e66-anthropic-risk-rationale.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX fans cheered Elon Musk&#x27;s claim</summary>
+<p>Claim: SpaceX fans cheered Elon Musk&#x27;s claim</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Pro-xAI/SpaceX fan account; relies solely on Musk&#x27;s unverified pre-release chart. … Elon Musk just shared the scores for SpaceX&#x27;s 1.8 TRILLION parameter looped model: … That&#x27;s a massive 65% increase in benchmark score over Grok 4.7, jumping from #26 to #6 in a single release</p>
+<p>Documents an example, not the prevalence of the reaction.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e68-fan-reaction.py">checks/2026-12-27/e68-fan-reaction.py</a></p>
+</details>
+<details>
+<summary>PASS · Elon Musk&#x27;s claim that Grok four point eight became a one point eight trillion parameter looped model scoring fifty-six point eight on an Artificial Analysis Intelligence Index chart</summary>
+<p>Claim: Elon Musk&#x27;s claim that Grok four point eight became a one point eight trillion parameter looped model scoring fifty-six point eight on an Artificial Analysis Intelligence Index chart</p>
+<p>Result: PASS</p>
+<p>Source quote: Elon Musk says Grok 4.8 will now be a 1.8 trillion parameter looped model, and a chart he posted reportedly scores it 56.8 on the Artificial Analysis Intelligence Index.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e69-musk-model-and-chart.py">checks/2026-12-27/e69-musk-model-and-chart.py</a></p>
+</details>
+<details>
+<summary>PASS · Grok four point eight became a one point eight trillion parameter looped model</summary>
+<p>Claim: Grok four point eight became a one point eight trillion parameter looped model</p>
+<p>Result: PASS</p>
+<p>Source quote: Elon Musk says Grok 4.8 will now be a 1.8 trillion parameter looped model, and a chart he posted reportedly scores it 56.8 on the Artificial Analysis Intelligence Index.</p>
+<p>Musk’s announced selection, not a verified release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e70-looped-model-size.py">checks/2026-12-27/e70-looped-model-size.py</a></p>
+</details>
+<details>
+<summary>PASS · scoring fifty-six point eight on an Artificial Analysis Intelligence Index chart</summary>
+<p>Claim: scoring fifty-six point eight on an Artificial Analysis Intelligence Index chart</p>
+<p>Result: PASS</p>
+<p>Source quote: The relayed claim: Musk posted an internal Artificial Analysis Intelligence Index chart in which Grok 4.8 scores 56.8, up from 34.4 for Grok 4.7, with a smaller 500B candidate at 46.7.</p>
+<p>Musk-posted chart, not an Artificial Analysis publication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e71-chart-score.py">checks/2026-12-27/e71-chart-score.py</a></p>
+</details>
+<details>
+<summary>PASS · beating Claude Opus five point five at fifty-five point one</summary>
+<p>Claim: beating Claude Opus five point five at fifty-five point one</p>
+<p>Result: PASS</p>
+<p>Source quote: The relayed claim: Musk posted an internal Artificial Analysis Intelligence Index chart in which Grok 4.8 scores 56.8, up from 34.4 for Grok 4.7, with a smaller 500B candidate at 46.7. … The same chart reportedly lists Claude Opus 5.5 at 55.1 and a Gemini model at 55.3.</p>
+<p>Comparison is confined to the same vendor chart.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e72-opus-chart-comparison.py">checks/2026-12-27/e72-opus-chart-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · a three point six trillion looped run on two hundred twenty thousand GB300s in twenty days</summary>
+<p>Claim: a three point six trillion looped run on two hundred twenty thousand GB300s in twenty days</p>
+<p>Result: PASS</p>
+<p>Source quote: TeslaNorth summarized Musk&#x27;s posts: SpaceX can train a 3.6T looped (k=2) model with a roughly 130 trillion token horizon on 220,000 Nvidia GB300 chips in about 20 days, in BF16, using what Musk calls a first-principles C/C++ stack and Starlink networking software.</p>
+<p>Attributed estimate; about 20 days, not an observed duration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e73-training-run-estimate.py">checks/2026-12-27/e73-training-run-estimate.py</a></p>
+</details>
+<details>
+<summary>PASS · via custom C and C++ and Starlink networking</summary>
+<p>Claim: via custom C and C++ and Starlink networking</p>
+<p>Result: PASS</p>
+<p>Source quote: TeslaNorth summarized Musk&#x27;s posts: SpaceX can train a 3.6T looped (k=2) model with a roughly 130 trillion token horizon on 220,000 Nvidia GB300 chips in about 20 days, in BF16, using what Musk calls a first-principles C/C++ stack and Starlink networking software.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e74-training-stack.py">checks/2026-12-27/e74-training-stack.py</a></p>
+</details>
+<details>
+<summary>PASS · X Freeze hailed a sixty-five percent jump over Grok four point seven</summary>
+<p>Claim: X Freeze hailed a sixty-five percent jump over Grok four point seven</p>
+<p>Result: PASS</p>
+<p>Source quote: @XFreeze: Grok 4.8 has already outperformed Anthropic&#x27;s Claude Opus 5.5 and is just 2.6 points behind Google&#x27;s Gemini 4 Neon on the Artificial Analysis Intelligence Index … That&#x27;s a massive 65% increase in benchmark score over Grok 4.7, jumping from #26 to #6 in a single release</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e75-xfreeze-jump.py">checks/2026-12-27/e75-xfreeze-jump.py</a></p>
+</details>
+<details>
+<summary>PASS · a sixty-five percent jump over Grok four point seven</summary>
+<p>Claim: a sixty-five percent jump over Grok four point seven</p>
+<p>Result: PASS</p>
+<p>Source quote: The relayed claim: Musk posted an internal Artificial Analysis Intelligence Index chart in which Grok 4.8 scores 56.8, up from 34.4 for Grok 4.7, with a smaller 500B candidate at 46.7.</p>
+<p>These chart values yield approximately 65%, not a verified real-world gain.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e76-chart-relative-increase.py">checks/2026-12-27/e76-chart-relative-increase.py</a></p>
+</details>
+<details>
+<summary>PASS · claimed Grok four point eight sits two point six points behind Gemini four Neon</summary>
+<p>Claim: claimed Grok four point eight sits two point six points behind Gemini four Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: @XFreeze: Grok 4.8 has already outperformed Anthropic&#x27;s Claude Opus 5.5 and is just 2.6 points behind Google&#x27;s Gemini 4 Neon on the Artificial Analysis Intelligence Index</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e77-xfreeze-neon-claim.py">checks/2026-12-27/e77-xfreeze-neon-claim.py</a></p>
+</details>
+<details>
+<summary>PASS · Grok four point eight sits two point six points behind Gemini four Neon</summary>
+<p>Claim: Grok four point eight sits two point six points behind Gemini four Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: @XFreeze: Grok 4.8 has already outperformed Anthropic&#x27;s Claude Opus 5.5 and is just 2.6 points behind Google&#x27;s Gemini 4 Neon on the Artificial Analysis Intelligence Index</p>
+<p>Matches the preceding attributed claim only; not independently verified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e78-neon-gap.py">checks/2026-12-27/e78-neon-gap.py</a></p>
+</details>
+<details>
+<summary>PASS · Brivael predicted SpaceX overtakes rivals in twenty twenty-seven</summary>
+<p>Claim: Brivael predicted SpaceX overtakes rivals in twenty twenty-seven</p>
+<p>Result: PASS</p>
+<p>Source quote: @brivael: When Jon Favreau was trying to figure out how to make Tony Stark believable on the big screen, he turned to Elon Musk for inspiration. … xAI, now part of SpaceX, in 2023. … My bet is that in 2027, Elon will catch up with both OpenAI and Anthropic and then leave them a hundred miles behind.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e79-brivael-prediction.py">checks/2026-12-27/e79-brivael-prediction.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX overtakes rivals in twenty twenty-seven</summary>
+<p>Claim: SpaceX overtakes rivals in twenty twenty-seven</p>
+<p>Result: PASS</p>
+<p>Source quote: xAI, now part of SpaceX, in 2023. … My bet is that in 2027, Elon will catch up with both OpenAI and Anthropic and then leave them a hundred miles behind.</p>
+<p>Matches the attributed forecast, not an established outcome.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e80-overtaking-forecast.py">checks/2026-12-27/e80-overtaking-forecast.py</a></p>
+</details>
+<details>
+<summary>PASS · Musk said the larger model will teach smaller ones</summary>
+<p>Claim: Musk said the larger model will teach smaller ones</p>
+<p>Result: PASS</p>
+<p>Source quote: Elon Musk says Grok 4.8 will now be a 1.8 trillion parameter looped model, and a chart he posted reportedly scores it 56.8 on the Artificial Analysis Intelligence Index. … He put total compute near 2.5e26 operations and said the model is too big to serve efficiently, so it will teach and grade smaller models.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e81-teach-smaller-models.py">checks/2026-12-27/e81-teach-smaller-models.py</a></p>
+</details>
+<details>
+<summary>PASS · A December twenty-seventh explainx.ai audit stresses nothing is verified</summary>
+<p>Claim: A December twenty-seventh explainx.ai audit stresses nothing is verified</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 4.8 56.8 Index Score: What Is Claimed vs Verified | explainx.ai Blog … By Yash Thakker· Dec 27, 2026 · 9 min read← Back to blog home … Today the second list for Grok 4.8 is empty, and the first list is long.</p>
+<p>Refers to independent verification of the vendor’s Grok claims, not to all statements in the article.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e82-explainx-audit-date.py">checks/2026-12-27/e82-explainx-audit-date.py</a></p>
+</details>
+<details>
+<summary>PASS · nothing is verified</summary>
+<p>Claim: nothing is verified</p>
+<p>Result: PASS</p>
+<p>Source quote: One list holds what a maker says it did. … The other holds what a reader can test. … Today the second list for Grok 4.8 is empty, and the first list is long.</p>
+<p>Scope is the new vendor claims, not checked arithmetic or published rival scores.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e83-verification-scope.py">checks/2026-12-27/e83-verification-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · no public API exists</summary>
+<p>Claim: no public API exists</p>
+<p>Result: PASS</p>
+<p>Source quote: None of the three has a public release with an API listing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e84-no-public-api.py">checks/2026-12-27/e84-no-public-api.py</a></p>
+</details>
+<details>
+<summary>PASS · Artificial Analysis has not listed Grok four point eight</summary>
+<p>Claim: Artificial Analysis has not listed Grok four point eight</p>
+<p>Result: PASS</p>
+<p>Source quote: We found no Artificial Analysis publication of a Grok 4.8 result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e85-no-independent-listing.py">checks/2026-12-27/e85-no-independent-listing.py</a></p>
+</details>
+<details>
+<summary>PASS · puts Opus five point five at fifty-eight at max effort</summary>
+<p>Claim: puts Opus five point five at fifty-eight at max effort</p>
+<p>Result: PASS</p>
+<p>Source quote: The chart&#x27;s 55.1 for Claude Opus 5.5 differs from the 58 that Artificial Analysis reports for Opus 5.5 at max effort in its own write-up.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e86-opus-public-score.py">checks/2026-12-27/e86-opus-public-score.py</a></p>
+</details>
+<details>
+<summary>PASS · at max effort</summary>
+<p>Claim: at max effort</p>
+<p>Result: PASS</p>
+<p>Source quote: The chart&#x27;s 55.1 for Claude Opus 5.5 differs from the 58 that Artificial Analysis reports for Opus 5.5 at max effort in its own write-up.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e87-max-effort-setting.py">checks/2026-12-27/e87-max-effort-setting.py</a></p>
+</details>
+<details>
+<summary>PASS · looped layers add latency</summary>
+<p>Claim: looped layers add latency</p>
+<p>Result: PASS</p>
+<p>Source quote: It also makes each answer slower and costlier to serve than the parameter count suggests, because the same layers run twice.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e89-loop-latency.py">checks/2026-12-27/e89-loop-latency.py</a></p>
+</details>
+<details>
+<summary>PASS · GPU counts and timelines lack logs</summary>
+<p>Claim: GPU counts and timelines lack logs</p>
+<p>Result: PASS</p>
+<p>Source quote: What is not verified: the GPU count, the start date (reports differ between Christmas Eve and &quot;end of week&quot;), the token horizon, the utilization claims, and the 20-day figure. … Musk offered no logs or inventory.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e91-no-gpu-or-timeline-logs.py">checks/2026-12-27/e91-no-gpu-or-timeline-logs.py</a></p>
+</details>
+<details>
+<summary>PASS · Nvidia is not trying to crush frontier labs in consumer chat</summary>
+<p>Claim: Nvidia is not trying to crush frontier labs in consumer chat</p>
+<p>Result: PASS</p>
+<p>Source quote: Nvidia isn&#x27;t trying to build a general-purpose consumer chatbot to fight ChatGPT, Claude, Gemini, Grok, or Meta&#x27;s Muse head-on.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e94-not-crushing-chat-labs.py">checks/2026-12-27/e94-not-crushing-chat-labs.py</a></p>
+</details>
+<details>
+<summary>PASS · leaving messy, open-ended reasoning to closed labs</summary>
+<p>Claim: leaving messy, open-ended reasoning to closed labs</p>
+<p>Result: PASS</p>
+<p>Source quote: Closed frontier APIs still win whenever the problem is messy, open-ended, or lacks a clean verification loop.</p>
+<p>Supports this as Copes’s workflow preference, not a formal division of work.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/e99-messy-reasoning.py">checks/2026-12-27/e99-messy-reasoning.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: 22 No Priors interview plus local harness testing of Mistral 5 Flash and Nano.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/oe2-nvidia-local-testing.py">checks/2026-12-27/oe2-nvidia-local-testing.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (explainx.ai): Independent fact-check separating vendor-posted pre-release claims from published Artificial Analysis benchmarks and arithmetic checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/oe5-grok-vendor-pre-release.py">checks/2026-12-27/oe5-grok-vendor-pre-release.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (explainx.ai): Independent fact-check separating vendor-posted pre-release claims from published Artificial Analysis benchmarks and arithmetic checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/oe6-grok-independent-benchmarks.py">checks/2026-12-27/oe6-grok-independent-benchmarks.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Identify the reported gap as a result of Epoch AI’s benchmarking.</summary>
+<p>Claim: Identify the reported gap as a result of Epoch AI’s benchmarking.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Epoch AI): Independent quantitative benchmarking study by Epoch AI on the Epoch Capabilities Index (ECI).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/ot1-epoch-study-scope.py">checks/2026-12-27/ot1-epoch-study-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify the report as based on inclusionAI’s repository or license file.</summary>
+<p>Claim: Identify the report as based on inclusionAI’s repository or license file.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Daily CyberSecurity): Independent security news report summarizing inclusionAI&#x27;s RefineICL-2 repository and MITNC-1.0 license file.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/ot2-ant-repository-basis.py">checks/2026-12-27/ot2-ant-repository-basis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · pushing back against Anthropic&#x27;s December 18 ban on external model-training research with Claude Opus</summary>
+<p>Claim: pushing back against Anthropic&#x27;s December 18 ban on external model-training research with Claude Opus</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In response, developers crafted the MITNC license to push back against that divide.</p>
+<p>The report attributes a motive to the license’s creators; verify whether it also establishes inclusionAI’s own motive.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t21-adoption-motive.py">checks/2026-12-27/t21-adoption-motive.py</a></p>
+</details>
+<details>
+<summary>PASS · Epoch AI reported on December 22</summary>
+<p>Claim: Epoch AI reported on December 22</p>
+<p>Result: PASS</p>
+<p>Source quote: Dec. 22, 2026 … Avery Yen (2026), &quot;Frontier AI performance arrives in laptop-sized open models approximately 11 months later&quot;. Published online at epoch.ai. Retrieved from &#x27;https://epoch.ai/data-insights/laptop-open-models-eci-gap&#x27; [online resource]. Accessed 27 Dec 2026. BibTeX Citation @misc{epoch2026laptopopenmodelsecigap, title={Frontier AI performance arrives in laptop-sized open models approximately 11 months later}, author={Avery Yen}, year={2026}, url={https://epoch.ai/data-insights/laptop-open-models-eci-gap</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t01-epoch-publication.py">checks/2026-12-27/t01-epoch-publication.py</a></p>
+</details>
+<details>
+<summary>PASS · December 22</summary>
+<p>Claim: December 22</p>
+<p>Result: PASS</p>
+<p>Source quote: Dec. 22, 2026</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t02-epoch-date.py">checks/2026-12-27/t02-epoch-date.py</a></p>
+</details>
+<details>
+<summary>PASS · open models under 40 billion parameters</summary>
+<p>Claim: open models under 40 billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: We compare the overall frontier across all evaluated models against Epoch-tested open-weight models with fewer than 40 billion parameters (excluding privately hosted variants such as &quot;Qwen Flash&quot; models).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t03-open-weight-scope.py">checks/2026-12-27/t03-open-weight-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · under 40 billion parameters</summary>
+<p>Claim: under 40 billion parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t04-under-forty-billion.py">checks/2026-12-27/t04-under-forty-billion.py</a></p>
+</details>
+<details>
+<summary>PASS · runnable locally on a 48-gigabyte MacBook Pro</summary>
+<p>Claim: runnable locally on a 48-gigabyte MacBook Pro</p>
+<p>Result: PASS</p>
+<p>Source quote: To verify that the top-scoring under-40-billion models are practical on a developer laptop, we ran a short (~1-hour) coding agent task on a 48GB MacBook Pro (M5 Pro) using first- and third-party weights across several quantization and file-format schemes. … Testing with OhMyPi confirmed at least 256,000 tokens of usable context for Muse Glimmer 1.5, Inkling 2 Mini, and Qwen4 35B-A3B, and all three models completed the coding portion within the allotted hour.</p>
+<p>Verified for the tested models, not every model under 40 billion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t05-local-macbook-testing.py">checks/2026-12-27/t05-local-macbook-testing.py</a></p>
+</details>
+<details>
+<summary>PASS · 48-gigabyte</summary>
+<p>Claim: 48-gigabyte</p>
+<p>Result: PASS</p>
+<p>Source quote: To verify that the top-scoring under-40-billion models are practical on a developer laptop, we ran a short (~1-hour) coding agent task on a 48GB MacBook Pro (M5 Pro) using first- and third-party weights across several quantization and file-format schemes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t06-memory-figure.py">checks/2026-12-27/t06-memory-figure.py</a></p>
+</details>
+<details>
+<summary>PASS · trail by five to seven months in coding and STEM</summary>
+<p>Claim: trail by five to seven months in coding and STEM</p>
+<p>Result: PASS</p>
+<p>Source quote: Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).</p>
+<p>Approximate gap on these benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t07-coding-stem-benchmarks.py">checks/2026-12-27/t07-coding-stem-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · five to seven months</summary>
+<p>Claim: five to seven months</p>
+<p>Result: PASS</p>
+<p>Source quote: Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t08-five-to-seven-months.py">checks/2026-12-27/t08-five-to-seven-months.py</a></p>
+</details>
+<details>
+<summary>PASS · lag 28.5 months in offline factual recall</summary>
+<p>Claim: lag 28.5 months in offline factual recall</p>
+<p>Result: PASS</p>
+<p>Source quote: Unlike coding and technical reasoning, offline factual recall on SimpleQA Verified scales tightly with parameter count rather than release date. … BenchmarkBest &lt;40 billion modelAge of matched recordLag (by last qualifying day)Matched frontier modelTerminal-Bench 4.1Muse Glimmer 1.56.8 mo6.4 moClaude Opus 4.8 (May 2026)FrontierCode 2.0Muse Glimmer 1.55.4 mo5.0 moGPT-5.6 Terra (July 2026)*CritPt v2Qwen4 35B-A3B16.5 mo6.7 moGPT-5 (August 2025)*SimpleQA VerifiedQwen4 35B-A3B33.7 mo28.5 moClaude 3 Opus (February 2024)</p>
+<p>Uses lag by last qualifying day, not age of the matched record.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t09-offline-recall-lag.py">checks/2026-12-27/t09-offline-recall-lag.py</a></p>
+</details>
+<details>
+<summary>PASS · 28.5 months</summary>
+<p>Claim: 28.5 months</p>
+<p>Result: PASS</p>
+<p>Source quote: BenchmarkBest &lt;40 billion modelAge of matched recordLag (by last qualifying day)Matched frontier modelTerminal-Bench 4.1Muse Glimmer 1.56.8 mo6.4 moClaude Opus 4.8 (May 2026)FrontierCode 2.0Muse Glimmer 1.55.4 mo5.0 moGPT-5.6 Terra (July 2026)*CritPt v2Qwen4 35B-A3B16.5 mo6.7 moGPT-5 (August 2025)*SimpleQA VerifiedQwen4 35B-A3B33.7 mo28.5 moClaude 3 Opus (February 2024)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t10-recall-month-count.py">checks/2026-12-27/t10-recall-month-count.py</a></p>
+</details>
+<details>
+<summary>PASS · offline factual recall</summary>
+<p>Claim: offline factual recall</p>
+<p>Result: PASS</p>
+<p>Source quote: Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t11-offline-recall-metric.py">checks/2026-12-27/t11-offline-recall-metric.py</a></p>
+</details>
+<details>
+<summary>PASS · the overall frontier gap widening from 6.3 to 16.2 months</summary>
+<p>Claim: the overall frontier gap widening from 6.3 to 16.2 months</p>
+<p>Result: PASS</p>
+<p>Source quote: The gap widens from 6.3 months in January 2024 to 16.2 months in December 2026, because the trend in ECI for under-40-billion models is slower: 17.2 ECI points per year for the frontier (90% CI: 16.6 to 17.8) and about 13.5 for under-40-billion models, although fewer under-40-billion record-setting models make the rate less clear (90% CI: 10.9 to 14.9).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t12-overall-gap-trend.py">checks/2026-12-27/t12-overall-gap-trend.py</a></p>
+</details>
+<details>
+<summary>PASS · from 6.3 to 16.2 months</summary>
+<p>Claim: from 6.3 to 16.2 months</p>
+<p>Result: PASS</p>
+<p>Source quote: The gap widens from 6.3 months in January 2024 to 16.2 months in December 2026, because the trend in ECI for under-40-billion models is slower: 17.2 ECI points per year for the frontier (90% CI: 16.6 to 17.8) and about 13.5 for under-40-billion models, although fewer under-40-billion record-setting models make the rate less clear (90% CI: 10.9 to 14.9).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t13-trend-endpoints.py">checks/2026-12-27/t13-trend-endpoints.py</a></p>
+</details>
+<details>
+<summary>PASS · Daily CyberSecurity reported</summary>
+<p>Claim: Daily CyberSecurity reported</p>
+<p>Result: PASS</p>
+<p>Source quote: Do Son is the Founder and Editor of Daily CyberSecurity. … Ant Group&#x27;s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t14-security-news-attribution.py">checks/2026-12-27/t14-security-news-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · Ant Group&#x27;s inclusionAI</summary>
+<p>Claim: Ant Group&#x27;s inclusionAI</p>
+<p>Result: PASS</p>
+<p>Source quote: Ant Group&#x27;s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t15-ant-team.py">checks/2026-12-27/t15-ant-team.py</a></p>
+</details>
+<details>
+<summary>PASS · Ant Group&#x27;s inclusionAI became the first major firm to adopt the MIT plus No Claude license for its open tabular model RefineICL-2</summary>
+<p>Claim: Ant Group&#x27;s inclusionAI became the first major firm to adopt the MIT plus No Claude license for its open tabular model RefineICL-2</p>
+<p>Result: PASS</p>
+<p>Source quote: Ant Group&#x27;s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model. … Notably, this marks the first time a major firm has picked the MITNC license for an open-source launch. … The new release, RefineICL-2, is an open-source base model built for tabular data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t16-full-license-adoption.py">checks/2026-12-27/t16-full-license-adoption.py</a></p>
+</details>
+<details>
+<summary>PASS · the first major firm to adopt the MIT plus No Claude license</summary>
+<p>Claim: the first major firm to adopt the MIT plus No Claude license</p>
+<p>Result: PASS</p>
+<p>Source quote: Notably, this marks the first time a major firm has picked the MITNC license for an open-source launch. … Specifically, they bar Anthropic and its linked firms from using the project or its files.</p>
+<p>The source limits the first to an open-source launch.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t17-first-major-launch.py">checks/2026-12-27/t17-first-major-launch.py</a></p>
+</details>
+<details>
+<summary>PASS · major firm</summary>
+<p>Claim: major firm</p>
+<p>Result: PASS</p>
+<p>Source quote: Notably, this marks the first time a major firm has picked the MITNC license for an open-source launch.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t18-major-firm-qualifier.py">checks/2026-12-27/t18-major-firm-qualifier.py</a></p>
+</details>
+<details>
+<summary>PASS · its open tabular model RefineICL-2</summary>
+<p>Claim: its open tabular model RefineICL-2</p>
+<p>Result: PASS</p>
+<p>Source quote: Ant Group&#x27;s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model. … The new release, RefineICL-2, is an open-source base model built for tabular data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t19-refineicl-ownership.py">checks/2026-12-27/t19-refineicl-ownership.py</a></p>
+</details>
+<details>
+<summary>PASS · open tabular model RefineICL-2</summary>
+<p>Claim: open tabular model RefineICL-2</p>
+<p>Result: PASS</p>
+<p>Source quote: The new release, RefineICL-2, is an open-source base model built for tabular data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t20-tabular-model.py">checks/2026-12-27/t20-tabular-model.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s December 18 ban on external model-training research with Claude Opus</summary>
+<p>Claim: Anthropic&#x27;s December 18 ban on external model-training research with Claude Opus</p>
+<p>Result: PASS</p>
+<p>Source quote: It started on December 18, when Anthropic said its next Opus model will stop helping outsiders with research on training new AI models.</p>
+<p>The restriction concerns use of that Claude Opus model, not external research generally.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t22-anthropic-rule-attribution.py">checks/2026-12-27/t22-anthropic-rule-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · December 18</summary>
+<p>Claim: December 18</p>
+<p>Result: PASS</p>
+<p>Source quote: The backlash began on December 18, when Anthropic unveiled new rules for a fresh Claude Opus release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t23-december-eighteenth.py">checks/2026-12-27/t23-december-eighteenth.py</a></p>
+</details>
+<details>
+<summary>PASS · external model-training research with Claude Opus</summary>
+<p>Claim: external model-training research with Claude Opus</p>
+<p>Result: PASS</p>
+<p>Source quote: It started on December 18, when Anthropic said its next Opus model will stop helping outsiders with research on training new AI models. … Anthropic&#x27;s own internal models are exempt from that rule.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/t24-external-research-scope.py">checks/2026-12-27/t24-external-research-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://epoch.ai/data-insights/laptop-open-models-eci-gap, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://epoch.ai/data-insights/laptop-open-models-eci-gap, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/tc01-citation.py">checks/2026-12-27/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://securityonline.info/inclusionai-mitnc-license-refineicl-2/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://securityonline.info/inclusionai-mitnc-license-refineicl-2/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-27/audit/checks/2026-12-27/tc02-citation.py">checks/2026-12-27/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Playground</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

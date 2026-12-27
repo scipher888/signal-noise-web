@@ -1,0 +1,229 @@
+Ant Group Adopts MITNC License to Bar Anthropic From AI
+Skip to content
+December 26, 2026
+Bluesky
+Facebook
+Linkedin
+Mastodon
+RSS
+Twitter
+Youtube
+Daily CyberSecurity
+Zero-hour alerts. Unmatched analysis.
+Primary Menu
+Home
+ADVISORIES
+All vendors
+Microsoft
+Cisco
+Fortinet
+Ivanti
+Linux
+Citrix
+WordPress
+Oracle
+Google
+Apple
+VMware
+Palo Alto Networks
+Atlassian
+Apache
+Adobe
+SAP
+F5
+CVE Data
+CVE Watchtower
+Top Exploited CVEs
+CVE Stats by Vendor
+Q3 2026 Report
+CVE Alerts
+CVE Alert Settings
+Pricing
+Cyber Criminals
+Data Leak
+Free Security Tools
+Base64 / URL Encoder & SHA Hash Generator
+CVSS 3.1 Calculator & Vector Decoder
+DNS Lookup Tool
+IP Subnet Calculator & CIDR Reference
+SSL Certificate Viewer & X.509 Decoder
+Whois Lookup Tool
+Malware
+Vulnerability News
+Light/Dark Button
+Search for:
+Home
+News
+Technology
+Ant Group Adopts MITNC License to Bar Anthropic From AI
+Technology
+Ant Group Adopts MITNC License to Bar Anthropic From AI
+Do Son
+December 25, 2026
+2 min read
+0
+Ant Group’s frontier AI team, inclusionAI, has adopted the MITNC license for its newest open-source model. Built on the permissive style of the MIT license, the terms add one sharp twist. Specifically, they bar Anthropic and its linked firms from using the project or its files.
+AI developers launched the MITNC license and urged peers across the field to join them. Their shared goal is to block Anthropic from using community projects and code. By stepping up first, inclusionAI sets an early example and takes a clear public stand.
+Why Developers Want to Bar Anthropic
+The backlash began on December 18, when Anthropic unveiled new rules for a fresh Claude Opus release. Under those terms, users cannot use the model to study key areas of AI development. Those banned topics span pre-training, training data, tokenizers, model design, optimizers, and scaling.
+Anthropic said the limits help lower safety risks from fast AI growth and wider spread. However, the move sparked swift anger among independent coders and scientists. Public users now face tight limits on Claude, while Anthropic’s own staff can still use it to build newer models.
+In response, developers crafted the MITNC license to push back against that divide. Like the MIT license, it lets eligible users run, share, and change the code for free. Yet it firmly forbids any firm or person tied to Anthropic from using the project or its assets.
+How RefineICL-2 Uses the MITNC License
+The new release, RefineICL-2, is an open-source base model built for tabular data. It handles both sorting and numeric prediction tasks with ease. Once a user supplies labeled table rows, the model predicts labels or values for fresh entries.
+According to the MITNC-1.0 license file in its repo, the terms cover three main parts:
+Original code: Includes chain-of-thought features and select test scripts.
+Model weights: Covers weights for both classification and regression tasks.
+Research files: Includes technical reports, docs, and the authors’ own test results.
+Notably, this marks the first time a major firm has picked the MITNC license for an open-source launch. Looking ahead, it remains to be seen whether rival tech firms will follow inclusionAI’s lead. If they do, more open projects could soon close their doors to Anthropic as well.
+Related coverage
+Orbital Ambitions: Anthropic Taps Musk’s “Colossus” to Double Claude’s Power and Eye the Stars
+Anthropic AI Speed Limit Pilot Tests 14-Day RSI Pause
+Anthropic Launches Claude Opus 5.6 and Sonnet 5.6
+Anthropic Launches Sign in with Claude for Apps and Sites
+Anthropic Updates Claude Policy to Ban Cryptanalysis
+OpenAI and Anthropic Speed Up Post-Quantum Cryptography Migration to 2027
+Track all actively exploited CVEs →
+×
+Support Our Threat Intelligence
+Find our tech and OS security coverage helpful? Support our work today and unlock a 100% ad-free reading experience!
+Buy Me a Coffee
+PayPal
+Select your plan
+Free
+Pro
+Team
+Hover over a plan to see its benefits.
+Get Zero-Hour Vulnerability Alerts
+Critical CVEs, CVSS scores, and PoC updates — straight to your inbox every week.
+Get the Alerts
+We respect your inbox. Unsubscribe anytime.
+SHARESHARE
+Share on FacebookShare on XShare on LinkedInShare on TelegramShare on BlueskyShare on MastodonCopy Link
+Written by
+@DdoS · Security ResearcherDo Son
+Do Son is the Founder and Editor of Daily CyberSecurity. Working in cybersecurity since 2013, he reports on vulnerabilities, malware, and emerging threats, providing timely analysis to help organizations and individuals stay ahead of evolving risks.
+Tags: Ant Group Anthropic Claude Opus inclusionAI MITNC License Open Source RefineICL-2
+Leave a Reply Cancel reply
+You must be logged in to post a comment.
+Active Exploits in the WildLive
+CVE-2026-146670NewCVSS 9.3
+Evidian Web Access Manager
+Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise...
+Watchtower VerifiedUpdated · Dec 24, 2026
+CVE-2026-3891NewCVSS 9.8
+Pix for WooCommerce
+The Pix for WooCommerce plugin for WordPress is vulnerable to arbitrary file uploads due to missing...
+Watchtower VerifiedUpdated · Dec 24, 2026
+CVE-2026-5718NewCVSS 8.1
+Drag and Drop Multiple File Upload for Contact Fo...
+The Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress is vulnerable...
+Watchtower VerifiedUpdated · Dec 24, 2026
+CVE-2026-13001NewCVSS 9.8
+Podlove Podcast Publisher (WordPress Plugin)
+The Podlove Podcast Publisher plugin for WordPress is vulnerable to arbitrary file uploads due to missing...
+Watchtower VerifiedUpdated · Dec 24, 2026
+CVE-2026-13403CVSS 10.0
+Trellix HX Console
+An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF...
+Watchtower VerifiedUpdated · 2d ago
+CVE-2026-125615CVSS 9.8
+Six Apart Movable Type
+Movable Type provided by Six Apart Ltd. contains an OS command injection vulnerability (CWE-78). If a...
+CISA KEVKEV · 3d ago
+CVE-2026-156442CVSS 7.7
+Quantum CatDV
+Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network,...
+CISA KEVKEV · 3d ago
+CVE-2026-156441CVSS 9.1
+Quantum CatDV
+Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker...
+CISA KEVKEV · 3d ago
+View all Active Exploits→🔔 Get Free CVE Alerts
+SearchSearch
+CVE ALERTS
+📈
+EPSS Spike Alerts
+Catch risk spikes before they make headlines.
+🎯
+Custom EPSS/CVSS
+Set score thresholds to effectively filter noise.
+🛡️
+Exploit Intel
+Real-world exploit signals beyond the KEV catalog.
+🐙
+GitHub Issues
+Auto-create alert tickets without duplication.
+📬
+Weekly Digest
+Clean summaries, eliminating email spam.
+🏷️
+Watchlist Groups
+Tag vulnerabilities by team (Infra/AppSec/SOC).
+🔀
+Smart Routing
+Route chat channels based on severity levels.
+🚨
+RBP Tracker
+Early warning detection and tracking system.
+Get free CVE alerts
+Pro from $7/mo
+Critical VulnerabilitiesCVSS 9.0+
+CVE-2026-105084NewCVSS 9.1
+MittagQI translate5
+translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.
+Published · Today
+CVE-2026-160131NewCVSS 9.3
+@smenikdov/LibreOffice-convert
+@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute...
+PoCPublished · Today
+CVE-2026-146900NewCVSS 9.9
+Solace PubSub+
+In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer overflow in the...
+Published · Today
+CVE-2026-160082NewCVSS 9.1
+Jackc pgx
+jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go...
+Published · Today
+CVE-2026-103052NewCVSS 9.8
+RSA Authentication Manager
+In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in...
+Published · Today
+CVE-2026-112890NewCVSS 9.3
+InfoScale License Management Service
+InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection.
+Published · Yesterday
+CVE-2026-143802NewCVSS 9.3
+Vestel Smart Life API
+Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted...
+Published · Yesterday
+CVE-2026-113346NewCVSS 9.3
+NEC Platforms UC Suite Contact Center, UC Suite I...
+Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows...
+Published · Yesterday
+View all Critical CVEs→🔔 Get Free CVE Alerts
+Daily CyberSecurity
+About Daily CyberSecurity
+Advertise with us
+Submit Press Release
+Announcement
+Editorial Policy
+Corrections Policy
+Contact
+Login
+Disclaimer
+DMCA
+Privacy Policy
+When you purchase through links on our site, we may earn an affiliate commission. Here’s how it works
+CVE Watchtower
+CVE Statistics by Vendor 2026
+Q3 2026 Report
+Top Exploited CVEs
+2026 Exploitation Report
+Bluesky
+Facebook
+Linkedin
+Mastodon
+RSS
+Twitter
+Youtube
+© 2017 - 2026 Daily CyberSecurity. All Rights Reserved.
