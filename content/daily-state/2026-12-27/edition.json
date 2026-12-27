@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-27",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-27/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-27/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-27/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "44a506ed207f67603530a129eb1dd9432898867620d146341691903e2539a7f8",
+    "sources_sha256": "8c1ff99d711552f43ff1139bc6472a7da731d8668838c40d52bf021b31477bd4",
+    "neon_run_sha256": "0d98f5911861cb98dcb4a3dc84be26679a260cbdf34aa8e994b32eb05ad5b216",
+    "episode_sha256": "cce9cefb67632e9338d46ec62649f3c89db0b3eb579118994182072dc99aad21",
+    "short_sha256": null
+  },
+  "headline": "Open Models Challenge Closed Labs Amid Licensing Backlash"
+}

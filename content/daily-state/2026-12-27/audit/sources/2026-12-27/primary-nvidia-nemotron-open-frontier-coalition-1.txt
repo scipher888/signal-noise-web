@@ -1,0 +1,147 @@
+What Jensen Huang said about open models, AI harnesses, and Nvidia's next chapterSkip to content
+Flavio CopesMenuGuidesCoursesAppsNewsletter
+9 free AI coding handbooksPDF, EPUB and hands-on exercisesGet the books →
+Sponsors
+AWS Amplify
+Creem
+LiveKit+ Become a sponsor
+Index
+In this guide
+Featured AWS Amplify tutorialDeploy Next.js + Postgres + auth for $0 with coding agents→In this guideFive open model families, and one big push in languageOpen base models, specialized by partnersAI is the model, its harness, and its toolsWhy cybersecurity needs practically free open modelsRenting chips and the five-layer AI stackRunning a 60-executive org like a distributed computerWhat I take away as a developer building with AI
+← All guides
+Blog post
+What Jensen Huang said about open models, AI harnesses, and Nvidia's next chapter
+Featured
+AWS Amplify tutorialDeploy Next.js + Postgres + auth for $0 with coding agentsRead the guide →
+Sponsors
+AWS AmplifyDeploy web apps with Postgres, auth, and flat plans
+CreemSell Software Globally - with zero headaches
+LiveKitBuild voice, video, and physical AI agents+Become a sponsor↑
+In this guideFive open model families, and one big push in languageOpen base models, specialized by partnersAI is the model, its harness, and its toolsWhy cybersecurity needs practically free open modelsRenting chips and the five-layer AI stackRunning a 60-executive org like a distributed computerWhat I take away as a developer building with AI↓
+Home / AI
+What Jensen Huang said about open models, AI harnesses, and Nvidia's next chapter
+By FlavioDec 26, 2026
+Tagged: AI
+Jensen Huang went on No Priors to lay out Nvidia's five open model families, why AI is the model plus its harness and tools, why cybersecurity needs free open models, and how Nvidia plans to rent chips.
+Jensen Huang went on the No Priors podcast with Sarah Guo and Gavin Baker in late December 2026, in his first interview since returning as Nvidia’s CEO.
+Watch the No Priors interview with Jensen Huang on YouTube
+The first couple of minutes cover personal matters, which you can skip if you’re here for the tech. The rest of the 40-minute conversation is full of concrete details about Nvidia’s open models, coding harnesses, cybersecurity, chip rentals, and how Huang runs a 60-executive org.
+I watched the whole thing with my developer hat on because a lot of it connects directly to tools we use every day.
+Five open model families, and one big push in language
+Most people still think of Nvidia as a hardware company that also publishes some research weights on Hugging Face.
+Huang framed it differently. He called Nvidia a frontier AI model company across five lines:
+Nemotron for language models
+Cosmos for physical AI and world simulation
+Groot for humanoid and articulated robotics
+Alpamayo for driving and navigation
+BioNeMo for biology
+According to Huang, Nvidia already defines the frontier in the last four areas. Language is the one sector where the closed labs have been ahead, and Nvidia is now pushing Nemotron to close that gap.
+Why would a chip maker spend billions training open models?
+Nvidia wants a diverse computing ecosystem where every company can run its own models, because a world dominated by two or three closed API providers shrinks the market for everyone else.
+If you want a refresher on how open weights work, I wrote a plain-English breakdown in my guide to open-weight AI models.
+Open base models, specialized by partners
+Nvidia isn’t trying to build a general-purpose consumer chatbot to fight ChatGPT, Claude, Gemini, Grok, or Meta’s Muse head-on. Huang said he fully expects those labs to stay strong at general-purpose intelligence.
+Instead, Nvidia builds a near-frontier open base with Nemotron-4, and then teams up with partners who specialize it for specific jobs. He named Mistral, Perplexity, and Cognition as part of that coalition.
+Nvidia handles the heavy core training run, and each partner runs post-training and feedback loops on top of it using their own domain expertise.
+Huang called the result super-specialized intelligence. A general model has to be decent at everything, while a specialized model trained on a narrow job can beat a general model on that task at a fraction of the cost.
+We can already see this playing out in the wild. Right before this interview aired, Mistral shipped Mistral 5 Flash and Nano on Hugging Face as the first models jointly built with Nvidia through the Nemotron Coalition and post-trained by Mistral.
+Nvidia open base model and partner specialization flowNvidia trains a near-frontier open base model called Nemotron-4. Partners like Mistral, Perplexity, and Cognition specialize it for coding, search, or security. Developers then pair the specialized model with a harness and tools to solve real tasks.Nvidia base model(Nemotron-4)Partnerspecialization(Mistral,Perplexity,Cognition)Harness and tools(tests, shell,files, scanners)Focused real-worldtasks(coding, search,security)
+Gavin Baker also raised a bigger economic point. A lot of traditional companies worry that frontier AI labs will swallow their industries over time. If Nvidia funds the near-frontier base run and releases it openly, a company like Walmart, ExxonMobil, or Ford can specialize it on private data and own its own intelligence stack.
+Free AI handbooks · PDF, EPUB & exercises
+Download my 9 free AI coding handbooks
+Claude Code, OpenAI Codex, Grok Build, Grok Bot, Antigravity, T3 Code, MCP Servers, Agent Skills, and AI Fundamentals. Enter your email to get all 9 AI handbooks in PDF and EPUB with hands-on exercises, plus 40 more programming books and my weekly newsletter.
+Email addressSend me the AI books
+By subscribing you agree to receive Flavio's weekly newsletter. Stored in the EU, unsubscribe anytime. See all 49 books
+Open the download library →
+AI is the model, its harness, and its tools
+One sentence from Huang jumped out at me immediately:
+“AI is the model and its harnesses and all of the access of tools that it uses to solve a problem.”
+Every developer who has spent time with coding agents this year knows how true that is.
+A raw model answering a single prompt in a chat box behaves very differently from the same weights running inside a loop that can read files, run tests, check compiler errors, and try again.
+I saw this firsthand a few days ago when I benchmarked Mistral 5 Flash and Nano on real coding tasks.
+When I asked Mistral 5 Nano to build a single-file web calculator in one shot over an API call with a 32,768-token cap, it burned 32,767 tokens thinking and returned a blank file.
+Then I dropped that same Nano model into OpenCode with access to npm test and swift test on two multi-file debugging repositories. Nano passed all 20 JavaScript tests and all 18 Swift tests, finishing faster on the clock than the much larger Mistral 5 Flash.
+The model didn’t suddenly get smarter between the two tests. The harness changed what it had to do on each step: instead of holding an entire app in its head during one turn, Nano only had to read a file, make a small edit, run the test suite, and react to real feedback.
+If you’re new to how models, context windows, and tool loops fit together, my free AI Fundamentals handbook (PDF or EPUB) explains those building blocks from scratch.
+Why cybersecurity needs practically free open models
+Midway through the interview, Gavin Baker noted that AI labs have raised cyber risk across the board, and now some expect customers to pay 90% margins on closed APIs to defend against the attacks.
+Huang’s answer was direct. He thinks 99% of defensive cybersecurity work should run on open and practically free models, saving expensive closed frontier models for the hardest 1%.
+It comes down to cost asymmetry. If an attacker uses one capable model to probe your systems around the clock, you want to meet it with swarms of defensive models watching logs, scanning code, and checking alerts continuously. You can’t run swarms of models 24/7 if every token carries a steep API markup.
+Put a near-frontier open model inside a security harness with access to scanners and logs, and it handles most of that defensive load for pennies. Huang mentioned that CrowdStrike, Palo Alto Networks, and Cisco are already doing this by taking open models like Nemotron and running their own internal post-training on top.
+That matches the cost math I found when comparing open-weight vs proprietary AI models. Once your workload moves from occasional human prompts to high-volume background loops, per-token pricing decides what you can afford to build.
+Renting chips and the five-layer AI stack
+On the business side, the biggest surprise was how Nvidia plans to change the way it distributes chips.
+Huang described AI as a five-layer cake: energy, chips, AI clouds and data centers, models, and applications across every industry.
+Historically, Nvidia sold its chips outright. Once a chip moved down a long global supply chain, Nvidia lost visibility into where it ended up.
+Going forward, Nvidia will keep selling directly to its most trusted American and global partners. Wherever there are export-control or end-use questions, Nvidia plans to retain ownership of the hardware and rent it instead.
+That single shift changes four things at once:
+Full lifecycle tracking. Because Nvidia still owns the asset, it can monitor where the hardware is physically and digitally all the way through end-of-life disposal.
+Lower upfront capital for builders. Ecosystem partners don’t need to raise huge piles of cash upfront just to deploy a cluster.
+Longer hardware lifespan. Huang pointed out that Nvidia GPUs stay useful for years because Nvidia keeps upgrading them with new software, so owning the chip lets Nvidia monetize that longer life directly.
+Recurring revenue. Renting compute turns one-time hardware sales into what Huang hopes will become one of the largest recurring-revenue businesses in the world.
+Nvidia is also hiring veterans from the US intelligence community, standing up a board-reporting chief compliance officer, and expanding physical security across its supply chain. Huang framed this as Nvidia’s transition from a fast-growing tech company into critical infrastructure.
+Running a 60-executive org like a distributed computer
+Near the end of the interview, Sarah Guo asked how Huang manages 60 direct reports without becoming a bottleneck.
+Most people assume a flat org with 60 executives means the CEO makes every decision. Huang said it works the opposite way: he treats the management team as a loosely coupled distributed computer.
+Those 60 executives fall into three groups: deep functional areas (like silicon photonics, networking, CPUs, or algorithms), vertical markets (like robotics, self-driving cars, or gaming), and corporate functions (like supply chain, finance, and legal).
+Because building a modern AI supercomputer requires chips, switches, cooling, mechanical spines, and software to be designed together at the same time, Huang refuses to put one discipline above another. He calls this extreme co-design.
+He empowers teams through transparency. Instead of two or three executives making a decision in private and handing down orders later, he puts the full group in the same room so everyone hears the problem and the final direction together.
+And because everyone sits at the same level, teams coordinate directly. The chip team, the system team, and the supply chain team talk to each other without asking their boss to talk to another boss.
+Huang only steps in to orchestrate problems too big for two or three groups to solve on their own. Nvidia also recently set up a designated interim operating team (covering chip supply chain, systems supply chain, sales, and finance) so the company can keep executing quarters without missing a beat if he’s ever out.
+As a software engineer, that architecture makes total sense to me. Cutting out middle hops and sharing context broadly works in org charts for the same reason it works in distributed systems.
+What I take away as a developer building with AI
+Watching this interview gave me a clearer map of where our developer tooling is headed in 2027.
+For high-volume background work, open-weight models inside a solid harness are quickly becoming the default choice. Whether you’re running automated code reviews, continuous security checks, or test-backed debugging loops in a tool like OpenCode, a specialized open model gives you predictable costs and full control over where your code goes.
+If I were building an internal developer tool or a high-volume scanning pipeline today, I’d start with an open-weight model like Mistral 5 Nano or Flash paired with strict tool guardrails and automated tests.
+Closed frontier APIs still win whenever the problem is messy, open-ended, or lacks a clean verification loop.
+When I’m planning a new architecture from scratch, untangling an ambiguous product requirement, or asking for a complex one-shot UI without a test suite to catch mistakes, I still reach for the strongest general-purpose closed models first. You pay more per token, and in return you skip building a custom harness or maintaining a post-training setup.
+The good news for us as developers is that we don’t have to pick one camp. Having Nvidia fund near-frontier open bases so specialists like Mistral can ship fast, cheap models keeps pressure on every closed provider, and it gives solo builders and small teams access to tools that used to require an enterprise budget.
+Key concepts in this guide
+Agent harness
+Coding agent
+Prompt engineering
+Tokens and usage limits
+Frontier model
+Part of the AI for coding hub · Full AI glossary →
+Follow @flaviocopes
+Want me to talk about your product? You can sponsor this site.
+8-week cohort · Once a yearMarch 2027 · Waiting list open
+Agentic Engineering Bootcamp
+Spend 8 weeks building and shipping 8 real apps with AI agents, one every week. I write every lesson, review what you build, and answer questions in our private Discord.
+Join the Bootcamp waiting list →
+Read next
+01
+Open-weight vs proprietary AI models: how to choose
+A plain-English guide to choosing between closed APIs, hosted open-weight APIs, and your own GPUs, backed by live speed tests, license rules, and real monthly cost math.
+02
+Open-weight AI models: what open weights means and how they work
+What model weights are, how open weights differs from open source, why the license matters, and how quantization lets you run a model on your own hardware.
+03
+Mistral 5 Flash and Nano on real coding tasks
+Mistral 5 Nano spent 32,767 of 32,768 output tokens thinking and returned a blank file. It passed every debugging test. Here are my coding results for Flash and Nano plus OpenRouter and OpenCode setup.
+Free AI handbooks · PDF, EPUB & exercises
+Download all 9 free AI coding handbooks
+Enter your email to get all 9 free AI coding handbooks (Claude Code, OpenAI Codex, Grok Build, Grok Bot, Antigravity, T3 Code, MCP Servers, Agent Skills, and AI Fundamentals) in PDF and EPUB with hands-on exercises, plus 40 more programming books and my weekly newsletter.
+Email addressSend me the AI books
+By subscribing you agree to receive Flavio's weekly newsletter. Stored in the EU, unsubscribe anytime. See all 49 books
+You already have access to the free download library.Open the download library →
+Flavio Copes
+Learn
+Guides
+Courses
+Books
+AI for coding
+AI glossary
+Explore
+Apps
+Search
+Changelog
+Newsletter
+RSS feed
+Connect
+About
+Contact
+Email
+GitHub
+X / Twitter
+© 2026 flaviocopes.comPrivacyBack to top

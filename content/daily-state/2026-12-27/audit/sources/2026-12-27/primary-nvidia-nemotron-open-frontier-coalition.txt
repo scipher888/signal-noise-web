@@ -1,0 +1,87 @@
+Huang says Nvidia will push its Nemotron models to the language frontier | MLQ.ai
+Skip to content
+MLQ
+HomeNewsAnalysisCompaniesModelsInvestorsFilingsInfrastructureToolsAcademyFollowing
+API
+SubscribeSign in
+MLQ
+HomeNewsAnalysisCompaniesModelsInvestorsFilingsInfrastructureToolsAcademyFollowingAPISearch companies
+Back to News
+AI
+NVIDIA
+SEMICONDUCTORS
+TECH
+Huang says Nvidia will push its Nemotron models to the language frontier
+Dec 24, 2026
+·
+12:50 PM
+·
+By MLQ.ai Newsroom · Edited by Peter Foy
+·
+2 min read
+Key points
+"With the exception of language, we are the frontier," Huang said of Nvidia's Nemotron, Cosmos, GR00T, Alpamayo and BioNeMo model families [1].
+He said Nemotron 4 "is going to put us very close to the frontier," built with partners Perplexity, Mistral and Cognition [1].
+Nvidia's goal is to be close to general-purpose leaders, "but through that post-training to be super" in specialized domains, he said [1].
+Nvidia CEO Jensen Huang said the chipmaker is now trying to reach the frontier in open language models, the one area where he said its own models do not already lead [1]. He spoke on a special episode of the No Priors podcast with Sarah Guo and Gavin Baker, published on Dec. 22 [1].
+Asked whether Nvidia's open-source models would be at or behind the frontier, Huang listed five model areas: Nemotron for language, Cosmos for physical AI, GR00T for humanoid and articulated robots, Alpamayo for navigation, and the BioNeMo family for biology. "With the exception of language, we are the frontier. We define the frontier on every other sector," he said. "We are going to be now pushing ourselves to be at the frontier" [1].
+A coalition, not a general-purpose rival
+Huang said Nvidia would get there "through a coalition of partners," naming Perplexity, Mistral and Cognition. "We build a fundamental core. They fine tune it and they reinforcement learn it into extraordinary levels," he said, adding that "Nemotron 4 is going to put us very close to the frontier" [1]. He described Mistral 5 as "built on a foundation of Nemotron 4" [1]. Mistral released Mistral 5 Nano and Mistral 5 Flash as previews in mid-December; Nvidia's Bryan Catanzaro said they were built from Nemotron 4 Lightning and Super base models, while Mistral's launch post did not mention Nemotron 4, iTWire reported [2].
+Huang said Nvidia's model "doesn't need to be a frontier general purpose model," and that he fully expects OpenAI, Anthropic, Google's Gemini and Elon Musk's Grok to be "incredibly good" there [1]. "Our goal is to be close, but through that post-training to be super," he said. "Nemotron's gotta stay close to it" [1].
+On cybersecurity, Huang said "the vast 99% of the cybersecurity work that every company needs to do really ought to be done with open models and free models," because "one model attacking us should be defended by swarms of free models" [1]. He named CrowdStrike as a partner where Nemotron plays a role [1].
+Nvidia recently joined the Frontier Model Forum, the industry AI safety group. The same podcast was the source of Huang's comments on succession planning.
+Disclosure: MLQ.ai's newsroom uses AI tools, including Anthropic's Claude, to help produce its coverage.
+MLQ Audited Model · NVDA · Free .xlsx
+NVIDIA fundamental model (Q3 FY27)
+11 yrs quarterly segments, KPIs & forecast · 132 SEC filings linked per cell
+Open model →
+Companies mentioned
+Anthropic
+Private
+Mistral AI
+Private
+NVIDIA Corporation
+NVDA
+OpenAI
+Private
+Further sources
+[1]
+No Priors podcast: A Conversation with Jensen Huang: Rebuilding Trust Through A…
+↗
+[2]
+iTWire: Mistral 5 arrives with Nvidia's fingerprints all over it, Dec. 18, 2026
+↗
+This article was produced by MLQ.ai's AI newsroom and checked against primary sources such as company filings, official releases and court documents. Reports from a single outlet are attributed. Editor: Peter Foy. How we work · Spotted an error? Tell us.
+More like this
+Obsidian survey finds 41% use AI with vaults, but satisfaction trails
+Dec 27
+56 neurons drive buffer overflow detection in Qwen3-32B, study finds
+BABA·Dec 27
+Ant's inclusionAI puts a 'No Claude' license on its RefineICL-2 model
+Dec 27
+Hackers reportedly used AI to break into 50-plus Chinese payment firms
+Dec 27
+Chinese podcast host WavPub blocks Claude after 11,857 crawler requests
+Dec 27
+MLQ Newsletter
+At the intersection of AI, tech, and markets.
+The stories that matter, in one email. Free, unsubscribe anytime.
+Subscribe
+You're subscribed!
+Share
+𝕏
+f
+in
+✉
+Audited Model · NVDA
+NVIDIA
+NVDA · Q3 FY27 · Free .xlsx
+11 yrs quarterly history, KPIs & live Excel (.xlsx). Every reported cell links to its SEC filing.
+Open NVDA model →
+MLQ
+News, research and data on frontier tech: AI, infrastructure and the companies behind them.
+ProductNewsAnalysisCompaniesModelsInvestorsInfrastructureFilingsAPIPricing
+CompanyAboutContactSupport
+LegalTermsPrivacyDisclaimer
+© 2026 MLQ.ai. Not investment advice. Data from SEC EDGAR and company filings.
+HomeNewsAnalysisCompaniesFollowing

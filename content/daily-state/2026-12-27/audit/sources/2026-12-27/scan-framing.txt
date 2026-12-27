@@ -1,0 +1,16 @@
+STORY: Nvidia Plans Open Frontier AI Models and Chip Rentals to Challenge Closed Labs
+verification_status: company_reported
+framing (MLQ.ai): Newsroom summary of CEO Jensen Huang's Dec. 22 No Priors podcast remarks; company-reported roadmap.
+framing (Flavio Copes): Developer breakdown of the Dec. 22 No Priors interview plus local harness testing of Mistral 5 Flash and Nano.
+
+STORY: Open-Source Anti-Gatekeeping Clash With Closed Frontier AI Labs
+verification_status: author_reported
+framing (Epoch AI): Independent quantitative benchmarking study by Epoch AI on the Epoch Capabilities Index (ECI).
+
+STORY: Ant Group Adopts MITNC License to Bar Anthropic From RefineICL-2
+verification_status: company_reported
+framing (Daily CyberSecurity): Independent security news report summarizing inclusionAI's RefineICL-2 repository and MITNC-1.0 license file.
+
+STORY: SpaceX Claims Grok 4.8 1.8T Looped Model Hits 56.8 Index and Starts 3.6T Run
+verification_status: company_reported
+framing (explainx.ai): Independent fact-check separating vendor-posted pre-release claims from published Artificial Analysis benchmarks and arithmetic checks.

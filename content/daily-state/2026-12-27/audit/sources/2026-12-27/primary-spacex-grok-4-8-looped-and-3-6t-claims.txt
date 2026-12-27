@@ -1,0 +1,140 @@
+Grok 4.8 56.8 Index Score: What Is Claimed vs Verified | explainx.ai Blog
+explainx.ai350K+ learn from us
+WorkshopsAI News Today
+Learn
+For Business
+ExplorePricing
+explainx.ai
+Learn how to use AI at work. 16 free AI courses, live AI workshops, corporate AI training for teams, and daily AI news in plain English, taught by practitioners. Plus the agent skills, tools and MCP servers to practice on.
+follow us
+follow on googleAdd explainx.ai as a preferred source
+corporate trainingsupport@explainx.ai
+get started
+Find your pathTake free evaluation
+communityJoin the community
+learn AI
+AI Mind: share how you thinkFree AI coursesLive AI workshopsAI courses onlineCompare AI learning platformsAI certificationsAI certification mock testsexplainx universityCorporate AI trainingAgent skills & MCP course
+AI directory
+AI agent skillsMCP servers directoryexplainx MCP servereStack agent skillsAI tools directoryOnline MDX readerAI agents directoryLLM directoryDESIGN.md libraryAI dictionaryPeople in AIAGI trackerAI agent incident trackerAI leaderboards
+company
+About explainx.aiOur visionOur missionOur teamAI instructorsTeach AI workshopsPartnershipsAI communityAI hackathonsCareers
+AI news & guides
+Daily AI newsAI learning appState of AI survey resultsAI blogProduct releasesAI prompt libraryFree AI generatorsFree AI learning resourcesexplainx.ai for LLMsAI for kids
+AI for teams
+AI training for teamsAI training for developersAI training for marketing teamsAI training for product managersAI training for executivesAI training for HR teamsAI training for sales teamsAI training for finance teamsAI literacy training
+newsletter · weekly
+Get AI news, tools, and insights in your inbox.
+Email for skill picks newsletterSubscribe
+SupportContactPrivacyTermsData rightsHow we create contentSubmission guidelines
+© 2026 AISOLO Technologies Pvt Ltd
+explainx.ai
+sharebookmark
+Grok
+Grok 4.8 Is Now a 1.8T Looped Model: Musk's 56.8 Index Chart and 3.6T Run, Claimed vs Verified
+By Yash Thakker· Dec 27, 2026 · 9 min read← Back to blog home
+On this page
+What exactly did Musk change about Grok 4.8?
+Why does "looped" change how you read the size?
+What does the 56.8 chart show, and how far can you trust it?
+What is the 3.6T run, and does the math hold?
+How to read a vendor chart: a checklist
+How does this fit the pattern of earlier Grok claims?
+What should you do with this?
+What to watch nextContinue reading ↓
+← Back to blog
+Part of xAI and Grok
+Musk says Grok 4.8 is a 1.8T looped model scoring 56.8 on an Artificial Analysis chart, with a 3.6T run on 220,000 GB300s. What is sourced, and what is not.
+Add explainx.ai
+Copy text
+Saved
+Create your Mind
+Save items to your Mind and share them with any LLM, to get it up to speed on what you read and want.
+Open my MindKeep readingSave to your accountExplain with MeloStart Claude Opus 5.6: Use It Well at Work →
+Elon Musk says Grok 4.8 will now be a 1.8 trillion parameter looped model, and a chart he posted reportedly scores it 56.8 on the Artificial Analysis Intelligence Index. That would put the unreleased model ahead of Claude Opus 5.5 on the chart. But the model is not public, the chart is Musk's own, and he says it is out of date. This post sorts what is sourced from what is not.
+If you saw "Grok 4.8 jumps to 6th place" in a feed, the accurate version is narrower: a pre-release candidate scored 56.8 on a chart posted by its maker, and a beta is only promised. We link our earlier coverage below for the history: the Grok 4.8 soft-rollout post and the 2.5T parameter and C++ stack post.
+table · 3 colsCopy
+ClaimWho said itStatusGrok 4.8 is a 1.8T looped model, not the 1.7T unlooped oneMusk, X, Dec 24 to 25Musk's statement onlyA beta comes "shortly after Christmas"MuskPromised, no dateChart: Grok 4.8 at 56.8, Grok 4.7 at 34.4Musk's posted chart, as relayed by X accountsNot independently checkedChart: Claude Opus 5.5 at 55.1Same chartNot rechecked by us3.6T looped model trains in about 20 days on 220,000 GB300sMuskEstimate, no logsTraining would cost about $244 millionOutside estimate, endorsed by MuskArithmetic checks, inputs assumed
+Catch up on AI
+One AI story explained in plain English, plus one thing to try. Every day, free. Unsubscribe anytime.
+Leave blank
+Email for explainx.ai newsletterSubscribe →
+350K+ Students Already Joined
+What exactly did Musk change about Grok 4.8?
+According to Forklog, Musk wrote that "we decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped." The 1.8T model is in reinforcement learning (RL), and he promised "at least a beta version" shortly after Christmas. Forklog notes the earlier plan: on December 18, Grok 4.8 was a 1.7T model due the following week, and Grok 4.9 was a 1.8T looped variant due in three to four weeks. The revised plan folds the looped model into the 4.8 name. Musk did not say what happens to the 1.7T model. Forklog embeds the original post from Musk's X account.
+The naming matters for readers who track versions. Between September and December the 4.8 label has meant three different things in Musk's posts: first a 2.5 trillion parameter model in training (see our September post), then a model whose pretraining finished in November with a soft rollout promised (our November post), and now the 1.8T looped model. A reader who sees "Grok 4.8" in a headline should ask which of these is meant. None of the three has a public release with an API listing.
+Why does "looped" change how you read the size?
+Looped means the model reuses some of its layers more than once per token. That buys extra compute per token without extra unique weights. It also makes each answer slower and costlier to serve than the parameter count suggests, because the same layers run twice. So a "1.8T looped" figure is not directly comparable with a 1.8T unlooped model, and neither is it comparable with the 1.7T unlooped model Musk dropped.
+This is also why the score and the serving cost have to be read together. A model that scores well but needs two passes through its layers may cost more per answer than a larger-looking rival. Musk's own comment on the 3.6T model points the same way: it is "too big to serve efficiently", so it is meant to teach and grade smaller models, not to answer users. For builders, the practical question for any beta is price and latency per task, not the parameter count.
+What does the 56.8 chart show, and how far can you trust it?
+The relayed claim: Musk posted an internal Artificial Analysis Intelligence Index chart in which Grok 4.8 scores 56.8, up from 34.4 for Grok 4.7, with a smaller 500B candidate at 46.7. The same chart reportedly lists Claude Opus 5.5 at 55.1 and a Gemini model at 55.3. The score would be the sixth highest on the chart. Musk added that these are "the last AA benchmarks, but we've made many improvements since then."
+Four cautions apply:
+The chart comes from the vendor. Musk posted it. We found no Artificial Analysis publication of a Grok 4.8 result.
+It is pre-release. The index normally lists models that have an API. Until one exists, a public score cannot be rechecked. Artificial Analysis's Claude Opus 5.5 write-up shows how the index reports a released model, for comparison.
+Version drift. Musk says the model has improved since the chart, so the final number could differ either way.
+The rival figures do not match the public page. The chart's 55.1 for Claude Opus 5.5 differs from the 58 that Artificial Analysis reports for Opus 5.5 at max effort in its own write-up. The chart may use another effort setting or an older index version, which is one more reason not to compare the two numbers directly.
+Compare this with the history. In November Musk said Grok 4.8 would be "not as good" as Claude Opus 5.5, per Forklog's recap. The new chart reverses that, which is plausible after a model change, but it is exactly the kind of claim that needs an independent run. For how Opus 5.5 scored on other trackers, see our Epoch Capabilities Index post and the Grok 4.7 vs Opus 5.5 vs GPT-6 Sol comparison.
+Claude Opus 5.6: Use It Well at Workexplainx
+Picked for you
+Claude Opus 5.6: Use It Well at Work
+11 chapters3 hrsStart learning now for free
+What is the 3.6T run, and does the math hold?
+TeslaNorth summarized Musk's posts: SpaceX can train a 3.6T looped (k=2) model with a roughly 130 trillion token horizon on 220,000 Nvidia GB300 chips in about 20 days, in BF16, using what Musk calls a first-principles C/C++ stack and Starlink networking software. He said the old JAX stack could not scale beyond about 45,000 GPUs. He put total compute near 2.5e26 operations and said the model is too big to serve efficiently, so it will teach and grade smaller models. If the estimate holds, the run finishes around mid-January.
+We can check the arithmetic, not the premises:
+220,000 GPUs times 20 days times 24 hours is 105.6 million GPU hours.
+At $2.31 per GPU hour, an ownership rate that X posts attributed to SemiAnalysis, that is about $244 million, or $12.2 million a day.
+Scaling from 45,000 to 220,000 GPUs alone would cut six months to just over five weeks, as TeslaNorth notes. The rest would need to come from software.
+What is not verified: the GPU count, the start date (reports differ between Christmas Eve and "end of week"), the token horizon, the utilization claims, and the 20-day figure. Musk offered no logs or inventory. A related post by an X user estimated about $1.2 billion in foregone rental revenue against a reported $920 million a month deal renting about 110,000 GPUs to Google. That is a third-party estimate built on a reported deal, and we did not confirm the deal's terms from a primary source.
+How to read a vendor chart: a checklist
+The same questions apply to any lab's pre-release chart, not only this one.
+table · 3 colsCopy
+QuestionWhy it mattersGrok 4.8 answerWho produced the chart?Makers choose which runs to showMusk posted itCan anyone rerun it?Public APIs allow replicationNo public model yetIs the version final?Later training changes scoresMusk says it is outdatedWhich settings were used?Reasoning effort changes scoresNot stated in the posts we foundIs the index independent?Third parties reduce biasArtificial Analysis is, but has not published it
+On that checklist the 56.8 figure passes only one test, and it is the weakest one. That does not mean it is false. It means a careful reader holds it as "reported by the maker" until the index lists the model.
+How does this fit the pattern of earlier Grok claims?
+Grok releases have followed a repeating pattern in our coverage: a Musk post gives a parameter count and a near-term date, a soft rollout or beta follows later than first stated, and independent scores arrive only after an API exists. Our Grok 4.7 launch coverage shows what a finished launch looks like: a public model, a price per token and third-party numbers. The Grok 4.8 story so far has only the first step.
+That is not a criticism of the engineering. Switching to a looped architecture mid-cycle, rewriting the training and inference stack in C and C++, and starting a second, larger run within days are large undertakings, if they happened as described. It is a reason to keep two lists. One list holds what a maker says it did. The other holds what a reader can test. Today the second list for Grok 4.8 is empty, and the first list is long.
+There is one more reason for caution about the timeline. The first reports said the 3.6T run would begin on Christmas Eve. Later posts said "end of week", and a third summary described it as already running. Each statement is a plausible update, but together they show how quickly a schedule moves in a Musk post. When a beta appears, the date on the release notes will be the date to quote.
+What should you do with this?
+If you build on Grok today, nothing changes: use the released models and read the Grok 4.7 launch coverage for current pricing. When a beta appears, check three things: the API listing and price, an independent index entry, and whether "looped" raises latency. Also read what the OpenAI and SpaceX agreement means for Grok Build if you use it as a coding harness.
+If you write about AI, use plain wording: "Musk posted a chart that reportedly shows". Avoid "Grok 4.8 ranks 6th", which states a leaderboard fact that does not exist yet.
+What to watch next
+A Grok 4.8 beta announcement from xAI or Musk, with a date and access tier.
+An Artificial Analysis entry that either confirms or contradicts 56.8.
+Whether the 3.6T run actually finishes in mid-January.
+Any official SpaceX or xAI post that names the chart's source.
+Related reading
+Grok 4.8 soft rollout and the C++ stack
+Grok 4.8 at 2.5T parameters
+Grok 4.7 launch, benchmarks and pricing
+Grok 4.7 vs Opus 5.5 vs GPT-6 Sol
+Claude Opus 5.5 on the Epoch index
+OpenAI and SpaceX agreement
+Figures and timelines are accurate as of December 27, 2026 and come from Musk's posts and press coverage; they may change when a beta ships.
+request updateSpotted something out of date? Let us know.
+Daily briefFrom Yash · 350K+ students taught
+Catch up on AI
+One AI story explained in plain English, plus one thing to try. Every day, free. Unsubscribe anytime.
+Leave blank
+Email for explainx.ai newsletterSubscribe free
+✓ Free
+✓ One email a day, no spam
+✓ Unsubscribe anytime
+People in this article
+Elon Musk →Tesla CEO and technology entrepreneurExplore people in AI →
+Written by
+Yash Thakker
+Yash is an AI expert with over 300K learners. Join his workshops →View Yash Thakker in People in AI →
+Share
+Claude Opus 5.6: Use It Well at Workexplainx
+Picked for you
+Claude Opus 5.6: Use It Well at Work
+11 chapters3 hrsStart learning free
+Related posts
+Nov 23, 2026
+Oregon and Virginia Sue SpaceX Over Grok Deepfakes: CSAM and NCII Claims
+On November 23, 2026 Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones filed separate lawsuits against SpaceX, X Corp., and xAI entities, alleging Grok and X marketed safety while enabling nonconsensual sexual deepfakes and child sexual abuse material. Both states cite spicy mode, the January 2026 edit-any-image feature, and a Center for Countering Digital Harm study.
+Nov 16, 2026
+SpaceX Grok Imagine Layoffs: Video Team Cut, Coding Agents Pivot
+Headlines on November 13–16, 2026 say SpaceX's AI division eliminated about 60 positions on the Grok Imagine video-generation team while doubling down on coding agents and Grok Bot. No SpaceX or xAI press release confirms the number; explainx.ai separates wire relays from verified facts.
+Oct 14, 2026
+Grok Voice 3.0: #1 on the Speech-to-Speech Index at $0.08 a Minute, Starlink Figures Unaudited
+SpaceXAI released Grok Voice 3.0 on October 14, 2026: a speech-to-speech model that Artificial Analysis ranks first on its index at 86.9, priced at $0.08 a minute, the same as its predecessor. Here is the benchmark table, what the Starlink 70% figure does and does not tell you, and where xAI's own wording is softer than its headline.

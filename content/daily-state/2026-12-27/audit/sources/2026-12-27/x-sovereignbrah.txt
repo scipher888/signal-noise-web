@@ -1,0 +1,14 @@
+@sovereignbrah: Anthropic has essentially turned Claude into a honeypot for industrial espionage and IP theft.
+
+If you’re working with valuable proprietary IP in math, tech, medicine, biology, etc, I’d think long and hard about giving Anthropic your data. 
+
+We’ve seen a number examples like the one below emerge over the past few months. Anthropic is clearly sifting through user data from Claude Code and hunting for valuable IP to steal & patent as part of their business strategy.
+
+This is exactly why owning local AI infrastructure is so important.
+
+Passing sensitive data through Anthropic & OpenAI’s servers is a massive security risk at this point. Be warned.
+
+AFFILIATION NOTE (scan): Independent X commentator; unverified IP-theft allegation quoting @Rakel076.
+
+REPLIES:
+

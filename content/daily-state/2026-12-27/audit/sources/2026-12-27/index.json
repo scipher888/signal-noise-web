@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-27",
+ "bundle_sha256": "891624fa5927749264ca0a092dc9cfdb8aa645aef435491894d2ef5a0bed6e5f",
+ "sources": {
+  "primary-nvidia-nemotron-open-frontier-coalition": {
+   "file": "primary-nvidia-nemotron-open-frontier-coalition.txt",
+   "url": "https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/",
+   "title": "Huang says Nvidia will push its Nemotron models to the language frontier",
+   "kind": "primary",
+   "sha256": "d3d50797130baacb359c5720b803fc8c4a9d5534484e9df8d6788d1e470c212e"
+  },
+  "primary-nvidia-nemotron-open-frontier-coalition-1": {
+   "file": "primary-nvidia-nemotron-open-frontier-coalition-1.txt",
+   "url": "https://flaviocopes.com/jensen-huang-nvidia-open-models/",
+   "title": "What Jensen Huang said about open models, AI harnesses, and Nvidia's next chapter",
+   "kind": "primary",
+   "sha256": "0968095e430f74dea8cbcf0a43dffa496e1eb512bbf7126b8cbf86366a98e470"
+  },
+  "x-kalshi": {
+   "file": "x-kalshi.txt",
+   "url": "https://x.com/Kalshi/status/2136923252740296708",
+   "title": "X post by @Kalshi (Kalshi)",
+   "kind": "x_post",
+   "sha256": "df0f6f6e4ce7e65d56469f29ccc50768ddf293d67526018d1b302d759995ee9f"
+  },
+  "x-mrmikeinvesting": {
+   "file": "x-mrmikeinvesting.txt",
+   "url": "https://x.com/MrMikeInvesting/status/2136891810542686218",
+   "title": "X post by @MrMikeInvesting (Mike Investing)",
+   "kind": "x_post",
+   "sha256": "6af9d79f65fefd447a891f8baeab3a963b1a57e5af65b24707c466bff162e2b0"
+  },
+  "x-qadmiriomar": {
+   "file": "x-qadmiriomar.txt",
+   "url": "https://x.com/QadmiriOmar/status/2136819464457068747",
+   "title": "X post by @QadmiriOmar (Omar Qadmiri)",
+   "kind": "x_post",
+   "sha256": "be46b85fdc53b67a90da17351081b6264cb2155221b9d6ce60f50be3458f61a8"
+  },
+  "x-blackmambamilli": {
+   "file": "x-blackmambamilli.txt",
+   "url": "https://x.com/BlackMambaMilli/status/2136921637933183316",
+   "title": "X post by @BlackMambaMilli (Black Mamba Millionaire)",
+   "kind": "x_post",
+   "sha256": "8c31381e97c7183f2f6dd5e1e1c33c1278ed1030a2691101d7099b71264a8f56"
+  },
+  "primary-open-vs-closed-anti-gatekeeping-clash": {
+   "file": "primary-open-vs-closed-anti-gatekeeping-clash.txt",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+   "kind": "primary",
+   "sha256": "bff17a264ef20351d1f076bb36865412d4336e8f48436758343d5ab77dd503c6"
+  },
+  "x-teortaxestex": {
+   "file": "x-teortaxestex.txt",
+   "url": "https://x.com/teortaxesTex/status/2136966986638758126",
+   "title": "X post by @teortaxesTex (Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞))",
+   "kind": "x_post",
+   "sha256": "ae805efc544f88781f10e21b034e5cf8465b47a78d0061454e19a493103c41b5"
+  },
+  "x-ai_emeraldapple": {
+   "file": "x-ai_emeraldapple.txt",
+   "url": "https://x.com/AI_EmeraldApple/status/2136885503974875601",
+   "title": "X post by @AI_EmeraldApple (Emerald Apple)",
+   "kind": "x_post",
+   "sha256": "9fb702496d6779da0db140c3a8569317aacd17e0f95c80e715e065019aae5780"
+  },
+  "x-da7_tech": {
+   "file": "x-da7_tech.txt",
+   "url": "https://x.com/Da7_Tech/status/2136839858400223581",
+   "title": "X post by @Da7_Tech (Da7em)",
+   "kind": "x_post",
+   "sha256": "45d320c53231eb56e37edef9399b9d5d8f4b476be43431a7b6c1cae8f0d6bb9b"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2136946958573130225",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "36b2581f6bd9ba80cddb605a091324a1af7a38b4c4fe9da7f46541176df216b5"
+  },
+  "x-jeremyphoward": {
+   "file": "x-jeremyphoward.txt",
+   "url": "https://x.com/jeremyphoward/status/2137053256094490738",
+   "title": "X post by @jeremyphoward (Jeremy Howard)",
+   "kind": "x_post",
+   "sha256": "417ba1c80738c98d30209383545165696f9a1f8bcad86c118c738268e59cb8d8"
+  },
+  "primary-ant-group-inclusionai-mitnc-no-claude-li": {
+   "file": "primary-ant-group-inclusionai-mitnc-no-claude-li.txt",
+   "url": "https://securityonline.info/inclusionai-mitnc-license-refineicl-2/",
+   "title": "Ant Group Adopts MITNC License to Bar Anthropic From AI",
+   "kind": "primary",
+   "sha256": "a5a73c46c323e28228e6267753ad904fd7253cf9008de8731f69692101288947"
+  },
+  "x-xh_lee23": {
+   "file": "x-xh_lee23.txt",
+   "url": "https://x.com/XH_Lee23/status/2137054870859378931",
+   "title": "X post by @XH_Lee23 (Li Zexin 李泽欣)",
+   "kind": "x_post",
+   "sha256": "36667d1860ed8646ddd6d6f831e7b9e02ae94d48cf570e3a17b5b7ca4d3b60ea"
+  },
+  "x-sovereignbrah": {
+   "file": "x-sovereignbrah.txt",
+   "url": "https://x.com/sovereignbrah/status/2136990614604730409",
+   "title": "X post by @sovereignbrah (SOVEREIGN BRAH 🇺🇸⚡️)",
+   "kind": "x_post",
+   "sha256": "e8e22a428d1e6e7ffe56e381550644e2ce074cb37f4983a9490955fcec8f5c8b"
+  },
+  "x-coinbureau": {
+   "file": "x-coinbureau.txt",
+   "url": "https://x.com/coinbureau/status/2136945155831984374",
+   "title": "X post by @coinbureau (Coin Bureau)",
+   "kind": "x_post",
+   "sha256": "66ea5804e2f77e1c3e5d9a8cf7ab8640e6c7ce04a61b87ce898b573773ab497a"
+  },
+  "primary-spacex-grok-4-8-looped-and-3-6t-claims": {
+   "file": "primary-spacex-grok-4-8-looped-and-3-6t-claims.txt",
+   "url": "https://explainx.ai/blog/grok-4-8-1-8t-looped-model-56-8-intelligence-index-3-6t-run-claimed-vs-verified-december-2026",
+   "title": "Grok 4.8 56.8 Index Score: What Is Claimed vs Verified",
+   "kind": "primary",
+   "sha256": "42bca22eb4455a4946436fc4a0b0670978d9ef7bcb78292d26425d713794bb2e"
+  },
+  "x-xfreeze": {
+   "file": "x-xfreeze.txt",
+   "url": "https://x.com/XFreeze/status/2137057138157728057",
+   "title": "X post by @XFreeze (X Freeze)",
+   "kind": "x_post",
+   "sha256": "081fbf3db47b1d0f461cc46de0f8f1ee974b2ee8b4d7fa915a38b86ea5d5d067"
+  },
+  "x-brivael": {
+   "file": "x-brivael.txt",
+   "url": "https://x.com/brivael/status/2136875106525732929",
+   "title": "X post by @brivael (Brivael Le Pogam)",
+   "kind": "x_post",
+   "sha256": "e3cb1f60ec3c2c7d534071bb22fdcfe7e224d2df895f59bd73a5c178d79279a2"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-27/audit/sources/2026-12-27/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "6edf2dab03bf59187898a6c5fbb7b7ff30dd8acd9b018d94b137b3581a7af551"
+  }
+ }
+}

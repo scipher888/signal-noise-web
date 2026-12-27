@@ -1,0 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 't13-trend-endpoints', 'artifact': 'takeaways', 'type': 'number', 'story': 'Open-model frontier gap', 'quote': 'from 6.3 to 16.2 months'}
+
+
+def check(ctx):
+    return ctx.require('open', r'widens from 6\.3 months in January 2024 to 16\.2 months in December 2026')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

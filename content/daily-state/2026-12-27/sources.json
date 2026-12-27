@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-27",
+  "urls": [
+    "https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/",
+    "https://flaviocopes.com/jensen-huang-nvidia-open-models/",
+    "https://x.com/Kalshi/status/2136923252740296708",
+    "https://x.com/MrMikeInvesting/status/2136891810542686218",
+    "https://x.com/QadmiriOmar/status/2136819464457068747",
+    "https://x.com/BlackMambaMilli/status/2136921637933183316",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "https://x.com/teortaxesTex/status/2136966986638758126",
+    "https://x.com/AI_EmeraldApple/status/2136885503974875601",
+    "https://x.com/Da7_Tech/status/2136839858400223581",
+    "https://x.com/Miles_Brundage/status/2136946958573130225",
+    "https://x.com/jeremyphoward/status/2137053256094490738",
+    "https://securityonline.info/inclusionai-mitnc-license-refineicl-2/",
+    "https://x.com/XH_Lee23/status/2137054870859378931",
+    "https://x.com/sovereignbrah/status/2136990614604730409",
+    "https://x.com/coinbureau/status/2136945155831984374",
+    "https://explainx.ai/blog/grok-4-8-1-8t-looped-model-56-8-intelligence-index-3-6t-run-claimed-vs-verified-december-2026",
+    "https://x.com/XFreeze/status/2137057138157728057",
+    "https://x.com/brivael/status/2136875106525732929"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Nvidia Plans Open Frontier AI Models and Chip Rentals to Challenge Closed Labs",
+      "outlets": [
+        "MLQ.ai",
+        "Flavio Copes",
+        "X"
+      ],
+      "urls": [
+        "https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/",
+        "https://flaviocopes.com/jensen-huang-nvidia-open-models/",
+        "https://x.com/Kalshi/status/2136923252740296708",
+        "https://x.com/MrMikeInvesting/status/2136891810542686218",
+        "https://x.com/QadmiriOmar/status/2136819464457068747",
+        "https://x.com/BlackMambaMilli/status/2136921637933183316"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Open-Source Anti-Gatekeeping Clash With Closed Frontier AI Labs",
+      "outlets": [
+        "Epoch AI",
+        "X"
+      ],
+      "urls": [
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "https://x.com/teortaxesTex/status/2136966986638758126",
+        "https://x.com/AI_EmeraldApple/status/2136885503974875601",
+        "https://x.com/Da7_Tech/status/2136839858400223581",
+        "https://x.com/Miles_Brundage/status/2136946958573130225",
+        "https://x.com/jeremyphoward/status/2137053256094490738"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 3,
+      "title": "Ant Group Adopts MITNC License to Bar Anthropic From RefineICL-2",
+      "outlets": [
+        "Daily CyberSecurity",
+        "X"
+      ],
+      "urls": [
+        "https://securityonline.info/inclusionai-mitnc-license-refineicl-2/",
+        "https://x.com/XH_Lee23/status/2137054870859378931",
+        "https://x.com/sovereignbrah/status/2136990614604730409",
+        "https://x.com/coinbureau/status/2136945155831984374"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "SpaceX Claims Grok 4.8 1.8T Looped Model Hits 56.8 Index and Starts 3.6T Run",
+      "outlets": [
+        "explainx.ai",
+        "X"
+      ],
+      "urls": [
+        "https://explainx.ai/blog/grok-4-8-1-8t-looped-model-56-8-intelligence-index-3-6t-run-claimed-vs-verified-december-2026",
+        "https://x.com/XFreeze/status/2137057138157728057",
+        "https://x.com/brivael/status/2136875106525732929"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}
