@@ -19,7 +19,9 @@
     "sources_sha256": "8c1ff99d711552f43ff1139bc6472a7da731d8668838c40d52bf021b31477bd4",
     "neon_run_sha256": "0d98f5911861cb98dcb4a3dc84be26679a260cbdf34aa8e994b32eb05ad5b216",
     "episode_sha256": "cce9cefb67632e9338d46ec62649f3c89db0b3eb579118994182072dc99aad21",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "fbd9555d24377de67088346c1779eed28d04d4e233f8e429bdc0792f3b4944e0",
+    "audit_short_sha256": "ff485bbc37328abf7ed49620175baa734fad1eceed3ef4cd55db7a506694dffc"
   },
   "headline": "Open Models Challenge Closed Labs Amid Licensing Backlash"
 }
