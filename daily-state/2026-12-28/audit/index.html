@@ -1,0 +1,1361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-28 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-28. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-28/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=724fc0c7">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-28">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-28. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-28/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-28">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-28. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Playground</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-28</h1>
+<p><time datetime="2026-12-28">December 28, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 114 PASS / 4 FAIL / 33 NEEDS-HUMAN
+Takeaways 16 PASS / 2 FAIL / 1 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 6 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>ed9f8daa546ff85d60898a4479b4a09c9e2b4e87bd6ebfd05e439fd58c8b9412</code></p>
+<p>First audit: episode 96 PASS / 17 FAIL; takeaways 13 PASS / 3 FAIL<br>Refreshed audit: episode 114 PASS / 4 FAIL; takeaways 16 PASS / 2 FAIL</p>
+<details open>
+<summary>Wrong person or company · noting no user opt-out exists after July&#x27;s Claude Code tracking removal</summary>
+<p>Bobopig relayed the teardown’s finding about the missing toggle, but did not connect it to the July removal, which was reported separately by The Next Web.</p>
+<p>Source quote: Go to your claude .ai account privacy settings and opt out of usage stats. (Note: the public teardown found no official toggle to disable Umber Finch itself.)</p>
+<p>Audit row: e29-opt-out-attribution (episode)</p>
+</details>
+<details open>
+<summary>Wrong person or company · On X, commentators including Choblin, LuminaBench, and Alexey Fateev argued that blocking complexity math like P versus NP triggers false refusals</summary>
+<p>The script assigns a specific causal argument to all three commentators, but LuminaBench only relayed Google’s general acknowledgment of false refusals.</p>
+<p>Source quote: • Google says normal maths will still work, though they admit it will cause false refusals 💀</p>
+<p>Audit row: e57-commentator-attributions (episode)</p>
+</details>
+<details open>
+<summary>Wrong person or company · ZeroHedge noted Anthropic&#x27;s Monday constitution and CEO Dario Amodei&#x27;s November rejection of AI governance despite past Pentagon weapon-design disputes</summary>
+<p>ZeroHedge reported that Amodei opposed handing governing authority to AI and that Anthropic agreed to weapons-design use, not that he opposed governing AI or that weapons design was the subject of the Pentagon dispute.</p>
+<p>Source quote: &quot;I think turning over governance to AI is a terrible idea.&quot;</p>
+<p>Audit row: e88-governance-and-pentagon (episode)</p>
+</details>
+<details open>
+<summary>Wrong person or company · CEO Dario Amodei&#x27;s November rejection of AI governance</summary>
+<p>Amodei rejected letting AI govern people, not governing or regulating AI.</p>
+<p>Source quote: &quot;I think turning over governance to AI is a terrible idea.&quot;</p>
+<p>Audit row: e89-amodei-rebuttal (episode)</p>
+</details>
+<details open>
+<summary>Fabricated event · despite past Pentagon weapon-design disputes</summary>
+<p>The dispute concerned mass surveillance and autonomous targeting, while weapons design was a use Anthropic had agreed to permit.</p>
+<p>Source quote: By then, Anthropic had already agreed to let the military use Claude to design more effective weapons, according to a September federal appeals court opinion, drawing the line at letting the AI pick and engage targets on its own.</p>
+<p>Audit row: e90-pentagon-dispute-scope (episode)</p>
+</details>
+<details open>
+<summary>Wrong person or company · former OpenAI policy head Miles Brundage</summary>
+<p>Brundage headed policy research at OpenAI, not its policy function as a whole.</p>
+<p>Source quote: AFFILIATION NOTE (scan): Former OpenAI head of policy research; independent policy commentary.</p>
+<p>Audit row: e91-brundage-role (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>with Bobopig backing game binary protection while rejecting remote-unlocked host inventories in chat apps, noting no user opt-out exists after July&#x27;s Claude Code tracking removal.</del><br>after: <ins>with Bobopig backing game binary protection while rejecting remote-unlocked host inventories in chat apps and relaying the teardown&#x27;s finding that no official opt-out toggle exists, while The Next Web noted a July tracking removal in Claude Code.</ins></p>
+<p>Script, before: <del>On X, commentators including Choblin, LuminaBench, and Alexey Fateev argued that blocking complexity math like P versus NP triggers false refusals, citing Anthropic&#x27;s recent admission that its filters often block number theory and complexity work, alongside a December eleventh open letter from three hundred forty-seven cryptographers warning that restricting defenders while attackers use other models hands attackers an advantage.</del><br>after: <ins>On X, Choblin and Alexey Fateev warned that the rules block complexity math like P versus NP, while LuminaBench flagged Google&#x27;s admission of false refusals, alongside Choblin noting Anthropic&#x27;s recent admission that its filters often block number theory and complexity work and Fateev citing a December eleventh open letter from three hundred forty-seven cryptographers warning that restricting defenders while attackers use other models hands attackers an advantage.</ins></p>
+<p>Script, before: <del>ZeroHedge noted Anthropic&#x27;s Monday constitution and CEO Dario Amodei&#x27;s November rejection of AI governance despite past Pentagon weapon-design disputes, and former OpenAI policy head Miles Brundage</del><br>after: <ins>ZeroHedge noted Anthropic&#x27;s Monday constitution and CEO Dario Amodei&#x27;s November warning against turning governance over to AI alongside a past Pentagon dispute over mass surveillance and autonomous targeting even as Anthropic allowed weapons-design use, and former OpenAI policy research head Miles Brundage</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · bars killing a large fraction of humanity rather than any human</summary>
+<p>Claim: bars killing a large fraction of humanity rather than any human</p>
+<p>Result: FAIL</p>
+<p>Source quote: Anthropic says its seven absolute prohibitions aren&#x27;t exhaustive, a point Litt himself made.</p>
+<p>The quoted clause specifies a large fraction; that does not establish that the constitution leaves other killings unbarred.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e77-constitution-scope.py">checks/2026-12-28/e77-constitution-scope.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Sunday coverage in Kotaku and ZeroHedge prompted Nate Silver to ask White House AI czar David Sacks why he is not reining Anthropic in</summary>
+<p>Claim: Sunday coverage in Kotaku and ZeroHedge prompted Nate Silver to ask White House AI czar David Sacks why he is not reining Anthropic in</p>
+<p>Result: FAIL</p>
+<p>Source quote: If their approach is too risky, which I agree I guess, why aren&#x27;t you doing more to reign them in?</p>
+<p>Silver’s question is documented, but attributing it to the two articles overstates the evidence; the post is identified as quoting Sacks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e80-silver-causation.py">checks/2026-12-28/e80-silver-causation.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute the research results to the authors or their repository.</summary>
+<p>Claim: Attribute the research results to the authors or their repository.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (waltonfuture/Riemann-8K)): Author-reported research repository and arXiv preprint (arXiv:2612.32252) documenting Lean-checked proof mining and Qwen3.8-27B fine-tuning; not a proof of the Riemann Hypothesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe6-riemann-author-reported.py">checks/2026-12-28/oe6-riemann-author-reported.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Carry the preprint qualifier.</summary>
+<p>Claim: Carry the preprint qualifier.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (waltonfuture/Riemann-8K)): Author-reported research repository and arXiv preprint (arXiv:2612.32252) documenting Lean-checked proof mining and Qwen3.8-27B fine-tuning; not a proof of the Riemann Hypothesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe7-riemann-preprint.py">checks/2026-12-28/oe7-riemann-preprint.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Monday, December twenty-eighth, twenty twenty-six</summary>
+<p>Claim: Monday, December twenty-eighth, twenty twenty-six</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches //2026-12-28/audit/sources/2026-12-28//. December 28, 2026 falls on Monday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e01-date.py">checks/2026-12-28/e01-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Verify the commentary’s model provenance and generation settings from production records.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e113-commentary-origin.py">checks/2026-12-28/e113-commentary-origin.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · unresearched, weights-only</summary>
+<p>Claim: unresearched, weights-only</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No supplied source documents whether research tools or retrieval were used.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e114-weights-only.py">checks/2026-12-28/e114-weights-only.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the critics win cleanly</summary>
+<p>Claim: the critics win cleanly</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Some critics were harsher.</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e115-critics-win.py">checks/2026-12-28/e115-critics-win.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Bobopig draws the exact right boundary</summary>
+<p>Claim: Bobopig draws the exact right boundary</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: I draw the line at a chat app letting a remote server unlock a live inventory of a user&#x27;s computer just because they logged in to talk.</p>
+<p>The source establishes the boundary he draws, not that it is correct.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e116-right-boundary.py">checks/2026-12-28/e116-right-boundary.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anti-fraud checks are normal in subsidized consumer software</summary>
+<p>Claim: Anti-fraud checks are normal in subsidized consumer software</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Other commenters countered that calling the module a trojan was hyperbolic, likening the checks to commercial anti-fraud fingerprinting or game anti-cheat systems aimed at stopping credential brokers and automated account farms from abusing subsidized subscription tiers [3].</p>
+<p>An analogy does not establish industry prevalence.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e117-normal-antifraud.py">checks/2026-12-28/e117-normal-antifraud.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · fighting account farms makes business sense</summary>
+<p>Claim: fighting account farms makes business sense</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: &quot;This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy,&quot; Osmani wrote.</p>
+<p>Business judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e118-business-sense.py">checks/2026-12-28/e118-business-sense.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · shipping an undisclosed, encrypted payload inside a desktop productivity app that a remote server can unlock to inspect loaded tools, network ports, and input activity crosses a bright line</summary>
+<p>Claim: shipping an undisclosed, encrypted payload inside a desktop productivity app that a remote server can unlock to inspect loaded tools, network ports, and input activity crosses a bright line</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Critics argued that shipping an opaque, remotely decrypted binary that enumerates local security tooling and listening ports inside a desktop productivity app crosses user trust boundaries, especially for developers working inside regulated corporate environments [3].</p>
+<p>Where to draw the trust boundary is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e119-bright-line.py">checks/2026-12-28/e119-bright-line.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the two-thousand-five Sony BMG rootkit backlash</summary>
+<p>Claim: the two-thousand-five Sony BMG rootkit backlash</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No supplied source dates that incident.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e120-sony-year.py">checks/2026-12-28/e120-sony-year.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Desktop software learned this lesson the hard way during the two-thousand-five Sony BMG rootkit backlash</summary>
+<p>Claim: Desktop software learned this lesson the hard way during the two-thousand-five Sony BMG rootkit backlash</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The historical analogy and claimed industry lesson are not established by the supplied sources.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e121-sony-analogy.py">checks/2026-12-28/e121-sony-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · once users discover hidden inspection modules running without disclosure or an opt-out, no technical caveat about feature flags repairs the broken trust</summary>
+<p>Claim: once users discover hidden inspection modules running without disclosure or an opt-out, no technical caveat about feature flags repairs the broken trust</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The teardown authors cautioned readers not to assume every capability present in client binaries runs continuously for every user, noting that server-side feature flags, login types, enterprise policies, and geography govern whether a check triggers [2].</p>
+<p>Opinion about whether trust can be repaired.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e122-broken-trust.py">checks/2026-12-28/e122-broken-trust.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · I am genuinely split</summary>
+<p>Claim: I am genuinely split</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Subjective commentary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e123-split.py">checks/2026-12-28/e123-split.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · whether frontier models are already crossing a threshold where automated proof search breaks widely deployed encryption faster than the world can migrate to post-quantum standards</summary>
+<p>Claim: whether frontier models are already crossing a threshold where automated proof search breaks widely deployed encryption faster than the world can migrate to post-quantum standards</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption.</p>
+<p>The source gives no comparative timelines and the artifact poses a question.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e124-threshold.py">checks/2026-12-28/e124-threshold.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · If the government&#x27;s technical warning reflects real breakthroughs in attacking live ciphers</summary>
+<p>Claim: If the government&#x27;s technical warning reflects real breakthroughs in attacking live ciphers</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption.</p>
+<p>A conditional premise; the supplied official text does not document specific breakthroughs against live ciphers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e125-live-cipher-conditional.py">checks/2026-12-28/e125-live-cipher-conditional.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · coordinated guardrails buy crucial breathing room for infrastructure upgrades</summary>
+<p>Claim: coordinated guardrails buy crucial breathing room for infrastructure upgrades</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition.</p>
+<p>Prediction about policy effects.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e126-breathing-room.py">checks/2026-12-28/e126-breathing-room.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the three hundred forty-seven cryptographers have a devastating counterargument</summary>
+<p>Claim: the three hundred forty-seven cryptographers have a devastating counterargument</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh &amp; Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.</p>
+<p>The source reports the count and argument; its force is subjective.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e127-devastating.py">checks/2026-12-28/e127-devastating.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · blunt complexity-math refusals cripple legitimate research and defense while doing nothing to constrain uncensored models running on local hardware</summary>
+<p>Claim: blunt complexity-math refusals cripple legitimate research and defense while doing nothing to constrain uncensored models running on local hardware</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Open weights models on your own computer cannot be remotely censored like this!</p>
+<p>The stated impact on legitimate research and defense is an editorial assessment, not measured here.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e128-blunt-refusals.py">checks/2026-12-28/e128-blunt-refusals.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Miles Brundage has the clearest head in the room</summary>
+<p>Claim: Miles Brundage has the clearest head in the room</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If you really wanna stick it to em on handoverism, just have a public hearing w them, ppl from other companies, and METR/Apollo/Redwood etc. folks about how exactly the companies intend to maintain control</p>
+<p>Editorial ranking.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e129-clearest-head.py">checks/2026-12-28/e129-clearest-head.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Treating one researcher&#x27;s deleted posts as corporate doctrine is weak analysis</summary>
+<p>Claim: Treating one researcher&#x27;s deleted posts as corporate doctrine is weak analysis</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Graczyk, for his part, says he speaks for himself and that the concentration of power is one of his biggest fears.</p>
+<p>Editorial assessment of the inference.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e130-corporate-doctrine.py">checks/2026-12-28/e130-corporate-doctrine.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · dismissing the backlash misses why people are alarmed</summary>
+<p>Claim: dismissing the backlash misses why people are alarmed</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AI researcher Gary Marcus called the post &quot;disturbing,&quot; suggesting Graczyk would give Claude a power he&#x27;d deny governments - a reference to a 2023 post in which Graczyk soured on the death penalty over fears of governments executing political opponents during a revolution.</p>
+<p>Interpretation of public reaction.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e132-missing-alarm.py">checks/2026-12-28/e132-missing-alarm.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the public keeps seeing sharp contradictions between calm official safety language and provocative internal views on autonomous force and non-human elites</summary>
+<p>Claim: the public keeps seeing sharp contradictions between calm official safety language and provocative internal views on autonomous force and non-human elites</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Anthropic reiterated Monday that humans should make political decisions through democratic institutions, and the accompanying constitution instructs Claude never to &quot;seize illegitimate forms of extreme societal, military, or economic control.&quot; For those keeping score, Anthropic actually tightened the language on killing people: where Monday&#x27;s version says &quot;a large fraction,&quot; the January version specified &quot;the vast majority of humanity.&quot;</p>
+<p>The source shows contrasting statements, not recurring public perception or organization-wide internal views.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e133-public-contradictions.py">checks/2026-12-28/e133-public-contradictions.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · The cure is not policing tweets, but transparent, adversarial public hearings on concrete deployment limits</summary>
+<p>Claim: The cure is not policing tweets, but transparent, adversarial public hearings on concrete deployment limits</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: If you really wanna stick it to em on handoverism, just have a public hearing w them, ppl from other companies, and METR/Apollo/Redwood etc. folks about how exactly the companies intend to maintain control</p>
+<p>Policy recommendation, not an established outcome.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e134-hearings-cure.py">checks/2026-12-28/e134-hearings-cure.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the researchers&#x27; real work matters far more than the viral rumor</summary>
+<p>Claim: the researchers&#x27; real work matters far more than the viral rumor</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Riemann-8K contains 8,058 proof demonstrations for 4,782 exercises drawn from 4,139 intermediate theorems in a Lean formalization of the Riemann hypothesis.</p>
+<p>Relative importance is an editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e135-research-matters.py">checks/2026-12-28/e135-research-matters.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Formal proof assistants like Lean act as ruthless truth filters</summary>
+<p>Claim: Formal proof assistants like Lean act as ruthless truth filters</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We reconstruct the complete proof and use Lean to check it against the original statement.</p>
+<p>The source establishes formal proof checking; the comparison is metaphorical.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e136-truth-filters.py">checks/2026-12-28/e136-truth-filters.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · turning verified mathematical steps into clean training fuel that lets modest twenty-seven-billion-parameter models punch far above their weight</summary>
+<p>Claim: turning verified mathematical steps into clean training fuel that lets modest twenty-seven-billion-parameter models punch far above their weight</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Qwen3.8-27B&#x27;s average pass@4 more than doubles, from 22.45% to 46.38%.</p>
+<p>Measured gains do not settle the subjective comparison with model size.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e137-punch-above-weight.py">checks/2026-12-28/e137-punch-above-weight.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · You do not need leaked breakthroughs when formal verification lets open teams compound their own math skills reliably</summary>
+<p>Claim: You do not need leaked breakthroughs when formal verification lets open teams compound their own math skills reliably</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: After fine-tuning on Riemann-8K, Qwen3.8-27B solves more problems in one attempt than the original model does in four on each of four public benchmarks.</p>
+<p>One reported result does not establish the broader reliability claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e139-no-leaks-needed.py">checks/2026-12-28/e139-no-leaks-needed.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · today&#x27;s stories highlight a widening tension between quiet gatekeeping and inspectable guarantees</summary>
+<p>Claim: today&#x27;s stories highlight a widening tension between quiet gatekeeping and inspectable guarantees</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial synthesis; no trend measure is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e140-widening-tension.py">checks/2026-12-28/e140-widening-tension.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · lasting legitimacy comes from open mechanics rather than hidden switches</summary>
+<p>Claim: lasting legitimacy comes from open mechanics rather than hidden switches</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Normative conclusion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e141-legitimacy.py">checks/2026-12-28/e141-legitimacy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>A sign-off or scheduling promise; no production schedule is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e143-tomorrow.py">checks/2026-12-28/e143-tomorrow.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · all three major closed United States labs</summary>
+<p>Claim: all three major closed United States labs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: What is often overlooked is that all 3 US closed labs got in line in 19 days, following a joint advisory from NSA CISA and ONCD on December 2nd saying American AI companies disclosed discoveries impacting live cryptography.</p>
+<p>An X post asserts this grouping; the official source does not establish it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e49-three-labs.py">checks/2026-12-28/e49-three-labs.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the elite in control need not be human</summary>
+<p>Claim: the elite in control need not be human</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: &quot;The elite who are in control do not need to be human&quot;</p>
+<p>The source verifies the wording, not the merits of the position.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e79-elite-opinion.py">checks/2026-12-28/e79-elite-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a viral X post by pshs04</summary>
+<p>Claim: a viral X post by pshs04</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @pshs04: TL;DR Many things got censored today (and google neon got nerfed) but some dumbfuck from anthropic posted in a public server lean proof lines and some scrapper found the riemann hypothesis proof, packaged the text as training data, then trained qwen on it, and qwen got infinitely good at math + now we have the riemann zeros for everyone to use.</p>
+<p>The post and author are supplied, but its reach is not.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e94-pshs04-post.py">checks/2026-12-28/e94-pshs04-post.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · over twenty-four hundred likes</summary>
+<p>Claim: over twenty-four hundred likes</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The supplied post snapshot does not show a verifiable like count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e95-like-count.py">checks/2026-12-28/e95-like-count.py</a></p>
+</details>
+<details>
+<summary>PASS · four debates</summary>
+<p>Claim: four debates</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic Disables Hidden &#x27;Umber Finch&#x27; Device Check in Claude Desktop … STORY: Google DeepMind Adds Cryptanalysis Safeguards to Gemini, Blocking Complexity Math … STORY: Anthropic Engineer&#x27;s Deleted Posts Fuel Sacks and Silver Oversight Debate … STORY: Riemann-8K Mines 8,058 Verified Lean Proofs to Fine-Tune Qwen3.8-27B</p>
+<p>The scan lists four stories; this checks the count, not whether each constitutes a debate.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e02-debates.py">checks/2026-12-28/e02-debates.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic disabling a hidden device check in Claude Desktop</summary>
+<p>Claim: Anthropic disabling a hidden device check in Claude Desktop</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic has switched off a hidden check in Claude Desktop that could examine a user&#x27;s computer in detail.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e03-claude-preview.py">checks/2026-12-28/e03-claude-preview.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind adding cryptanalysis guardrails to Gemini</summary>
+<p>Claim: Google DeepMind adding cryptanalysis guardrails to Gemini</p>
+<p>Result: PASS</p>
+<p>Source quote: Dedicated cryptanalysis safeguards for Gemini - Google DeepMind … In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e04-gemini-preview.py">checks/2026-12-28/e04-gemini-preview.py</a></p>
+</details>
+<details>
+<summary>PASS · an Anthropic researcher&#x27;s deleted posts sparking a Washington oversight clash</summary>
+<p>Claim: an Anthropic researcher&#x27;s deleted posts sparking a Washington oversight clash</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic Engineer&#x27;s Deleted Posts Fuel Sacks and Silver Oversight Debate</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e05-oversight-preview.py">checks/2026-12-28/e05-oversight-preview.py</a></p>
+</details>
+<details>
+<summary>PASS · a verified Lean dataset called Riemann eight K boosting Qwen&#x27;s math scores</summary>
+<p>Claim: a verified Lean dataset called Riemann eight K boosting Qwen&#x27;s math scores</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - waltonfuture/Riemann-8K: Riemann-8K: 8,058 verified Lean proof demonstrations mined from a Riemann hypothesis formalization, with a fine-tuned Qwen3.8-27B model. · GitHub … After fine-tuning on Riemann-8K, Qwen3.8-27B solves more problems in one attempt than the original model does in four on each of four public benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e06-riemann-preview.py">checks/2026-12-28/e06-riemann-preview.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic engineer Addy Osmani</summary>
+<p>Claim: Anthropic engineer Addy Osmani</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic engineer Addy Osmani confirmed on Dec.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e07-osmani-role.py">checks/2026-12-28/e07-osmani-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Addy Osmani confirmed on Sunday that the company turned off a hidden device-check test in Claude Desktop</summary>
+<p>Claim: Addy Osmani confirmed on Sunday that the company turned off a hidden device-check test in Claude Desktop</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic has switched off a hidden check in Claude Desktop that could examine a user&#x27;s computer in detail. … Addy Osmani, who works on Claude Code at the company, confirmed it on X on Sunday. … &quot;This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy,&quot; Osmani wrote.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e08-sunday-confirmation.py">checks/2026-12-28/e08-sunday-confirmation.py</a></p>
+</details>
+<details>
+<summary>PASS · after reverse engineers from LiteLoaderCC published a teardown</summary>
+<p>Claim: after reverse engineers from LiteLoaderCC published a teardown</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic has shut off an encrypted device-inspection test inside its Claude Desktop application after reverse-engineers uncovered a server-triggered WebAssembly module capable of running 153 native Windows system queries [1][2]. … The controversy began after developers behind the open-source LiteLoaderCC project published a technical teardown of Anthropic&#x27;s desktop, CLI, and Android clients on GitHub [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e09-teardown-timing.py">checks/2026-12-28/e09-teardown-timing.py</a></p>
+</details>
+<details>
+<summary>PASS · According to MLQ and The Next Web, the Windows app carried an encrypted umber finch file</summary>
+<p>Claim: According to MLQ and The Next Web, the Windows app carried an encrypted umber finch file</p>
+<p>Result: PASS</p>
+<p>Source quote: Reverse-engineers publishing under the LiteLoaderCC project unpacked an encrypted 255,597-byte file, resources/umber-finch.bin, in Windows build 20.3155.1 that decrypts into a 61,712-byte WebAssembly module using a server-issued grant [2].</p>
+<p>TNW also reports: The check is called Umber Finch. It came as an encrypted file inside the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e10-encrypted-file.py">checks/2026-12-28/e10-encrypted-file.py</a></p>
+</details>
+<details>
+<summary>PASS · no leak or solved Riemann zeros</summary>
+<p>Claim: no leak or solved Riemann zeros</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent X commentator; origin rumor (&#x27;dumbfuck from anthropic&#x27;) and &#x27;riemann zeros&#x27; framing are unverified and not supported by the paper repo.</p>
+<p>Limited to what the repository documents. Scan: framing (GitHub (waltonfuture/Riemann-8K)): Author-reported research repository and arXiv preprint (arXiv:2612.32252) documenting Lean-checked proof mining and Qwen3.8-27B fine-tuning; not a proof of the Riemann Hypothesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e100-no-zeros.py">checks/2026-12-28/e100-no-zeros.py</a></p>
+</details>
+<details>
+<summary>PASS · eight thousand fifty-eight Lean-verified demonstrations</summary>
+<p>Claim: eight thousand fifty-eight Lean-verified demonstrations</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - waltonfuture/Riemann-8K: Riemann-8K: 8,058 verified Lean proof demonstrations mined from a Riemann hypothesis formalization, with a fine-tuned Qwen3.8-27B model. · GitHub</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e101-demonstrations.py">checks/2026-12-28/e101-demonstrations.py</a></p>
+</details>
+<details>
+<summary>PASS · four thousand seven hundred eighty-two exercises</summary>
+<p>Claim: four thousand seven hundred eighty-two exercises</p>
+<p>Result: PASS</p>
+<p>Source quote: Riemann-8K contains 8,058 proof demonstrations for 4,782 exercises drawn from 4,139 intermediate theorems in a Lean formalization of the Riemann hypothesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e102-exercises.py">checks/2026-12-28/e102-exercises.py</a></p>
+</details>
+<details>
+<summary>PASS · four thousand one hundred thirty-nine intermediate theorems</summary>
+<p>Claim: four thousand one hundred thirty-nine intermediate theorems</p>
+<p>Result: PASS</p>
+<p>Source quote: Riemann-8K contains 8,058 proof demonstrations for 4,782 exercises drawn from 4,139 intermediate theorems in a Lean formalization of the Riemann hypothesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e103-theorems.py">checks/2026-12-28/e103-theorems.py</a></p>
+</details>
+<details>
+<summary>PASS · in an existing Lean formalization</summary>
+<p>Claim: in an existing Lean formalization</p>
+<p>Result: PASS</p>
+<p>Source quote: Riemann-8K contains 8,058 proof demonstrations for 4,782 exercises drawn from 4,139 intermediate theorems in a Lean formalization of the Riemann hypothesis. … We replay the original proof to check that the exercise is well formed, then hide the part the model must supply.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e104-existing-formalization.py">checks/2026-12-28/e104-existing-formalization.py</a></p>
+</details>
+<details>
+<summary>PASS · using DeepSeek V4.1 Flash, HY4 models, and MiMo V2.6 Pro as teachers</summary>
+<p>Claim: using DeepSeek V4.1 Flash, HY4 models, and MiMo V2.6 Pro as teachers</p>
+<p>Result: PASS</p>
+<p>Source quote: DeepSeek V4.1 Flash, HY4 Flash, HY4 Standard, and MiMo V2.6 Pro receive the same prompts used for training. … Each demonstration pairs a teacher model&#x27;s reasoning with a formal solution checked by Lean.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e105-teachers.py">checks/2026-12-28/e105-teachers.py</a></p>
+</details>
+<details>
+<summary>PASS · Fine-tuned on it, Qwen3.8-27B</summary>
+<p>Claim: Fine-tuned on it, Qwen3.8-27B</p>
+<p>Result: PASS</p>
+<p>Source quote: After fine-tuning on Riemann-8K, Qwen3.8-27B solves more problems in one attempt than the original model does in four on each of four public benchmarks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e106-fine-tuned-model.py">checks/2026-12-28/e106-fine-tuned-model.py</a></p>
+</details>
+<details>
+<summary>PASS · more than doubled its four-attempt average</summary>
+<p>Claim: more than doubled its four-attempt average</p>
+<p>Result: PASS</p>
+<p>Source quote: Qwen3.8-27B&#x27;s average pass@4 more than doubles, from 22.45% to 46.38%.</p>
+<p>Pass@4 counts problems with at least one success in four samples, not mean accuracy per attempt.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e107-more-than-doubled.py">checks/2026-12-28/e107-more-than-doubled.py</a></p>
+</details>
+<details>
+<summary>PASS · four-attempt average across four math benchmarks</summary>
+<p>Claim: four-attempt average across four math benchmarks</p>
+<p>Result: PASS</p>
+<p>Source quote: After fine-tuning on Riemann-8K, Qwen3.8-27B solves more problems in one attempt than the original model does in four on each of four public benchmarks. … We sample four proofs per problem. … Pass@4 is the fraction of problems with at least one accepted proof. … The average gives each benchmark equal weight.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e108-four-by-four.py">checks/2026-12-28/e108-four-by-four.py</a></p>
+</details>
+<details>
+<summary>PASS · from twenty-two point four five percent to forty-six point three eight percent</summary>
+<p>Claim: from twenty-two point four five percent to forty-six point three eight percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Qwen3.8-27B&#x27;s average pass@4 more than doubles, from 22.45% to 46.38%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e109-score-change.py">checks/2026-12-28/e109-score-change.py</a></p>
+</details>
+<details>
+<summary>PASS · pulled a thirty-two-byte key from Anthropic&#x27;s servers</summary>
+<p>Claim: pulled a thirty-two-byte key from Anthropic&#x27;s servers</p>
+<p>Result: PASS</p>
+<p>Source quote: The server replied with a 1,136-byte JSON payload containing a 64-character challenge, a 26-item checklist of requested fields, and a base64url-encoded 670-byte grant [2]. … According to the report, the first 32 bytes of that server grant act as an AES-256-GCM decryption key for a specific block inside umber-finch.bin [2].</p>
+<p>The key was part of the grant, not a standalone response.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e11-server-key.py">checks/2026-12-28/e11-server-key.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty-two point four five percent</summary>
+<p>Claim: twenty-two point four five percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Qwen3.8-27B&#x27;s average pass@4 more than doubles, from 22.45% to 46.38%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e110-baseline.py">checks/2026-12-28/e110-baseline.py</a></p>
+</details>
+<details>
+<summary>PASS · forty-six point three eight percent</summary>
+<p>Claim: forty-six point three eight percent</p>
+<p>Result: PASS</p>
+<p>Source quote: Qwen3.8-27B&#x27;s average pass@4 more than doubles, from 22.45% to 46.38%.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e111-fine-tuned-score.py">checks/2026-12-28/e111-fine-tuned-score.py</a></p>
+</details>
+<details>
+<summary>PASS · beating its original four-try score on its first attempt</summary>
+<p>Claim: beating its original four-try score on its first attempt</p>
+<p>Result: PASS</p>
+<p>Source quote: After fine-tuning on Riemann-8K, Qwen3.8-27B solves more problems in one attempt than the original model does in four on each of four public benchmarks.</p>
+<p>A pass@1 benchmark comparison, not a claim about any particular sampled attempt.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e112-one-versus-four.py">checks/2026-12-28/e112-one-versus-four.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-two-byte key</summary>
+<p>Claim: thirty-two-byte key</p>
+<p>Result: PASS</p>
+<p>Source quote: According to the report, the first 32 bytes of that server grant act as an AES-256-GCM decryption key for a specific block inside umber-finch.bin [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e12-key-size.py">checks/2026-12-28/e12-key-size.py</a></p>
+</details>
+<details>
+<summary>PASS · shortly after sign-in</summary>
+<p>Claim: shortly after sign-in</p>
+<p>Result: PASS</p>
+<p>Source quote: 25, 2026, the researchers observed Claude Desktop sending a POST request to /api/organizations/{org}/device_check_token roughly 30 seconds after sign-in [2]. … The server replied with a 1,136-byte JSON payload containing a 64-character challenge, a 26-item checklist of requested fields, and a base64url-encoded 670-byte grant [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e13-sign-in.py">checks/2026-12-28/e13-sign-in.py</a></p>
+</details>
+<details>
+<summary>PASS · leadership has already rejected handing governance to machines</summary>
+<p>Claim: leadership has already rejected handing governance to machines</p>
+<p>Result: PASS</p>
+<p>Source quote: CEO Dario Amodei fired off a lengthy rebuttal explaining the difference between letting AI drive your car and letting it run the country: … &quot;I think turning over governance to AI is a terrible idea.&quot; … Anthropic reiterated Monday that humans should make political decisions through democratic institutions, and the accompanying constitution instructs Claude never to &quot;seize illegitimate forms of extreme societal, military, or economic control.&quot; For those keeping score, Anthropic actually tightened the language on killing people: where Monday&#x27;s version says &quot;a large fraction,&quot; the January version specified &quot;the vast majority of humanity.&quot;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e131-leadership-governance.py">checks/2026-12-28/e131-leadership-governance.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty-seven-billion-parameter models</summary>
+<p>Claim: twenty-seven-billion-parameter models</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - waltonfuture/Riemann-8K: Riemann-8K: 8,058 verified Lean proof demonstrations mined from a Riemann hypothesis formalization, with a fine-tuned Qwen3.8-27B model. · GitHub</p>
+<p>27B is the model’s nominal size designation, not an exact parameter census.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e138-parameter-count.py">checks/2026-12-28/e138-parameter-count.py</a></p>
+</details>
+<details>
+<summary>PASS · to unlock a sixty-one-thousand-seven-hundred-twelve-byte WebAssembly scanner</summary>
+<p>Claim: to unlock a sixty-one-thousand-seven-hundred-twelve-byte WebAssembly scanner</p>
+<p>Result: PASS</p>
+<p>Source quote: Reverse-engineers publishing under the LiteLoaderCC project unpacked an encrypted 255,597-byte file, resources/umber-finch.bin, in Windows build 20.3155.1 that decrypts into a 61,712-byte WebAssembly module using a server-issued grant [2]. … Anthropic has shut off an encrypted device-inspection test inside its Claude Desktop application after reverse-engineers uncovered a server-triggered WebAssembly module capable of running 153 native Windows system queries [1][2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e14-key-purpose.py">checks/2026-12-28/e14-key-purpose.py</a></p>
+</details>
+<details>
+<summary>PASS · Monday, December twenty-eighth</summary>
+<p>Claim: Monday, December twenty-eighth</p>
+<p>Result: PASS</p>
+<p>Source quote: Published December 28, 2026 - 9:24 am UTC</p>
+<p>December 28, 2026 is a Monday; this corroborates the scan date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e142-closing-date.py">checks/2026-12-28/e142-closing-date.py</a></p>
+</details>
+<details>
+<summary>PASS · sixty-one-thousand-seven-hundred-twelve-byte WebAssembly scanner</summary>
+<p>Claim: sixty-one-thousand-seven-hundred-twelve-byte WebAssembly scanner</p>
+<p>Result: PASS</p>
+<p>Source quote: Decrypting that block yielded an 814-byte JSON descriptor and a 61,712-byte WebAssembly program, which the researchers also found could unlock the corresponding block in the older 19.39161.4 build using the same key [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e15-wasm-size.py">checks/2026-12-28/e15-wasm-size.py</a></p>
+</details>
+<details>
+<summary>PASS · Run offline</summary>
+<p>Claim: Run offline</p>
+<p>Result: PASS</p>
+<p>Source quote: The developers ran the code offline on a Windows PC.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e16-offline.py">checks/2026-12-28/e16-offline.py</a></p>
+</details>
+<details>
+<summary>PASS · one hundred fifty-three native queries</summary>
+<p>Claim: one hundred fifty-three native queries</p>
+<p>Result: PASS</p>
+<p>Source quote: On Windows build 20.3155.1, the inner module executed 153 native system queries and assembled an 8,291-byte report spanning 136 distinct fields [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e17-native-queries.py">checks/2026-12-28/e17-native-queries.py</a></p>
+</details>
+<details>
+<summary>PASS · one hundred thirty-six fields</summary>
+<p>Claim: one hundred thirty-six fields</p>
+<p>Result: PASS</p>
+<p>Source quote: It made 153 queries and produced a report with 136 fields.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e18-fields.py">checks/2026-12-28/e18-fields.py</a></p>
+</details>
+<details>
+<summary>PASS · checking hardware IDs, Trusted Platform Module and Secure Boot status, antivirus software, proxy ports, hosts files, loaded tools like Frida and Sandboxie, and five-second keyboard and mouse counts</summary>
+<p>Claim: checking hardware IDs, Trusted Platform Module and Secure Boot status, antivirus software, proxy ports, hosts files, loaded tools like Frida and Sandboxie, and five-second keyboard and mouse counts</p>
+<p>Result: PASS</p>
+<p>Source quote: Beyond basic hardware identifiers, the inspection probed Trusted Platform Module (TPM) and Secure Boot status, proxy configurations, local hosts-file edits, active listening ports, login sessions, usernames, and loaded instrumentation or virtualization tools including Frida, MinHook, and Sandboxie [2].</p>
+<p>TNW: They covered the Windows machine ID, security chip keys, antivirus status, user names, and open network ports. The app also counted key presses and mouse events for five seconds, but not which keys. Fateev on proxy ports: Listening TCP ports (with the ability to flag for example connections through proxy like port 7890)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e19-inspection-list.py">checks/2026-12-28/e19-inspection-list.py</a></p>
+</details>
+<details>
+<summary>PASS · five-second keyboard and mouse counts</summary>
+<p>Claim: five-second keyboard and mouse counts</p>
+<p>Result: PASS</p>
+<p>Source quote: The app also counted key presses and mouse events for five seconds, but not which keys.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e20-input-window.py">checks/2026-12-28/e20-input-window.py</a></p>
+</details>
+<details>
+<summary>PASS · without reading chat text</summary>
+<p>Claim: without reading chat text</p>
+<p>Result: PASS</p>
+<p>Source quote: They also verified that the encrypted binary did not access chat histories [2].</p>
+<p>Applies to the inspected binary, not all undocumented commands or deployments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e21-chat-scope.py">checks/2026-12-28/e21-chat-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · researchers could not decode every command</summary>
+<p>Claim: researchers could not decode every command</p>
+<p>Result: PASS</p>
+<p>Source quote: They found no query for chat text, although they could not decode every command.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e22-undecoded.py">checks/2026-12-28/e22-undecoded.py</a></p>
+</details>
+<details>
+<summary>PASS · Osmani said the limited test targeted account farms and unauthorized resellers</summary>
+<p>Claim: Osmani said the limited test targeted account farms and unauthorized resellers</p>
+<p>Result: PASS</p>
+<p>Source quote: Addy Osmani confirmed on Dec. 27, 2026, that the company ran a limited Claude Desktop device-check test to detect account farms and unauthorized resellers</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e23-osmani-targets.py">checks/2026-12-28/e23-osmani-targets.py</a></p>
+</details>
+<details>
+<summary>PASS · limited test</summary>
+<p>Claim: limited test</p>
+<p>Result: PASS</p>
+<p>Source quote: 27, 2026, Anthropic engineer Addy Osmani said the feature was a limited test on select Claude Desktop accounts intended to detect bulk-registered account farms and commercial resellers violating company policy [1].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e24-limited.py">checks/2026-12-28/e24-limited.py</a></p>
+</details>
+<details>
+<summary>PASS · he pushed to disable it upon learning of it</summary>
+<p>Claim: he pushed to disable it upon learning of it</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;I was not involved in the set of changes here being made, but did push for them to be turned off as soon as I learned about them today.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e25-pushed-disable.py">checks/2026-12-28/e25-pushed-disable.py</a></p>
+</details>
+<details>
+<summary>PASS · Symbolic Software&#x27;s Nadim Kobeissi</summary>
+<p>Claim: Symbolic Software&#x27;s Nadim Kobeissi</p>
+<p>Result: PASS</p>
+<p>Source quote: Nadim Kobeissi is a director of Symbolic Software, the security firm that reviewed Claude&#x27;s cryptography notes last week.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e26-kobeissi-role.py">checks/2026-12-28/e26-kobeissi-role.py</a></p>
+</details>
+<details>
+<summary>PASS · anti-tamper developer Bobopig</summary>
+<p>Claim: anti-tamper developer Bobopig</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent game/anti-tamper developer; cites LiteLoaderCC teardown and warns unofficial patches violate ToS. … I ship games and build anti-reverse-engineering tools to keep AI and unpackers from ripping my builds apart.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e27-bobopig-role.py">checks/2026-12-28/e27-bobopig-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Critics including Symbolic Software&#x27;s Nadim Kobeissi and anti-tamper developer Bobopig objected</summary>
+<p>Claim: Critics including Symbolic Software&#x27;s Nadim Kobeissi and anti-tamper developer Bobopig objected</p>
+<p>Result: PASS</p>
+<p>Source quote: Uninstall it now and switch to alternatives,&quot; Kobeissi wrote on X.</p>
+<p>Bobopig separately wrote: I draw the line at a chat app letting a remote server unlock a live inventory of a user&#x27;s computer just because they logged in to talk.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e28-critics.py">checks/2026-12-28/e28-critics.py</a></p>
+</details>
+<details>
+<summary>PASS · Bobopig backing game binary protection while rejecting remote-unlocked host inventories in chat apps</summary>
+<p>Claim: Bobopig backing game binary protection while rejecting remote-unlocked host inventories in chat apps</p>
+<p>Result: PASS</p>
+<p>Source quote: I ship games and build anti-reverse-engineering tools to keep AI and unpackers from ripping my builds apart. … I am all for locking down your own binary. … I draw the line at a chat app letting a remote server unlock a live inventory of a user&#x27;s computer just because they logged in to talk.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e29-bobopig-boundary.py">checks/2026-12-28/e29-bobopig-boundary.py</a></p>
+</details>
+<details>
+<summary>PASS · relaying the teardown&#x27;s finding that no official opt-out toggle exists</summary>
+<p>Claim: relaying the teardown&#x27;s finding that no official opt-out toggle exists</p>
+<p>Result: PASS</p>
+<p>Source quote: Go to your claude .ai account privacy settings and opt out of usage stats. (Note: the public teardown found no official toggle to disable Umber Finch itself.)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e30-teardown-opt-out.py">checks/2026-12-28/e30-teardown-opt-out.py</a></p>
+</details>
+<details>
+<summary>PASS · no official opt-out toggle exists</summary>
+<p>Claim: no official opt-out toggle exists</p>
+<p>Result: PASS</p>
+<p>Source quote: Go to your claude .ai account privacy settings and opt out of usage stats. (Note: the public teardown found no official toggle to disable Umber Finch itself.)</p>
+<p>Specifically for Umber Finch, not general usage statistics.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e31-opt-out.py">checks/2026-12-28/e31-opt-out.py</a></p>
+</details>
+<details>
+<summary>PASS · The Next Web noted a July tracking removal in Claude Code</summary>
+<p>Claim: The Next Web noted a July tracking removal in Claude Code</p>
+<p>Result: PASS</p>
+<p>Source quote: In July, Anthropic removed hidden tracking code from Claude Code, its coding tool.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e32-july-removal.py">checks/2026-12-28/e32-july-removal.py</a></p>
+</details>
+<details>
+<summary>PASS · LiteLoaderCC stressed its report was not a panic piece</summary>
+<p>Claim: LiteLoaderCC stressed its report was not a panic piece</p>
+<p>Result: PASS</p>
+<p>Source quote: LiteLoaderCC, whose findings started the row, was more careful. … It said its report was &quot;not a panic piece&quot;.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e33-panic-piece.py">checks/2026-12-28/e33-panic-piece.py</a></p>
+</details>
+<details>
+<summary>PASS · a live capture saw twenty-six checks</summary>
+<p>Claim: a live capture saw twenty-six checks</p>
+<p>Result: PASS</p>
+<p>Source quote: In the one live session that the developers recorded, Anthropic&#x27;s server asked for 26 checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e34-live-capture.py">checks/2026-12-28/e34-live-capture.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty-six checks</summary>
+<p>Claim: twenty-six checks</p>
+<p>Result: PASS</p>
+<p>Source quote: In the one live session that the developers recorded, Anthropic&#x27;s server asked for 26 checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e35-live-count.py">checks/2026-12-28/e35-live-count.py</a></p>
+</details>
+<details>
+<summary>PASS · server flags govern activation</summary>
+<p>Claim: server flags govern activation</p>
+<p>Result: PASS</p>
+<p>Source quote: The teardown authors cautioned readers not to assume every capability present in client binaries runs continuously for every user, noting that server-side feature flags, login types, enterprise policies, and geography govern whether a check triggers [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e36-server-flags.py">checks/2026-12-28/e36-server-flags.py</a></p>
+</details>
+<details>
+<summary>PASS · some Hacker News engineers compared it to anti-cheat against credential brokers</summary>
+<p>Claim: some Hacker News engineers compared it to anti-cheat against credential brokers</p>
+<p>Result: PASS</p>
+<p>Source quote: Hacker News early Dec. 28, drawing more than 250 points and over 80 comments as engineers debated … Other commenters countered that calling the module a trojan was hyperbolic, likening the checks to commercial anti-fraud fingerprinting or game anti-cheat systems aimed at stopping credential brokers and automated account farms from abusing subsidized subscription tiers [3].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e37-anti-cheat.py">checks/2026-12-28/e37-anti-cheat.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind announced on December twenty-seventh that it is updating its Prohibited Use Policy and rolling out cryptanalysis guardrails on Gemini Carbon and Neon</summary>
+<p>Claim: Google DeepMind announced on December twenty-seventh that it is updating its Prohibited Use Policy and rolling out cryptanalysis guardrails on Gemini Carbon and Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: December 27, 2026 Models … After extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited. … In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e38-gemini-announcement.py">checks/2026-12-28/e38-gemini-announcement.py</a></p>
+</details>
+<details>
+<summary>PASS · December twenty-seventh</summary>
+<p>Claim: December twenty-seventh</p>
+<p>Result: PASS</p>
+<p>Source quote: December 27, 2026 Models</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e39-gemini-date.py">checks/2026-12-28/e39-gemini-date.py</a></p>
+</details>
+<details>
+<summary>PASS · Placed alongside cyberattack and chemical, biological, radiological, and nuclear rules</summary>
+<p>Claim: Placed alongside cyberattack and chemical, biological, radiological, and nuclear rules</p>
+<p>Result: PASS</p>
+<p>Source quote: After extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e40-policy-placement.py">checks/2026-12-28/e40-policy-placement.py</a></p>
+</details>
+<details>
+<summary>PASS · the safeguards block using Gemini to break widely used encryption, weaken hardness assumptions, or narrow gaps between complexity classes in ways that affect cryptography</summary>
+<p>Claim: the safeguards block using Gemini to break widely used encryption, weaken hardness assumptions, or narrow gaps between complexity classes in ways that affect cryptography</p>
+<p>Result: PASS</p>
+<p>Source quote: In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.</p>
+<p>Supports the intended block, not a guarantee of enforcement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e41-policy-scope.py">checks/2026-12-28/e41-policy-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · widely used encryption</summary>
+<p>Claim: widely used encryption</p>
+<p>Result: PASS</p>
+<p>Source quote: In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e42-widely-used.py">checks/2026-12-28/e42-widely-used.py</a></p>
+</details>
+<details>
+<summary>PASS · in ways that affect cryptography</summary>
+<p>Claim: in ways that affect cryptography</p>
+<p>Result: PASS</p>
+<p>Source quote: In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e43-cryptographic-impact.py">checks/2026-12-28/e43-cryptographic-impact.py</a></p>
+</details>
+<details>
+<summary>PASS · DeepMind cited a December second NSA, CISA, and ONCD advisory</summary>
+<p>Claim: DeepMind cited a December second NSA, CISA, and ONCD advisory</p>
+<p>Result: PASS</p>
+<p>Source quote: Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e44-advisory-agencies.py">checks/2026-12-28/e44-advisory-agencies.py</a></p>
+</details>
+<details>
+<summary>PASS · December second</summary>
+<p>Claim: December second</p>
+<p>Result: PASS</p>
+<p>Source quote: Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e45-advisory-date.py">checks/2026-12-28/e45-advisory-date.py</a></p>
+</details>
+<details>
+<summary>PASS · it joined seven other labs and internet companies because AI cryptanalysis is rapidly accelerating encryption risks</summary>
+<p>Claim: it joined seven other labs and internet companies because AI cryptanalysis is rapidly accelerating encryption risks</p>
+<p>Result: PASS</p>
+<p>Source quote: In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography. … Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption. … We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e46-pledge-rationale.py">checks/2026-12-28/e46-pledge-rationale.py</a></p>
+</details>
+<details>
+<summary>PASS · seven other labs and internet companies</summary>
+<p>Claim: seven other labs and internet companies</p>
+<p>Result: PASS</p>
+<p>Source quote: We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e47-seven-others.py">checks/2026-12-28/e47-seven-others.py</a></p>
+</details>
+<details>
+<summary>PASS · AI cryptanalysis is rapidly accelerating encryption risks</summary>
+<p>Claim: AI cryptanalysis is rapidly accelerating encryption risks</p>
+<p>Result: PASS</p>
+<p>Source quote: In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.</p>
+<p>This is DeepMind’s assessment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e48-accelerating-risk.py">checks/2026-12-28/e48-accelerating-risk.py</a></p>
+</details>
+<details>
+<summary>PASS · within nineteen days</summary>
+<p>Claim: within nineteen days</p>
+<p>Result: PASS</p>
+<p>Source quote: December 27, 2026 Models</p>
+<p>December 8 to December 27 is 19 elapsed days; December 2 to December 27 is 25.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e50-nineteen-days.py">checks/2026-12-28/e50-nineteen-days.py</a></p>
+</details>
+<details>
+<summary>PASS · following Anthropic on December eighth and OpenAI on December seventeenth</summary>
+<p>Claim: following Anthropic on December eighth and OpenAI on December seventeenth</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic was first to ban this on December 8th on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, admitting it also hits number theory &amp; complexity theory work. … OpenAI followed suit on December 17th, admitting that the policy means they are blocking some legitimate math research too. … On December 27th DeepMind published a blog post about their new Prohibited Use Policy update after discussions with the US government.</p>
+<p>Dates are reported by Fateev; no Anthropic or OpenAI announcement is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e51-lab-sequence.py">checks/2026-12-28/e51-lab-sequence.py</a></p>
+</details>
+<details>
+<summary>PASS · December eighth</summary>
+<p>Claim: December eighth</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic was first to ban this on December 8th on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, admitting it also hits number theory &amp; complexity theory work.</p>
+<p>Fateev is the supplied source.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e52-anthropic-date.py">checks/2026-12-28/e52-anthropic-date.py</a></p>
+</details>
+<details>
+<summary>PASS · December seventeenth</summary>
+<p>Claim: December seventeenth</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI followed suit on December 17th, admitting that the policy means they are blocking some legitimate math research too.</p>
+<p>Fateev is the supplied source.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e53-openai-date.py">checks/2026-12-28/e53-openai-date.py</a></p>
+</details>
+<details>
+<summary>PASS · DeepMind emphasized that defensive post-quantum migration, textbook study, and formal proof checking like verifying Signal remain allowed</summary>
+<p>Claim: DeepMind emphasized that defensive post-quantum migration, textbook study, and formal proof checking like verifying Signal remain allowed</p>
+<p>Result: PASS</p>
+<p>Source quote: In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. … When it comes to academic research, Gemini continues to support educational and textbook study of cryptography and cryptanalysis algorithms. … Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code, alongside broader math and scientific queries.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e54-allowed-uses.py">checks/2026-12-28/e54-allowed-uses.py</a></p>
+</details>
+<details>
+<summary>PASS · formal proof checking like verifying Signal</summary>
+<p>Claim: formal proof checking like verifying Signal</p>
+<p>Result: PASS</p>
+<p>Source quote: Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code, alongside broader math and scientific queries.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e55-signal.py">checks/2026-12-28/e55-signal.py</a></p>
+</details>
+<details>
+<summary>PASS · acknowledging occasional unnecessary refusals</summary>
+<p>Claim: acknowledging occasional unnecessary refusals</p>
+<p>Result: PASS</p>
+<p>Source quote: We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e56-refusal-admission.py">checks/2026-12-28/e56-refusal-admission.py</a></p>
+</details>
+<details>
+<summary>PASS · occasional unnecessary refusals</summary>
+<p>Claim: occasional unnecessary refusals</p>
+<p>Result: PASS</p>
+<p>Source quote: We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e57-refusal-frequency.py">checks/2026-12-28/e57-refusal-frequency.py</a></p>
+</details>
+<details>
+<summary>PASS · On X, Choblin and Alexey Fateev warned that the rules block complexity math like P versus NP</summary>
+<p>Claim: On X, Choblin and Alexey Fateev warned that the rules block complexity math like P versus NP</p>
+<p>Result: PASS</p>
+<p>Source quote: @choblin29: 🚨BREAKING: Google just started blocking Gemini from helping prove math like P = NP.</p>
+<p>Fateev also wrote: @superalesha: Google DeepMind just announced they will ban computational complexity mathematics (yes, P vs NP) on Gemini Carbon and Neon! This checks what they warned, not the actual scope of the policy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e58-x-critics.py">checks/2026-12-28/e58-x-critics.py</a></p>
+</details>
+<details>
+<summary>PASS · LuminaBench flagged Google&#x27;s admission of false refusals</summary>
+<p>Claim: LuminaBench flagged Google&#x27;s admission of false refusals</p>
+<p>Result: PASS</p>
+<p>Source quote: • Google says normal maths will still work, though they admit it will cause false refusals 💀</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e59-luminabench.py">checks/2026-12-28/e59-luminabench.py</a></p>
+</details>
+<details>
+<summary>PASS · Choblin noting Anthropic&#x27;s recent admission that its filters often block number theory and complexity work</summary>
+<p>Claim: Choblin noting Anthropic&#x27;s recent admission that its filters often block number theory and complexity work</p>
+<p>Result: PASS</p>
+<p>Source quote: DeepMind says the filters &quot;can occasionally result in unnecessary refusals.&quot; Six days ago, Anthropic admitted its own cryptanalysis filters now &quot;often block&quot; number theory, complexity theory, quantum algorithms, and sometimes algebraic geometry and combinatorics.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e60-choblin-anthropic.py">checks/2026-12-28/e60-choblin-anthropic.py</a></p>
+</details>
+<details>
+<summary>PASS · its filters often block number theory and complexity work</summary>
+<p>Claim: its filters often block number theory and complexity work</p>
+<p>Result: PASS</p>
+<p>Source quote: DeepMind says the filters &quot;can occasionally result in unnecessary refusals.&quot; Six days ago, Anthropic admitted its own cryptanalysis filters now &quot;often block&quot; number theory, complexity theory, quantum algorithms, and sometimes algebraic geometry and combinatorics.</p>
+<p>This checks Choblin’s account, not the original Anthropic statement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e61-often-block.py">checks/2026-12-28/e61-often-block.py</a></p>
+</details>
+<details>
+<summary>PASS · Fateev citing a December eleventh open letter from three hundred forty-seven cryptographers warning that restricting defenders while attackers use other models hands attackers an advantage</summary>
+<p>Claim: Fateev citing a December eleventh open letter from three hundred forty-seven cryptographers warning that restricting defenders while attackers use other models hands attackers an advantage</p>
+<p>Result: PASS</p>
+<p>Source quote: In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh &amp; Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e62-open-letter.py">checks/2026-12-28/e62-open-letter.py</a></p>
+</details>
+<details>
+<summary>PASS · December eleventh</summary>
+<p>Claim: December eleventh</p>
+<p>Result: PASS</p>
+<p>Source quote: In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh &amp; Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e63-letter-date.py">checks/2026-12-28/e63-letter-date.py</a></p>
+</details>
+<details>
+<summary>PASS · three hundred forty-seven cryptographers</summary>
+<p>Claim: three hundred forty-seven cryptographers</p>
+<p>Result: PASS</p>
+<p>Source quote: In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh &amp; Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e64-signatory-count.py">checks/2026-12-28/e64-signatory-count.py</a></p>
+</details>
+<details>
+<summary>PASS · restricting defenders while attackers use other models hands attackers an advantage</summary>
+<p>Claim: restricting defenders while attackers use other models hands attackers an advantage</p>
+<p>Result: PASS</p>
+<p>Source quote: In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh &amp; Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.</p>
+<p>Supports the attributed warning, not an observed outcome.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e65-attacker-advantage.py">checks/2026-12-28/e65-attacker-advantage.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic researcher Michael Graczyk</summary>
+<p>Claim: Anthropic researcher Michael Graczyk</p>
+<p>Result: PASS</p>
+<p>Source quote: Look at Michael Graczyk (@mgrczyk), an RL researcher at Anthropic training Claude to do long tasks (&quot;Big tent transhumanist @AnthropicAI&quot; in his bio).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e66-graczyk-role.py">checks/2026-12-28/e66-graczyk-role.py</a></p>
+</details>
+<details>
+<summary>PASS · backlash over Anthropic researcher Michael Graczyk intensified on Sunday</summary>
+<p>Claim: backlash over Anthropic researcher Michael Graczyk intensified on Sunday</p>
+<p>Result: PASS</p>
+<p>Source quote: By Sunday, the reply to Litt was all over X. … AI researcher Gary Marcus called the post &quot;disturbing,&quot; suggesting Graczyk would give Claude a power he&#x27;d deny governments - a reference to a 2023 post in which Graczyk soured on the death penalty over fears of governments executing political opponents during a revolution. … The reply had all of 494 views when one X user took a screenshot.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e67-sunday-backlash.py">checks/2026-12-28/e67-sunday-backlash.py</a></p>
+</details>
+<details>
+<summary>PASS · screenshots spread of a deleted reply</summary>
+<p>Claim: screenshots spread of a deleted reply</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;I believe Claude should be allowed to kill in some circumstances,&quot; Anthropic engineer Michael Graczyk replied on X in a now-deleted tweet, for the same reason we let cops and soldiers carry guns. … The reply had all of 494 views when one X user took a screenshot. … By Sunday, the reply to Litt was all over X.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e68-deleted-screenshots.py">checks/2026-12-28/e68-deleted-screenshots.py</a></p>
+</details>
+<details>
+<summary>PASS · he wrote that Claude should be allowed to kill in some circumstances</summary>
+<p>Claim: he wrote that Claude should be allowed to kill in some circumstances</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;I believe Claude should be allowed to kill in some circumstances,&quot; Anthropic engineer Michael Graczyk replied on X in a now-deleted tweet, for the same reason we let cops and soldiers carry guns.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e69-lethal-quote.py">checks/2026-12-28/e69-lethal-quote.py</a></p>
+</details>
+<details>
+<summary>PASS · in some circumstances</summary>
+<p>Claim: in some circumstances</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;I believe Claude should be allowed to kill in some circumstances,&quot; wrote Graczyk in a now deleted post, &quot;for the same reasons we allow the military and police to have guns.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e70-some-circumstances.py">checks/2026-12-28/e70-some-circumstances.py</a></p>
+</details>
+<details>
+<summary>PASS · similar to police and soldiers carrying guns</summary>
+<p>Claim: similar to police and soldiers carrying guns</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;I believe Claude should be allowed to kill in some circumstances,&quot; wrote Graczyk in a now deleted post, &quot;for the same reasons we allow the military and police to have guns.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e71-police-soldiers.py">checks/2026-12-28/e71-police-soldiers.py</a></p>
+</details>
+<details>
+<summary>PASS · under democratic approval such as congressional war declarations</summary>
+<p>Claim: under democratic approval such as congressional war declarations</p>
+<p>Result: PASS</p>
+<p>Source quote: As for how much of a say the rest of us get in the matter, Graczyk said it should be &quot;democratic to some extent,&quot; citing congressional declarations of war.</p>
+<p>The extent and approval mechanism were unspecified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e72-democratic-approval.py">checks/2026-12-28/e72-democratic-approval.py</a></p>
+</details>
+<details>
+<summary>PASS · Graczyk was answering University of Toronto math professor Daniel Litt</summary>
+<p>Claim: Graczyk was answering University of Toronto math professor Daniel Litt</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Anthropic updated Claude&#x27;s constitution, instructing its AI never to kill or disempower &quot;a large fraction of humanity.&quot; That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in. … &quot;I believe Claude should be allowed to kill in some circumstances,&quot; Anthropic engineer Michael Graczyk replied on X in a now-deleted tweet, for the same reason we let cops and soldiers carry guns. … By Sunday, the reply to Litt was all over X.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e73-answering-litt.py">checks/2026-12-28/e73-answering-litt.py</a></p>
+</details>
+<details>
+<summary>PASS · University of Toronto math professor Daniel Litt</summary>
+<p>Claim: University of Toronto math professor Daniel Litt</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Anthropic updated Claude&#x27;s constitution, instructing its AI never to kill or disempower &quot;a large fraction of humanity.&quot; That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e74-litt-affiliation.py">checks/2026-12-28/e74-litt-affiliation.py</a></p>
+</details>
+<details>
+<summary>PASS · who asked why Claude&#x27;s updated Monday constitution bars killing a large fraction of humanity rather than any human</summary>
+<p>Claim: who asked why Claude&#x27;s updated Monday constitution bars killing a large fraction of humanity rather than any human</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Anthropic updated Claude&#x27;s constitution, instructing its AI never to kill or disempower &quot;a large fraction of humanity.&quot; That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.</p>
+<p>Checks Litt’s question about the wording, not an inference that other killings are permitted.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e75-litt-question.py">checks/2026-12-28/e75-litt-question.py</a></p>
+</details>
+<details>
+<summary>PASS · Claude&#x27;s updated Monday constitution</summary>
+<p>Claim: Claude&#x27;s updated Monday constitution</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Anthropic updated Claude&#x27;s constitution, instructing its AI never to kill or disempower &quot;a large fraction of humanity.&quot; That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e76-monday-constitution.py">checks/2026-12-28/e76-monday-constitution.py</a></p>
+</details>
+<details>
+<summary>PASS · his viral Christmas line that the elite in control need not be human</summary>
+<p>Claim: his viral Christmas line that the elite in control need not be human</p>
+<p>Result: PASS</p>
+<p>Source quote: Three days later, on Christmas, Graczyk weighed in on whether the people running the world actually have to be people. … &quot;The elite who are in control do not need to be human&quot; … Told that the rest of humanity ought to get a vote before Anthropic put Claude in charge, Graczyk shot back, &quot;I didn&#x27;t decide to live in a post nuclear world but retrospectively I&#x27;m glad I do.&quot; Venture capitalist Sarah Guo wrote Sunday: &quot;when people tell you what they believe - don&#x27;t make excuses for them.&quot; Investor Gavin Baker posted a screenshot with the line about the elite circled in red, as Graczyk&#x27;s post climbed to 729,000 views.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e78-christmas-post.py">checks/2026-12-28/e78-christmas-post.py</a></p>
+</details>
+<details>
+<summary>PASS · White House AI czar David Sacks</summary>
+<p>Claim: White House AI czar David Sacks</p>
+<p>Result: PASS</p>
+<p>Source quote: @NateSilver538: You are the AI czar David. … AFFILIATION NOTE (scan): Independent writer/statistician; quoting David Sacks (@DavidSacks).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e81-sacks-role.py">checks/2026-12-28/e81-sacks-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Gary Marcus questioned trusting Claude with lethal authority</summary>
+<p>Claim: Gary Marcus questioned trusting Claude with lethal authority</p>
+<p>Result: PASS</p>
+<p>Source quote: AI researcher Gary Marcus called the post &quot;disturbing,&quot; suggesting Graczyk would give Claude a power he&#x27;d deny governments - a reference to a 2023 post in which Graczyk soured on the death penalty over fears of governments executing political opponents during a revolution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e82-marcus.py">checks/2026-12-28/e82-marcus.py</a></p>
+</details>
+<details>
+<summary>PASS · software engineer Mark Kretschmann asked how an AI can be held accountable</summary>
+<p>Claim: software engineer Mark Kretschmann asked how an AI can be held accountable</p>
+<p>Result: PASS</p>
+<p>Source quote: Software engineer Mark Kretschmann had a more immediate question, noting that a cop who unlawfully shoots someone can go to prison: … &quot;What exactly are we going to do with Claude?&quot; he asked. … &quot;Roll it back to a previous checkpoint?&quot;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e83-kretschmann.py">checks/2026-12-28/e83-kretschmann.py</a></p>
+</details>
+<details>
+<summary>PASS · Vitalik Buterin urged labs to slow down</summary>
+<p>Claim: Vitalik Buterin urged labs to slow down</p>
+<p>Result: PASS</p>
+<p>Source quote: Psychologist Geoffrey Miller called the comments &quot;ghoulish, inhuman, and morally repugnant.&quot; Ethereum co-founder Vitalik Buterin, meanwhile, urged the big labs to slow down and keep defensive tools open to everyone, warning that a monopoly on power could prove irreversible.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e84-buterin.py">checks/2026-12-28/e84-buterin.py</a></p>
+</details>
+<details>
+<summary>PASS · Graczyk countered that he speaks only for himself and favors heavy democratic regulation</summary>
+<p>Claim: Graczyk countered that he speaks only for himself and favors heavy democratic regulation</p>
+<p>Result: PASS</p>
+<p>Source quote: Graczyk, for his part, says he speaks for himself and that the concentration of power is one of his biggest fears. … Less than an hour after the line about the nonhuman elite, he floated a system of &quot;heavy democratic control and regulation&quot; in which no AI company would need to wield much power.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e85-graczyk-response.py">checks/2026-12-28/e85-graczyk-response.py</a></p>
+</details>
+<details>
+<summary>PASS · he speaks only for himself</summary>
+<p>Claim: he speaks only for himself</p>
+<p>Result: PASS</p>
+<p>Source quote: Graczyk, for his part, says he speaks for himself and that the concentration of power is one of his biggest fears.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e86-personal-views.py">checks/2026-12-28/e86-personal-views.py</a></p>
+</details>
+<details>
+<summary>PASS · ZeroHedge noted Anthropic&#x27;s Monday constitution and CEO Dario Amodei&#x27;s November warning against turning governance over to AI alongside a past Pentagon dispute over mass surveillance and autonomous targeting even as Anthropic allowed weapons-design use</summary>
+<p>Claim: ZeroHedge noted Anthropic&#x27;s Monday constitution and CEO Dario Amodei&#x27;s November warning against turning governance over to AI alongside a past Pentagon dispute over mass surveillance and autonomous targeting even as Anthropic allowed weapons-design use</p>
+<p>Result: PASS</p>
+<p>Source quote: On Monday, Anthropic updated Claude&#x27;s constitution, instructing its AI never to kill or disempower &quot;a large fraction of humanity.&quot; That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in. … CEO Dario Amodei fired off a lengthy rebuttal explaining the difference between letting AI drive your car and letting it run the country: … &quot;I think turning over governance to AI is a terrible idea.&quot; … Recall that Anthropic sued the Trump administration in March after the Pentagon branded it a supply-chain risk in a fight over mass domestic surveillance and fully autonomous weapons. … By then, Anthropic had already agreed to let the military use Claude to design more effective weapons, according to a September federal appeals court opinion, drawing the line at letting the AI pick and engage targets on its own.</p>
+<p>The scan identifies the rebuttal as November; the article dates it roughly a month before December 27.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e87-zerohedge-context.py">checks/2026-12-28/e87-zerohedge-context.py</a></p>
+</details>
+<details>
+<summary>PASS · CEO Dario Amodei&#x27;s November warning against turning governance over to AI</summary>
+<p>Claim: CEO Dario Amodei&#x27;s November warning against turning governance over to AI</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;I think turning over governance to AI is a terrible idea.&quot;</p>
+<p>Date from the scan: framing (ZeroHedge): Secondary aggregation of Graczyk&#x27;s X exchanges alongside Anthropic&#x27;s official constitution language and CEO Dario Amodei&#x27;s November rebuttal.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e88-amodei-warning.py">checks/2026-12-28/e88-amodei-warning.py</a></p>
+</details>
+<details>
+<summary>PASS · a past Pentagon dispute over mass surveillance and autonomous targeting</summary>
+<p>Claim: a past Pentagon dispute over mass surveillance and autonomous targeting</p>
+<p>Result: PASS</p>
+<p>Source quote: Recall that Anthropic sued the Trump administration in March after the Pentagon branded it a supply-chain risk in a fight over mass domestic surveillance and fully autonomous weapons. … By then, Anthropic had already agreed to let the military use Claude to design more effective weapons, according to a September federal appeals court opinion, drawing the line at letting the AI pick and engage targets on its own.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e89-pentagon-dispute.py">checks/2026-12-28/e89-pentagon-dispute.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic allowed weapons-design use</summary>
+<p>Claim: Anthropic allowed weapons-design use</p>
+<p>Result: PASS</p>
+<p>Source quote: By then, Anthropic had already agreed to let the military use Claude to design more effective weapons, according to a September federal appeals court opinion, drawing the line at letting the AI pick and engage targets on its own.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e90-weapons-design.py">checks/2026-12-28/e90-weapons-design.py</a></p>
+</details>
+<details>
+<summary>PASS · former OpenAI policy research head Miles Brundage</summary>
+<p>Claim: former OpenAI policy research head Miles Brundage</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Former OpenAI head of policy research; independent policy commentary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e91-brundage-role.py">checks/2026-12-28/e91-brundage-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Miles Brundage argued one staffer&#x27;s tweets distract from holding public hearings with labs and evaluators like METR, Apollo, and Redwood</summary>
+<p>Claim: Miles Brundage argued one staffer&#x27;s tweets distract from holding public hearings with labs and evaluators like METR, Apollo, and Redwood</p>
+<p>Result: PASS</p>
+<p>Source quote: @Miles_Brundage: Some random Ant&#x27;s tweets are not in the top 1000 criticisms of Anthropic … If you really wanna stick it to em on handoverism, just have a public hearing w them, ppl from other companies, and METR/Apollo/Redwood etc. folks about how exactly the companies intend to maintain control</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e92-hearing-proposal.py">checks/2026-12-28/e92-hearing-proposal.py</a></p>
+</details>
+<details>
+<summary>PASS · one staffer&#x27;s tweets</summary>
+<p>Claim: one staffer&#x27;s tweets</p>
+<p>Result: PASS</p>
+<p>Source quote: @Miles_Brundage: Some random Ant&#x27;s tweets are not in the top 1000 criticisms of Anthropic</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e93-one-staffer.py">checks/2026-12-28/e93-one-staffer.py</a></p>
+</details>
+<details>
+<summary>PASS · claiming an Anthropic leak exposed a Riemann Hypothesis proof that made Qwen infinitely good at math and unlocked Riemann zeros just as Gemini restricted math</summary>
+<p>Claim: claiming an Anthropic leak exposed a Riemann Hypothesis proof that made Qwen infinitely good at math and unlocked Riemann zeros just as Gemini restricted math</p>
+<p>Result: PASS</p>
+<p>Source quote: @pshs04: TL;DR Many things got censored today (and google neon got nerfed) but some dumbfuck from anthropic posted in a public server lean proof lines and some scrapper found the riemann hypothesis proof, packaged the text as training data, then trained qwen on it, and qwen got infinitely good at math + now we have the riemann zeros for everyone to use.</p>
+<p>Checks the rumor as attributed, not its truth.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e96-rumor-attribution.py">checks/2026-12-28/e96-rumor-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · just as Gemini restricted math</summary>
+<p>Claim: just as Gemini restricted math</p>
+<p>Result: PASS</p>
+<p>Source quote: @pshs04: TL;DR Many things got censored today (and google neon got nerfed) but some dumbfuck from anthropic posted in a public server lean proof lines and some scrapper found the riemann hypothesis proof, packaged the text as training data, then trained qwen on it, and qwen got infinitely good at math + now we have the riemann zeros for everyone to use.</p>
+<p>Inside the description of the rumor.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e97-math-restriction-scope.py">checks/2026-12-28/e97-math-restriction-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · the actual GitHub repository from researchers Lai Wei, Xiangyu Zou, Linghe Kong, and Weiran Huang</summary>
+<p>Claim: the actual GitHub repository from researchers Lai Wei, Xiangyu Zou, Linghe Kong, and Weiran Huang</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - waltonfuture/Riemann-8K: Riemann-8K: 8,058 verified Lean proof demonstrations mined from a Riemann hypothesis formalization, with a fine-tuned Qwen3.8-27B model. · GitHub … Lai Wei · Xiangyu Zou · Linghe Kong · Weiran Huang</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e98-repository-authors.py">checks/2026-12-28/e98-repository-authors.py</a></p>
+</details>
+<details>
+<summary>PASS · documents a standard academic release with no leak or solved Riemann zeros</summary>
+<p>Claim: documents a standard academic release with no leak or solved Riemann zeros</p>
+<p>Result: PASS</p>
+<p>Source quote: We have released both resources on HuggingFace alongside the paper. … Riemann-8K contains 8,058 proof demonstrations for 4,782 exercises drawn from 4,139 intermediate theorems in a Lean formalization of the Riemann hypothesis.</p>
+<p>Describes what the repository documents, not proof that no leak occurred elsewhere.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/e99-academic-release.py">checks/2026-12-28/e99-academic-release.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Next Web): Independent tech reporting combining Addy Osmani&#x27;s company confirmation on X with LiteLoaderCC and Sulat client-binary teardowns.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe1-claude-company.py">checks/2026-12-28/oe1-claude-company.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Next Web): Independent tech reporting combining Addy Osmani&#x27;s company confirmation on X with LiteLoaderCC and Sulat client-binary teardowns.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe2-claude-independent-teardown.py">checks/2026-12-28/oe2-claude-independent-teardown.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Google DeepMind): Official Google DeepMind policy and safety blog post detailing Gemini Carbon and Neon safeguards following U.S. government engagement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe3-gemini-company.py">checks/2026-12-28/oe3-gemini-company.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Kotaku): Tech-culture report quoting Michael Graczyk&#x27;s deleted X reply to University of Toronto math professor Daniel Litt on Claude&#x27;s updated constitution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe4-graczyk-attribution.py">checks/2026-12-28/oe4-graczyk-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Kotaku): Tech-culture report quoting Michael Graczyk&#x27;s deleted X reply to University of Toronto math professor Daniel Litt on Claude&#x27;s updated constitution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe5-graczyk-deleted.py">checks/2026-12-28/oe5-graczyk-deleted.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (waltonfuture/Riemann-8K)): Author-reported research repository and arXiv preprint (arXiv:2612.32252) documenting Lean-checked proof mining and Qwen3.8-27B fine-tuning; not a proof of the Riemann Hypothesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/oe8-riemann-not-proof.py">checks/2026-12-28/oe8-riemann-not-proof.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Identify the shutdown as company-confirmed, not independently verified by the teardown.</summary>
+<p>Claim: Identify the shutdown as company-confirmed, not independently verified by the teardown.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (The Next Web): Independent tech reporting combining Addy Osmani&#x27;s company confirmation on X with LiteLoaderCC and Sulat client-binary teardowns.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/ot1-claude-company.py">checks/2026-12-28/ot1-claude-company.py</a></p>
+</details>
+<details open>
+<summary>FAIL · found no chat reading</summary>
+<p>Claim: found no chat reading</p>
+<p>Result: FAIL</p>
+<p>Source quote: They found no query for chat text, although they could not decode every command.</p>
+<p>No identified chat query in a partly decoded capture is narrower than an unqualified finding of no chat reading.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t07-chat-observation.py">checks/2026-12-28/t07-chat-observation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · complexity math blocks hurt defenders</summary>
+<p>Claim: complexity math blocks hurt defenders</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh &amp; Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.</p>
+<p>The source reports a warning rather than measuring harm.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t14-defender-harm.py">checks/2026-12-28/t14-defender-harm.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Next Web): Independent tech reporting combining Addy Osmani&#x27;s company confirmation on X with LiteLoaderCC and Sulat client-binary teardowns.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/ot2-claude-independent-teardown.py">checks/2026-12-28/ot2-claude-independent-teardown.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Google DeepMind): Official Google DeepMind policy and safety blog post detailing Gemini Carbon and Neon safeguards following U.S. government engagement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/ot3-gemini-company.py">checks/2026-12-28/ot3-gemini-company.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic disabled a hidden Claude Desktop device check</summary>
+<p>Claim: Anthropic disabled a hidden Claude Desktop device check</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic has switched off a hidden check in Claude Desktop that could examine a user&#x27;s computer in detail.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t01-disabled.py">checks/2026-12-28/t01-disabled.py</a></p>
+</details>
+<details>
+<summary>PASS · a hidden Claude Desktop device check</summary>
+<p>Claim: a hidden Claude Desktop device check</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic has switched off a hidden check in Claude Desktop that could examine a user&#x27;s computer in detail.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t02-hidden.py">checks/2026-12-28/t02-hidden.py</a></p>
+</details>
+<details>
+<summary>PASS · could run 153 Windows queries</summary>
+<p>Claim: could run 153 Windows queries</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic has shut off an encrypted device-inspection test inside its Claude Desktop application after reverse-engineers uncovered a server-triggered WebAssembly module capable of running 153 native Windows system queries [1][2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t03-windows-queries.py">checks/2026-12-28/t03-windows-queries.py</a></p>
+</details>
+<details>
+<summary>PASS · across 136 fields</summary>
+<p>Claim: across 136 fields</p>
+<p>Result: PASS</p>
+<p>Source quote: On Windows build 20.3155.1, the inner module executed 153 native system queries and assembled an 8,291-byte report spanning 136 distinct fields [2].</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t04-fields.py">checks/2026-12-28/t04-fields.py</a></p>
+</details>
+<details>
+<summary>PASS · LiteLoaderCC noted its live capture saw 26 checks and found no chat reading</summary>
+<p>Claim: LiteLoaderCC noted its live capture saw 26 checks and found no chat reading</p>
+<p>Result: PASS</p>
+<p>Source quote: LiteLoaderCC, an unofficial project that makes a plugin tool for Claude Desktop, published a long report on it. … In the one live session that the developers recorded, Anthropic&#x27;s server asked for 26 checks. … They found no query for chat text, although they could not decode every command.</p>
+<p>Supports an observation, not an exhaustive exclusion of chat reading.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t05-live-capture-chat.py">checks/2026-12-28/t05-live-capture-chat.py</a></p>
+</details>
+<details>
+<summary>PASS · its live capture saw 26 checks</summary>
+<p>Claim: its live capture saw 26 checks</p>
+<p>Result: PASS</p>
+<p>Source quote: In the one live session that the developers recorded, Anthropic&#x27;s server asked for 26 checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t06-live-check-count.py">checks/2026-12-28/t06-live-check-count.py</a></p>
+</details>
+<details>
+<summary>PASS · could run 153 Windows queries across 136 fields, though LiteLoaderCC noted its live capture saw 26 checks</summary>
+<p>Claim: could run 153 Windows queries across 136 fields, though LiteLoaderCC noted its live capture saw 26 checks</p>
+<p>Result: PASS</p>
+<p>Source quote: LiteLoaderCC, an unofficial project that makes a plugin tool for Claude Desktop, published a long report on it. … The developers ran the code offline on a Windows PC. … It made 153 queries and produced a report with 136 fields. … In the one live session that the developers recorded, Anthropic&#x27;s server asked for 26 checks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t08-offline-live-comparison.py">checks/2026-12-28/t08-offline-live-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind added cryptanalysis guardrails to Gemini Carbon and Neon</summary>
+<p>Claim: Google DeepMind added cryptanalysis guardrails to Gemini Carbon and Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.</p>
+<p>Rollout had started; this does not establish completion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t09-gemini-models.py">checks/2026-12-28/t09-gemini-models.py</a></p>
+</details>
+<details>
+<summary>PASS · following a federal post-quantum advisory</summary>
+<p>Claim: following a federal post-quantum advisory</p>
+<p>Result: PASS</p>
+<p>Source quote: Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption. … December 27, 2026 Models</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t10-federal-advisory.py">checks/2026-12-28/t10-federal-advisory.py</a></p>
+</details>
+<details>
+<summary>PASS · Google DeepMind added cryptanalysis guardrails to Gemini Carbon and Neon following a federal post-quantum advisory, acknowledging occasional unnecessary refusals</summary>
+<p>Claim: Google DeepMind added cryptanalysis guardrails to Gemini Carbon and Neon following a federal post-quantum advisory, acknowledging occasional unnecessary refusals</p>
+<p>Result: PASS</p>
+<p>Source quote: December 27, 2026 Models … Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption. … In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography. … We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t11-gemini-summary.py">checks/2026-12-28/t11-gemini-summary.py</a></p>
+</details>
+<details>
+<summary>PASS · occasional unnecessary refusals</summary>
+<p>Claim: occasional unnecessary refusals</p>
+<p>Result: PASS</p>
+<p>Source quote: We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t12-false-refusals.py">checks/2026-12-28/t12-false-refusals.py</a></p>
+</details>
+<details>
+<summary>PASS · critics warn complexity math blocks hurt defenders</summary>
+<p>Claim: critics warn complexity math blocks hurt defenders</p>
+<p>Result: PASS</p>
+<p>Source quote: @superalesha: Google DeepMind just announced they will ban computational complexity mathematics (yes, P vs NP) on Gemini Carbon and Neon! … In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh &amp; Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.</p>
+<p>An attributed warning, not an established harm.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/t13-critics-defenders.py">checks/2026-12-28/t13-critics-defenders.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/tc01-citation.py">checks/2026-12-28/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-28/audit/checks/2026-12-28/tc02-citation.py">checks/2026-12-28/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Playground</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

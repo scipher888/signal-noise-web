@@ -1,0 +1,57 @@
+@bobopig57: People keep catching sudden Claude bans with zero explanation.
+
+Someone finally tore down Claude Desktop and found what is sitting inside it.
+
+It is a hidden module called Umber Finch.
+
+It ships locked inside the client. At runtime, Anthropic's server sends down a key and decides what to inspect on your machine during that specific session.
+
+If you run a local agent or CLI with file access (ChatGPT, Gemini, Grok, Cursor), do not take my word for it.
+
+Paste this prompt in and check your own install:
+
+"Inspect the Claude Desktop install on this machine. Do not modify, patch, or inject anything. Check whether a module named Umber Finch or umber-finch is present, and note the app version. Then list the official telemetry switches I can turn off myself, and list what those switches do not stop. Separate confirmed findings from guesses."
+
+Look at what comes back.
+
+Researchers who unpacked the binary point to Umber Finch as the device check tied to the recent risk flags and ban waves. Anthropic has not publicly documented it.
+
+The workflow is one-way. Your client collects the host report and hands it over. Their server makes the ban decision behind closed doors. Nobody outside can see how your machine gets scored.
+
+Here is what the module is built to check:
+
+• Hardware identifiers
+• Debugger or hook attachment
+• Open local proxy ports
+• Virtual machine signatures
+• Mouse and keyboard movement frequency across short windows (it counts activity cadence, not your actual keystrokes)
+
+I ship games and build anti-reverse-engineering tools to keep AI and unpackers from ripping my builds apart. I am all for locking down your own binary.
+
+I draw the line at a chat app letting a remote server unlock a live inventory of a user's computer just because they logged in to talk.
+
+I audited my setup today and killed every telemetry switch I could reach. You probably want to do the same.
+
+Here is what you can shut off right now:
+
+1. Claude Desktop
+Go to your claude .ai account privacy settings and opt out of usage stats. (Note: the public teardown found no official toggle to disable Umber Finch itself.)
+
+2. Claude Code
+Add these three flags to your environment to cut extra event traffic:
+DISABLE_TELEMETRY=1
+DO_NOT_TRACK=1
+CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
+
+What still goes out: device IDs, local workspace paths, and account metadata attached directly to model requests.
+
+Someone also put up a GitHub project called LiteLoaderCC built specifically around this check if you want to dig into how it works.
+
+Standard disclaimer from its own author: it is unofficial, patches local app files, altering device reports likely violates ToS, and it cannot promise you will avoid bans.
+
+Check your machine. Reply with what app version you are on if Umber Finch shows up in your local scan.
+
+AFFILIATION NOTE (scan): Independent game/anti-tamper developer; cites LiteLoaderCC teardown and warns unofficial patches violate ToS.
+
+REPLIES:
+

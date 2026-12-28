@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-28",
+  "urls": [
+    "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+    "https://x.com/superalesha/status/2137440222581592116",
+    "https://x.com/bobopig57/status/2137252920085344457",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://x.com/superalesha/status/2137289366854848910",
+    "https://x.com/LuminaBench/status/2137202105882460290",
+    "https://x.com/ns123abc/status/2137275064274006346",
+    "https://x.com/choblin29/status/2137203269655228897",
+    "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "https://x.com/NateSilver538/status/2137307140851474871",
+    "https://x.com/superalesha/status/2137203862679564733",
+    "https://x.com/Miles_Brundage/status/2137320783450112250",
+    "https://github.com/waltonfuture/Riemann-8K",
+    "https://x.com/pshs04/status/2137439680748511590"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic Disables Hidden 'Umber Finch' Device Check in Claude Desktop",
+      "outlets": [
+        "The Next Web",
+        "MLQ.ai",
+        "X"
+      ],
+      "urls": [
+        "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+        "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+        "https://x.com/superalesha/status/2137440222581592116",
+        "https://x.com/bobopig57/status/2137252920085344457"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini, Blocking Complexity Math",
+      "outlets": [
+        "Google DeepMind",
+        "X"
+      ],
+      "urls": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://x.com/superalesha/status/2137289366854848910",
+        "https://x.com/LuminaBench/status/2137202105882460290",
+        "https://x.com/ns123abc/status/2137275064274006346",
+        "https://x.com/choblin29/status/2137203269655228897"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "Anthropic Engineer's Deleted Posts Fuel Sacks and Silver Oversight Debate",
+      "outlets": [
+        "Kotaku",
+        "ZeroHedge",
+        "X"
+      ],
+      "urls": [
+        "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+        "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "https://x.com/NateSilver538/status/2137307140851474871",
+        "https://x.com/superalesha/status/2137203862679564733",
+        "https://x.com/Miles_Brundage/status/2137320783450112250"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 4,
+      "title": "Riemann-8K Mines 8,058 Verified Lean Proofs to Fine-Tune Qwen3.8-27B",
+      "outlets": [
+        "GitHub (waltonfuture/Riemann-8K)",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/waltonfuture/Riemann-8K",
+        "https://x.com/pshs04/status/2137439680748511590"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}

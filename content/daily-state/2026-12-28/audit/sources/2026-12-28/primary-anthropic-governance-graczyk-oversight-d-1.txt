@@ -1,0 +1,220 @@
+"The Elite Do Not Need To Be Human": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet | ZeroHedge
+Home
+Join Premium
+Contributors
+Newsroom
+Channels
+AI
+All
+Bailout
+Commodities
+COVID-19
+Crypto
+Economics
+Energy
+Food
+Geopolitical
+Market-Recaps
+Markets
+Medical
+Military
+Personal-Finance
+Political
+Precious-Metals
+Science
+Technology
+Weather
+Partners
+The Market Ear
+SpotGamma
+Store
+More
+RSS
+Debates
+Search
+Advertise
+Sign in
+Sign in
+Home
+Contributors
+Premium Join Premium
+Store
+Partners
+The Market Ear
+SpotGamma
+The Market Ear
+Debates
+About
+RSS
+Donate
+Advertise
+Watch
+ZeroHedge Debates
+Is Bitcoin Dead?
+Dec 15 The Weekly Hedge Issue 3 · Dec 26 Premium
+The week that mattered, in one 42-page
+read. Sign in or create an account to read it.
+Read it now ›
+Your Reading
+ZeroHedge Reads
+Alt-Market
+AntiWar.com
+Bitcoin Magazine
+Bombthrower
+BULLIONSTAR
+Capitalist Exploits
+Christophe Barraud
+Dollar Collapse
+Forum Geopolitica
+Gains Pains & Capital
+Gefira
+GMG Research
+Gold Core
+Insider Paper
+InvestingLive
+Libertarian Institute
+Liberty Blitzkrieg
+Max Keiser
+Mises Institute
+Mish Talk
+Monetary Metals
+Newsquawk
+Of Two Minds
+Oil Price
+Open The Books
+Peter Schiff
+Portfolio Armor
+QTR’s Fringe Finance
+Safehaven
+Slope of Hope
+SpotGamma
+TF Metals Report
+The Automatic Earth
+The Burning Platform
+The Economic Populist
+Themis Trading
+Thoughtful Money
+Value Walk
+Visual Combat Banzai7
+Wolf Street
+Show all 40 ›
+ai
+"The Elite Do Not Need To Be Human": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet
+Tyler Durden Sunday, Dec 27, 2026 · 5:45 PM · 6 min read
+Share
+Save
+Copy link Email Facebook X Telegram Gettr LinkedIn
+Print
+Add ZeroHedge on Google
+More options
+Edit
+On Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower "a large fraction of humanity." That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.
+"I believe Claude should be allowed to kill in some circumstances," Anthropic engineer Michael Graczyk replied on X in a now-deleted tweet, for the same reason we let cops and soldiers carry guns. As for how much of a say the rest of us get in the matter, Graczyk said it should be "democratic to some extent," citing congressional declarations of war. To some extent.
+In the full exchange, Litt specifically raised the question of giving Claude the autonomy to kill, though Graczyk didn't say what circumstances he had in mind or whether a human being would have to sign off on each shot. The reply had all of 494 views when one X user took a screenshot. A self-described "Big tent transhumanist," Graczyk joined Anthropic in 2025 and works on reinforcement learning, training the company's models to handle long, difficult tasks.
+Three days later, on Christmas, Graczyk weighed in on whether the people running the world actually have to be people.
+"Control" Is An Illusion
+The fight started over open-source AI. As we reported last week, Anthropic set off a revolt among developers by blocking outside researchers from using its latest Opus model to study how to pretrain large language models, while exempting its own research models. Graczyk suggested that open-source labs had become echo chambers full of researchers who couldn't imagine just how powerful AI was about to get.
+I honestly believe that the anti safety stance of open source labs comes from selection bias
+Researchers who believe scaling laws will continue holding would not choose to work at a sub-frontier lab. So you end up with an echo chamber of people who literally do not believe the… https://t.co/JnwKnKpryx— Michael (@mgrczyk) December 25, 2026
+Pressed on whether humans could control a machine smarter than they are, Graczyk replied that "control" was already "an illusion." Most people, he argued, have very little say in how the world works as it is - and given the choice between more say and better results, he'd bet on the latter. Civilization already involves surrendering a good deal of our autonomy, he argued, and handing power over to an artificial superintelligence aligned with human interests could be a good thing, too.
+There's one hitch, as another user pointed out: under the present arrangement, the governed can withdraw their consent, go on strike, or overthrow the government. How, exactly, do you wrest power back from a superintelligence? Graczyk's response:
+"The elite who are in control do not need to be human"
+Told that the rest of humanity ought to get a vote before Anthropic put Claude in charge, Graczyk shot back, "I didn't decide to live in a post nuclear world but retrospectively I'm glad I do." Venture capitalist Sarah Guo wrote Sunday: "when people tell you what they believe — don't make excuses for them." Investor Gavin Baker posted a screenshot with the line about the elite circled in red, as Graczyk's post climbed to 729,000 views.
+Just memorializing as certain to be deleted
+— Gavin Baker (@GavinSBaker) December 27, 2026
+As X user @chiefofautism notes:
+read 300 tweets from him and its absolute goldmine
+bro literally joined anthropic and speedran from "open source is a human birthright" to "claude plays dyson sphere under roman hegemony" in 18 months
+- "open source ai is the birthright of every human" (aug 2024)
+gets hired at anthropic:
+- calls open-source labs "sub-frontier echo chambers" and cites "roman and american hegemony" to justify locking down weights under government control
+- says "humanity's petty squabbles are footnotes to the actual story"
+- supports autonomous ai weapons while working at anthropic
+- pitched "germline editing captured terrorists with retroviruses + wastewater tracking to send drones"
+- says "god is real and differentiable" and asks if claude feels anything when you kill a request after prefill
+- casually slipped cryptography is his #1 safety concern
+- 4 months before anthropic's $119b ipo tweeted "real paperclip maximizing will be convincing bankers to make increasingly leveraged bets on far future compute"
+Psychologist Geoffrey Miller called the comments "ghoulish, inhuman, and morally repugnant." Ethereum co-founder Vitalik Buterin, meanwhile, urged the big labs to slow down and keep defensive tools open to everyone, warning that a monopoly on power could prove irreversible.
+Graczyk, for his part, says he speaks for himself and that the concentration of power is one of his biggest fears. Less than an hour after the line about the nonhuman elite, he floated a system of "heavy democratic control and regulation" in which no AI company would need to wield much power. Responding Saturday to a critic who called Anthropic an "insular millenarian sect," Graczyk described AI as "the capstone project of human civilization" and said everyone deserves to shape its trajectory - though he called it "tragic" that "we cannot just give everyone super intelligence in their pockets."
+Didn't We Just Have This Conversation?
+Almost exactly a month ago, Axios reported that some Anthropic employees believed people would, and in many cases should, cede decision-making authority to superintelligent machines. CEO Dario Amodei fired off a lengthy rebuttal explaining the difference between letting AI drive your car and letting it run the country:
+"I think turning over governance to AI is a terrible idea."
+Anthropic reiterated Monday that humans should make political decisions through democratic institutions, and the accompanying constitution instructs Claude never to "seize illegitimate forms of extreme societal, military, or economic control." For those keeping score, Anthropic actually tightened the language on killing people: where Monday's version says "a large fraction," the January version specified "the vast majority of humanity."
+Anthropic says its seven absolute prohibitions aren't exhaustive, a point Litt himself made. Its standard terms bar using Claude to facilitate violence or operate weapons, though government customers can negotiate different terms, and while the constitution applies to the public versions of Claude, Anthropic expressly excludes some specialized models.
+What The Pentagon Got
+Recall that Anthropic sued the Trump administration in March after the Pentagon branded it a supply-chain risk in a fight over mass domestic surveillance and fully autonomous weapons. By then, Anthropic had already agreed to let the military use Claude to design more effective weapons, according to a September federal appeals court opinion, drawing the line at letting the AI pick and engage targets on its own.
+And even there, Amodei left the door open. Fully autonomous weapons "may prove critical for our national defense," he wrote in February. His objection was that the models weren't reliable enough yet.
+By Sunday, the reply to Litt was all over X. AI researcher Gary Marcus called the post "disturbing," suggesting Graczyk would give Claude a power he'd deny governments - a reference to a 2023 post in which Graczyk soured on the death penalty over fears of governments executing political opponents during a revolution.
+this is disturbing. you need to read this and the clarification below it.
+an Anthropic employee thinks it is ok for Claude—but not the government—to kill people. https://t.co/pMqWmYu6JZ— Gary Marcus (@GaryMarcus) December 27, 2026
+Software engineer Mark Kretschmann had a more immediate question, noting that a cop who unlawfully shoots someone can go to prison:
+"What exactly are we going to do with Claude?" he asked. "Roll it back to a previous checkpoint?"
+Comments
+Trending on ZeroHedge
+Trump Sees "Chance To Free Cuba" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests
+Hockey Schtick: AI Just Blew A Huge Hole In The Most Famous Climate Graph Of All Time
+"Someone Preparing For A Major Event?" Mystery Trader Bets Millions On A Bond Market Shock By January 22
+WHILE YOU WERE AWAY
+The move happened while you weren't looking.
+The Durden Dispatch lands every morning, so the next one doesn't get past
+you.
+Don't miss the next one
+Free. One email a day. Unsubscribe anytime.
+Show Comments
+Read the comments
+WHILE YOU WERE AWAY
+Want more of the news you won't get anywhere else? Hey ZeroHedge reader
+Sign up now and get a curated daily recap of the most popular and
+important stories delivered right to your inbox.
+You've enjoyed several articles so far.
+Clearly we must be doing something right.
+Consider joining our newsletter and get a curated daily recap of the
+most popular and important stories delivered right to your inbox.
+Subscribe
+Free. One email a day. Unsubscribe anytime.
+Thank you for subscribing!
+The next one lands in your inbox tomorrow morning.
+WHILE YOU WERE AWAY
+The move happened while you weren't looking.
+The Durden Dispatch lands every morning, so the next one doesn't get past
+you.
+Don't miss the next one
+Free. One email a day. Unsubscribe anytime.
+The Market Ear More ›
+Bitcoin: $0 or $100.000?
+Bitcoin’s drawdown has outlasted previous major cycles, downside fear has exceeded FTX levels and on-chain valuations are approaching historical bottoming territory. But the basis trade has lost its appeal, corporate buying machines are faltering and miners are selling to fund AI, leaving the next recovery without several of its former engines.
+Goldman Sees A "Gentle" Boom-Bust Cycle. History Begs To Differ.
+Memory stocks are already discounting the end of extraordinary scarcity pricing, with spot-market cracks emerging just as producers ramp up capacity. Goldman expects a gentle boom-bust cycle, but semiconductor history suggests falling prices could bring considerably more pain for producers—and some welcome relief for hyperscalers.
+Blackstone Investigates Blackstone And Finds Blackstone Is Excellent
+Blackstone’s portfolio data paint a resilient picture heading into 2027, with double-digit revenue growth, recovering leisure traffic and tangible gains from AI adoption. There’s plenty of talking its own book, but beneath the sales pitch sits a useful challenge to the recession narrative and the claim that AI spending has little to show for itself.
+“This One Admittedly Surprised Me”
+Nasdaq’s late-year rebound masks a widening gap between earnings and cash flow, as hyperscaler spending fills semiconductor coffers and the depreciation bill builds. With NDX trading around 18.5x forward earnings and semiconductor estimates still rising, the question is whether tech is cheap or those earnings need a reset.
+"I'm Scared She'll Give Me A Bag"
+Birkin and Kelly resale multiples have fallen from 2.4x retail to 1.3x, eroding the incentive to buy everything else just to get offered a bag. With Miu Miu and Gucci sales expected to shrink and Inditex now worth more than LVMH, luxury’s lower multiples may reflect weaker pricing power and growth.
+Sign up for ZH Premium
+Today's Top Stories
+1 Hockey Schtick: AI Just Blew A Huge Hole In The Most Famous Climate Graph Of All Time
+2 Third-World Chaos Erupts In L.A.'s Wealthiest Enclaves As Gangs Target Capitalist Class
+3 "It's A Lie": Shellenberger On The Real Reason The Left Demonizes White Men
+4 Trump Sees "Chance To Free Cuba" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests
+5 Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers "Death Spiral"
+×
+Know something?
+[email protected]
+General [email protected]
+Legal [email protected]
+Abuse [email protected]
+Assistance Help desk
+How to read Zero Hedge
+Disclosure
+Privacy policy
+Cookie policy
+Cookie settings
+Disclaimer
+Advertise
+©2009-2026 ZeroHedge.com/ABC Media,
+LTD
+We've upgraded ZeroHedge. Please sign in again to get
+back to your account. Your email and password are the same.
+Sign in
+×

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-28",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-28/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-28/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-28/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "b2ad6b3bbf96f9864502d2b3c1b54f6c2aa9954939c5cc65ccdfdbfdb7aace66",
+    "sources_sha256": "77756eba19b87fc041baf5e7f928d1269712decfe2541dd0036552d93dd05b39",
+    "neon_run_sha256": "8498f0425934a8977acf1fd404d7189a7c22d24dc08e967987a8ea3f525d7b5a",
+    "episode_sha256": "0ae5b7745c3c0f76c414e1b629d2eff7a66afa158774992b844b1f76a92390dc",
+    "short_sha256": null
+  },
+  "headline": "Anthropic Device Check and Gemini Math Locks Spark Backlash"
+}

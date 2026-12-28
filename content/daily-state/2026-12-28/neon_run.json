@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-28",
+ "status": "ok",
+ "pipeline": "neon",
+ "model": "antigravity/gemini-4-neon",
+ "reasoning_effort": "high",
+ "system_prompt": null,
+ "editor": null,
+ "qa": null,
+ "edits_after_generation": "ethical floor fix: 3 surgical edit(s) before TTS for 6 floor violation(s); before/after text in audit/audit.json ethical_floor",
+ "fallback": "none (fail closed)",
+ "prompts": {
+  "episode": "Here are today's top 1 to 4 hottest AI debates on X, along with recent aired episodes for 24-hour delta context.\n\nWrite Part A of today's Daily State of AI spoken audio episode: a strictly source-grounded report covering these 1 to 4 debates (~650 to 800 words). For each debate, report what actually happened, dropped, or shifted in the last 24 hours—even if the broader story ran yesterday, focus tightly on today's new details and claims—and lay out the strongest, fairest arguments on both sides. Do NOT include your own opinion or take yet; Part B will handle that separately.\n\nEnd Part A cleanly with: That is where today's debates stand in the sources.\nPlain spoken text only, no markdown, no em dashes, no bullet lists.\n",
+  "critique": "Review this Part A debate brief against today's sources. List the most important factual, attribution, 24-hour delta, or steelmanning problems (including any uneven representation of either side or leaked editorializing that belongs in Part B) and say what to change.",
+  "revise": "Revise using the critique. Reply with only the revised episode."
+ },
+ "model_attempts": [
+  {
+   "stage": "episode",
+   "model": "antigravity/gemini-4-neon",
+   "reasoning_effort": "high",
+   "outcome": "ok",
+   "cost_usd": 0.0
+  }
+ ],
+ "words": 1240,
+ "duration_seconds": 505.97,
+ "bundle_sha256": "3defbd2e017d8231a49a959cda5b950d659eb3b7299894b530f3f6904daed5ed",
+ "script_sha256": "b2ad6b3bbf96f9864502d2b3c1b54f6c2aa9954939c5cc65ccdfdbfdb7aace66",
+ "ethical_floor": {
+  "version": 1,
+  "checked": true,
+  "triggered": true,
+  "status": "fixed",
+  "error": null,
+  "audit_runs": 2,
+  "fail_rows_reviewed": 20,
+  "audit_counts": {
+   "initial": {
+    "episode": {
+     "PASS": 96,
+     "FAIL": 17,
+     "NEEDS-HUMAN": 42,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 13,
+     "FAIL": 3,
+     "NEEDS-HUMAN": 4,
+     "ERROR": 0
+    }
+   },
+   "final": {
+    "episode": {
+     "PASS": 114,
+     "FAIL": 4,
+     "NEEDS-HUMAN": 33,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 16,
+     "FAIL": 2,
+     "NEEDS-HUMAN": 1,
+     "ERROR": 0
+    }
+   }
+  },
+  "pre_fix": {
+   "script_sha256": "ed9f8daa546ff85d60898a4479b4a09c9e2b4e87bd6ebfd05e439fd58c8b9412",
+   "takeaways_sha256": "5aa238bcafc05d6ab67b13e7190ae6a111a865f3faf31e9dfafb105c06fbac94",
+   "audit_sha256": "436e3217edff58edca276e7c5a7bc63268c884b8b02f7f8c211b3bbcb0b7b399",
+   "files": "audit/pre_floor/"
+  },
+  "post_fix": {
+   "script_sha256": "b2ad6b3bbf96f9864502d2b3c1b54f6c2aa9954939c5cc65ccdfdbfdb7aace66",
+   "takeaways_sha256": "823c91ad91b4443205e9692fe65ae6f79b018c3468db8cce8595bf0a2a69b57a"
+  },
+  "cost_usd": 0.62293,
+  "seconds": 0.0,
+  "violations": [
+   {
+    "id": "e29-opt-out-attribution",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "noting no user opt-out exists after July's Claude Code tracking removal"
+   },
+   {
+    "id": "e57-commentator-attributions",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "On X, commentators including Choblin, LuminaBench, and Alexey Fateev argued that blocking complexity math like P versus NP triggers false refusals"
+   },
+   {
+    "id": "e88-governance-and-pentagon",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "ZeroHedge noted Anthropic's Monday constitution and CEO Dario Amodei's November rejection of AI governance despite past Pentagon weapon-design disputes"
+   },
+   {
+    "id": "e89-amodei-rebuttal",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "CEO Dario Amodei's November rejection of AI governance"
+   },
+   {
+    "id": "e90-pentagon-dispute-scope",
+    "category": "fabricated_event",
+    "artifact": "episode",
+    "quote": "despite past Pentagon weapon-design disputes"
+   },
+   {
+    "id": "e91-brundage-role",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "former OpenAI policy head Miles Brundage"
+   }
+  ],
+  "edits": 3
+ },
+ "script_sha256_before_ethical_floor": "ed9f8daa546ff85d60898a4479b4a09c9e2b4e87bd6ebfd05e439fd58c8b9412",
+ "material": {
+  "source": "box_material",
+  "sha256": "998259610a9d9b41a46cd9e7fa636b4650c2ac44d0cb59ad0aeebf6fafdb1c4a",
+  "chars": 62977
+ },
+ "audit": {
+  "gate": false,
+  "status": "ran before TTS (ethical floor check)"
+ }
+}

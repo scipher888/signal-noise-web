@@ -1,0 +1,17 @@
+STORY: Anthropic Disables Hidden 'Umber Finch' Device Check in Claude Desktop
+verification_status: company_reported
+framing (The Next Web): Independent tech reporting combining Addy Osmani's company confirmation on X with LiteLoaderCC and Sulat client-binary teardowns.
+framing (MLQ.ai): Technical newsroom summary of the LiteLoaderCC GitHub teardown, Addy Osmani's Dec. 27 statements, and Hacker News debate.
+
+STORY: Google DeepMind Adds Cryptanalysis Safeguards to Gemini, Blocking Complexity Math
+verification_status: company_reported
+framing (Google DeepMind): Official Google DeepMind policy and safety blog post detailing Gemini Carbon and Neon safeguards following U.S. government engagement.
+
+STORY: Anthropic Engineer's Deleted Posts Fuel Sacks and Silver Oversight Debate
+verification_status: author_reported
+framing (Kotaku): Tech-culture report quoting Michael Graczyk's deleted X reply to University of Toronto math professor Daniel Litt on Claude's updated constitution.
+framing (ZeroHedge): Secondary aggregation of Graczyk's X exchanges alongside Anthropic's official constitution language and CEO Dario Amodei's November rebuttal.
+
+STORY: Riemann-8K Mines 8,058 Verified Lean Proofs to Fine-Tune Qwen3.8-27B
+verification_status: author_reported
+framing (GitHub (waltonfuture/Riemann-8K)): Author-reported research repository and arXiv preprint (arXiv:2612.32252) documenting Lean-checked proof mining and Qwen3.8-27B fine-tuning; not a proof of the Riemann Hypothesis.

@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-28",
+ "bundle_sha256": "3defbd2e017d8231a49a959cda5b950d659eb3b7299894b530f3f6904daed5ed",
+ "sources": {
+  "primary-claude-desktop-umber-finch-device-check": {
+   "file": "primary-claude-desktop-umber-finch-device-check.txt",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "title": "Anthropic turns off a hidden Claude check that scanned some computers",
+   "kind": "primary",
+   "sha256": "d106a6645ccca20e340c9e9bccead9acaad1d2e184e350625a29d46d6a0cfcd2"
+  },
+  "primary-claude-desktop-umber-finch-device-check-1": {
+   "file": "primary-claude-desktop-umber-finch-device-check-1.txt",
+   "url": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+   "title": "Anthropic disables hidden Claude Desktop 'umber-finch' device check",
+   "kind": "primary",
+   "sha256": "f95ce3e46a713c92117dfb13dce09770796485bf11fdbce7e20409150dcf1d4e"
+  },
+  "x-superalesha": {
+   "file": "x-superalesha.txt",
+   "url": "https://x.com/superalesha/status/2137440222581592116",
+   "title": "X post by @superalesha (Alexey Fateev)",
+   "kind": "x_post",
+   "sha256": "9f03ee8ac4f441a5657ebba0346aafd7286b932a8722e90db3175862bb012a6f"
+  },
+  "x-bobopig57": {
+   "file": "x-bobopig57.txt",
+   "url": "https://x.com/bobopig57/status/2137252920085344457",
+   "title": "X post by @bobopig57 (Bobopig)",
+   "kind": "x_post",
+   "sha256": "1cfebf414e85a39b271de762e294f7682bcca923be0df3491d5781d68d204af2"
+  },
+  "primary-gemini-dedicated-cryptanalysis-safeguard": {
+   "file": "primary-gemini-dedicated-cryptanalysis-safeguard.txt",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "kind": "primary",
+   "sha256": "a05b552d919bb14da9cb5dcc5321608dffc6ecd878eebea9660c14d6a986ebf4"
+  },
+  "x-superalesha-1": {
+   "file": "x-superalesha-1.txt",
+   "url": "https://x.com/superalesha/status/2137289366854848910",
+   "title": "X post by @superalesha (Alexey Fateev)",
+   "kind": "x_post",
+   "sha256": "ffecdc14bcf0ed48812186f1f82154bbe0545e889179065e52ed1c866c3838aa"
+  },
+  "x-luminabench": {
+   "file": "x-luminabench.txt",
+   "url": "https://x.com/LuminaBench/status/2137202105882460290",
+   "title": "X post by @LuminaBench (Lumina)",
+   "kind": "x_post",
+   "sha256": "80630263b5bfa2533608ece398f6a2ac1cff0040c4257ba1520a546f6a2fe4ff"
+  },
+  "x-ns123abc": {
+   "file": "x-ns123abc.txt",
+   "url": "https://x.com/ns123abc/status/2137275064274006346",
+   "title": "X post by @ns123abc (NIK)",
+   "kind": "x_post",
+   "sha256": "f5488e5fc48e8d2309cb8cdeb0e240b4a1aa05f5f89ead534aec4660f81ada65"
+  },
+  "x-choblin29": {
+   "file": "x-choblin29.txt",
+   "url": "https://x.com/choblin29/status/2137203269655228897",
+   "title": "X post by @choblin29 (Choblin)",
+   "kind": "x_post",
+   "sha256": "2b333beb3f05d6b1e0d28c8e63e6eeb7b824432de07d1586b3349c6f242fc05a"
+  },
+  "primary-anthropic-governance-graczyk-oversight-d": {
+   "file": "primary-anthropic-governance-graczyk-oversight-d.txt",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
+   "kind": "primary",
+   "sha256": "32f765abbaf0d60e5205442d5e4eeac7ab4f6855f649a9edbfa63cd88f588728"
+  },
+  "primary-anthropic-governance-graczyk-oversight-d-1": {
+   "file": "primary-anthropic-governance-graczyk-oversight-d-1.txt",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "title": "\"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet",
+   "kind": "primary",
+   "sha256": "64a1779c5ea6300f8814b30d8546c201780bf0f0b9948a8398285610cc3fe772"
+  },
+  "x-natesilver538": {
+   "file": "x-natesilver538.txt",
+   "url": "https://x.com/NateSilver538/status/2137307140851474871",
+   "title": "X post by @NateSilver538 (Nate Silver)",
+   "kind": "x_post",
+   "sha256": "268c0b8d33dec4f312abf4804ecf9499ce0f912a5bec68c1e785b0b196ee49e0"
+  },
+  "x-superalesha-2": {
+   "file": "x-superalesha-2.txt",
+   "url": "https://x.com/superalesha/status/2137203862679564733",
+   "title": "X post by @superalesha (Alexey Fateev)",
+   "kind": "x_post",
+   "sha256": "c8a152442d35285abf778f660eede96420602d1fd8ac15c617f2499ad091f345"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2137320783450112250",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "d835a920a8bf61b4a3c2cfe80589247a5237a2448bdba4df47091b13a0a03b64"
+  },
+  "primary-riemann-8k-lean-qwen-formal-math": {
+   "file": "primary-riemann-8k-lean-qwen-formal-math.txt",
+   "url": "https://github.com/waltonfuture/Riemann-8K",
+   "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+   "kind": "primary",
+   "sha256": "b5a0f831e6956cc25754993328581493daca0df12cc1a0cfd6cc856e7782776e"
+  },
+  "x-pshs04": {
+   "file": "x-pshs04.txt",
+   "url": "https://x.com/pshs04/status/2137439680748511590",
+   "title": "X post by @pshs04 (pshs04)",
+   "kind": "x_post",
+   "sha256": "676e6e37d7c089b7156c48804d46ea5f243d759bb36c386ba35c4111e34752df"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-28/audit/sources/2026-12-28/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "51df28500c9879a8788776ee5f5e2d9511b8898db77f4168fe79934fde07e9b6"
+  }
+ }
+}

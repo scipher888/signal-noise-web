@@ -1,0 +1,14 @@
+@LuminaBench: 🚨 BREAKING: Google DeepMind is rolling out new blocks on Gemini Carbon and Neon to stop them from breaking internet encryption
+
+After talks with the U.S. government, Google is putting encryption breaking in the same restricted category as bioweapons and nuclear weapons
+
+• The guardrails also block maths and complexity research that could weaken encryption
+
+• Google says normal maths will still work, though they admit it will cause false refusals 💀
+
+I pray to god they don't take this as far as Anthropic where you can't even do normal open research anymore without it treating you as a criminal
+
+AFFILIATION NOTE (scan): Independent AI benchmark/news account on X.
+
+REPLIES:
+
