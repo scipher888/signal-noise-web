@@ -1,0 +1,12 @@
+@choblin29: 🚨BREAKING: Google just started blocking Gemini from helping prove math like P = NP. DeepMind put the ban alongside its rules on cyberattacks, bioweapons and nukes.
+
+Today DeepMind said it's rolling out filters on Gemini Carbon and Neon. They're meant to stop anyone using Gemini to break widely used encryption, weaken the math behind it, or "reduce the gap between computational complexity classes in ways that impact cryptography."
+
+Pure math made the blocklist. That's the field behind P = NP and P = BQP, where shrinking the gap can undermine the locks protecting the internet.
+
+DeepMind says the filters "can occasionally result in unnecessary refusals." Six days ago, Anthropic admitted its own cryptanalysis filters now "often block" number theory, complexity theory, quantum algorithms, and sometimes algebraic geometry and combinatorics.
+
+AFFILIATION NOTE (scan): Independent X commentator; cross-lab comparison.
+
+REPLIES:
+

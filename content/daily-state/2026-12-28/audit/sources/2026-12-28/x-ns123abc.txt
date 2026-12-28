@@ -1,0 +1,10 @@
+@ns123abc: 🚨BREAKING: Google DeepMind classified proving P = NP in the same prohibited use category as CYBERATTACKS & CBRN (chemical, biological, radiological, nuclear) after US Govt engagement
+
+Gemini will now explicitly refuse to "reduce the gap between computational complexity classes in ways that impact cryptography"
+
+CLASSICAL CRYPTOGRAPHY IS DEAD.
+
+AFFILIATION NOTE (scan): Independent X commentator; sensationalized closing line ('CLASSICAL CRYPTOGRAPHY IS DEAD') is opinion, not stated by DeepMind.
+
+REPLIES:
+

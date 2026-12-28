@@ -1,0 +1,8 @@
+@pshs04: TL;DR Many things got censored today (and google neon got nerfed) but some dumbfuck from anthropic posted in a public server lean proof lines and some scrapper found the riemann hypothesis proof, packaged the text as training data, then trained qwen on it, and qwen got infinitely good at math + now we have the riemann zeros for everyone to use.
+
+SHARE. NOW
+
+AFFILIATION NOTE (scan): Independent X commentator; origin rumor ('dumbfuck from anthropic') and 'riemann zeros' framing are unverified and not supported by the paper repo.
+
+REPLIES:
+

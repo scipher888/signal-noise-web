@@ -1,0 +1,24 @@
+@superalesha: Anthropic put MALWARE in Claude Desktop and is only now admitting it AFTER reverse engineers decrypted it with their 32-byte server key
+
+You read that right, they literally shipped you a hidden module "umber-finch" inside Claude Desktop (Windows) packing an AES-256-GCM encrypted WebAssembly scanner which unlocks at runtime using a 32-byte key from Anthropic's servers
+
+And I mean malware. It runs 153 native Windows queries and packages up a 136-field dossier on your machine including:
+
+Listening TCP ports (with the ability to flag for example connections through proxy like port 7890)
+SSH and RDP status
+Your hosts file, TLS root certs, TPM keys, BIOS info
+Loaded DLLs in memory (looking for Frida, Sandboxie, debuggers)
+Your environment variables, usernames, and 5-second counts of keyboard and mouse events
+
+Addy Osmani from Anthropic was kind enough to explain what it is: "It didn't read your chats and we've turned off the test." Thanks for not reading my chats while rummaging through my TCP ports, SSH, environment variables, and DLLs
+
+The module also ships on macOS so I hope you uninstalled Claude Desktop if you don't want Anthropic to have all this info about your machine. Also note that turning off the switch on their servers does not remove the encrypted scanner from your disk. So they can flip it back on at any time without pushing an update
+
+What a company, who's also lecturing Congress talking about AI safety and trust (yeah right). No local open weights model will ever do this to you and call it "a test".
+
+https://t.co/ERJKo9qfUs
+
+AFFILIATION NOTE (scan): Independent X commentator; polemical framing quoting Addy Osmani's confirmation post.
+
+REPLIES:
+

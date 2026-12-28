@@ -1,0 +1,26 @@
+@superalesha: Google DeepMind just announced they will ban computational complexity mathematics (yes, P vs NP) on Gemini Carbon and Neon!
+
+Same banned category as BIOWEAPONS and NUKES. Wait until you see who else got locked out today.
+
+On December 27th DeepMind published a blog post about their new Prohibited Use Policy update after discussions with the US government.
+
+They are updating it together with cyberattacks and CBRN (chemical, biological, radiological, nuclear) misuse. The policy is being updated on Gemini Carbon and Neon models today:
+
+Breaking widely used cryptographic schemes, weakening hardness assumptions, or "reduce the gap between computational complexity classes in ways that impact cryptography."
+
+They say it will reduce risks of cryptoattacks while preserving use in science and education.
+
+What is often overlooked is that all 3 US closed labs got in line in 19 days, following a joint advisory from NSA CISA and ONCD on December 2nd saying American AI companies disclosed discoveries impacting live cryptography.
+
+Anthropic was first to ban this on December 8th on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, admitting it also hits number theory & complexity theory work.
+
+OpenAI followed suit on December 17th, admitting that the policy means they are blocking some legitimate math research too.
+
+In between Anthropic and OpenAI banning this, 347 cryptographers (including AES creators Joan Daemen and Vincent Rijmen as well as Dan Boneh & Bruce Schneier) signed an open letter on December 11th warning that blocking defenders from using AI models while attackers use other models gives attackers the advantage.
+
+With all 3 US closed labs getting in line, pure mathematics can now be lobotomized overnight by one policy update with no notice or due process whatsoever. Open weights models on your own computer cannot be remotely censored like this!
+
+AFFILIATION NOTE (scan): Independent X commentator; critical of closed-lab policy updates.
+
+REPLIES:
+

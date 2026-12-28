@@ -1,0 +1,91 @@
+Anthropic disables hidden Claude Desktop 'umber-finch' device check | MLQ.ai
+Skip to content
+MLQ
+HomeNewsAnalysisCompaniesModelsInvestorsFilingsInfrastructureToolsAcademyFollowing
+API
+SubscribeSign in
+MLQ
+HomeNewsAnalysisCompaniesModelsInvestorsFilingsInfrastructureToolsAcademyFollowingAPISearch companies
+Back to News
+AI
+CYBERSECURITY
+TECH
+Anthropic disables hidden Claude Desktop 'umber-finch' device check
+Dec 28, 2026
+·
+4:01 AM
+·
+By MLQ.ai Newsroom · Edited by Peter Foy
+·
+4 min read
+Key points
+Anthropic engineer Addy Osmani confirmed on Dec. 27, 2026, that the company ran a limited Claude Desktop device-check test to detect account farms and unauthorized resellers, and said Anthropic has turned the test off [1].
+Reverse-engineers publishing under the LiteLoaderCC project unpacked an encrypted 255,597-byte file, resources/umber-finch.bin, in Windows build 20.3155.1 that decrypts into a 61,712-byte WebAssembly module using a server-issued grant [2].
+When run offline against Claude Desktop's native binding, the Windows payload executed 153 native system queries and generated an 8,291-byte, 136-field report checking hardware, TPM, Secure Boot, proxy rules, hosts modifications, and loaded modules such as Frida and Sandboxie [2].
+Osmani emphasized that the module did not read user chats and said Anthropic would share more details if it decides to adopt similar anti-abuse checks permanently [1].
+Anthropic has shut off an encrypted device-inspection test inside its Claude Desktop application after reverse-engineers uncovered a server-triggered WebAssembly module capable of running 153 native Windows system queries [1][2].
+Confirming the module on X on Dec. 27, 2026, Anthropic engineer Addy Osmani said the feature was a limited test on select Claude Desktop accounts intended to detect bulk-registered account farms and commercial resellers violating company policy [1]. Osmani stated that the check did not read user conversations, that Anthropic had disabled the test, and that the company would disclose more about how it works if it becomes a permanent safeguard [1].
+Inside the encrypted umber-finch.bin payload
+The controversy began after developers behind the open-source LiteLoaderCC project published a technical teardown of Anthropic's desktop, CLI, and Android clients on GitHub [2]. In Windows installations of Claude Desktop, the researchers isolated a static binary file at resources/umber-finch.bin that grew from 191,337 bytes in version 19.39161.4 to 255,597 bytes in version 20.3155.1 [2].
+On its own, the file remained inert and encrypted on disk. After capturing login traffic on Dec. 25, 2026, the researchers observed Claude Desktop sending a POST request to /api/organizations/{org}/device_check_token roughly 30 seconds after sign-in [2]. The server replied with a 1,136-byte JSON payload containing a 64-character challenge, a 26-item checklist of requested fields, and a base64url-encoded 670-byte grant [2].
+According to the report, the first 32 bytes of that server grant act as an AES-256-GCM decryption key for a specific block inside umber-finch.bin [2]. Decrypting that block yielded an 814-byte JSON descriptor and a 61,712-byte WebAssembly program, which the researchers also found could unlock the corresponding block in the older 19.39161.4 build using the same key [2].
+What the 153 Windows system queries inspected
+To inspect the decrypted payload without transmitting personal account data, the researchers built an offline harness that loaded Claude Desktop's bundled claude-native-binding.node library and executed the WebAssembly module's native bridge function [2].
+On Windows build 20.3155.1, the inner module executed 153 native system queries and assembled an 8,291-byte report spanning 136 distinct fields [2]. Beyond basic hardware identifiers, the inspection probed Trusted Platform Module (TPM) and Secure Boot status, proxy configurations, local hosts-file edits, active listening ports, login sessions, usernames, and loaded instrumentation or virtualization tools including Frida, MinHook, and Sandboxie [2].
+The teardown authors cautioned readers not to assume every capability present in client binaries runs continuously for every user, noting that server-side feature flags, login types, enterprise policies, and geography govern whether a check triggers [2]. They also verified that the encrypted binary did not access chat histories [2].
+Developer backlash and the anti-fraud trade-off
+News of Osmani's confirmation quickly reached the front page of Hacker News early Dec. 28, drawing more than 250 points and over 80 comments as engineers debated the line between anti-abuse telemetry and undisclosed surveillance [3].
+Critics argued that shipping an opaque, remotely decrypted binary that enumerates local security tooling and listening ports inside a desktop productivity app crosses user trust boundaries, especially for developers working inside regulated corporate environments [3]. Other commenters countered that calling the module a trojan was hyperbolic, likening the checks to commercial anti-fraud fingerprinting or game anti-cheat systems aimed at stopping credential brokers and automated account farms from abusing subsidized subscription tiers [3].
+For Anthropic, the episode highlights a growing tension facing frontier AI providers: tightening technical enforcement against gray-market API resellers without alienating security-conscious software engineers who audit their local tools. With the test now switched off, developers will be watching whether Anthropic publishes formal documentation and enterprise opt-out controls before deploying any replacement device-attestation system [1].
+Disclosure: MLQ.ai's newsroom uses AI tools, including Anthropic's Claude, to help produce its coverage.
+MLQ Audited Model · ANT
+Anthropic fundamental model (Q3 FY26)
+4 yrs quarterly segments, KPIs & forecast · 4 SEC filings linked per cell
+Open model →
+Companies mentioned
+Anthropic
+Private
+Further sources
+[1]
+Addy Osmani statement on X regarding Claude Desktop device-check test
+↗
+[2]
+claude-risk-control-report: Claude Desktop, Claude Code CLI, and Android client…
+↗
+[3]
+Hacker News discussion: Anthropic engineer confirms putting a trojan in Claude …
+↗
+This article was produced by MLQ.ai's AI newsroom and checked against primary sources such as company filings, official releases and court documents. Reports from a single outlet are attributed. Editor: Peter Foy. How we work · Spotted an error? Tell us.
+More like this
+South Korea vows 'all-out efforts' to fix errors in free AI for All service
+Dec 28
+Riemann-8K Lean dataset lifts Qwen3.8-27B miniF2F proving to 70.5%
+NVDA·Dec 28
+Study links AI agents to 16-fold jump in arXiv preregistration claims
+Dec 28
+University of Tokyo stands 48 memory chips on edge to stack them on GPUs
+Dec 28
+Tencent bought 2.17 billion yuan of Enflame AI chips in 11 months
+TCEHY·Dec 28
+MLQ Newsletter
+At the intersection of AI, tech, and markets.
+The stories that matter, in one email. Free, unsubscribe anytime.
+Subscribe
+You're subscribed!
+Share
+𝕏
+f
+in
+✉
+Audited Model · ANT
+Anthropic
+ANT · Q3 FY26
+4 yrs quarterly history, KPIs & live Excel (.xlsx). Every reported cell links to its SEC filing.
+Open ANT model →
+MLQ
+News, research and data on frontier tech: AI, infrastructure and the companies behind them.
+ProductNewsAnalysisCompaniesModelsInvestorsInfrastructureFilingsAPIPricing
+CompanyAboutContactSupport
+LegalTermsPrivacyDisclaimer
+© 2026 MLQ.ai. Not investment advice. Data from SEC EDGAR and company filings.
+HomeNewsAnalysisCompaniesFollowing

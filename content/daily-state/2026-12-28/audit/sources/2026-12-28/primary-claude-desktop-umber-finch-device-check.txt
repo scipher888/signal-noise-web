@@ -1,0 +1,121 @@
+Anthropic turns off a hidden Claude check that scanned some computers
+Skip to content
+Toggle Navigation
+News
+Events
+TNW Conference
+All Events
+Newsletters
+Advertise with us
+Jobs
+Contact
+News
+News
+News
+News
+Latest
+Deep tech
+Sustainability
+Ecosystems
+Data and security
+Fintech and ecommerce
+Future of work
+More
+Startups and technology
+Investors and funding
+Government and policy
+Corporates and innovation
+Anthropic
+Anthropic turns off a hidden Claude check that scanned some computers
+The Claude Desktop device check could report 136 details about a Windows PC, developers found. Anthropic says it was a test to catch resellers, but not what data it collected.
+December 28, 2026 - 9:24 am GMT
+Add as a preferred source
+Read more TNW news
+Credit: Brett Wharton on Unsplash
+Anthropic has switched off a hidden check in Claude Desktop that could examine a user’s computer in detail. Addy Osmani, who works on Claude Code at the company, confirmed it on X on Sunday. By then, outside developers had taken the app apart and published what they found.
+“This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy,” Osmani wrote.
+Osmani said the test did not read chats. Anthropic will share more, the post added, if it decides to make the check part of its defences against abuse.
+What the check could see
+The check is called Umber Finch. LiteLoaderCC, an unofficial project that makes a plugin tool for Claude Desktop, published a long report on it. It came as an encrypted file inside the app. Anthropic’s server sent the key to open it, and a list of things to check.
+The developers ran the code offline on a Windows PC. It made 153 queries and produced a report with 136 fields. They covered the Windows machine ID, security chip keys, antivirus status, user names, and open network ports. The app also counted key presses and mouse events for five seconds, but not which keys.
+That list shows what the code can ask, not what it sent from real users, the report says. In the one live session that the developers recorded, Anthropic’s server asked for 26 checks. They found no query for chat text, although they could not decode every command.
+They also found no setting that lets a user turn the check off.
+One version still had the file
+Tech site Sulat examined Anthropic’s official downloads. It first found the file in a Linux release from 15 December. The file is missing from a patch that Anthropic uploaded on Monday, 19.39161.8. It was still in the higher-numbered version, 20.3155.1, when Sulat checked.
+Sulat also found a note in the app’s own code that explains the file.
+“It helps tell fake and stolen Claude accounts from real ones,” the note says.
+Hidden code came up in July too
+In July, Anthropic removed hidden tracking code from Claude Code, its coding tool. That code looked for signs that a user was in China. An Anthropic engineer called it an experiment against unauthorised resellers and the copying of its models. Alibaba banned Claude Code, and a Chinese government database flagged it as a security back door.
+This time, Osmani distanced himself from the work in a second post.
+“I was not involved in the set of changes here being made, but did push for them to be turned off as soon as I learned about them today. I’ve asked that we hold a higher bar in the future,” Osmani wrote.
+Some critics were harsher. Nadim Kobeissi is a director of Symbolic Software, the security firm that reviewed Claude’s cryptography notes last week. He called the check spyware.
+“Claude is malware. Uninstall it now and switch to alternatives,” Kobeissi wrote on X.
+LiteLoaderCC, whose findings started the row, was more careful. It said its report was “not a panic piece”.
+What Anthropic has not said
+Osmani did not say how many accounts were in the test, what it collected, or how long Anthropic keeps the data. He also did not say if it led to any bans. On 16 December, his colleague Lydia Hallie wrote that Anthropic was banning more accounts, partly to stop account farms. Some legitimate users had been caught too. The post does not mention a device check.
+Anthropic’s privacy policy says that devices send it details such as their type, operating system, and identifiers, and that it uses data to fight fraud. It does not mention antivirus software, keyboards, or mice. Last week, the company launched a feature that lets Claude store users’ passwords.
+Story by
+Ana Maria Constantin
+Ana Maria Constantin covers AI, cybersecurity, and digital infrastructure for TNW. As COO at Tekpon, she leads SEO and editorial operations. (show all)
+Ana Maria Constantin covers AI, cybersecurity, and digital infrastructure for TNW. As COO at Tekpon, she leads SEO and editorial operations. Her more than a decade in digital marketing and SaaS spans product and brand management, affiliate strategy, partnerships, and business development. She trained in interior design before earning a Digitalization Agent diploma in Spain, where she learned to help small businesses adopt digital tools, simplify workflows, and automate routine tasks.
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.
+Email address
+Subscribe
+Website
+Thanks! Check your inbox to confirm your subscription.
+By subscribing you agree to our Privacy Statement.
+Published December 28, 2026 - 9:24 am UTC
+Back to top
+Get more TNW on Google
+Add as a preferred source
+Read more TNW news
+Follow on Google
+@thenextweb
+Story by
+Ana Maria Constantin
+Popular articles
+1
+Claude Code’s creator hasn’t read every code change ‘in a while’
+2
+State agency confirms collapse at Nscale’s data centre site for Anthropic
+3
+Claude Opus silently cut protein data, a Stanford researcher says
+4
+Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests
+5
+Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo
+Get the TNW newsletter
+✕ Close
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.
+Email address
+Subscribe
+Website
+Thanks! Check your inbox to confirm your subscription.
+By subscribing you agree to our Privacy Statement.
+Related Articles
+anthropic
+Anthropic turns off a hidden Claude check that scanned some computers
+anthropic
+Claude Code’s creator hasn’t read every code change ‘in a while’
+business
+State agency confirms collapse at Nscale’s data centre site for Anthropic
+anthropic
+Claude Opus silently cut protein data, a Stanford researcher says
+anthropic
+Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests
+The heart of tech
+More TNW
+Media
+Events
+Newsletters
+Advertise with us
+About TNW
+Terms & Conditions
+Cookie Statement
+Privacy Statement
+Consent Preferences
+Do Not Sell or Share My Personal Information
+A Tekpon Company
+Copyright © 2006—2026, Cogneve, INC. Made with <3 in Amsterdam.
