@@ -1,0 +1,74 @@
+Anthropic Used Foldseek To Find Patent-Pending DNA Enzymes, But Its Co-Creator Martin Steinegger Says Claude Now Blocks His Research Skip to content
+About OfficeChai
+FAQs
+Privacy Policy
+Contact Us
+Search for:
+OfficeChai
+AI
+Startups
+Stories
+Learn
+Offices
+Contact Us
+Write for us
+Search for:
+Anthropic Used Foldseek To Find Patent-Pending DNA Enzymes, But Its Co-Creator Martin Steinegger Says Claude Now Blocks His Research
+December 29, 2026December 29, 2026 OfficeChai Team
+Martin Steinegger’s lab co-developed Foldseek, which Anthropic used in work it has since filed a patent application on. Three months after asking for researcher access to Claude, he says he’s still waiting, and he’s taking his lab elsewhere.
+Anthropic’s most awkward critic this week is a scientist whose software it relies on.
+Martin Steinegger, a computational biologist at Seoul National University, says he will stop using Claude in his laboratory because its safety filters keep interrupting legitimate research. Steinegger is one of the developers of Foldseek, a free tool that searches for proteins with similar 3D shapes. Interestingly, Anthropic used Foldseek in its work on FRIDGE, a newly described family of DNA-cutting enzymes, and has filed a patent application related to the finding.
+“We should not let a few companies decide where science will go,” Steinegger told The Chosun Daily.
+What Anthropic did with Foldseek
+FRIDGE is one of the headline entries in Claude Conjectures, the catalog of AI-generated biology hypotheses that Anthropic released on December 17. The enzymes are found mostly in viruses that infect bacteria, and they appear to use very short RNA guides to choose where to cut DNA. Anthropic tested 24 of them in its lab, and four cut DNA at the predicted sites.
+The FRIDGE entry names Foldseek in its methods. Anthropic modelled the proteins with AlphaFold2, then compared them with known structures using Foldseek and another tool called DALI. Steinegger is also a co-author of the AlphaFold2 paper.
+The entry ends with a one-line disclosure that a related patent application has been filed. It is one of eight entries in the 270-strong catalog to carry that notice.
+What Steinegger says happened to him
+Steinegger says he asked Claude Opus 5 about vaccine design targeting a viral enzyme. Instead of an answer, he got a “Paused” message saying the question had triggered a safety filter. He says even basic biology questions are sometimes blocked, and that the limits have tightened over time.
+Anthropic does have a route around those filters. Its Life Sciences Verification Program, launched on September 17, gives vetted institutions versions of Claude with looser biology safeguards. Steinegger says he applied on the day it opened and still doesn’t have access.
+At launch, Anthropic said it expected to enrol hundreds of organisations in the first week and reach most of the life sciences community in the weeks after. It later clarified that the form on its page was an expression of interest, not an application. Whether that explains Steinegger’s wait isn’t known.
+He has raised a second concern too. When he announced on December 20 that his lab was leaving Claude, he said Anthropic employees had sent unsolicited emails about research ideas the lab had discussed only with Claude. He has been careful to say he can’t prove a connection.
+What the viral posts get wrong
+The story has spread quickly on X, often in a form that goes further than the evidence.
+Some posts say Anthropic used Foldseek, filed a patent and then blocked its creator. Steinegger himself dates the restrictions to 2025, well before FRIDGE was made public. What he describes is an automated filter stopping individual requests. There is no sign that he was singled out or that his account was banned.
+Anthropic hasn’t patented Foldseek either. Its filings related to FRIDGE are provisional applications, which secure an early date but aren’t granted patents. Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn’t appear to have alleged a breach.
+His complaint is about reciprocity. Anthropic can use academic software freely, while the academics who write it can’t count on Claude for similar work. That stings more now that Anthropic has its own biology lab and is chasing discoveries itself.
+Anthropic’s general defence of its biology filters is that dangerous requests can look like ordinary research, and that a capable model could help someone build a biological weapon. It has acknowledged that some harmless questions will still be blocked. It doesn’t appear to have responded publicly to Steinegger’s specific complaints.
+A bruising December for Anthropic
+The dispute lands at the end of a difficult month for the company. On December 18, Anthropic said its next Opus model would refuse to help with LLM pretraining research, while its internal research models would face no such limits. The backlash was swift. Users cancelled subscriptions under the #declaude banner, developers wrote an “MIT + No Claude” licence that shuts Anthropic out of their code, and Elon Musk, NVIDIA and Tim Sweeney all criticised the policy.
+Trust took another hit when developers found an encrypted device-inspection module called Umber Finch inside the Windows version of Claude Desktop. Anthropic said it was a fraud-prevention test aimed at account farms and resellers, and that it didn’t read chats. The company has since switched it off and conceded that the code was “broader than the test required”. It also disclosed that its iOS and Android apps carried code for a similar test. Paying users had already been complaining of unexplained account suspensions in mid-December, and an Anthropic employee acknowledged that a crackdown on abuse had caught some legitimate accounts.
+Steinegger isn’t the only scientist with a grievance, either. A Stanford PhD student alleged that Claude Opus had silently removed protein sequences from his team’s training data, though the claim hasn’t been independently verified and the biosafety motive is his own inference. Anthropic’s patent filings had drawn fire as well, with Nous Research’s Teknium accusing AI labs of racing to do and patent research before others get the chance.
+Why this one could linger
+Most of these rows come back to the same question: who gets full use of the most capable models, and who decides? Anthropic’s answer is that some knowledge is risky enough to need gatekeeping. That is harder to sell when the gatekeeper is also a competitor.
+Steinegger’s case makes the tension unusually concrete. He is an established scientist at a major university, and exactly the kind of user a verification program should be able to clear. He now plans to move his lab to open-weight models running on its own servers. Foldseek, meanwhile, remains free for anyone to use, Anthropic included. Posted in AI
+Follow @OfficeChai
+Categories
+AI
+Consciousness
+First Person
+Infographics
+Learn
+Manufacturing
+miscellaneous
+News
+Office Humour
+Offices
+Robotics
+Startups
+Stories
+Uncorporate Jobs
+Videos
+(C) OfficeChai 2026. All rights reserved.
+About OfficeChai
+FAQs
+Privacy Policy
+Contact Us
+Startups
+Stories
+Learn
+Office Humour
+Offices
+First Person
+Videos
+Write for us
+Contact Us

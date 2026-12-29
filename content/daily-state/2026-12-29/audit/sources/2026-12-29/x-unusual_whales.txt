@@ -1,0 +1,8 @@
+@unusual_whales: Anthropic, $ANT, disabled a hidden Claude Desktop module, "Umber Finch," after developers found it could scan users' devices.
+
+Anthropic says it was a test to catch account farms.
+
+AFFILIATION NOTE (scan): Financial news aggregator (@unusual_whales); secondary summary.
+
+REPLIES:
+

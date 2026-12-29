@@ -1,0 +1,10 @@
+@choblin29: 🚨BREAKING: WTF. Anthropic used a biologist's free open-source tool to file a patent, while locking that same biologist out of Claude for asking basic biology questions.   
+
+Seoul National University professor Martin Steinegger built Foldseek. Anthropic used Foldseek to discover FRIDGE, a new family of DNA-cutting enzymes, and filed a provisional patent. Meanwhile, Claude pauses Steinegger's own vaccine design prompts, and his lab applied for Anthropic's vetted researcher access in September and is still waiting.   
+
+His exact words: "Yet while Anthropic can freely use our tools to study viral proteins, we frequently cannot use theirs to do the same"
+
+AFFILIATION NOTE (scan): Independent X commentator (@choblin29); amplifies Steinegger's public complaint.
+
+REPLIES:
+

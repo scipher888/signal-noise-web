@@ -1,0 +1,12 @@
+@GergelyOrosz: Running an experiment: I won't use Claude(or any Anthropic product) for the next week.
+
+I want to see if I miss it at all.
+
+(This is in response to a series of developer-hostile moves by Ant: spyware shipped on Claude Desktop, unnecessarily strict "security" guardrails on Opus 5.6 making it less reliable to work with; more reports of Claude ignoring your prompt and doing something else instead without telling you - basically an unaligned model.)
+
+There's competition, and Anthropic seems to have forgotten about this fact. Putting it to the test
+
+AFFILIATION NOTE (scan): Independent engineering author (@GergelyOrosz); personal user experiment.
+
+REPLIES:
+

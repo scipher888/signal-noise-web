@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-29",
+ "bundle_sha256": "1b94a2167a9bc2b228a891e8c732b46b0a17402a15c2566117b2731640e3b2a1",
+ "sources": {
+  "primary-steinegger-foldseek-access": {
+   "file": "primary-steinegger-foldseek-access.txt",
+   "url": "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
+   "title": "Anthropic Used Foldseek To Find Patent-Pending DNA Enzymes, But Its Co-Creator Martin Steinegger Says Claude Now Blocks His Research",
+   "kind": "primary",
+   "sha256": "4000d6bb0a5f7ff1f0ff30351481e0a468c7269ce9bacee42cc5252e4f8c28e3"
+  },
+  "x-choblin29": {
+   "file": "x-choblin29.txt",
+   "url": "https://x.com/choblin29/status/2137609078973083983",
+   "title": "X post by @choblin29 (Choblin)",
+   "kind": "x_post",
+   "sha256": "91df53ad8d6b65c805092a0702030deba339220d6367efac7f0e1a5afb049063"
+  },
+  "x-luminabench": {
+   "file": "x-luminabench.txt",
+   "url": "https://x.com/LuminaBench/status/2137644519239696658",
+   "title": "X post by @LuminaBench (Lumina)",
+   "kind": "x_post",
+   "sha256": "9c666f062bb09d8565486794c6d671778e07cc2659505fc80f81f2e4019e928b"
+  },
+  "primary-anthropic-umber-finch-declaude": {
+   "file": "primary-anthropic-umber-finch-declaude.txt",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "title": "Removing a fraud prevention test from Claude",
+   "kind": "primary",
+   "sha256": "b597a4149ed9f6a31fe904f3c10989c2d11969b73d19c97ae114a2f1ad43a9ff"
+  },
+  "primary-anthropic-umber-finch-declaude-1": {
+   "file": "primary-anthropic-umber-finch-declaude-1.txt",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "title": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+   "kind": "primary",
+   "sha256": "d3493a8d36472273857a659ef224dbc58b69dfb2e36684e8f75f1130b9fa1c29"
+  },
+  "x-gergelyorosz": {
+   "file": "x-gergelyorosz.txt",
+   "url": "https://x.com/GergelyOrosz/status/2137549661879583176",
+   "title": "X post by @GergelyOrosz (Gergely Orosz)",
+   "kind": "x_post",
+   "sha256": "9d26cee22ad9d6b870729560de113f8c5e55ee7d2828dde588abdcaf8cff2046"
+  },
+  "x-gegam245074": {
+   "file": "x-gegam245074.txt",
+   "url": "https://x.com/Gegam245074/status/2137604148497404335",
+   "title": "X post by @Gegam245074 (Gegam)",
+   "kind": "x_post",
+   "sha256": "afa96a63207a57cd0981bb47540766289367dd8c9f203f800e251e83381608ca"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2137557746203709581",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "295e9f6108948902ead0b1e6ea1bc887229d77a34b1854c9c6f8c03bf1b8071f"
+  },
+  "x-unusual_whales": {
+   "file": "x-unusual_whales.txt",
+   "url": "https://x.com/unusual_whales/status/2137638968661340487",
+   "title": "X post by @unusual_whales (unusual_whales)",
+   "kind": "x_post",
+   "sha256": "c9f4bf78c793965739e4027d62eecd5bc9c2acc1d7d0757cd0bd81cde2e4a538"
+  },
+  "x-swyx": {
+   "file": "x-swyx.txt",
+   "url": "https://x.com/swyx/status/2137692204474978510",
+   "title": "X post by @swyx (swyx (@thinkymachines shill account))",
+   "kind": "x_post",
+   "sha256": "c48396d8604e7470acf4fefe3561c5905cba4be19f123c65e5c8c5219c9a105e"
+  },
+  "primary-nvidia-open-weight-rumor": {
+   "file": "primary-nvidia-open-weight-rumor.txt",
+   "url": "https://huggingface.co/nvidia",
+   "title": "nvidia (NVIDIA) — Hugging Face",
+   "kind": "primary",
+   "sha256": "92ce547d673ad3fdd418643e5d35f8402a2e3dd55050ceebaa118cb22d57c7ac"
+  },
+  "x-hugh_mungus_irl": {
+   "file": "x-hugh_mungus_irl.txt",
+   "url": "https://x.com/hugh_mungus_irl/status/2137622416960766364",
+   "title": "X post by @hugh_mungus_irl (Robert Moses Republican 🇺🇸)",
+   "kind": "x_post",
+   "sha256": "cb3cf5b95bbb8b06baa4eb5e62f082eb77c839e335a8605d6bd0c321ad557724"
+  },
+  "x-kcapitalx": {
+   "file": "x-kcapitalx.txt",
+   "url": "https://x.com/KCapitalx/status/2137564710488699191",
+   "title": "X post by @KCapitalx (Killua)",
+   "kind": "x_post",
+   "sha256": "c39b47d41172d2f9dc32916d466c43e090e15d73a4b44d7730892662173e2cc6"
+  },
+  "x-aestherml": {
+   "file": "x-aestherml.txt",
+   "url": "https://x.com/AestherML/status/2137544755789656129",
+   "title": "X post by @AestherML (Skyler-Maxwell Sterling)",
+   "kind": "x_post",
+   "sha256": "cf8baa26e10894a12ff800625be312aed9f7407460542bd6752141ca3dfb18cc"
+  },
+  "x-cybernetic_sol": {
+   "file": "x-cybernetic_sol.txt",
+   "url": "https://x.com/cybernetic_sol/status/2137682495491781117",
+   "title": "X post by @cybernetic_sol (ehrler)",
+   "kind": "x_post",
+   "sha256": "f61fd924add120437b533e3d4b0e5c0e61fd310934f2d6d3a3fc9edf26e0a7ac"
+  },
+  "primary-snowden-hinton-open-closed-weights": {
+   "file": "primary-snowden-hinton-open-closed-weights.txt",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "title": "Hinton fears an AI ‘Chernobyl’ in 2027 and wants open weights banned",
+   "kind": "primary",
+   "sha256": "97f548ff4d879a2b038d48f8c3b0e5c23a84085a8f95e71ba3ce5319ecd937ec"
+  },
+  "primary-snowden-hinton-open-closed-weights-1": {
+   "file": "primary-snowden-hinton-open-closed-weights-1.txt",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "title": "Inside the Mind of a DeepSeek Engineer",
+   "kind": "primary",
+   "sha256": "f7701cb365c764074a10523ba92e76dfa5e0d92e3633ab60e88799594ecc4b1c"
+  },
+  "x-ezradulis": {
+   "file": "x-ezradulis.txt",
+   "url": "https://x.com/ezradulis/status/2137547828872261738",
+   "title": "X post by @ezradulis (Ezydu)",
+   "kind": "x_post",
+   "sha256": "39db8ba07d2bbe535b3b3bead78e09ab68da18e8155858ff0459f50f17a85e6c"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2137684612642218135",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "fbbeb60075e92ad8428d127b8c1c86f48c8bac5b3410d3362e5d9fb38025ea5d"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-29/audit/sources/2026-12-29/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "e1d456fd0d5f639d6bc336e1e615b43cb2d84f27e670c1a59329edc12be68dae"
+  }
+ }
+}

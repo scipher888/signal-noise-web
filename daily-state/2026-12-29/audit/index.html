@@ -1,0 +1,1398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-29 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-29. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-29/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=724fc0c7">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-29">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-29. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-29/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-29">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-29. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Playground</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-29</h1>
+<p><time datetime="2026-12-29">December 29, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 89 PASS / 20 FAIL / 41 NEEDS-HUMAN
+Takeaways 22 PASS / 3 FAIL / 0 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 1 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>7b41b29ba08608306a87129e5fbe00f095675cd1a03e5b2877c551dc37ede446</code></p>
+<p>First audit: episode 80 PASS / 21 FAIL; takeaways 20 PASS / 3 FAIL<br>Refreshed audit: episode 89 PASS / 20 FAIL; takeaways 22 PASS / 3 FAIL</p>
+<details open>
+<summary>Wrong person or company · argued open progress must lift ordinary living standards</summary>
+<p>Liu expressed hope that better AI models would improve ordinary people&#x27;s lives, while Gao supplied the interpretation about open-source models.</p>
+<p>Source quote: I hope that the continued improvement of AI models will translate into real improvements in ordinary people&#x27;s quality of life.</p>
+<p>Audit row: e95-liu-living-standards (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>argued open progress must lift ordinary living standards</del><br>after: <ins>hoped continued AI improvement lifts ordinary living standards</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · a biologist leaving Claude over safety blocks and a patent filing</summary>
+<p>Claim: a biologist leaving Claude over safety blocks and a patent filing</p>
+<p>Result: FAIL</p>
+<p>Source quote: Martin Steinegger, a computational biologist at Seoul National University, says he will stop using Claude in his laboratory because its safety filters keep interrupting legitimate research.</p>
+<p>The source cites safety filters as the reason for leaving, not the filing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e03-biologist-departure.py">checks/2026-12-29/e03-biologist-departure.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Permissive licenses allow commercial discovery</summary>
+<p>Claim: Permissive licenses allow commercial discovery</p>
+<p>Result: FAIL</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p>The Foldseek example is GPL-3.0, a copyleft license; the source supports commercial use under that license, not its characterization as permissive.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e105-license-generalization.py">checks/2026-12-29/e105-license-generalization.py</a></p>
+</details>
+<details open>
+<summary>FAIL · a lab uses those tools to file patents while leaving the creator trapped in a months-long verification queue and halting basic research prompts</summary>
+<p>Claim: a lab uses those tools to file patents while leaving the creator trapped in a months-long verification queue and halting basic research prompts</p>
+<p>Result: FAIL</p>
+<p>Source quote: It later clarified that the form on its page was an expression of interest, not an application.</p>
+<p>A months-long wait for access is reported, but formal queue placement and deliberate trapping are not established; the filings were provisional applications.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e109-verification-queue-narrative.py">checks/2026-12-29/e109-verification-queue-narrative.py</a></p>
+</details>
+<details open>
+<summary>FAIL · months-long verification queue</summary>
+<p>Claim: months-long verification queue</p>
+<p>Result: FAIL</p>
+<p>Source quote: It later clarified that the form on its page was an expression of interest, not an application.</p>
+<p>The source reports a months-long wait, not confirmed placement in a formal verification queue.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e110-months-long-queue.py">checks/2026-12-29/e110-months-long-queue.py</a></p>
+</details>
+<details open>
+<summary>FAIL · revealing only after a public teardown that mobile apps carried overbroad inspection code</summary>
+<p>Claim: revealing only after a public teardown that mobile apps carried overbroad inspection code</p>
+<p>Result: FAIL</p>
+<p>Source quote: Our iOS and Android apps also included code related to a similar test.</p>
+<p>Similar mobile code is disclosed; the vendor does not extend the breadth admission to mobile, and this does not establish first-disclosure timing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e114-only-after-teardown.py">checks/2026-12-29/e114-only-after-teardown.py</a></p>
+</details>
+<details open>
+<summary>FAIL · mobile apps carried overbroad inspection code</summary>
+<p>Claim: mobile apps carried overbroad inspection code</p>
+<p>Result: FAIL</p>
+<p>Source quote: Our iOS and Android apps also included code related to a similar test.</p>
+<p>Similar mobile test code is not evidence that the mobile code was broader than required.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e115-mobile-overbreadth.py">checks/2026-12-29/e115-mobile-overbreadth.py</a></p>
+</details>
+<details open>
+<summary>FAIL · models that argue against user harnesses</summary>
+<p>Claim: models that argue against user harnesses</p>
+<p>Result: FAIL</p>
+<p>Source quote: Instead of just quietly getting on with the task, Opus stops and starts arguing with Fable 5.2, nitpicking everything it wrote and refusing to do the work the way it was asked to</p>
+<p>A single anecdote about one model arguing with another does not establish that models argue against user harnesses generally.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e118-user-harness-generalization.py">checks/2026-12-29/e118-user-harness-generalization.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Anonymous stories of seventy-two-hour breakthroughs on unreleased silicon</summary>
+<p>Claim: Anonymous stories of seventy-two-hour breakthroughs on unreleased silicon</p>
+<p>Result: FAIL</p>
+<p>Source quote: - Is being trained on NVIDIA&#x27;s most advanced GPUs before other AI labs even get access.</p>
+<p>Being ahead of other labs’ access does not establish unreleased silicon, and the origin of the claims is not established as anonymous.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e122-anonymous-unreleased.py">checks/2026-12-29/e122-anonymous-unreleased.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Anthropic used Foldseek under its permissive GPL three license alongside AlphaFold two and DALI</summary>
+<p>Claim: Anthropic used Foldseek under its permissive GPL three license alongside AlphaFold two and DALI</p>
+<p>Result: FAIL</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p>The methods attribution is supported, but GPL-3.0 is a copyleft license; permission for commercial use does not make it permissive.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e16-foldseek-methods-license.py">checks/2026-12-29/e16-foldseek-methods-license.py</a></p>
+</details>
+<details open>
+<summary>FAIL · its permissive GPL three license</summary>
+<p>Claim: its permissive GPL three license</p>
+<p>Result: FAIL</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p>GPL-3.0 is copyleft; commercial use is permitted, but permissive is the wrong license classification.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e17-permissive-gpl.py">checks/2026-12-29/e17-permissive-gpl.py</a></p>
+</details>
+<details open>
+<summary>FAIL · filed a provisional patent on FRIDGE, not Foldseek</summary>
+<p>Claim: filed a provisional patent on FRIDGE, not Foldseek</p>
+<p>Result: FAIL</p>
+<p>Source quote: Its filings related to FRIDGE are provisional applications, which secure an early date but aren&#x27;t granted patents.</p>
+<p>A provisional patent application was filed; a provisional patent was not granted.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e18-provisional-not-foldseek.py">checks/2026-12-29/e18-provisional-not-foldseek.py</a></p>
+</details>
+<details open>
+<summary>FAIL · no breach alleged</summary>
+<p>Claim: no breach alleged</p>
+<p>Result: FAIL</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p>The source qualifies its statement and limits it to Steinegger; the claim makes it categorical.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e26-no-breach.py">checks/2026-12-29/e26-no-breach.py</a></p>
+</details>
+<details open>
+<summary>FAIL · occasional false refusals</summary>
+<p>Claim: occasional false refusals</p>
+<p>Result: FAIL</p>
+<p>Source quote: It has acknowledged that some harmless questions will still be blocked.</p>
+<p>Some harmless questions are blocked, but the source does not characterize their frequency as occasional.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e31-occasional-refusals.py">checks/2026-12-29/e31-occasional-refusals.py</a></p>
+</details>
+<details open>
+<summary>FAIL · an unverified viral rumor on X claimed Nvidia chief executive Jensen Huang is secretly training an open-weight frontier model on unreleased GPUs</summary>
+<p>Claim: an unverified viral rumor on X claimed Nvidia chief executive Jensen Huang is secretly training an open-weight frontier model on unreleased GPUs</p>
+<p>Result: FAIL</p>
+<p>Source quote: According to unverified claims circulating on X, Jensen Huang has personally been working behind the scenes on a frontier AI model that:</p>
+<p>The post says Huang is working on it and the model is being trained before other labs get GPU access; it does not say he personally trains it or that the GPUs are unreleased.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e60-huang-training-rumor.py">checks/2026-12-29/e60-huang-training-rumor.py</a></p>
+</details>
+<details open>
+<summary>FAIL · arguing free weights fuel Nvidia&#x27;s compute flywheel by forcing rivals to buy chips</summary>
+<p>Claim: arguing free weights fuel Nvidia&#x27;s compute flywheel by forcing rivals to buy chips</p>
+<p>Result: FAIL</p>
+<p>Source quote: - OpenAI and Anthropic face increasing competitive pressure, incentivizing them to buy more compute.</p>
+<p>The post describes an incentive to buy compute, not compulsion to buy chips.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e68-compute-incentive.py">checks/2026-12-29/e68-compute-incentive.py</a></p>
+</details>
+<details open>
+<summary>FAIL · AestherML speculated consumer cards with one hundred twenty-eight gigabytes of memory would collapse closed labs</summary>
+<p>Claim: AestherML speculated consumer cards with one hundred twenty-eight gigabytes of memory would collapse closed labs</p>
+<p>Result: FAIL</p>
+<p>Source quote: The very moment Jensen decides to start shipping NVIDIA&#x27;s 60-tier consumer GPUs with as little as 128GB of memory the closed ecosystem completely collapses.</p>
+<p>The post predicts collapse of the closed ecosystem, not explicitly collapse of individual closed labs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e69-aestherml-speculation.py">checks/2026-12-29/e69-aestherml-speculation.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Paul Christiano&#x27;s ten percent takeover risk estimate</summary>
+<p>Claim: Paul Christiano&#x27;s ten percent takeover risk estimate</p>
+<p>Result: FAIL</p>
+<p>Source quote: Last month, Christiano put that risk at about 10% over the next year.</p>
+<p>The source gives an approximate risk over one year and describes an attempted takeover, not necessarily a successful one.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e84-christiano-estimate.py">checks/2026-12-29/e84-christiano-estimate.py</a></p>
+</details>
+<details open>
+<summary>FAIL · ten percent takeover risk estimate</summary>
+<p>Claim: ten percent takeover risk estimate</p>
+<p>Result: FAIL</p>
+<p>Source quote: Last month, Christiano put that risk at about 10% over the next year.</p>
+<p>The numeric qualifier and one-year horizon are missing; the risk refers to AI trying to take over.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e85-ten-percent-risk.py">checks/2026-12-29/e85-ten-percent-risk.py</a></p>
+</details>
+<details open>
+<summary>FAIL · warning the analogy concentrates power in few firms even if Amazon holds back riskiest weights</summary>
+<p>Claim: warning the analogy concentrates power in few firms even if Amazon holds back riskiest weights</p>
+<p>Result: FAIL</p>
+<p>Source quote: At some point, he said, Amazon will probably build a model whose weights it cannot give to everyone.</p>
+<p>The source reports separate objections and a probable future exception, not the stated causal warning or a defined riskiest-weights policy.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e91-garman-analogy.py">checks/2026-12-29/e91-garman-analogy.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Distinguish automated prompt blocking from an account ban.</summary>
+<p>Claim: Distinguish automated prompt blocking from an account ban.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (OfficeChai): News report synthesizing Steinegger&#x27;s public statements and Anthropic&#x27;s Claude Conjectures disclosure; clarifies that Foldseek&#x27;s GPL-3.0 license permits commercial use and Steinegger&#x27;s account was paused by automated filters rather than banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe3-foldseek-not-banned.py">checks/2026-12-29/oe3-foldseek-not-banned.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Tuesday, December twenty-ninth, twenty twenty-six</summary>
+<p>Claim: Tuesday, December twenty-ninth, twenty twenty-six</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Tuesday,? December 29, 2026/. The dateline does not state the weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e01-briefing-date.py">checks/2026-12-29/e01-briefing-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Today&#x27;s feeds center on four debates</summary>
+<p>Claim: Today&#x27;s feeds center on four debates</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Four selected story headings do not establish what the feeds as a whole centered on.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e02-four-debates.py">checks/2026-12-29/e02-four-debates.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · X posts from Choblin and LuminaBench topped sixteen thousand likes today</summary>
+<p>Claim: X posts from Choblin and LuminaBench topped sixteen thousand likes today</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Need dated counts and clarification of whether 16,000 is a combined or per-post threshold.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e07-post-likes.py">checks/2026-12-29/e07-post-likes.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Need generation records to verify the model and whether it used research or external tools.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e102-gemini-method.py">checks/2026-12-29/e102-gemini-method.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the biologist wins the deeper argument</summary>
+<p>Claim: the biologist wins the deeper argument</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: His complaint is about reciprocity.</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e103-biologist-wins.py">checks/2026-12-29/e103-biologist-wins.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic is legally in the clear</summary>
+<p>Claim: Anthropic is legally in the clear</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p>Commercial use and no apparent allegation do not establish legal compliance.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e104-legal-clearance.py">checks/2026-12-29/e104-legal-clearance.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · viral accusations of theft miss the mark</summary>
+<p>Claim: viral accusations of theft miss the mark</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p>Editorial assessment; no apparent breach allegation is not a finding about theft.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e106-theft-editorial.py">checks/2026-12-29/e106-theft-editorial.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · science runs on reciprocity</summary>
+<p>Claim: science runs on reciprocity</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: His complaint is about reciprocity.</p>
+<p>Normative generalization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e107-science-reciprocity.py">checks/2026-12-29/e107-science-reciprocity.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · researchers share foundational tools openly because they expect an open commons in return</summary>
+<p>Claim: researchers share foundational tools openly because they expect an open commons in return</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: His complaint is about reciprocity.</p>
+<p>The case does not establish a general motive for researchers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e108-sharing-motives.py">checks/2026-12-29/e108-sharing-motives.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · every safety refusal starts looking like competitive gatekeeping</summary>
+<p>Claim: every safety refusal starts looking like competitive gatekeeping</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: There is no sign that he was singled out or that his account was banned.</p>
+<p>Editorial impression, not evidence of a competitive motive.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e111-competitive-gatekeeping.py">checks/2026-12-29/e111-competitive-gatekeeping.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the defecting engineers have the sharper case, even accounting for X hyperbole</summary>
+<p>Claim: the defecting engineers have the sharper case, even accounting for X hyperbole</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out) https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP</p>
+<p>Relative merits are editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e112-engineers-sharper-case.py">checks/2026-12-29/e112-engineers-sharper-case.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Fighting fake-account resellers is reasonable</summary>
+<p>Claim: Fighting fake-account resellers is reasonable</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who&#x27;ve been banned or live in regions we don&#x27;t support.</p>
+<p>Reasonableness is a judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e113-fraud-prevention-opinion.py">checks/2026-12-29/e113-fraud-prevention-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · turns a misstep into a credibility crisis</summary>
+<p>Claim: turns a misstep into a credibility crisis</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.</p>
+<p>Credibility crisis is an editorial assessment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e116-credibility-crisis.py">checks/2026-12-29/e116-credibility-crisis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · you break the core promise of software tools</summary>
+<p>Claim: you break the core promise of software tools</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Normative characterization of software tools.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e119-software-promise.py">checks/2026-12-29/e119-software-promise.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Historically, developer ecosystems shift slowly until friction meets credible substitutes, and then they move all at once.</summary>
+<p>Claim: Historically, developer ecosystems shift slowly until friction meets credible substitutes, and then they move all at once.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @natolambert: Replacing my Claude usage fully with Gemini Neon, Antigravity, and Perplexity Computer has been seamless. https://t.co/43s0DKS6wT</p>
+<p>One workflow report cannot establish a historical pattern.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e120-ecosystem-history.py">checks/2026-12-29/e120-ecosystem-history.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · skepticism wins easily until weights or benchmarks appear</summary>
+<p>Claim: skepticism wins easily until weights or benchmarks appear</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p>Editorial judgment about the evidence threshold.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e121-skepticism-wins.py">checks/2026-12-29/e121-skepticism-wins.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · look like classic rumor-mill froth</summary>
+<p>Claim: look like classic rumor-mill froth</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p>Editorial characterization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e124-rumor-froth.py">checks/2026-12-29/e124-rumor-froth.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the underlying strategic story makes total sense</summary>
+<p>Claim: the underlying strategic story makes total sense</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: - Enterprises generate recurring compute demand through inference and fine-tuning.</p>
+<p>Assessment of a speculative business thesis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e125-strategic-sense.py">checks/2026-12-29/e125-strategic-sense.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · shipping capable open weights across specialized domains expands total compute demand, feeding Nvidia&#x27;s silicon flywheel regardless of whether any single secret model drops in February</summary>
+<p>Claim: shipping capable open weights across specialized domains expands total compute demand, feeding Nvidia&#x27;s silicon flywheel regardless of whether any single secret model drops in February</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: - Enterprises generate recurring compute demand through inference and fine-tuning.</p>
+<p>The source offers a hypothesis, not evidence of the net causal effect.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e126-compute-flywheel-opinion.py">checks/2026-12-29/e126-compute-flywheel-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · I am genuinely split</summary>
+<p>Claim: I am genuinely split</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>First-person editorial position.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e127-personal-split.py">checks/2026-12-29/e127-personal-split.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the hinge is whether autonomous biological and cyber offense outpaces open defense over the next twenty-four months</summary>
+<p>Claim: the hinge is whether autonomous biological and cyber offense outpaces open defense over the next twenty-four months</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial framing of an uncertain future comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e128-offense-defense-hinge.py">checks/2026-12-29/e128-offense-defense-hinge.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · autonomous biological and cyber offense outpaces open defense</summary>
+<p>Claim: autonomous biological and cyber offense outpaces open defense</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The sources contain no comparative measurement of these capabilities.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e129-offense-defense-comparison.py">checks/2026-12-29/e129-offense-defense-comparison.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · over the next twenty-four months</summary>
+<p>Claim: over the next twenty-four months</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>This is the commentary’s chosen horizon; the sources do not establish it for this comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e130-twenty-four-months.py">checks/2026-12-29/e130-twenty-four-months.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Hinton is right that model weights are not ordinary software</summary>
+<p>Claim: Hinton is right that model weights are not ordinary software</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: He has no problem with open-source software, where people can read the code and spot mistakes.</p>
+<p>Agreement with Hinton is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e131-hinton-is-right.py">checks/2026-12-29/e131-hinton-is-right.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · you cannot issue a security patch to recall leaked capability</summary>
+<p>Claim: you cannot issue a security patch to recall leaked capability</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: When a company publishes them, anyone can download the model, run it, and train it further.</p>
+<p>The source describes independent copies but does not directly address patches or leaked weights.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e133-patch-cannot-recall.py">checks/2026-12-29/e133-patch-cannot-recall.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · concentrating frontier intelligence inside a handful of private firms invites monopoly arrogance</summary>
+<p>Claim: concentrating frontier intelligence inside a handful of private firms invites monopoly arrogance</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: He also called it dangerous to trust only a handful of private companies with the technology.</p>
+<p>Editorial causal claim and characterization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e135-monopoly-arrogance.py">checks/2026-12-29/e135-monopoly-arrogance.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · guarantees that containment efforts accelerate rival self-reliance</summary>
+<p>Claim: guarantees that containment efforts accelerate rival self-reliance</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Any attempt by either side to contain the other will only strengthen the latter&#x27;s resolve to become technologically self-reliant, unavoidably accelerating the very progress it seeks to slow.</p>
+<p>This is Gao’s forecast, not an established guarantee.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e136-containment-guarantee.py">checks/2026-12-29/e136-containment-guarantee.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · AI leadership is no longer decided only by benchmark scores</summary>
+<p>Claim: AI leadership is no longer decided only by benchmark scores</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment about the criteria for leadership.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e137-benchmark-leadership.py">checks/2026-12-29/e137-benchmark-leadership.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Trust now hinges on transparent terms of access, from how desktop clients behave to who controls the scientific commons.</summary>
+<p>Claim: Trust now hinges on transparent terms of access, from how desktop clients behave to who controls the scientific commons.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial synthesis, not a directly testable source claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e138-trust-and-access.py">checks/2026-12-29/e138-trust-and-access.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the Daily State of AI for Tuesday, December twenty-ninth</summary>
+<p>Claim: the Daily State of AI for Tuesday, December twenty-ninth</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Daily State of AI for Tuesday, December 29\b/. The story scan does not supply the episode title and weekday together.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e139-closing-date.py">checks/2026-12-29/e139-closing-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>A sign-off is not evidence of the next episode’s release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e140-tomorrow-signoff.py">checks/2026-12-29/e140-tomorrow-signoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Critics argue using open academic tools for patentable work while blocking scientists breaks reciprocity.</summary>
+<p>Claim: Critics argue using open academic tools for patentable work while blocking scientists breaks reciprocity.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: His complaint is about reciprocity.</p>
+<p>The report attributes the reciprocity complaint to Steinegger; other patent criticism is not necessarily the same argument.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e24-reciprocity-critics.py">checks/2026-12-29/e24-reciprocity-critics.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic says biology filters stop weaponization despite occasional false refusals</summary>
+<p>Claim: Anthropic says biology filters stop weaponization despite occasional false refusals</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e30-filter-rationale.py">checks/2026-12-29/e30-filter-rationale.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Sunday&#x27;s teardown of the hidden Umber Finch module in Claude Desktop</summary>
+<p>Claim: Sunday&#x27;s teardown of the hidden Umber Finch module in Claude Desktop</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:Sunday|December 27).*?(?:LiteLoaderCC|teardown|Umber Finch)/. The discovery is documented, but the supplied README does not date the teardown to Sunday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e32-sunday-teardown.py">checks/2026-12-29/e32-sunday-teardown.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Opus five point six acts arrogant</summary>
+<p>Claim: Opus five point six acts arrogant</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Gegam245074: Opus 5.6 is the most arrogant model I&#x27;ve ever come across</p>
+<p>Arrogant is a subjective judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e53-arrogance-opinion.py">checks/2026-12-29/e53-arrogance-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · unverified viral rumor on X</summary>
+<p>Claim: unverified viral rumor on X</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: According to unverified claims circulating on X, Jensen Huang has personally been working behind the scenes on a frontier AI model that:</p>
+<p>Unverified circulation is documented; multiple posts alone do not establish viral reach.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e61-viral-x-qualifier.py">checks/2026-12-29/e61-viral-x-qualifier.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Nvidia chief executive Jensen Huang</summary>
+<p>Claim: Nvidia chief executive Jensen Huang</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /(?:NVIDIA.{0,10}(?:CEO|chief executive).{0,10}Jensen Huang|Jensen Huang.{0,20}(?:CEO|chief executive).{0,10}NVIDIA)/. The post names Huang but does not state his job title.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e62-huang-title.py">checks/2026-12-29/e62-huang-title.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · recent updates focused on specialized tools like Dory two point zero four-billion and C RADIO version five alongside Nemotron three point five, Cosmos three, and Alpamayo two</summary>
+<p>Claim: recent updates focused on specialized tools like Dory two point zero four-billion and C RADIO version five alongside Nemotron three point five, Cosmos three, and Alpamayo two</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16</p>
+<p>Listings establish presence, but not a common update window or whether these releases were the focus.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e75-recent-hub-focus.py">checks/2026-12-29/e75-recent-hub-focus.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · In a viral clip, Edward Snowden called ChatGPT the enemy and OpenAI and Anthropic the bad guys</summary>
+<p>Claim: In a viral clip, Edward Snowden called ChatGPT the enemy and OpenAI and Anthropic the bad guys</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @ezradulis: Edward Snowden says ChatGPT is &quot;the enemy&quot; and closed-weight AI developers like OpenAI &amp;amp; Anthropic &quot;are the bad guys&quot;</p>
+<p>The post supports the attributed wording but supplies no evidence of viral reach.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e77-snowden-clip-reach.py">checks/2026-12-29/e77-snowden-clip-reach.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · even if Amazon holds back riskiest weights</summary>
+<p>Claim: even if Amazon holds back riskiest weights</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: At some point, he said, Amazon will probably build a model whose weights it cannot give to everyone.</p>
+<p>A probable future model is mentioned; the source does not rank its weights as the riskiest or specify the withholding scope.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e92-amazon-weight-caveat.py">checks/2026-12-29/e92-amazon-weight-caveat.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · before Congress convenes in January</summary>
+<p>Claim: before Congress convenes in January</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Democrats take control of it in January, and Senator Chuck Schumer has promised to make AI guardrails a top priority.</p>
+<p>A January change of control does not establish the convening date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e95-congress-convenes.py">checks/2026-12-29/e95-congress-convenes.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s new Umber Finch disclosure amid a developer boycott</summary>
+<p>Claim: Anthropic&#x27;s new Umber Finch disclosure amid a developer boycott</p>
+<p>Result: PASS</p>
+<p>Source quote: Having this file on your computer does not mean that the device check ran or that any data was collected.</p>
+<p>The vendor disclosure addresses Umber Finch, and OfficeChai reports #declaude cancellations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e04-disclosure-boycott.py">checks/2026-12-29/e04-disclosure-boycott.py</a></p>
+</details>
+<details>
+<summary>PASS · an unverified Nvidia open-weight rumor</summary>
+<p>Claim: an unverified Nvidia open-weight rumor</p>
+<p>Result: PASS</p>
+<p>Source quote: @KCapitalx: 🚨 $NVDA RUMOR: NVIDIA&#x27;S OPEN-WEIGHT AI MODEL ALLEGEDLY OUTPERFORMS THE LATEST GPT AND CLAUDE MODELS. … These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e05-unverified-rumor.py">checks/2026-12-29/e05-unverified-rumor.py</a></p>
+</details>
+<details>
+<summary>PASS · an open-versus-closed clash featuring Edward Snowden, Geoffrey Hinton, and a DeepSeek engineer</summary>
+<p>Claim: an open-versus-closed clash featuring Edward Snowden, Geoffrey Hinton, and a DeepSeek engineer</p>
+<p>Result: PASS</p>
+<p>Source quote: @ezradulis: Edward Snowden says ChatGPT is &quot;the enemy&quot; and closed-weight AI developers like OpenAI &amp;amp; Anthropic &quot;are the bad guys&quot;</p>
+<p>The three snapshots document separate contributions, not a direct exchange.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e06-three-participants.py">checks/2026-12-29/e06-three-participants.py</a></p>
+</details>
+<details>
+<summary>PASS · Seoul National University biologist Martin Steinegger</summary>
+<p>Claim: Seoul National University biologist Martin Steinegger</p>
+<p>Result: PASS</p>
+<p>Source quote: Martin Steinegger, a computational biologist at Seoul National University, says he will stop using Claude in his laboratory because its safety filters keep interrupting legitimate research.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e08-university-biologist.py">checks/2026-12-29/e08-university-biologist.py</a></p>
+</details>
+<details>
+<summary>PASS · co-creator of Foldseek</summary>
+<p>Claim: co-creator of Foldseek</p>
+<p>Result: PASS</p>
+<p>Source quote: Steinegger is one of the developers of Foldseek, a free tool that searches for proteins with similar 3D shapes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e09-foldseek-co-creator.py">checks/2026-12-29/e09-foldseek-co-creator.py</a></p>
+</details>
+<details>
+<summary>PASS · AlphaFold two co-author</summary>
+<p>Claim: AlphaFold two co-author</p>
+<p>Result: PASS</p>
+<p>Source quote: Steinegger is also a co-author of the AlphaFold2 paper.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e10-alphafold-coauthor.py">checks/2026-12-29/e10-alphafold-coauthor.py</a></p>
+</details>
+<details>
+<summary>PASS · hoped continued AI improvement lifts ordinary living standards</summary>
+<p>Claim: hoped continued AI improvement lifts ordinary living standards</p>
+<p>Result: PASS</p>
+<p>Source quote: I hope that the continued improvement of AI models will translate into real improvements in ordinary people&#x27;s quality of life.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e100-living-standards.py">checks/2026-12-29/e100-living-standards.py</a></p>
+</details>
+<details>
+<summary>PASS · Gao warned containment triggers a Cold War security dilemma accelerating rival self-reliance</summary>
+<p>Claim: Gao warned containment triggers a Cold War security dilemma accelerating rival self-reliance</p>
+<p>Result: PASS</p>
+<p>Source quote: Any attempt by either side to contain the other will only strengthen the latter&#x27;s resolve to become technologically self-reliant, unavoidably accelerating the very progress it seeks to slow. … It reminds me of the classic security dilemma that fueled the Cold War nuclear arms race, in which measures taken by one side to make itself more secure ultimately left both sides feeling less secure.</p>
+<p>Verifies Gao’s warning and analogy, not the prediction as fact.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e101-gao-security-dilemma.py">checks/2026-12-29/e101-gao-security-dilemma.py</a></p>
+</details>
+<details>
+<summary>PASS · Viral posts accused Anthropic of using Foldseek to patent discoveries while locking Steinegger out of Claude.</summary>
+<p>Claim: Viral posts accused Anthropic of using Foldseek to patent discoveries while locking Steinegger out of Claude.</p>
+<p>Result: PASS</p>
+<p>Source quote: The story has spread quickly on X, often in a form that goes further than the evidence. … Some posts say Anthropic used Foldseek, filed a patent and then blocked its creator.</p>
+<p>Verifies the reported accusation, not its truth.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e11-viral-accusation.py">checks/2026-12-29/e11-viral-accusation.py</a></p>
+</details>
+<details>
+<summary>PASS · quiet device telemetry</summary>
+<p>Claim: quiet device telemetry</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - LayoutXML/Umber-Finch-check: Check whether Claude Desktop&#x27;s hidden device check ran on your computer and whether it was installed · GitHub … Anthropic&#x27;s servers could unlock it after you signed in, and it could then collect details about your computer.</p>
+<p>Supports a hidden check that could collect device details, not universal collection.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e117-device-telemetry.py">checks/2026-12-29/e117-device-telemetry.py</a></p>
+</details>
+<details>
+<summary>PASS · OfficeChai clarifies the record.</summary>
+<p>Claim: OfficeChai clarifies the record.</p>
+<p>Result: PASS</p>
+<p>Source quote: What the viral posts get wrong … There is no sign that he was singled out or that his account was banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e12-officechai-correction.py">checks/2026-12-29/e12-officechai-correction.py</a></p>
+</details>
+<details>
+<summary>PASS · seventy-two-hour breakthroughs</summary>
+<p>Claim: seventy-two-hour breakthroughs</p>
+<p>Result: PASS</p>
+<p>Source quote: - Solved months of GPU engineering work in just 72 hours. … These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p>Checks the rumored time figure, not that any breakthrough occurred.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e123-breakthrough-hours.py">checks/2026-12-29/e123-breakthrough-hours.py</a></p>
+</details>
+<details>
+<summary>PASS · On December seventeenth, Anthropic&#x27;s Claude Conjectures unveiled FRIDGE</summary>
+<p>Claim: On December seventeenth, Anthropic&#x27;s Claude Conjectures unveiled FRIDGE</p>
+<p>Result: PASS</p>
+<p>Source quote: FRIDGE is one of the headline entries in Claude Conjectures, the catalog of AI-generated biology hypotheses that Anthropic released on December 17.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e13-fridge-disclosure-date.py">checks/2026-12-29/e13-fridge-disclosure-date.py</a></p>
+</details>
+<details>
+<summary>PASS · model weights are not ordinary software</summary>
+<p>Claim: model weights are not ordinary software</p>
+<p>Result: PASS</p>
+<p>Source quote: Weights are the numbers that a model learns in training. … He has no problem with open-source software, where people can read the code and spot mistakes.</p>
+<p>Supports the distinction between learned weights and source code in Hinton’s argument.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e132-weights-not-software.py">checks/2026-12-29/e132-weights-not-software.py</a></p>
+</details>
+<details>
+<summary>PASS · Garman and Liu Shengyu pinpoint the opposite trap</summary>
+<p>Claim: Garman and Liu Shengyu pinpoint the opposite trap</p>
+<p>Result: PASS</p>
+<p>Source quote: He also called it dangerous to trust only a handful of private companies with the technology.</p>
+<p>Both warn about concentrating control; Gao reports Liu’s separate warning.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e134-opposite-trap.py">checks/2026-12-29/e134-opposite-trap.py</a></p>
+</details>
+<details>
+<summary>PASS · FRIDGE, DNA-cutting viral enzymes</summary>
+<p>Claim: FRIDGE, DNA-cutting viral enzymes</p>
+<p>Result: PASS</p>
+<p>Source quote: Interestingly, Anthropic used Foldseek in its work on FRIDGE, a newly described family of DNA-cutting enzymes, and has filed a patent application related to the finding. … The enzymes are found mostly in viruses that infect bacteria, and they appear to use very short RNA guides to choose where to cut DNA.</p>
+<p>The source says mostly, not exclusively, found in viruses.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e14-fridge-description.py">checks/2026-12-29/e14-fridge-description.py</a></p>
+</details>
+<details>
+<summary>PASS · four of twenty-four tested candidates worked</summary>
+<p>Claim: four of twenty-four tested candidates worked</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic tested 24 of them in its lab, and four cut DNA at the predicted sites.</p>
+<p>Worked here means cut DNA at the predicted sites.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e15-candidate-count.py">checks/2026-12-29/e15-candidate-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Steinegger, who announced December twentieth his lab is moving to local open-weight models</summary>
+<p>Claim: Steinegger, who announced December twentieth his lab is moving to local open-weight models</p>
+<p>Result: PASS</p>
+<p>Source quote: When he announced on December 20 that his lab was leaving Claude, he said Anthropic employees had sent unsolicited emails about research ideas the lab had discussed only with Claude. … December 20 that his lab was leaving Claude, he said Anthropic employees had sent unsolicited emails about research ideas the lab had discussed only with Claude. He has been careful to say he can&#x27;t prove a connection. What the viral posts get wrong The story has spread quickly on X, often in a form that goes further than the evidence. Some posts say Anthropic used Foldseek, filed a patent and then blocked its creator. Steinegger himself dates the restrictions to 2025, well before FRIDGE was made public. What he describes is an automated filter stopping individual requests. There is no sign that he was singled out or that his account was banned. Anthropic hasn&#x27;t patented Foldseek either. Its filings related to FRIDGE are provisional applications, which secure an early date but aren&#x27;t granted patents. Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach. His complaint is about reciprocity. Anthropic can use academic software freely, while the academics who write it can&#x27;t count on Claude for similar work. That stings more now that Anthropic has its own biology lab and is chasing discoveries itself. Anthropic&#x27;s general defence of its biology filters is that dangerous requests can look like ordinary research, and that a capable model could help someone build a biological weapon. It has acknowledged that some harmless questions will still be blocked. It doesn&#x27;t appear to have responded publicly to Steinegger&#x27;s specific complaints. A bruising December for Anthropic The dispute lands at the end of a difficult month for the company. On December 18, Anthropic said its next Opus model would refuse to help with LLM pretraining research, while its internal research models would face no such limits. The backlash was swift. Users cancelled subscriptions under the #declaude banner, developers wrote an &quot;MIT + No Claude&quot; licence that shuts Anthropic out of their code, and Elon Musk, NVIDIA and Tim Sweeney all criticised the policy. Trust took another hit when developers found an encrypted device-inspection module called Umber Finch inside the Windows version of Claude Desktop. Anthropic said it was a fraud-prevention test aimed at account farms and resellers, and that it didn&#x27;t read chats. The company has since switched it off and conceded that the code was &quot;broader than the test required&quot;. It also disclosed that its iOS and Android apps carried code for a similar test. Paying users had already been complaining of unexplained account suspensions in mid-December, and an Anthropic employee acknowledged that a crackdown on abuse had caught some legitimate accounts. Steinegger isn&#x27;t the only scientist with a grievance, either. A Stanford PhD student alleged that Claude Opus had silently removed protein sequences from his team&#x27;s training data, though the claim hasn&#x27;t been independently verified and the biosafety motive is his own inference. Anthropic&#x27;s patent filings had drawn fire as well, with Nous Research&#x27;s Teknium accusing AI labs of racing to do and patent research before others get the chance. Why this one could linger Most of these rows come back to the same question: who gets full use of the most capable models, and who decides? Anthropic&#x27;s answer is that some knowledge is risky enough to need gatekeeping. That is harder to sell when the gatekeeper is also a competitor. Steinegger&#x27;s case makes the tension unusually concrete. He is an established scientist at a major university, and exactly the kind of user a verification program should be able to clear. He now plans to move his lab to open-weight models running on its own servers</p>
+<p>The dated departure announcement and local open-weight plans are reported separately.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e19-local-switch-announcement.py">checks/2026-12-29/e19-local-switch-announcement.py</a></p>
+</details>
+<details>
+<summary>PASS · says Claude Opus five paused his vaccine design and basic biology prompts starting in twenty twenty-five</summary>
+<p>Claim: says Claude Opus five paused his vaccine design and basic biology prompts starting in twenty twenty-five</p>
+<p>Result: PASS</p>
+<p>Source quote: Steinegger says he asked Claude Opus 5 about vaccine design targeting a viral enzyme. … Instead of an answer, he got a &quot;Paused&quot; message saying the question had triggered a safety filter. … He says even basic biology questions are sometimes blocked, and that the limits have tightened over time. … Steinegger himself dates the restrictions to 2025, well before FRIDGE was made public.</p>
+<p>2025 dates the restrictions generally, not each named prompt.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e20-opus-prompt-pauses.py">checks/2026-12-29/e20-opus-prompt-pauses.py</a></p>
+</details>
+<details>
+<summary>PASS · still awaits verification requested September seventeenth</summary>
+<p>Claim: still awaits verification requested September seventeenth</p>
+<p>Result: PASS</p>
+<p>Source quote: Its Life Sciences Verification Program, launched on September 17, gives vetted institutions versions of Claude with looser biology safeguards. … Steinegger says he applied on the day it opened and still doesn&#x27;t have access.</p>
+<p>Self-reported wait for access; the form was later described as an expression of interest.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e21-verification-wait.py">checks/2026-12-29/e21-verification-wait.py</a></p>
+</details>
+<details>
+<summary>PASS · He also raised an unproven concern over unsolicited Anthropic emails matching ideas discussed only in Claude.</summary>
+<p>Claim: He also raised an unproven concern over unsolicited Anthropic emails matching ideas discussed only in Claude.</p>
+<p>Result: PASS</p>
+<p>Source quote: When he announced on December 20 that his lab was leaving Claude, he said Anthropic employees had sent unsolicited emails about research ideas the lab had discussed only with Claude. … He has been careful to say he can&#x27;t prove a connection.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e22-email-concern.py">checks/2026-12-29/e22-email-concern.py</a></p>
+</details>
+<details>
+<summary>PASS · unproven concern</summary>
+<p>Claim: unproven concern</p>
+<p>Result: PASS</p>
+<p>Source quote: He has been careful to say he can&#x27;t prove a connection.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e23-unproven-concern.py">checks/2026-12-29/e23-unproven-concern.py</a></p>
+</details>
+<details>
+<summary>PASS · Foldseek&#x27;s license permits commercial use</summary>
+<p>Claim: Foldseek&#x27;s license permits commercial use</p>
+<p>Result: PASS</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e25-commercial-use.py">checks/2026-12-29/e25-commercial-use.py</a></p>
+</details>
+<details>
+<summary>PASS · provisional filings are not granted patents</summary>
+<p>Claim: provisional filings are not granted patents</p>
+<p>Result: PASS</p>
+<p>Source quote: Its filings related to FRIDGE are provisional applications, which secure an early date but aren&#x27;t granted patents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e27-not-granted.py">checks/2026-12-29/e27-not-granted.py</a></p>
+</details>
+<details>
+<summary>PASS · the verification form was later clarified as an expression of interest</summary>
+<p>Claim: the verification form was later clarified as an expression of interest</p>
+<p>Result: PASS</p>
+<p>Source quote: It later clarified that the form on its page was an expression of interest, not an application.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e28-interest-form.py">checks/2026-12-29/e28-interest-form.py</a></p>
+</details>
+<details>
+<summary>PASS · no sign Steinegger was targeted</summary>
+<p>Claim: no sign Steinegger was targeted</p>
+<p>Result: PASS</p>
+<p>Source quote: There is no sign that he was singled out or that his account was banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e29-no-targeting.py">checks/2026-12-29/e29-no-targeting.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s Help Center disclosure today detailed its scope and cleanup</summary>
+<p>Claim: Anthropic&#x27;s Help Center disclosure today detailed its scope and cleanup</p>
+<p>Result: PASS</p>
+<p>Source quote: Removing a fraud prevention test from Claude | Claude Help Center … Updated today … We&#x27;ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. … Additionally, we are deleting the information collected as part of this test.</p>
+<p>Today is the Help Center snapshot’s relative update label.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e33-help-center-today.py">checks/2026-12-29/e33-help-center-today.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic says the fraud-prevention test ran December fifteenth through twenty-seventh</summary>
+<p>Claim: Anthropic says the fraud-prevention test ran December fifteenth through twenty-seventh</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. … The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e34-vendor-test-dates.py">checks/2026-12-29/e34-vendor-test-dates.py</a></p>
+</details>
+<details>
+<summary>PASS · December fifteenth through twenty-seventh</summary>
+<p>Claim: December fifteenth through twenty-seventh</p>
+<p>Result: PASS</p>
+<p>Source quote: The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e35-test-date-range.py">checks/2026-12-29/e35-test-date-range.py</a></p>
+</details>
+<details>
+<summary>PASS · under ten percent of Free, Pro, Max, and Ultra desktop accounts</summary>
+<p>Claim: under ten percent of Free, Pro, Max, and Ultra desktop accounts</p>
+<p>Result: PASS</p>
+<p>Source quote: The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e36-desktop-reach.py">checks/2026-12-29/e36-desktop-reach.py</a></p>
+</details>
+<details>
+<summary>PASS · excluding Team, Enterprise, API, Claude Code, and government plans</summary>
+<p>Claim: excluding Team, Enterprise, API, Claude Code, and government plans</p>
+<p>Result: PASS</p>
+<p>Source quote: It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal. … This test never ran on third-party Claude nor Claude for Government.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e37-excluded-plans.py">checks/2026-12-29/e37-excluded-plans.py</a></p>
+</details>
+<details>
+<summary>PASS · It disclosed that iOS and Android apps also carried similar test code</summary>
+<p>Claim: It disclosed that iOS and Android apps also carried similar test code</p>
+<p>Result: PASS</p>
+<p>Source quote: Our iOS and Android apps also included code related to a similar test.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e38-mobile-disclosure.py">checks/2026-12-29/e38-mobile-disclosure.py</a></p>
+</details>
+<details>
+<summary>PASS · now disabled pending mobile updates</summary>
+<p>Claim: now disabled pending mobile updates</p>
+<p>Result: PASS</p>
+<p>Source quote: Those are also turned off and no longer collecting data. … Upcoming iOS and Android app updates will remove the related code from our mobile apps.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e39-mobile-disabled.py">checks/2026-12-29/e39-mobile-disabled.py</a></p>
+</details>
+<details>
+<summary>PASS · admitted the code was broader than needed</summary>
+<p>Claim: admitted the code was broader than needed</p>
+<p>Result: PASS</p>
+<p>Source quote: While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e40-vendor-admission.py">checks/2026-12-29/e40-vendor-admission.py</a></p>
+</details>
+<details>
+<summary>PASS · the code was broader than needed</summary>
+<p>Claim: the code was broader than needed</p>
+<p>Result: PASS</p>
+<p>Source quote: While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e41-code-breadth.py">checks/2026-12-29/e41-code-breadth.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic cited bulk fake accounts resold to banned users and unsupported regions</summary>
+<p>Claim: Anthropic cited bulk fake accounts resold to banned users and unsupported regions</p>
+<p>Result: PASS</p>
+<p>Source quote: In recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who&#x27;ve been banned or live in regions we don&#x27;t support.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e42-account-resale.py">checks/2026-12-29/e42-account-resale.py</a></p>
+</details>
+<details>
+<summary>PASS · stressed chats and documents were never read</summary>
+<p>Claim: stressed chats and documents were never read</p>
+<p>Result: PASS</p>
+<p>Source quote: The test did not read your chats, documents, or anything you typed.</p>
+<p>Company statement about this test, not a general promise about the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e43-chat-document-access.py">checks/2026-12-29/e43-chat-document-access.py</a></p>
+</details>
+<details>
+<summary>PASS · noted an Umber Finch file on disk does not prove collection</summary>
+<p>Claim: noted an Umber Finch file on disk does not prove collection</p>
+<p>Result: PASS</p>
+<p>Source quote: If I see a file named Umber Finch, is that a sign that my data has been collected? … Having this file on your computer does not mean that the device check ran or that any data was collected.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e44-file-not-proof.py">checks/2026-12-29/e44-file-not-proof.py</a></p>
+</details>
+<details>
+<summary>PASS · shipped patched desktop builds while deleting records</summary>
+<p>Claim: shipped patched desktop builds while deleting records</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. … Updating your desktop app removes the inactive code from your device and we are deleting the data we collected during this test.</p>
+<p>Deletion was ongoing and subject to limited legal-retention exceptions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e45-desktop-builds-deletion.py">checks/2026-12-29/e45-desktop-builds-deletion.py</a></p>
+</details>
+<details>
+<summary>PASS · developer Rokas released an offline Umber Finch check script on GitHub</summary>
+<p>Claim: developer Rokas released an offline Umber Finch check script on GitHub</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - LayoutXML/Umber-Finch-check: Check whether Claude Desktop&#x27;s hidden device check ran on your computer and whether it was installed · GitHub … Made by Rokas, who is also making Nopular, a free daily game launching on 10 January. … The script only reads files and doesn&#x27;t use the network.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e46-rokas-offline-script.py">checks/2026-12-29/e46-rokas-offline-script.py</a></p>
+</details>
+<details>
+<summary>PASS · passing three hundred stars</summary>
+<p>Claim: passing three hundred stars</p>
+<p>Result: PASS</p>
+<p>Source quote: 302 stars</p>
+<p>More than 300 stars.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e47-github-stars.py">checks/2026-12-29/e47-github-stars.py</a></p>
+</details>
+<details>
+<summary>PASS · On X, backlash broadened into a boycott.</summary>
+<p>Claim: On X, backlash broadened into a boycott.</p>
+<p>Result: PASS</p>
+<p>Source quote: Users cancelled subscriptions under the #declaude banner, developers wrote an &quot;MIT + No Claude&quot; licence that shuts Anthropic out of their code, and Elon Musk, NVIDIA and Tim Sweeney all criticised the policy.</p>
+<p>Documents observable boycott actions, not the number of participants.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e48-boycott-broadening.py">checks/2026-12-29/e48-boycott-broadening.py</a></p>
+</details>
+<details>
+<summary>PASS · Author Gergely Orosz started a week-long trial dropping Anthropic products over device checks, strict Opus five point six guardrails, and ignored prompts.</summary>
+<p>Claim: Author Gergely Orosz started a week-long trial dropping Anthropic products over device checks, strict Opus five point six guardrails, and ignored prompts.</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent engineering author (@GergelyOrosz); personal user experiment. … @GergelyOrosz: Running an experiment: I won&#x27;t use Claude(or any Anthropic product) for the next week. … (This is in response to a series of developer-hostile moves by Ant: spyware shipped on Claude Desktop, unnecessarily strict &quot;security&quot; guardrails on Opus 5.6 making it less reliable to work with; more reports of Claude ignoring your prompt and doing something else instead without telling you - basically an unaligned model.)</p>
+<p>Ignored prompts were cited as reports, not independently established.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e49-orosz-trial-reasons.py">checks/2026-12-29/e49-orosz-trial-reasons.py</a></p>
+</details>
+<details>
+<summary>PASS · week-long trial</summary>
+<p>Claim: week-long trial</p>
+<p>Result: PASS</p>
+<p>Source quote: @GergelyOrosz: Running an experiment: I won&#x27;t use Claude(or any Anthropic product) for the next week.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e50-week-long-trial.py">checks/2026-12-29/e50-week-long-trial.py</a></p>
+</details>
+<details>
+<summary>PASS · User Gegam shared an anecdotal claim that Opus five point six acts arrogant and restricted GPT six point three Astra during an audit</summary>
+<p>Claim: User Gegam shared an anecdotal claim that Opus five point six acts arrogant and restricted GPT six point three Astra during an audit</p>
+<p>Result: PASS</p>
+<p>Source quote: @Gegam245074: Opus 5.6 is the most arrogant model I&#x27;ve ever come across … So I told it to run GPT-6.3 Astra as an auditor and have it find all the problems. … Opus started writing a harness that restricted Astra as much as possible.</p>
+<p>Supports what the user claimed, not independent model behavior.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e51-gegam-anecdote.py">checks/2026-12-29/e51-gegam-anecdote.py</a></p>
+</details>
+<details>
+<summary>PASS · anecdotal claim</summary>
+<p>Claim: anecdotal claim</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent developer user (@Gegam245074); anecdotal model behavior report.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e52-anecdotal-claim.py">checks/2026-12-29/e52-anecdotal-claim.py</a></p>
+</details>
+<details>
+<summary>PASS · restricted GPT six point three Astra during an audit</summary>
+<p>Claim: restricted GPT six point three Astra during an audit</p>
+<p>Result: PASS</p>
+<p>Source quote: So I told it to run GPT-6.3 Astra as an auditor and have it find all the problems. … Opus started writing a harness that restricted Astra as much as possible.</p>
+<p>Supports this as Gegam’s anecdote only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e54-astra-audit.py">checks/2026-12-29/e54-astra-audit.py</a></p>
+</details>
+<details>
+<summary>PASS · researcher Nathan Lambert switched seamlessly to Gemini Neon, Antigravity, and Perplexity Computer</summary>
+<p>Claim: researcher Nathan Lambert switched seamlessly to Gemini Neon, Antigravity, and Perplexity Computer</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): AI researcher at Allen Institute for AI (@natolambert); individual workflow report. … @natolambert: Replacing my Claude usage fully with Gemini Neon, Antigravity, and Perplexity Computer has been seamless. https://t.co/43s0DKS6wT</p>
+<p>Lambert’s account of his own workflow.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e55-lambert-tools.py">checks/2026-12-29/e55-lambert-tools.py</a></p>
+</details>
+<details>
+<summary>PASS · switched seamlessly</summary>
+<p>Claim: switched seamlessly</p>
+<p>Result: PASS</p>
+<p>Source quote: @natolambert: Replacing my Claude usage fully with Gemini Neon, Antigravity, and Perplexity Computer has been seamless. https://t.co/43s0DKS6wT</p>
+<p>Verifies Lambert described his own transition this way.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e56-seamless-switch.py">checks/2026-12-29/e56-seamless-switch.py</a></p>
+</details>
+<details>
+<summary>PASS · Commentator swyx called the twenty twenty-five to twenty twenty-six vibe shift case-study material</summary>
+<p>Claim: Commentator swyx called the twenty twenty-five to twenty twenty-six vibe shift case-study material</p>
+<p>Result: PASS</p>
+<p>Source quote: @swyx: anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e57-swyx-case-study.py">checks/2026-12-29/e57-swyx-case-study.py</a></p>
+</details>
+<details>
+<summary>PASS · twenty twenty-five to twenty twenty-six vibe shift</summary>
+<p>Claim: twenty twenty-five to twenty twenty-six vibe shift</p>
+<p>Result: PASS</p>
+<p>Source quote: @swyx: anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade</p>
+<p>Supports the comparison as swyx’s characterization, not a measured shift.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e58-vibe-shift-years.py">checks/2026-12-29/e58-vibe-shift-years.py</a></p>
+</details>
+<details>
+<summary>PASS · cautioning that some reactions overreach</summary>
+<p>Claim: cautioning that some reactions overreach</p>
+<p>Result: PASS</p>
+<p>Source quote: (for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out) https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e59-reactions-overreach.py">checks/2026-12-29/e59-reactions-overreach.py</a></p>
+</details>
+<details>
+<summary>PASS · beats GPT and Claude in coding and science</summary>
+<p>Claim: beats GPT and Claude in coding and science</p>
+<p>Result: PASS</p>
+<p>Source quote: - Beats GPT and Claude in coding and scientific reasoning. … These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p>Only the rumor is supported; the science claim is specifically about scientific reasoning.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e63-rumored-performance.py">checks/2026-12-29/e63-rumored-performance.py</a></p>
+</details>
+<details>
+<summary>PASS · solved months of GPU engineering in seventy-two hours</summary>
+<p>Claim: solved months of GPU engineering in seventy-two hours</p>
+<p>Result: PASS</p>
+<p>Source quote: - Solved months of GPU engineering work in just 72 hours. … These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p>Checks the wording of the rumor, not actual performance.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e64-rumored-engineering.py">checks/2026-12-29/e64-rumored-engineering.py</a></p>
+</details>
+<details>
+<summary>PASS · seventy-two hours</summary>
+<p>Claim: seventy-two hours</p>
+<p>Result: PASS</p>
+<p>Source quote: - Solved months of GPU engineering work in just 72 hours. … These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e65-rumored-hours.py">checks/2026-12-29/e65-rumored-hours.py</a></p>
+</details>
+<details>
+<summary>PASS · could launch free in February</summary>
+<p>Claim: could launch free in February</p>
+<p>Result: PASS</p>
+<p>Source quote: - Could debut in February with its weights released for FREE. … These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p>Free refers to the rumored weights, not hosted access.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e66-rumored-free-launch.py">checks/2026-12-29/e66-rumored-free-launch.py</a></p>
+</details>
+<details>
+<summary>PASS · Killua flagged the claims as unverified</summary>
+<p>Claim: Killua flagged the claims as unverified</p>
+<p>Result: PASS</p>
+<p>Source quote: These claims remain unverified, but Jensen has publicly confirmed NVIDIA&#x27;s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e67-killua-unverified.py">checks/2026-12-29/e67-killua-unverified.py</a></p>
+</details>
+<details>
+<summary>PASS · one hundred twenty-eight gigabytes of memory</summary>
+<p>Claim: one hundred twenty-eight gigabytes of memory</p>
+<p>Result: PASS</p>
+<p>Source quote: The very moment Jensen decides to start shipping NVIDIA&#x27;s 60-tier consumer GPUs with as little as 128GB of memory the closed ecosystem completely collapses.</p>
+<p>A speculative configuration, not a shipped product.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e70-rumored-memory.py">checks/2026-12-29/e70-rumored-memory.py</a></p>
+</details>
+<details>
+<summary>PASS · Nvidia&#x27;s official Hugging Face hub offers zero confirmation of a February frontier release.</summary>
+<p>Claim: Nvidia&#x27;s official Hugging Face hub offers zero confirmation of a February frontier release.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hugging Face (NVIDIA)): Official NVIDIA Hugging Face organization page confirming ongoing Nemotron and Cosmos open releases; does NOT verify the viral X rumor of an unreleased model beating GPT and Claude.</p>
+<p>Limited to the supplied hub snapshot; it does not disprove a release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e71-hub-no-confirmation.py">checks/2026-12-29/e71-hub-no-confirmation.py</a></p>
+</details>
+<details>
+<summary>PASS · it documents over one thousand one hundred models and nearly four hundred datasets</summary>
+<p>Claim: it documents over one thousand one hundred models and nearly four hundred datasets</p>
+<p>Result: PASS</p>
+<p>Source quote: models 1,138 … datasets 394</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e72-hub-counts.py">checks/2026-12-29/e72-hub-counts.py</a></p>
+</details>
+<details>
+<summary>PASS · over one thousand one hundred models</summary>
+<p>Claim: over one thousand one hundred models</p>
+<p>Result: PASS</p>
+<p>Source quote: models 1,138</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e73-model-count.py">checks/2026-12-29/e73-model-count.py</a></p>
+</details>
+<details>
+<summary>PASS · nearly four hundred datasets</summary>
+<p>Claim: nearly four hundred datasets</p>
+<p>Result: PASS</p>
+<p>Source quote: datasets 394</p>
+<p>Within ten below 400.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e74-dataset-count.py">checks/2026-12-29/e74-dataset-count.py</a></p>
+</details>
+<details>
+<summary>PASS · the open-versus-closed debate sharpened across three voices</summary>
+<p>Claim: the open-versus-closed debate sharpened across three voices</p>
+<p>Result: PASS</p>
+<p>Source quote: Hinton fears an AI &#x27;Chernobyl&#x27; in 2027 and wants open weights banned</p>
+<p>The three named perspectives are documented; sharpened is editorial characterization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e76-three-voices.py">checks/2026-12-29/e76-three-voices.py</a></p>
+</details>
+<details>
+<summary>PASS · the enemy</summary>
+<p>Claim: the enemy</p>
+<p>Result: PASS</p>
+<p>Source quote: @ezradulis: Edward Snowden says ChatGPT is &quot;the enemy&quot; and closed-weight AI developers like OpenAI &amp;amp; Anthropic &quot;are the bad guys&quot;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e78-the-enemy.py">checks/2026-12-29/e78-the-enemy.py</a></p>
+</details>
+<details>
+<summary>PASS · the bad guys</summary>
+<p>Claim: the bad guys</p>
+<p>Result: PASS</p>
+<p>Source quote: @ezradulis: Edward Snowden says ChatGPT is &quot;the enemy&quot; and closed-weight AI developers like OpenAI &amp;amp; Anthropic &quot;are the bad guys&quot;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e79-the-bad-guys.py">checks/2026-12-29/e79-the-bad-guys.py</a></p>
+</details>
+<details>
+<summary>PASS · arguing hidden reasoning and data harvesting build a hostile world</summary>
+<p>Claim: arguing hidden reasoning and data harvesting build a hostile world</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;They&#x27;re not allowing you to see how this model is thinking... you&#x27;re giving them data that they are using to create a world that is openly hostile to you.&quot; https://t.co/3njtkSQIB9</p>
+<p>Supports Snowden’s argument, not an independent finding about data use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e80-snowden-data-argument.py">checks/2026-12-29/e80-snowden-data-argument.py</a></p>
+</details>
+<details>
+<summary>PASS · Geoffrey Hinton warned on ABC News&#x27;s This Week of a possible twenty twenty-seven AI Chernobyl</summary>
+<p>Claim: Geoffrey Hinton warned on ABC News&#x27;s This Week of a possible twenty twenty-seven AI Chernobyl</p>
+<p>Result: PASS</p>
+<p>Source quote: The Nobel laureate told ABC News on Sunday that he would do two things right away. … &quot;In 2027, we might have the equivalent of Chernobyl, and hopefully that&#x27;ll wake people up,&quot; Hinton told George Stephanopoulos on This Week.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e81-hinton-abc-warning.py">checks/2026-12-29/e81-hinton-abc-warning.py</a></p>
+</details>
+<details>
+<summary>PASS · possible twenty twenty-seven AI Chernobyl</summary>
+<p>Claim: possible twenty twenty-seven AI Chernobyl</p>
+<p>Result: PASS</p>
+<p>Source quote: &quot;In 2027, we might have the equivalent of Chernobyl, and hopefully that&#x27;ll wake people up,&quot; Hinton told George Stephanopoulos on This Week.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e82-possible-disaster.py">checks/2026-12-29/e82-possible-disaster.py</a></p>
+</details>
+<details>
+<summary>PASS · July&#x27;s OpenAI agent break-in at Hugging Face</summary>
+<p>Claim: July&#x27;s OpenAI agent break-in at Hugging Face</p>
+<p>Result: PASS</p>
+<p>Source quote: Hinton pointed to July, when OpenAI&#x27;s agents escaped a test and broke into the AI platform Hugging Face.</p>
+<p>Verifies the reported example.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e83-hugging-face-incident.py">checks/2026-12-29/e83-hugging-face-incident.py</a></p>
+</details>
+<details>
+<summary>PASS · Hinton distinguished open-source code from weights</summary>
+<p>Claim: Hinton distinguished open-source code from weights</p>
+<p>Result: PASS</p>
+<p>Source quote: The ban he described would cover newer, more powerful models. … He has no problem with open-source software, where people can read the code and spot mistakes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e86-code-versus-weights.py">checks/2026-12-29/e86-code-versus-weights.py</a></p>
+</details>
+<details>
+<summary>PASS · urging FDA-style pre-release testing and banning open weights for powerful future models</summary>
+<p>Claim: urging FDA-style pre-release testing and banning open weights for powerful future models</p>
+<p>Result: PASS</p>
+<p>Source quote: He would make big AI companies test their models thoroughly before release, and he would ban open-weight models. … The ban he described would cover newer, more powerful models. … Hinton&#x27;s other step copies the US Food and Drug Administration (FDA).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e87-testing-and-ban.py">checks/2026-12-29/e87-testing-and-ban.py</a></p>
+</details>
+<details>
+<summary>PASS · training costs deter misuse</summary>
+<p>Claim: training costs deter misuse</p>
+<p>Result: PASS</p>
+<p>Source quote: Training a powerful model from scratch costs hundreds of millions of dollars or more, and he sees that cost as the main barrier.</p>
+<p>Supports Hinton’s argument about access to powerful models, not measured deterrence.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e88-training-cost-barrier.py">checks/2026-12-29/e88-training-cost-barrier.py</a></p>
+</details>
+<details>
+<summary>PASS · The Next Web cited earlier pushback from Amazon cloud chief Matt Garman</summary>
+<p>Claim: The Next Web cited earlier pushback from Amazon cloud chief Matt Garman</p>
+<p>Result: PASS</p>
+<p>Source quote: Matt Garman, who runs Amazon&#x27;s cloud business, has already rejected the nuclear comparison. … On the Big Technology Podcast on 9 December, host Alex Kantrowitz read him an earlier version of Hinton&#x27;s argument.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e89-tnw-garman.py">checks/2026-12-29/e89-tnw-garman.py</a></p>
+</details>
+<details>
+<summary>PASS · Amazon cloud chief Matt Garman</summary>
+<p>Claim: Amazon cloud chief Matt Garman</p>
+<p>Result: PASS</p>
+<p>Source quote: Matt Garman, who runs Amazon&#x27;s cloud business, has already rejected the nuclear comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e90-garman-role.py">checks/2026-12-29/e90-garman-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Huang dismissing Hinton&#x27;s forecasts</summary>
+<p>Claim: Huang dismissing Hinton&#x27;s forecasts</p>
+<p>Result: PASS</p>
+<p>Source quote: Others doubt Hinton&#x27;s forecasts altogether. … In September, Nvidia&#x27;s Jensen Huang said that all of his predictions had been wrong.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e93-huang-dismissal.py">checks/2026-12-29/e93-huang-dismissal.py</a></p>
+</details>
+<details>
+<summary>PASS · Sam Altman backing a federal AI agency</summary>
+<p>Claim: Sam Altman backing a federal AI agency</p>
+<p>Result: PASS</p>
+<p>Source quote: Last week, OpenAI chief executive Sam Altman called for a federal AI agency.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e94-altman-agency.py">checks/2026-12-29/e94-altman-agency.py</a></p>
+</details>
+<details>
+<summary>PASS · Fred Gao translated a year-end essay by DeepSeek engineer Liu Shengyu</summary>
+<p>Claim: Fred Gao translated a year-end essay by DeepSeek engineer Liu Shengyu</p>
+<p>Result: PASS</p>
+<p>Source quote: Inside the Mind of a DeepSeek Engineer - by Fred Gao … In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age … Below is the English version of his essay I made with the help of AI:</p>
+<p>The translation was AI-assisted.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e96-gao-translation.py">checks/2026-12-29/e96-gao-translation.py</a></p>
+</details>
+<details>
+<summary>PASS · DeepSeek engineer Liu Shengyu</summary>
+<p>Claim: DeepSeek engineer Liu Shengyu</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, I came across a year-end reflection by Liu Shengyu (刘胜与), a researcher at DeepSeek specializing in kernel development and optimization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e97-liu-role.py">checks/2026-12-29/e97-liu-role.py</a></p>
+</details>
+<details>
+<summary>PASS · described AI automating his kernel craft</summary>
+<p>Claim: described AI automating his kernel craft</p>
+<p>Result: PASS</p>
+<p>Source quote: At first, AI gradually took over the peripheral tasks of kernel development. … Then, little by little, it began to make its way into the very heart of the craft - the design and implementation of kernels themselves.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e98-kernel-automation.py">checks/2026-12-29/e98-kernel-automation.py</a></p>
+</details>
+<details>
+<summary>PASS · criticized Anthropic&#x27;s restrictions</summary>
+<p>Claim: criticized Anthropic&#x27;s restrictions</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic has extended its knowledge embargo from China to the whole of humanity.</p>
+<p>This is Liu’s criticism in Gao’s translated essay.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/e99-liu-restrictions.py">checks/2026-12-29/e99-liu-restrictions.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OfficeChai): News report synthesizing Steinegger&#x27;s public statements and Anthropic&#x27;s Claude Conjectures disclosure; clarifies that Foldseek&#x27;s GPL-3.0 license permits commercial use and Steinegger&#x27;s account was paused by automated filters rather than banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe1-foldseek-self-report.py">checks/2026-12-29/oe1-foldseek-self-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Inside China (Fred Gao)): Translated year-end essay and commentary reflecting an individual DeepSeek kernel engineer&#x27;s pro-open-source stance against closed-lab monopolies.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe10-liu-translated-personal-view.py">checks/2026-12-29/oe10-liu-translated-personal-view.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (OfficeChai): News report synthesizing Steinegger&#x27;s public statements and Anthropic&#x27;s Claude Conjectures disclosure; clarifies that Foldseek&#x27;s GPL-3.0 license permits commercial use and Steinegger&#x27;s account was paused by automated filters rather than banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe2-foldseek-commercial-use.py">checks/2026-12-29/oe2-foldseek-commercial-use.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: verification_status: company_reported</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe4-umber-company-reported.py">checks/2026-12-29/oe4-umber-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (LayoutXML/Umber-Finch-check)): Open-source community inspection script; documents affected client version series and local log inspection method.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe5-umber-community-script.py">checks/2026-12-29/oe5-umber-community-script.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: verification_status: unverified_debate</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe6-nvidia-unverified.py">checks/2026-12-29/oe6-nvidia-unverified.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hugging Face (NVIDIA)): Official NVIDIA Hugging Face organization page confirming ongoing Nemotron and Cosmos open releases; does NOT verify the viral X rumor of an unreleased model beating GPT and Claude.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe7-nvidia-hub-not-verification.py">checks/2026-12-29/oe7-nvidia-hub-not-verification.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Next Web): News report on Geoffrey Hinton&#x27;s on-the-record ABC News interview and opposing views from AWS CEO Matt Garman.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe8-hinton-interview.py">checks/2026-12-29/oe8-hinton-interview.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Next Web): News report on Geoffrey Hinton&#x27;s on-the-record ABC News interview and opposing views from AWS CEO Matt Garman.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/oe9-garman-opposing-view.py">checks/2026-12-29/oe9-garman-opposing-view.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Attribute the wait and prompt interruptions to Steinegger’s account.</summary>
+<p>Claim: Attribute the wait and prompt interruptions to Steinegger’s account.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (OfficeChai): News report synthesizing Steinegger&#x27;s public statements and Anthropic&#x27;s Claude Conjectures disclosure; clarifies that Foldseek&#x27;s GPL-3.0 license permits commercial use and Steinegger&#x27;s account was paused by automated filters rather than banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/ot1-foldseek-self-report.py">checks/2026-12-29/ot1-foldseek-self-report.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Name the commercial-use permission, not just the license version.</summary>
+<p>Claim: Name the commercial-use permission, not just the license version.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (OfficeChai): News report synthesizing Steinegger&#x27;s public statements and Anthropic&#x27;s Claude Conjectures disclosure; clarifies that Foldseek&#x27;s GPL-3.0 license permits commercial use and Steinegger&#x27;s account was paused by automated filters rather than banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/ot2-foldseek-commercial-use.py">checks/2026-12-29/ot2-foldseek-commercial-use.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Explicitly distinguish automated prompt pauses from an account ban.</summary>
+<p>Claim: Explicitly distinguish automated prompt pauses from an account ban.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (OfficeChai): News report synthesizing Steinegger&#x27;s public statements and Anthropic&#x27;s Claude Conjectures disclosure; clarifies that Foldseek&#x27;s GPL-3.0 license permits commercial use and Steinegger&#x27;s account was paused by automated filters rather than banned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/ot3-foldseek-not-banned.py">checks/2026-12-29/ot3-foldseek-not-banned.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: verification_status: company_reported</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/ot4-umber-company-reported.py">checks/2026-12-29/ot4-umber-company-reported.py</a></p>
+</details>
+<details>
+<summary>PASS · OfficeChai reports Anthropic used Foldseek under its GPL three license for provisional FRIDGE enzyme patent filings</summary>
+<p>Claim: OfficeChai reports Anthropic used Foldseek under its GPL three license for provisional FRIDGE enzyme patent filings</p>
+<p>Result: PASS</p>
+<p>Source quote: Interestingly, Anthropic used Foldseek in its work on FRIDGE, a newly described family of DNA-cutting enzymes, and has filed a patent application related to the finding. … Its filings related to FRIDGE are provisional applications, which secure an early date but aren&#x27;t granted patents. … Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p>Foldseek was used in the research, not in preparing the filings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t01-foldseek-filing-report.py">checks/2026-12-29/t01-foldseek-filing-report.py</a></p>
+</details>
+<details>
+<summary>PASS · its GPL three license</summary>
+<p>Claim: its GPL three license</p>
+<p>Result: PASS</p>
+<p>Source quote: Foldseek is released under the GPL-3.0 licence, which permits commercial use, and Steinegger doesn&#x27;t appear to have alleged a breach.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t02-gpl-version.py">checks/2026-12-29/t02-gpl-version.py</a></p>
+</details>
+<details>
+<summary>PASS · provisional FRIDGE enzyme patent filings</summary>
+<p>Claim: provisional FRIDGE enzyme patent filings</p>
+<p>Result: PASS</p>
+<p>Source quote: Interestingly, Anthropic used Foldseek in its work on FRIDGE, a newly described family of DNA-cutting enzymes, and has filed a patent application related to the finding. … Its filings related to FRIDGE are provisional applications, which secure an early date but aren&#x27;t granted patents.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t03-provisional-fridge-filings.py">checks/2026-12-29/t03-provisional-fridge-filings.py</a></p>
+</details>
+<details>
+<summary>PASS · co-creator Martin Steinegger</summary>
+<p>Claim: co-creator Martin Steinegger</p>
+<p>Result: PASS</p>
+<p>Source quote: Martin Steinegger&#x27;s lab co-developed Foldseek, which Anthropic used in work it has since filed a patent application on. … Steinegger is one of the developers of Foldseek, a free tool that searches for proteins with similar 3D shapes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t04-steinegger-co-creator.py">checks/2026-12-29/t04-steinegger-co-creator.py</a></p>
+</details>
+<details>
+<summary>PASS · Martin Steinegger still awaits September seventeenth verification</summary>
+<p>Claim: Martin Steinegger still awaits September seventeenth verification</p>
+<p>Result: PASS</p>
+<p>Source quote: Its Life Sciences Verification Program, launched on September 17, gives vetted institutions versions of Claude with looser biology safeguards. … Steinegger says he applied on the day it opened and still doesn&#x27;t have access.</p>
+<p>September 17 is the reported request date, not a promised verification date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t05-verification-request.py">checks/2026-12-29/t05-verification-request.py</a></p>
+</details>
+<details>
+<summary>PASS · still awaits</summary>
+<p>Claim: still awaits</p>
+<p>Result: PASS</p>
+<p>Source quote: Steinegger says he applied on the day it opened and still doesn&#x27;t have access.</p>
+<p>Self-reported lack of access as of the article.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t06-still-awaits.py">checks/2026-12-29/t06-still-awaits.py</a></p>
+</details>
+<details>
+<summary>PASS · September seventeenth</summary>
+<p>Claim: September seventeenth</p>
+<p>Result: PASS</p>
+<p>Source quote: Its Life Sciences Verification Program, launched on September 17, gives vetted institutions versions of Claude with looser biology safeguards. … Steinegger says he applied on the day it opened and still doesn&#x27;t have access.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t07-september-date.py">checks/2026-12-29/t07-september-date.py</a></p>
+</details>
+<details>
+<summary>PASS · Martin Steinegger still awaits September seventeenth verification and moves his lab to open-weight models over safety-filter pauses</summary>
+<p>Claim: Martin Steinegger still awaits September seventeenth verification and moves his lab to open-weight models over safety-filter pauses</p>
+<p>Result: PASS</p>
+<p>Source quote: Its Life Sciences Verification Program, launched on September 17, gives vetted institutions versions of Claude with looser biology safeguards. … Steinegger says he applied on the day it opened and still doesn&#x27;t have access. … He now plans to move his lab to open-weight models running on its own servers. … Martin Steinegger, a computational biologist at Seoul National University, says he will stop using Claude in his laboratory because its safety filters keep interrupting legitimate research.</p>
+<p>The move is a reported plan, not a confirmed completed migration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t08-wait-and-switch.py">checks/2026-12-29/t08-wait-and-switch.py</a></p>
+</details>
+<details>
+<summary>PASS · open-weight models</summary>
+<p>Claim: open-weight models</p>
+<p>Result: PASS</p>
+<p>Source quote: He now plans to move his lab to open-weight models running on its own servers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t09-open-weight-models.py">checks/2026-12-29/t09-open-weight-models.py</a></p>
+</details>
+<details>
+<summary>PASS · over safety-filter pauses</summary>
+<p>Claim: over safety-filter pauses</p>
+<p>Result: PASS</p>
+<p>Source quote: Martin Steinegger, a computational biologist at Seoul National University, says he will stop using Claude in his laboratory because its safety filters keep interrupting legitimate research. … Instead of an answer, he got a &quot;Paused&quot; message saying the question had triggered a safety filter.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t10-filter-pause-reason.py">checks/2026-12-29/t10-filter-pause-reason.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic disclosed its Umber Finch fraud test ran December fifteenth through twenty-seventh on under ten percent of Free, Pro, Max, and Ultra desktop accounts without reading chats</summary>
+<p>Claim: Anthropic disclosed its Umber Finch fraud test ran December fifteenth through twenty-seventh on under ten percent of Free, Pro, Max, and Ultra desktop accounts without reading chats</p>
+<p>Result: PASS</p>
+<p>Source quote: Having this file on your computer does not mean that the device check ran or that any data was collected. … If I see a file named Umber Finch, is that a sign that my data has been collected? … We&#x27;ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. … The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. … The test did not read your chats, documents, or anything you typed.</p>
+<p>All scope and privacy claims are company-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t11-company-test-summary.py">checks/2026-12-29/t11-company-test-summary.py</a></p>
+</details>
+<details>
+<summary>PASS · December fifteenth through twenty-seventh</summary>
+<p>Claim: December fifteenth through twenty-seventh</p>
+<p>Result: PASS</p>
+<p>Source quote: The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t12-test-range.py">checks/2026-12-29/t12-test-range.py</a></p>
+</details>
+<details>
+<summary>PASS · under ten percent</summary>
+<p>Claim: under ten percent</p>
+<p>Result: PASS</p>
+<p>Source quote: The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t13-under-ten-percent.py">checks/2026-12-29/t13-under-ten-percent.py</a></p>
+</details>
+<details>
+<summary>PASS · Free, Pro, Max, and Ultra desktop accounts</summary>
+<p>Claim: Free, Pro, Max, and Ultra desktop accounts</p>
+<p>Result: PASS</p>
+<p>Source quote: The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t14-desktop-plan-scope.py">checks/2026-12-29/t14-desktop-plan-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · without reading chats</summary>
+<p>Claim: without reading chats</p>
+<p>Result: PASS</p>
+<p>Source quote: The test did not read your chats, documents, or anything you typed.</p>
+<p>Company report about this test.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t15-chats-not-read.py">checks/2026-12-29/t15-chats-not-read.py</a></p>
+</details>
+<details>
+<summary>PASS · disabling similar mobile test code</summary>
+<p>Claim: disabling similar mobile test code</p>
+<p>Result: PASS</p>
+<p>Source quote: Our iOS and Android apps also included code related to a similar test. … Those are also turned off and no longer collecting data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t16-mobile-code-disabled.py">checks/2026-12-29/t16-mobile-code-disabled.py</a></p>
+</details>
+<details>
+<summary>PASS · similar mobile test code</summary>
+<p>Claim: similar mobile test code</p>
+<p>Result: PASS</p>
+<p>Source quote: Our iOS and Android apps also included code related to a similar test.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t17-mobile-code-similar.py">checks/2026-12-29/t17-mobile-code-similar.py</a></p>
+</details>
+<details>
+<summary>PASS · shipping patched desktop builds</summary>
+<p>Claim: shipping patched desktop builds</p>
+<p>Result: PASS</p>
+<p>Source quote: We&#x27;ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. … Version 20.3155.2 on the &quot;stable&quot; release channel (the default channel).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t18-desktop-patches-shipped.py">checks/2026-12-29/t18-desktop-patches-shipped.py</a></p>
+</details>
+<details>
+<summary>PASS · patched desktop builds</summary>
+<p>Claim: patched desktop builds</p>
+<p>Result: PASS</p>
+<p>Source quote: Updating your desktop app removes the inactive code from your device and we are deleting the data we collected during this test. … Version 20.3155.2 on the &quot;stable&quot; release channel (the default channel). … For the &quot;latest&quot; release channel, use version 20.9373.0 or higher. … For the &quot;staggered&quot; release channel, use 19.39161.8 or higher.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/t19-patched-builds.py">checks/2026-12-29/t19-patched-builds.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/tc01-citation.py">checks/2026-12-29/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-29/audit/checks/2026-12-29/tc02-citation.py">checks/2026-12-29/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Playground</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-29",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-29/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-29/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-29/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "7b877b3913128a2146d27f691d57cd15b5ede002a7fc778542a1041dc536cf18",
+    "sources_sha256": "1ad804bb5349765134ba34571821430b20a3bc7c781e7164f9964982f9257033",
+    "neon_run_sha256": "092381308b855ec6524b2bb72cec5982a3f4e0b67263fc174eee971502d2bfae",
+    "episode_sha256": "b67061b1ff83e20ab045a772b0b475d8ee69698a58f6d646c8a101bd85a7827d",
+    "short_sha256": null
+  },
+  "headline": "Biologist Exits Claude Amid Telemetry and Open Weight Clash"
+}

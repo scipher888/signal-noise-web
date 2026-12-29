@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-29",
+  "urls": [
+    "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
+    "https://x.com/choblin29/status/2137609078973083983",
+    "https://x.com/LuminaBench/status/2137644519239696658",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "https://github.com/LayoutXML/Umber-Finch-check",
+    "https://x.com/GergelyOrosz/status/2137549661879583176",
+    "https://x.com/Gegam245074/status/2137604148497404335",
+    "https://x.com/natolambert/status/2137557746203709581",
+    "https://x.com/unusual_whales/status/2137638968661340487",
+    "https://x.com/swyx/status/2137692204474978510",
+    "https://huggingface.co/nvidia",
+    "https://x.com/hugh_mungus_irl/status/2137622416960766364",
+    "https://x.com/KCapitalx/status/2137564710488699191",
+    "https://x.com/AestherML/status/2137544755789656129",
+    "https://x.com/cybernetic_sol/status/2137682495491781117",
+    "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "https://x.com/ezradulis/status/2137547828872261738",
+    "https://x.com/ramez/status/2137684612642218135"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Biologist Martin Steinegger Drops Claude Over Foldseek Patent and Research Blocks",
+      "outlets": [
+        "OfficeChai",
+        "X"
+      ],
+      "urls": [
+        "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
+        "https://x.com/choblin29/status/2137609078973083983",
+        "https://x.com/LuminaBench/status/2137644519239696658"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 2,
+      "title": "Anthropic Removes Claude Desktop Umber Finch Check Amid Developer Boycott",
+      "outlets": [
+        "Anthropic (Claude Help Center)",
+        "GitHub (LayoutXML/Umber-Finch-check)",
+        "X"
+      ],
+      "urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://github.com/LayoutXML/Umber-Finch-check",
+        "https://x.com/GergelyOrosz/status/2137549661879583176",
+        "https://x.com/Gegam245074/status/2137604148497404335",
+        "https://x.com/natolambert/status/2137557746203709581",
+        "https://x.com/unusual_whales/status/2137638968661340487",
+        "https://x.com/swyx/status/2137692204474978510"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "Viral Unverified Rumor of NVIDIA Open-Weight Model Fuels Closed-Lab Rivalry",
+      "outlets": [
+        "Hugging Face (NVIDIA)",
+        "X"
+      ],
+      "urls": [
+        "https://huggingface.co/nvidia",
+        "https://x.com/hugh_mungus_irl/status/2137622416960766364",
+        "https://x.com/KCapitalx/status/2137564710488699191",
+        "https://x.com/AestherML/status/2137544755789656129",
+        "https://x.com/cybernetic_sol/status/2137682495491781117"
+      ],
+      "verification_status": "unverified_debate"
+    },
+    {
+      "index": 4,
+      "title": "Snowden Slams Closed-Weight AI as Hinton Urges Open-Weight Ban",
+      "outlets": [
+        "The Next Web",
+        "Inside China (Fred Gao)",
+        "X"
+      ],
+      "urls": [
+        "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+        "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "https://x.com/ezradulis/status/2137547828872261738",
+        "https://x.com/ramez/status/2137684612642218135"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}
