@@ -1,0 +1,17 @@
+STORY: Biologist Martin Steinegger Drops Claude Over Foldseek Patent and Research Blocks
+verification_status: author_reported
+framing (OfficeChai): News report synthesizing Steinegger's public statements and Anthropic's Claude Conjectures disclosure; clarifies that Foldseek's GPL-3.0 license permits commercial use and Steinegger's account was paused by automated filters rather than banned.
+
+STORY: Anthropic Removes Claude Desktop Umber Finch Check Amid Developer Boycott
+verification_status: company_reported
+framing (Anthropic (Claude Help Center)): Official vendor disclosure; confirms code removal, data deletion, affected plan scope, and collected device-telemetry categories.
+framing (GitHub (LayoutXML/Umber-Finch-check)): Open-source community inspection script; documents affected client version series and local log inspection method.
+
+STORY: Viral Unverified Rumor of NVIDIA Open-Weight Model Fuels Closed-Lab Rivalry
+verification_status: unverified_debate
+framing (Hugging Face (NVIDIA)): Official NVIDIA Hugging Face organization page confirming ongoing Nemotron and Cosmos open releases; does NOT verify the viral X rumor of an unreleased model beating GPT and Claude.
+
+STORY: Snowden Slams Closed-Weight AI as Hinton Urges Open-Weight Ban
+verification_status: author_reported
+framing (The Next Web): News report on Geoffrey Hinton's on-the-record ABC News interview and opposing views from AWS CEO Matt Garman.
+framing (Inside China (Fred Gao)): Translated year-end essay and commentary reflecting an individual DeepSeek kernel engineer's pro-open-source stance against closed-lab monopolies.

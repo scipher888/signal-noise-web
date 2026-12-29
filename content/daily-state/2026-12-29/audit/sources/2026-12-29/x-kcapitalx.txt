@@ -1,0 +1,30 @@
+@KCapitalx: 🚨 $NVDA RUMOR: NVIDIA’S OPEN-WEIGHT AI MODEL ALLEGEDLY OUTPERFORMS THE LATEST GPT AND CLAUDE MODELS.
+
+According to unverified claims circulating on X, Jensen Huang has personally been working behind the scenes on a frontier AI model that:
+
+- Beats GPT and Claude in coding and scientific reasoning. 
+
+- Is being trained on NVIDIA’s most advanced GPUs before other AI labs even get access. 
+
+- Solved months of GPU engineering work in just 72 hours. 
+
+- Could debut in February with its weights released for FREE.
+
+These claims remain unverified, but Jensen has publicly confirmed NVIDIA’s ambition to become a frontier AI model company, building on Nemotron, Cosmos and BioNeMo.
+
+Here’s where the compute flywheel gets REALLY interesting:
+
+- NVIDIA releases increasingly powerful open-weight models.
+
+- Enterprises generate recurring compute demand through inference and fine-tuning.
+
+- OpenAI and Anthropic face increasing competitive pressure, incentivizing them to buy more compute.
+
+- NVIDIA reinvests the proceeds into better models and more powerful GPUs.
+
+What an incredible compute flywheel Jensen is building!
+
+AFFILIATION NOTE (scan): Finance/markets X account (@KCapitalx); explicitly unverified rumor.
+
+REPLIES:
+

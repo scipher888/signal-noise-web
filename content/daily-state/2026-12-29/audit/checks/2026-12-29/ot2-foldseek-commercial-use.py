@@ -1,0 +1,15 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'lib'))
+from auditlib import *  # noqa
+
+CLAIM = {'id': 'ot2-foldseek-commercial-use', 'artifact': 'takeaways', 'type': 'objection', 'story': 'Foldseek patent filings', 'quote': None}
+
+
+def check(ctx):
+    q = ctx.find('framing', r'GPL-3\.0 license permits commercial use')
+    return ctx.ok('framing', q) if ctx.art_has(r'\b(?:permits|allows|permitting|allowing) commercial use\b') else ctx.fail('framing', q, 'Name the commercial-use permission, not just the license version.')
+
+
+if __name__ == '__main__':
+    run_cli(CLAIM, check)

@@ -1,0 +1,527 @@
+nvidia (NVIDIA)
+Hugging Face
+Search models, datasets, users... Ctrl K
+Models
+Datasets
+Spaces
+Buckets
+Docs
+Enterprise
+Pricing
+More
+Website
+Tasks
+HuggingChat
+Container Repos
+Kernels
+Collections
+Organizations
+Community
+Blog
+Posts
+Daily Papers
+Hardware
+Learn
+Discord
+Forum
+GitHub
+Solutions
+Team & Enterprise
+Hugging Face PRO
+Enterprise Support
+Inference Providers
+Inference Endpoints
+Storage Buckets
+Log In
+Sign Up
+NVIDIA
+Enterprise +
+company
+Verified
+https://www.nvidia.com/
+nvidia
+Activity Feed
+Follow
+84,720
+AI & ML interests
+None defined yet.
+Recent Activity
+mamingyuan authored a paper 4 days ago Atrium: Toward Oracle-Level KV Cache Management
+julberner submitted a paper 12 days ago Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+julberner submitted a paper 26 days ago Fast and Adaptive Visual Memory for Video and World Models View all activity
+Papers
+Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness
+Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics View all Papers
+Articles
+From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
+8 days ago • 56
+Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
+11 days ago • 33
+Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents
+12 days ago • 17
+NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+14 days ago • 58
+The Open Data Behind Nemotron Models
+19 days ago • 58
+Why Open Models Matter, and When Should Teams Customize Them
+19 days ago • 3
+AutoFA: Towards Targeted AI Improvement
+29 days ago • 32
+Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference
+Nov 26 • 43
+Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton
+Nov 24 • 30
+Build a Robot Pick-and-Place Simulation with SimReady Assets
+Nov 13 • 51
+*Evaluating Privacy Protection and Practical AI Applications with 100,000 Synthetic Business Documents Across Eight Domains*
+Nov 9 • 7
+Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context
+Nov 9 • 14
+Nemotron PII Japan: プライバシー保護に向けた日本語PIIオープンデータ
+Nov 9 • 5
+Nemotron-Personas-Finance-Japan: 日本の人口分布と金融コンテキストを捉える合成ペルソナデータセット
+Nov 9 • 13
+New NVIDIA Cosmos 3 Open Models for Interactive World Simulation
+Nov 5 • 48
+nemotron-halloween
+Oct 30 • 52
+NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt
+Oct 28 • 97
+NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required
+Oct 21 • 43
+Train in Simulation, Deploy on a Real Robot: Microduck with Isaac Lab 3.0
+Oct 21 • 34
+NVIDIA Kumo Forecast Combines Pretrained Time-Series Representations with Historical Pattern Retrieval and Interpretability
+Oct 21 • 9
+NVIDIA Kumo Anomaly Brings Diffusion-Based Anomaly Detection to Multivariate Time Series
+Oct 21 • 8
+Protein Design with RFD4-Proteina and Hugging Face Spaces
+Oct 21 • 7
+Discover SimReady Assets for Robotics and AI Factories in SimReady Central
+Oct 21 • 71
+NVIDIA Nemotron 3.5 Embed, Rerank, and Parse: Advancing Agents with World-Class Retrieval Models
+Oct 21 • 70
+NVIDIA Cosmos3-H-Dreams: Bringing Clinical Surgery to Life Through Generative Simulation
+Oct 20 • 14
+Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline
+Oct 16 • 47
+Fine-Tune ASR for Your Domain with NVIDIA Speech Agent Skills
+Oct 13 • 14
+One Model Family, Two Gold-Level Results: Fine-Tuning Nemotron for IOI and IMO
+Oct 7 • 23
+NVIDIA Kumo Tabular Sets a New Accuracy-Efficiency Frontier for Tabular Prediction
+Sep 29 • 118
+How to Use NVIDIA Warp and MjWarp to Accelerate Robotics Simulation and Learning Workflows
+Sep 23 • 56
+**Know Who Spoke When: Build Real-Time, Multi-Speaker AI with NVIDIA Nemotron 3 Diarization**
+Sep 23 • 71
+Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS
+Aug 10 • 38
+NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics
+Jul 27 • 77
+The State of Simulation for Physical AI: An Overview
+Jul 21 • 74
+Introducing Cosmos 3 Edge
+Jul 20 • 46
+Fine-tune video and image models at scale with NVIDIA NeMo Automodel and 🤗 Diffusers
+Jul 17 • 80
+NVIDIA Nemotron 3 Embed Ranks #1 Overall on RTEB, Advancing Agentic Retrieval
+Jul 16 • 59
+Data for Agents
+Jul 8 • 31
+NVIDIA Isaac Teleop and GR00T 1.7 Open VLA Model Available in LeRobot
+Jul 7 • 13
+Accelerating Transformers Fine-Tuning with NVIDIA NeMo AutoModel
+Jun 24 • 41
+Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI
+Jun 4 • 14
+How to Fine-Tune Nemotron 3.5 ASR for Your Language, Domain, or Accent
+Jun 4 • 84
+Task-Seeded Synthetic Q&A Generation for Nemotron Pretraining
+Jun 4 • 21
+Taking Alpamayo to New Heights with Driving Foundation Models and Closed-Loop Training
+Jun 1 • 26
+Welcome NVIDIA Cosmos 3: The First Open Omni-model for Physical AI Reasoning and Action
+Jun 1 • 91
+Towards Speed-of-Light Text Generation with Nemotron-Labs Diffusion Language Models
+May 23 • 34
+Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation
+May 18 • 21
+Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents
+Apr 28 • 66
+Adaptive Ultrasound Imaging with Physics-Informed NV-Raw2Insights-US AI
+Apr 28 • 5
+Gemma 4 VLA Demo on Jetson Orin Nano Super
+Apr 22 • 11
+How to Ground a Korean AI Agent in Real Demographics with Synthetic Personas
+Apr 21 • 32
+Building a Fast Multilingual OCR Model with Synthetic Data
+Apr 17 • 39
+NVIDIA Isaac GR00T N1.7: Open Reasoning VLA Model for Humanoid Robots
+Apr 17 • 20
+Build a Domain-Specific Embedding Model in Under a Day
+Mar 20 • 79
+Nemotron 3 Content Safety 4B: Multimodal, Multilingual Content Moderation
+Mar 20 • 4
+Introducing SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding
+Mar 19 • 52
+Nemotron 3 Nano 4B: A Compact Hybrid Model for Efficient Local AI
+Mar 17 • 72
+The First Healthcare Robotics Dataset and Foundational Physical AI Models for Healthcare Robotics
+Mar 16 • 34
+Beyond Semantic Similarity: Introducing NVIDIA NeMo Retriever’s Generalizable Agentic Retrieval Pipeline
+Mar 13 • 45
+Build an Agent That Thinks Like a Data Scientist: How We Hit #1 on DABStep with Reusable Tool Generation
+Mar 13 • 21
+How NVIDIA AI-Q Reached \#1 on DeepResearch Bench I and II
+Mar 12 • 34
+Code Concepts: A Large-Scale Synthetic Dataset Generated from Programming Concept Seeds
+Mar 11 • 8
+How NVIDIA Builds Open Data for AI
+Mar 10 • 25
+Deploying Open Source Vision Language Models (VLM) on Jetson
+Feb 24 • 39
+「データ不足」の壁を越える：合成ペルソナが日本のAI開発を加速
+Feb 19 • 3
+From Scarcity to Scale: How Synthetic Personas Can Bootstrap Japanese AI Development
+Feb 19 • 3
+NVIDIA Nemotron 2 Nano 9B Japanese: 日本のソブリンAIを支える最先端小規模言語モデル
+Feb 17 • 25
+NVIDIA Nemotron 2 Nano 9B Japanese: State-of-the-Art Small Language Model Customized for Japanese Sovereign AI
+Feb 17 • 3
+Nemotron ColEmbed V2: Raising the Bar for Multimodal Retrieval with ViDoRe V3’s Top Model
+Feb 4 • 29
+Introducing NVIDIA Cosmos Policy for Advanced Robot Control
+Jan 29 • 49
+Nemotron-Personas-Brazil: Co-Designed Data for Sovereign AI
+Jan 28 • 11
+Nemotron-Personas-Singapore: Co-Designed Data for Sovereign AI
+Jan 27 • 11
+**NVIDIA Earth-2 Open Models Span the Whole Weather Stack**
+Jan 26 • 37
+Small Yet Mighty: Improve Accuracy In Multimodal Search and Visual Document Retrieval with Llama Nemotron RAG Models
+Jan 6 • 31
+Generalist Robot Policy Evaluation in Simulation with NVIDIA Isaac Lab-Arena and LeRobot
+Jan 5 • 27
+NVIDIA Cosmos Reason 2 Brings Advanced Reasoning To Physical AI
+Jan 5 • 65
+Scaling Real-Time Voice Agents with Cache-Aware Streaming ASR
+Jan 5 • 92
+The Open Evaluation Standard: Benchmarking NVIDIA Nemotron 3 Nano with NeMo Evaluator
+Dec 17, 2025 • 51
+Nemotron 3 Nano \- A new Standard for Efficient, Open, and Intelligent Agentic Models
+Dec 15, 2025 • 116
+Custom Policy Enforcement with Reasoning: Faster, Safer AI Applications
+Dec 2, 2025 • 27
+How to Build a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac for Healthcare
+Oct 28, 2025 • 20
+🛡️ Nemotron PII: Synthesized Data for Privacy-Preserving AI
+Oct 28, 2025 • 37
+Nemotron-Personas-USA: Synthesized Data for Sovereign AI
+Oct 28, 2025 • 12
+NVIDIA Isaac GR00T in LeRobot
+Oct 28, 2025 • 30
+Can Your LLM Think Like a Professional? Introducing ProfBench
+Oct 28, 2025 • 21
+NVIDIA Releases 8 Million Sample Open Dataset and Tooling for OCR, Image Reasoning, Image and Video QA Tasks
+Oct 28, 2025 • 18
+Cosmos Predict 2.5 & Transfer 2.5: Evolving the World Foundation Models for Physical AI
+Oct 28, 2025 • 22
+Nemotron’s Open Secret: Accelerating AI Development with Open Models, Data, and Recipes
+Oct 22, 2025 • 12
+Llama‑Embed‑Nemotron‑8B Text Embedding Model Ranks First on Multilingual MTEB Leaderboard
+Oct 21, 2025 • 15
+Scaling Test-Time Compute to Achieve Gold Medal at IOI 2025 with Open-Weight Models
+Oct 20, 2025 • 19
+Nemotron-Personas-India: Synthesized Data for Sovereign AI
+Oct 13, 2025 • 14
+Nemotron-Personas-Japan: ソブリン AI のための合成データセット
+Sep 26, 2025 • 12
+Nemotron-Personas-Japan: Synthesized Data for Sovereign AI
+Sep 23, 2025 • 29
+NVIDIA Releases 6 Million Multi-Lingual Reasoning Dataset
+Aug 20, 2025 • 22
+Supercharge Edge AI With High‑Accuracy Reasoning Using NVIDIA Nemotron Nano 2 9B
+Aug 18, 2025 • 33
+📢 NVIDIA Releases Nemotron-CC-Math Pre-Training Dataset: A High-Quality, Web-Scale Math Corpus for Pretraining Large Language Models
+Aug 18, 2025 • 6
+NVIDIA Releases Improved Pretraining Dataset: Preserves High Value Math & Code, and Augments with Multi-Lingual
+Aug 18, 2025 • 6
+NVIDIA Releases 3 Million Sample Dataset for OCR, Visual Question Answering, and Captioning Tasks
+Aug 11, 2025 • 77
+Measuring Open-Source Llama Nemotron Models on DeepResearch Bench
+Aug 4, 2025 • 6
+Accelerate a World of LLMs on Hugging Face with NVIDIA NIM
+Jul 21, 2025 • 7
+OpenReasoning-Nemotron: A Family of State-of-the-Art Distilled Reasoning Models
+Jul 18, 2025 • 51
+Llama-NeMoRetriever-ColEmbed: Developer-Focused Guide to NVIDIA's State-of-the-Art Text-Image Retrieval
+Jul 9, 2025 • 5
+Welcome the NVIDIA Llama Nemotron Nano VLM to Hugging Face Hub
+Jun 27, 2025 • 32
+Introducing Cosmos Predict-2: A Foundation For Your Own World Model
+Jun 17, 2025 • 9
+Post-Training Isaac GR00T N1.5 for LeRobot SO-101 Arm
+Jun 11, 2025 • 138
+Supercharge Edge AI with High Accuracy Reasoning Using Llama Nemotron Nano 4B
+Jun 10, 2025 • 7
+Nemotron-Personas: Improve AI Training With the First Synthetic Personas Dataset Aligned to Real-World Distributions
+Jun 10, 2025 • 25
+Explore, Build, and Innovate AI Reasoning with NVIDIA’s Open Models and Recipes
+Jun 4, 2025 • 23
+Mastering Long Contexts in LLMs with KVPress
+Jan 23, 2025 • 76
+View all articles
+Team members 5,221 +5,187 +5,174 +5,153 +5,143 +5,123
+Organization Card
+Community About org cards
+This is NVIDIA's home for open model weights, datasets, and interactive demos. Everything here is designed to give developers and researchers production-ready starting points for Generative AI, Physical AI, and agentic workflows – backed by the same research that powers NVIDIA's enterprise AI platform.
+The Nemotron Family: Digital Intelligence
+The Nemotron family is NVIDIA's lineup of purpose-built foundation models spanning language, reasoning, vision, retrieval, speech, and safety. Each model targets a specific performance profile - from ultra-efficient edge inference to heavyweight multi-turn agent orchestration - and ships with open weights, open datasets, and reproducible training recipes.
+Language & Reasoning (Nemotron 3)
+The core language model lineup, engineered for advanced reasoning and agentic tasks across a range of model sizes and deployment targets.
+Nemotron 3.5 Lightning: A highly efficient small language model (SLM) built on a hybrid Mamba-2 + Transformer MoE architecture (30B total / 3B active parameters), and Multi-Token Prediction (MTP) layers. Optimized for long-running autonomous agents, sub-agent workhorse deployments, and efficient local inference on a single H100 or DGX Spark (GB10). Features a 1M-token context window, reasoning ON/OFF modes, and a suite of speculative-decoding drafters — DSpark, DFlash, and MTP — for faster generation. Served via vLLM, SGLang, TRT-LLM, Ollama, llama.cpp, and more.
+Nemotron 3.5 Super VL: This vision-language model features 120 billion total parameters with 12 billion active parameters per forward pass. It combines a hybrid Mamba-Transformer Mixture-of-Experts (MoE) architecture with a C-RADIO vision encoder to process text, images, and video. For efficient inference, it incorporates Multi-Token Prediction (MTP) for speculative decoding and NVFP4 quantization refined through quantization-aware distillation. Designed for agentic coding, tool use, and document and video understanding, it supports a context window of up to 1 million tokens.
+Nemotron 3 Ultra: A frontier-scale large language model (550B total / 55B active parameters) utilizing a hybrid LatentMoE architecture with MTP layers. Designed for the most demanding workloads, it delivers strong agentic, reasoning, and conversational capabilities for complex multi-step agents, long-context analysis, and high-stakes reasoning over code, math, and science.
+Safety & Content Moderation
+Models purpose-built for enterprise-grade safety and alignment workflows.
+Nemotron 3.5 Content Safety: A multimodal, multilingual small language model (4B parameters) designed to act as a robust content-safety moderator. It supports standard taxonomy safety classification as well as custom-policy enforcement with reasoning traces for text and image inputs.
+Speech & Multimodal
+NVIDIA provides a broad set of specialized multimodal foundations that integrate seamlessly with the Nemotron ecosystem — spanning speech recognition, multilingual translation, vision-language understanding, and real-time voice AI. These models are optimized for both cloud and edge deployment.
+Speech Recognition & Translation (Nemotron Speech)
+State-of-the-art, production-ready speech models from the NVIDIA NeMo Speech research team for ASR, TTS, speaker diarization, and speech-to-speech.
+Parakeet: A family of FastConformer-based ASR (Automatic Speech Recognition) models achieving state-of-the-art WER (Word Error Rate). The latest parakeet-tdt-0.6b-v3 extends support to 25 European languages with automatic language detection, while the 1.1B English variant delivers maximum transcription accuracy.
+Canary: Multilingual and multitask speech models capable of simultaneous translation and transcription across 25 languages, trained on NVIDIA's Granary dataset.
+Nemotron Speech Streaming: A cache-aware streaming ASR model with native punctuation and capitalization, offering configurable chunk sizes (80ms–1120ms) for low-latency voice agent pipelines.
+Nemotron 3.5 ASR Streaming 0.6B: A highly accurate, low-latency streaming automatic speech recognition (ASR) model capable of fast, real-time transcription across multiple languages, optimized for efficient voice AI pipelines.
+Parakeet Realtime EOU: A lightweight 120M-parameter streaming ASR model with built-in end-of-utterance detection at 80–160ms latency, purpose-built for voice AI agent turn-taking.
+Multitalker Parakeet: Streaming multi-speaker ASR using speaker kernel injection - handles fully overlapped speech without requiring speaker enrollment audio.
+Vision & Document Intelligence
+Vision-language models that bring multimodal understanding to documents, images, and video - from OCR and chart parsing to visual Q&A.
+Nemotron Parse: A general-purpose document parsing model that overcomes the shortcomings of traditional OCR technologies by deeply understanding complex layouts. It seamlessly extracts structured formatting, tables (as Markdown/LaTeX), bounding-boxes, and semantic classes from highly unstructured PDFs and images.
+Nemotron 3 Omni: A unified multimodal large language model that seamlessly ingests video, audio, image, and text to support enterprise-grade Q&A, transcription, and document intelligence workflows, effectively handling complex reasoning across rich media.
+Nemotron RAG
+A complete, modular retrieval-augmented generation stack — from document ingestion through semantic search to precision reranking — designed for production pipelines that handle text, images, and complex multimodal documents.
+Extract: Models for ingesting and extracting structured information from multimodal sources, including charts, tables, and scanned documents (e.g. Nemotron Parse v1.2, Nemotron OCR and Object Detection).
+Embed: Multimodal embedding models that map text, images, or audio into shared semantic vectors spaces for search and retrieval (e.g. Llama Nemotron Embed VL 1B v2).
+Rerank: Cross-encoder reranking models that rescore retrieved candidates using deeper relevance modeling (e.g. Llama Nemotron Rerank VL 1B v2).
+Community Collaborations
+NVIDIA releases optimized and aligned versions of leading community architectures, leveraging proprietary alignment techniques (SteerLM, RLHF, RPO) and open datasets like HelpSteer2 to push open models further.
+Llama-3.1-Nemotron: A diverse family of models where Llama 3.1 architectures are fine-tuned using NVIDIA's HelpSteer2 datasets to improve helpfulness and instruction adherence. Includes Ultra (253B), Super (49B), and Nano (8B) variants.
+Mistral-NeMo: A 12B parameter model built in collaboration with Mistral AI, offering a high performance-to-size ratio and an expanded 128k context window.
+Physical AI
+NVIDIA Cosmos
+NVIDIA Cosmos is an open platform of World Foundation Models (WFMs), training recipes, optimization practices, and data curation tools — purpose-built to understand, simulate, and reason about the physical world for robotics, autonomous vehicles, and physical AI.
+At its center is Cosmos 3, the first fully open omni-model for physical AI. Built on a Mixture-of-Transformers (MoT) architecture, a single model pairs an autoregressive reasoner with a diffusion generator — reasoning before it generates — to unify vision reasoning, world generation, and action prediction across text, image, video, ambient sound, and action in one forward pass.
+One model replaces a stack of pipelines, serving as a vision-language model, video generator, forward/inverse dynamics model, or robot policy without architectural changes:
+Cosmos 3 Super: The 32B-class omni-model (32B reasoner + 32B generator) for large-scale synthetic data generation (SDG) and research. Runs on NVIDIA Hopper and Blackwell GPUs.
+Cosmos 3 Nano: The 8B-class omni-model (8B reasoner + 8B generator) optimized for efficient inference on workstation-grade compute like the RTX PRO 6000.
+Cosmos 3 Edge: The 4B-class omni-model (2B reasoner + 2B generator) optimized for real-time robotic policy and visual reasoning on the edge.
+Supporting the models across the platform:
+Cosmos Framework: An end-to-end framework for training and serving WFMs — inference, post-training scripts, and agent skills.
+Open SDG datasets: Synthetic data spanning robot simulation, physics interaction, spatial reasoning, human motion, autonomous driving, and warehouse safety — released to help the community train and evaluate WFMs.
+Get started: Cosmos 3 collection · GitHub · NIM microservices · Cookbook · Technical report
+NVIDIA Alpamayo
+NVIDIA Alpamayo is an open platform of reasoning models, simulation frameworks, training and evaluation tools, and datasets for autonomous driving and robotic navigation.
+Alpamayo 2 Edge for Robotics: A compact 2B-parameter VLA model with spatial reasoning and instruction-following navigation across embodiments.
+Alpamayo 2 Edge: A compact 2B-parameter VLA model with adaptive reasoning for real-time in-vehicle operation.
+Alpamayo 2 Super: A 34B-parameter reasoning VLA foundation and teacher model built on Cosmos 3. Understands driving scenes and generates trajectories, Meta-Actions, and causal explanations.
+Alpamayo 1.5 Nano: A 10B-parameter reasoning vision-language-action (VLA) model for autonomous driving research, generating trajectories and causal explanations.
+Resources for model development:
+Physical AI datasets: Autonomous Vehicles, Autonomous Vehicles NuRec
+Development tools and recipes: AlpaSim, AlpaGym, AlpaJudge, CoC Auto-labeling pipeline, Recipes
+Get started: Alpamayo collection · Physical AI datasets collection · Developer Hub
+NVIDIA GR00T
+GR00T N1.5 VLA: NVIDIA's open foundation model for humanoid robot reasoning and control. Combines an Eagle-based vision-language backbone with a diffusion transformer (DiT) action head for language-conditioned manipulation across diverse embodiments. We have integrated GR00T N1.5 into LeRobot for policy post-training learning and deployment.
+IsaacLab-Arena
+IsaacLab-Arena: An open-source framework for large-scale, GPU-accelerated robot policy evaluation in simulation built over top of IsaacLab. Provides modular APIs for task curation, automated diversification, and parallel benchmarking across embodiments and environments. We have integrated IsaacLab-Arena into LeRobot for scalable closed-loop policy evaluation and benchmarking along with datasets and 250+ scenes from our partner Lightwheel AI, on HuggingfaceHub.
+Nemotron Datasets
+Every model NVIDIA ships rests on a data layer — and that data shapes how the model reasons, what it knows, and where it can be safely deployed. Nemotron Datasets are the open version of that foundation: web-scale pretraining corpora, alignment and reasoning data, multimodal grounding, and embodied AI simulation, released under permissive licenses with the training recipes and evaluation frameworks that produced them. Beyond Nemotron, NVIDIA's broader open data catalog spans 200+ releases across Physical AI and robotics, autonomous vehicles, biology and drug discovery, retrieval and evaluation benchmarks, and sovereign AI. Use the table below to find the right starting point for what you're trying to build.
+Which dataset collection should I use?
+If you want to...
+Use this Collection
+Start with these datasets
+FOUNDATION
+Pre-train a base model
+Nemotron Pre-Training Collection
+Nemotron-Pretraining-Legal-v1, Nemotron-Pretraining-Specialized-v1.2,Nemotron-Pretraining-Code-v3
+BUILD A CAPABILITY
+Math reasoning, proofs, and quantitative problem-solving
+Nemotron Math & Reasoning Collection
+Nemotron-SFT-Math-v3, Nemotron-Math-v2, AceReason-Math, Nemotron-CC-Math-v1
+Code generation, debugging, and SWE workflows
+Nemotron Code & SWE Collection
+Nemotron-SFT-Competitive-Programming-v2, Nemotron-SFT-SWE-v2, Nemotron-CC-Code-v1
+Helpful, multi-turn, instruction-following chat
+Nemotron Chat & Instruction Collection
+Nemotron-SFT-Instruction-Following-Chat-v2, Nemotron-RL-instruction_following
+Agentic and tool-use behavior
+Nemotron Agentic Collection
+Nemotron-SFT-Agentic-v2, Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+Safety, refusals, and content moderation
+Nemotron Safety Collection
+Aegis-AI-Content-Safety-Dataset-2.0, Nemotron-Safety-Guard-Dataset-v3, Nemotron-PII
+Image and document understanding
+Nemotron Vision-Language Collection
+Nemotron-VLM-Dataset-v2, Llama-Nemotron-VLM-Dataset-v1
+TRAINING STAGES
+RL data with verifiable rewards (math, code, agentic, instruction)
+Nemotron Reinforcement Learning Collection
+Nemotron-RL-math-OpenMathReasoning, Nemotron-RL-coding-competitive_coding, Nemotron-RL-Agentic-Function-Calling-Pivot-v1
+Train a reward model
+Nemotron Reward Modeling Collection
+HelpSteer3, HelpSteer2, Nemotron-RLHF-GenRM-v1
+Full post-training recipe (SFT + RL blend)
+Nemotron Post-Training Blends Collection
+Llama-Nemotron-Post-Training-Dataset, Nemotron-Post-Training-Dataset-v2, Nemotron-Cascade-2-SFT-Data
+Evaluate model performance
+Nemotron Eval & Benchmark Collection
+SPEED-bench
+SPECIALIZED & SOVEREIGN
+Multilingual or domain-specific (e.g. finance) capability
+Nemotron Supervised Fine-Tuning Collection
+Nemotron-SFT-Multilingual-v1, Nemotron-SpecializedDomains-Finance-v1
+Diverse synthetic personas grounded in real population distributions
+Nemotron Personas Collection
+Nemotron-Personas-USA / India / Japan / Brazil / France / Singapore / El Salvador / Vietnam
+buckets 4
+Sort:
+Recently updated
+nvidia/human-1m-100k-oss
+1.57 PB
+nvidia/nemotron-transcribe-storage
+9.89 GB
+nvidia/ovrtx-storage
+199 MB
+nvidia/ovstorage-cicd-public
+3.41 MB
+Collections 144
+FoundationFlow
+FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation. Dense 3D scene flow from two RGB-D frames, trained only on simulated data.
+FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation
+Paper • 2612.02196 • Published 29 days ago
+nvidia/FoundationFlow
+Robotics • Updated 6 days ago • 26
+nvidia/FoundationFlow-Synthetic-Dataset
+Viewer • Updated 7 days ago • 1.04k • 56.3k • 14
+Nemotron-Cascade 3
+nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+Text Generation • 32B • Updated 6 days ago • 23.7k • 1.31k
+Running on Zero
+Agents
+Featured
+53
+NVIDIA Nemotron Cascade-3 Studio
+🌊
+53
+ZeroGPU chat studio + workflow for Nemotron Cascade-3
+FoundationFlow
+FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation. Dense 3D scene flow from two RGB-D frames, trained only on simulated data.
+FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation
+Paper • 2612.02196 • Published 29 days ago
+nvidia/FoundationFlow
+Robotics • Updated 6 days ago • 26
+nvidia/FoundationFlow-Synthetic-Dataset
+Viewer • Updated 7 days ago • 1.04k • 56.3k • 14
+Nemotron-Cascade 3
+nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+Text Generation • 32B • Updated 6 days ago • 23.7k • 1.31k
+Running on Zero
+Agents
+Featured
+53
+NVIDIA Nemotron Cascade-3 Studio
+🌊
+53
+ZeroGPU chat studio + workflow for Nemotron Cascade-3
+View 144 collections
+spaces 86
+Sort:
+Recently updated
+pinned
+Running on A100
+Agents
+14
+VoMP
+🚀
+Volumetric physics materials for interactive worlds
+nvidia Oct 14
+pinned
+Running
+Agents
+8
+OOD Reasoning Challenge Leaderboard
+🚗
+Physical AI AV OOD Reasoning Challenge leaderboard
+nvidia Oct 8
+pinned
+Running
+Agents
+81
+KVPress Leaderboard
+🥇
+KVPress leaderboard: benchmark KV Cache compression methods
+nvidia Oct 5
+pinned
+Runtime error
+Agents
+26
+NV-Generate Synthetic Medical Imaging
+🧠
+Synthetic 3D CT and MR generation with NVIDIA NV-Generate.
+nvidia Sep 3
+View 86
+Spaces
+models 1,138
+Sort:
+Recently updated
+nvidia/PhysicalAI-Simulation-VoMP-Model
+Updated about 12 hours ago • 13
+nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4
+Text Generation • 3B • Updated about 17 hours ago • 3.77k • 132
+nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
+Text Generation • 4B • Updated about 17 hours ago • 8.55k • 395
+nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+Text Generation • 4B • Updated about 17 hours ago • 149k • 576
+nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF
+Text Generation • 4B • Updated about 18 hours ago • 3
+nvidia/C-RADIOv5-B
+Feature Extraction • 0.2B • Updated about 21 hours ago • 35 • 4
+nvidia/C-RADIOv5-H
+Feature Extraction • 0.8B • Updated about 21 hours ago • 99 • 2
+nvidia/Halos-Safety-Reasoner
+Image-Text-to-Text • 9B • Updated 6 days ago • 9.25k • 8
+nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+Text Generation • 32B • Updated 6 days ago • 23.7k • 1.31k
+nvidia/FoundationFlow
+Robotics • Updated 6 days ago • 26
+View 1,138
+models
+datasets 394
+Sort:
+Recently updated
+nvidia/PhysicalAI-Robotics-PhysicalAssets-VoMP
+Viewer • Updated about 12 hours ago • 10.1k • 24k • 10
+nvidia/PhysicalAI-Robotics-PhysicalAssets-VoMP-Eval
+Viewer • Updated about 12 hours ago • 1.73k • 1.3k • 10
+nvidia/PhysicalAI-Human-1M-100K
+Viewer • Updated about 17 hours ago • 39 • 24.7k • 213
+nvidia/yam-bimanual-failuregen-unannotated
+yam_bimanual • Updated about 19 hours ago • 80 episodes • 88 • 1
+nvidia/FoundationFlow-Synthetic-Dataset
+Viewer • Updated 7 days ago • 1.04k • 56.3k • 14
+nvidia/PhysicalAI-Autonomous-Vehicles-Halos-Scenario-Transfer
+Updated 7 days ago • 2.95k • 6
+nvidia/src-catalog
+Updated 11 days ago • 961 • 1
+nvidia/simready-central-library
+Updated 11 days ago • 35.8k • 607
+nvidia/Nemotron-Personas-Malaysia
+Viewer • Updated 12 days ago • 150k • 4.81k • 240
+nvidia/earth2studio-assets
+Updated 13 days ago • 3.47k • 10
+View 394
+datasets
+System theme
+Company TOS Privacy About Careers
+Website Models Datasets Spaces Pricing Docs

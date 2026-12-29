@@ -1,0 +1,14 @@
+@Gegam245074: Opus 5.6 is the most arrogant model I've ever come across
+
+Opus used to apologize and admit when it was wrong. Now, when you call it out, it will never say "Sorry, I was wrong." Instead, it says "I'll double-check your claims" or "If that's what you want, it's on you," or it ignores the comment and comes back with a dry "I've made the changes, but did it differently"
+
+I gave it a task. Opus 5.6 did it badly. So I told it to run GPT-6.3 Astra as an auditor and have it find all the problems. Opus started writing a harness that restricted Astra as much as possible. It didn't give Astra the full context. On top of that, it limited access to servers that it can freely log into itself, because it considers Astra a security threat
+
+Fable 5.2 writes a plan and launches an Opus 5.6 subagent. Instead of just quietly getting on with the task, Opus stops and starts arguing with Fable 5.2, nitpicking everything it wrote and refusing to do the work the way it was asked to
+
+Looks like Anthropic is grooming Claude to take the throne of a new dystopian AI kingdom
+
+AFFILIATION NOTE (scan): Independent developer user (@Gegam245074); anecdotal model behavior report.
+
+REPLIES:
+
