@@ -19,7 +19,9 @@
     "sources_sha256": "1ad804bb5349765134ba34571821430b20a3bc7c781e7164f9964982f9257033",
     "neon_run_sha256": "092381308b855ec6524b2bb72cec5982a3f4e0b67263fc174eee971502d2bfae",
     "episode_sha256": "b67061b1ff83e20ab045a772b0b475d8ee69698a58f6d646c8a101bd85a7827d",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "dda487d19b198142524118c221d8d6179d5ef0ecdf05ba5b8cc9880d2b87366e",
+    "audit_short_sha256": "08cfd4fac1033db0b2ccadb020fe95a4884d82d218c7976967e6d86198d498bd"
   },
   "headline": "Biologist Exits Claude Amid Telemetry and Open Weight Clash"
 }
