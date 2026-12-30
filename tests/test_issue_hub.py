@@ -21,12 +21,12 @@ class IssueHubTests(unittest.TestCase):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('class="latest latest-clash"', home)
         self.assertIn("The Originating Question", home)
-        self.assertIn(html.escape(build.MACHINE_QUESTIONS[42][0]), home)
-        self.assertIn('Why AI Is &quot;GTA 6&quot; for Geezers', home)
-        self.assertIn("The End of the Favor", home)
-        self.assertIn('href="issues/42/"', home)
-        self.assertIn('href="issues/42/#raw-notes"', home)
-        self.assertIn("issue-042/development/", home)
+        self.assertIn(html.escape(build.MACHINE_QUESTIONS[43][0]), home)
+        self.assertIn("There Is No AI-Proof Career. Take the License Anyway.", home)
+        self.assertIn("Rent Your Skills, Own Your Ground", home)
+        self.assertIn('href="issues/43/"', home)
+        self.assertIn('href="issues/43/#raw-notes"', home)
+        self.assertIn("issue-043/development/", home)
 
     def test_issue_40_hub_structure_and_content(self):
         hub = (ROOT / "issues/40/index.html").read_text(encoding="utf-8")
