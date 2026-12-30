@@ -1,0 +1,16 @@
+@Hesamation: so let me get this straight:
+> hackers who were ALREADY capable of breaching Google now may have Gemini 4 Carbon weights too
+> which scored 54.8% on ExploitGym
+> one of the best cyber smart models in the world
+> while open weight models are behind in cyber
+> and ordinary developers and organizations need permission to access such capabilities from OpenAI and Anthropic at a ginormous cost
+> that’s the equivalent of swimming with crocodiles but if the crocodiles rank #6 on the Artificial Analysis Intelligence Index
+
+I’ve said it before and I’ll say it again, bad actors don’t give a damn about your safegaurds and regulations.
+
+you’re only as capable as you allow the defenders to be.
+
+AFFILIATION NOTE (scan): Independent X developer/commentator; ExploitGym score cited by author is not verified in fetched primary.
+
+REPLIES:
+

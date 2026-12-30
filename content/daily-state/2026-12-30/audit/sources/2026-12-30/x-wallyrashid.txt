@@ -1,0 +1,68 @@
+@wallyrashid: Anthropic asked an Israeli settler rabbi who justified killing Palestinian babies to help shape Claude's morals.
+
+Claude's constitution once warned against "severe or irreversible harm in the world."
+
+After Rabbi Navon's objection, the line was removed. https://t.co/H1FBNMZZCN
+
+[X Article] Anthropic, the company behind the artificial intelligence system Claude, sought moral guidance from an extremist Israeli settler rabbi who has justified killing innocent babies in Gaza, claiming that they “have lost their innocence” and that Israel has every moral right to save its own people at the cost of their lives.
+Rabbi Mois Navon lives in Efrat, an illegal Israeli settlement in the occupied West Bank. He has written that wars against enemies he equates with Amalek, the biblical nation the Israelites were commanded to destroy, must be fought mercilessly. He has said that people can lose their protection as innocent civilians through words alone, and has described indiscriminate bombing as morally viable.
+ 
+The NY Times reported that in April Anthropic met with Navon and other religious leaders for advice on what human traits should be instilled into their AI models. The company asked Navon to review the constitution that sets Claude’s values. In a 35-page response, he wrote that Claude’s help in “stopping a terrorist attack” is justified “even at the cost of multiple innocent lives.”
+Navon also objected to a line saying Claude should not take actions that could cause “severe or irreversible harm in the world.” Eight months later, the line was gone.
+Anthropic also hasn’t publicly explained why it chose Navon among other, less controversial, rabbis. It has not said whether it knew about his statements regarding innocent civilians, and declined to tell The New York Times whether or how it used what it learned from the meetings.
+Behind closed doors
+Since the fall of 2025, Anthropic has been meeting with religious scholars, and The New York Times reported on Sept. 29 that these scholars were required to sign nondisclosure agreements as well.
+Anthropic called the effort “moral formation.” In May, it said the conversations helped inform the content of Claude’s constitution, which helps determine its values. Anthropic also stated they met with more than 15 religious and cross-cultural groups for consultation, but did not state who.
+ 
+At the April gathering, participants were given copies of the constitution and asked to examine its ethical foundations, according to Ynet, an Israeli news site. Anthropic’s staff asked them which human characteristics should be encouraged in Claude and which should be restricted.
+Navon is the first religious figure named in the New York Times reporting of the meetings, which opens with him seated beside Christopher Olah, an Anthropic co-founder, at a high-end San Francisco restaurant.
+His work with Anthropic continued following the dinner. According to Ground Level AI, Anthropic asked Novan to write a couple pages offering a Jewish perspective on Claude's constitution. He responded by submitting 35. In September, the company contacted him again for permission to acknowledge his contribution in the updated constitution. None of the public reportings state whether Navon was paid for these efforts.
+In January 2026, the constitution said Claude should not take actions that could cause “severe or irreversible harm in the world,” even if asked to.
+On April 12, Navon objected to that line. If Claude were being used to track a “terrorist”, he argued, stopping that person would be worth it even if multiple innocent civilians were killed.
+Following his objection, on Dec. 21, Anthropic released a new constitution with the line removed.
+ 
+In February, two months before his critique, Navon appeared before an Israeli Knesset subcommittee on antisemitism in AI. “What we have done with Claude is give it a constitution,” Navon stated.
+The December version says that more than 100 unnamed people outside the company gave feedback on the document. Anthropic has not said whether Navon’s objection played any part in removal of the text.
+A rabbi living in an illegal settlement
+Navon lives in the Israeli settlement of Efrat in the occupied West Bank. Under international law, all Israeli settlements are illegal.
+ 
+The New York Times account of Anthropic's meetings with Navon failed to mention his status as an illegal West Bank settler, instead calling him an Orthodox scholar from Israel. It also said nothing about his writings justifying the killing of innocent children.
+Navon trained for ordination at Mercaz Harav, a Jerusalem yeshiva whose former head, Rabbi Zvi Yehuda Kook, inspired Gush Emunim, the religious movement that pushed to settle the occupied West Bank.
+Navon, 63, heads a center for AI ethics at Bar-Ilan University, sits on an Israeli government expert forum on AI policy and is a member of the Vatican’s Aurora Wisdom Council on AI Ethics.
+An extremist case for ‘merciless’ war
+On Dec. 19, 2023, 10 weeks into Israel’s onslaught in Gaza, Navon posted a 49-minute lecture titled “The Moral Response to Radical Evil.” It is featured on his website’s homepage.
+ 
+In the lecture, Navon listed people he said are no longer innocent civilians: anyone who provides cover for the "enemy", identifies with it or supports its war effort, anyone who encourages violence even through words alone, and anyone who simply chooses to remain in a city under siege.
+He cited a Jewish law that he interpreted as permitting indiscriminate bombing and called applying it “definitely morally viable", but stated it should not be implemented solely because it would not be tolerated by the international community.
+Israel, he said, has “every moral right” to save its own soldiers and civilians at the cost of “innocent babies on the other side who have lost their innocence.”
+Navon also said Israel could have bombed Al-Shifa Hospital, the largest hospital in Gaza, on Oct. 8, 2023, and remained within the Jewish laws of war.
+The International Committee of the Red Cross says that civilians who take no direct part in hostilities cannot be attacked or collectively punished for their government’s violations.
+In an essay dated Oct. 29, 2023, Navon questioned whether “citizens providing material or even ‘only’ moral support” are innocent. War against ideological Amalek, he wrote, “demands operating at the merciless end of the continuum”.
+On Oct. 7, 2025, the Journal of Military Ethics published the full version of Navon's work on Amalek. Six months later, he was seated beside the co-founder of Anthropic.
+No explanation given from Anthropic
+ 
+Anthropic has not stated whether it knew about Navon's statements when it invited him. However, the lecture is featured on Navon's homepage, and the essay is published under his own name.
+Navon told Ynet that Anthropic seated him next to Olah because of his background and his writing on machine consciousness. However, the company has not said whether anyone there read what he had written about killing civilians or knew that he lives in an illegal Israeli settlement.
+Asking for Navon's feedback on Claude's constitution is also at odds with Anthropic's stance on AI use in warfare. In February, Anthropic refused to let the Pentagon use Claude to power its fully autonomous weapons, stating the technology was not reliable enough and that they would not knowingly put American servicemen and civilians at risk.
+However, by then Navon had already argued publicly in favor of such uses. At a Tel Aviv University conference in February of 2023, Navon made the case for autonomous weapons that can strike targets without human intervention.
+Anthropic hasn't explained why, two months after refusing the Pentagon, it turned to Navon for moral guidance on Claude.
+How Claude shares extremist ideology
+Anthropic asked Navon to review Claude’s constitution, received 35 pages of feedback, and contacted him months later to thank him for his contribution. Because of how AI models like Claude are built, the consequences of that engagement are far reaching.
+AI Models are trained on enormous amount of text, absorbing which names, ideas and reputations go together in a 3D matrix. The vast majority of the coverage of Navon online presents him as a reputable scholar and leaves out what he has said about killing civilians. Future Claude models trained on articles about Navon online could treat him as a moral authority, and lend that authority to his claims that some civilians count for less and that babies can lose their innocence.
+Anthropic’s own researchers have shown that what a model reads change how it behaves. In a study released in January 2025, training a model on documents that discussed a form of cheating nearly doubled how often it cheated, to 9.1 percent from 4.7 percent, in the largest model tested.
+However, Navon’s feedback has a direct route in shaping Claude that text found online does not. Anthropic trained Claude on a constitution that Navon played a role in developing. All changes made on his advice helped shape the model itself.
+Claude likely would not state Palestinian children are legitimate targets. However, it may simply treat the question of who counts as a civilian in Gaza as a scholarly debate, or answer a question about a child killed in an airstrike with the doctrine of proportionality. Millions of users may be handed an extremist’s position as one reasonable view among several, with no background on it’s origins.
+One religious group is ignored
+The Times account of the meetings describe a rabbi, a Catholic cardinal, a Catholic bioethicist, an apostle of the Church of Jesus Christ of Latter-day Saints, an evangelical author, a Sikh human rights advocate and a researcher who works from Ubuntu, an African philosophy. The article does not mention any Muslim scholar.
+The omission matters regardless of how one views religion in general. According to the Pew Research Center, there were about 2 billion Muslims worldwide in 2020, about 26% of the world population. Islam is the second-largest religion worldwide and the fastest-growing one.  A system that does not receive input put from a faith followed by a quarter of humanity, risks treating some traditions as sources of moral authority and those belonging to other faiths as morally inferior.
+In one precedent, researchers who tested GPT-3, an earlier model made by OpenAI, found in 2021 that it associated the word “Muslim” with “terrorist” in 23 percent of test cases.
+Failure to consider other voices
+Anthropic has not said publicly why it turned to Navon instead of rabbis with a record of opposing Israel’s onslaught in Gaza. Rabbi Brant Rosen founded Tzedek Chicago, an anti-Zionist congregation. Rabbi Alissa Wise also founded Rabbis for Ceasefire. Both grounded their opposition to Israel's actions in Gaza in Jewish values, and both have reached conclusions sharply at odds with Navon’s.
+The most detailed accounts of this meeting begin instead with a settler rabbi who has said that babies deemed as enemies of Israel have lost their innocence, and who told Anthropic that the deaths of innocent people can be an acceptable cost when its technology is used to stop an attack. There is no mention of Palestinian participants in the accounts of the meetings publicly reported.
+UNICEF reported that at least 21,700 children were among those killed between Oct. 7, 2023, and June 30, 2026.
+How Navon’s views influenced Claude is not publicly known. Anthropic has not stated whether it read his statements justifying the killing of civilians before inviting him, or which exact parts of his critique shaped the constitution it released on Dec. 21.
+
+AFFILIATION NOTE (scan): Independent X commentator; specific causal and political characterizations in the post are not verified by fetched primaries.
+
+REPLIES:
+

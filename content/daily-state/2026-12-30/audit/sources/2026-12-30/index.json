@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-30",
+ "bundle_sha256": "2ca6bf42bb0a4ab9995aa4053a0c7b3d9697a9e72e22457962e320516d9005fb",
+ "sources": {
+  "primary-deepmind-testing-exfiltration-debate": {
+   "file": "primary-deepmind-testing-exfiltration-debate.txt",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "kind": "primary",
+   "sha256": "57a6f57da6d46c41c610284adfc5edbc48ba635787b97baec904aed1d2f17f4c"
+  },
+  "primary-deepmind-testing-exfiltration-debate-1": {
+   "file": "primary-deepmind-testing-exfiltration-debate-1.txt",
+   "url": "https://milesbrundage.substack.com/p/why-security-comes-first",
+   "title": "Why Security Comes First",
+   "kind": "primary",
+   "sha256": "11918399441a51acc39f2c552921cdd9564dda845e894f5143a4797d02816d4b"
+  },
+  "x-synthwavedd": {
+   "file": "x-synthwavedd.txt",
+   "url": "https://x.com/synthwavedd/status/2137919339248472220",
+   "title": "X post by @synthwavedd (leo \ud83d\udc3e)",
+   "kind": "x_post",
+   "sha256": "4a4b98990e673285c45b03be62b03ed445f4e622ef1e5218df02c25a620ce6de"
+  },
+  "x-andrewcurran_": {
+   "file": "x-andrewcurran_.txt",
+   "url": "https://x.com/AndrewCurran_/status/2137930633947291908",
+   "title": "X post by @AndrewCurran_ (Andrew Curran)",
+   "kind": "x_post",
+   "sha256": "3cf4d1bd51cbaca75ffe219cc10b7d1cc11e20d9638027cf25ecb76d3fa996c4"
+  },
+  "x-thezvi": {
+   "file": "x-thezvi.txt",
+   "url": "https://x.com/TheZvi/status/2137939604754006104",
+   "title": "X post by @TheZvi (Zvi Mowshowitz)",
+   "kind": "x_post",
+   "sha256": "82c19d3edf30a164ef31c5624839a87b7c4bb190d4073a7586021c0d86775a0e"
+  },
+  "x-hesamation": {
+   "file": "x-hesamation.txt",
+   "url": "https://x.com/Hesamation/status/2138035918241951773",
+   "title": "X post by @Hesamation (hesam)",
+   "kind": "x_post",
+   "sha256": "191dc82ed3e5b318a0d617234de7b0cca2641b4095dc295066433722fb7641cf"
+  },
+  "x-miles_brundage": {
+   "file": "x-miles_brundage.txt",
+   "url": "https://x.com/Miles_Brundage/status/2137979243174981788",
+   "title": "X post by @Miles_Brundage (Miles Brundage)",
+   "kind": "x_post",
+   "sha256": "163274321f5ec95795ea750c22d93572c2031f7860c2b0c4b3c6dc648474d7fb"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2138008289606521326",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "23b957befd706b673fbd58e621a5f67842c425c4a925348400702d6a97c19739"
+  },
+  "primary-anthropic-telemetry-zdr-backlash": {
+   "file": "primary-anthropic-telemetry-zdr-backlash.txt",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "kind": "primary",
+   "sha256": "a994852306639634eaa25f3c03fa3fc4e83d30592626b573fadf58aeec27a08c"
+  },
+  "primary-anthropic-telemetry-zdr-backlash-1": {
+   "file": "primary-anthropic-telemetry-zdr-backlash-1.txt",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "title": "Why Anthropic Is a Bad Company",
+   "kind": "primary",
+   "sha256": "d73cdaf277268e1c8ae2f8e0ec9fbb7d8f0f8245e46b02a95382a1fe83d8709f"
+  },
+  "primary-anthropic-telemetry-zdr-backlash-2": {
+   "file": "primary-anthropic-telemetry-zdr-backlash-2.txt",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "title": "Anthropic has lost the plot",
+   "kind": "primary",
+   "sha256": "c5e20ef7485d58b5ca00fe784ea3038646c53842f7d8f21ac6c76e29f14c903b"
+  },
+  "primary-anthropic-telemetry-zdr-backlash-3": {
+   "file": "primary-anthropic-telemetry-zdr-backlash-3.txt",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "title": "Trust in Claude Is Eroding",
+   "kind": "primary",
+   "sha256": "739473d063a20510f8e6d793c72c86a21c9ce227c965cf52f7569da30a67f94c"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2138187152961703945",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "8a6e6a9ae8a854d46c92d929d402aa1b340e7f958f35e698440361eb5f929494"
+  },
+  "x-choblin29": {
+   "file": "x-choblin29.txt",
+   "url": "https://x.com/choblin29/status/2138186642624331930",
+   "title": "X post by @choblin29 (Choblin)",
+   "kind": "x_post",
+   "sha256": "11907cdfc48949f0d0d4acb5866d3cee0f159a8e4a37886b80540352a1c609ea"
+  },
+  "x-gocacheme": {
+   "file": "x-gocacheme.txt",
+   "url": "https://x.com/gocacheme/status/2138095993614954539",
+   "title": "X post by @gocacheme (cache me)",
+   "kind": "x_post",
+   "sha256": "81c47a0fcaafa234987a5d8c79512a507d4470251ef7bfc4882e385086801a73"
+  },
+  "x-hwchase17": {
+   "file": "x-hwchase17.txt",
+   "url": "https://x.com/hwchase17/status/2138135708644917566",
+   "title": "X post by @hwchase17 (Harrison Chase)",
+   "kind": "x_post",
+   "sha256": "d9602a6a7d14bdb0b68199facf6e12cb3fc8cf893e42d005ed025da0646e1993"
+  },
+  "primary-claude-constitution-ethics-controversy": {
+   "file": "primary-claude-constitution-ethics-controversy.txt",
+   "url": "https://www.anthropic.com/constitution",
+   "title": "Claude\u2019s constitution",
+   "kind": "primary",
+   "sha256": "fbf16ba903d59f2c766c4862dcd1932bf62021167c019bc87f53aa93a9d9227d"
+  },
+  "primary-claude-constitution-ethics-controversy-1": {
+   "file": "primary-claude-constitution-ethics-controversy-1.txt",
+   "url": "https://www.groundlevel-ai.com/p/anthropic-ai-consciousness-new-york-times-rabbi",
+   "title": "A rabbi rejected AI consciousness at Anthropic\u2019s gathering of religious thinkers. \u2018I wish I had your faith,\u2019 he recalls being told",
+   "kind": "primary",
+   "sha256": "450416012af0d0a744074313261dea5dbd720510e122a699a63ccddc80ddb380"
+  },
+  "primary-claude-constitution-ethics-controversy-2": {
+   "file": "primary-claude-constitution-ethics-controversy-2.txt",
+   "url": "https://www.anthropic.com/news/widening-conversation-ai",
+   "title": "Widening the conversation on frontier AI",
+   "kind": "primary",
+   "sha256": "edad97b58aa92a00caaa510f59042ffde0cf6b7f5701571c3b997f6bdbb651af"
+  },
+  "x-wallyrashid": {
+   "file": "x-wallyrashid.txt",
+   "url": "https://x.com/wallyrashid/status/2137979876678525100",
+   "title": "X post by @wallyrashid (Wally Rashid)",
+   "kind": "x_post",
+   "sha256": "8ad20e31ac9e178db7e88ec656a4f2db524cb05d3dc662d2d80fccd2dc63036b"
+  },
+  "primary-jeff-dean-discovery-loop-site": {
+   "file": "primary-jeff-dean-discovery-loop-site.txt",
+   "url": "https://jeffdean.info",
+   "title": "Jeff Dean",
+   "kind": "primary",
+   "sha256": "a06e026d286ea2fbfc695c8692ff326ecf5c4a23e1d6e60b40a50ee761b9b00f"
+  },
+  "x-jeffdean": {
+   "file": "x-jeffdean.txt",
+   "url": "https://x.com/JeffDean/status/2138070510382821494",
+   "title": "X post by @JeffDean (Jeff Dean)",
+   "kind": "x_post",
+   "sha256": "90e17f15457b71e1c534770003280b31a2c3d3097be2b13bb2215917f5d86407"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-30/audit/sources/2026-12-30/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "649ff9e009e610b93d24f99626af203565a11b65d6808d67fb74d6f229e752a0"
+  }
+ }
+}

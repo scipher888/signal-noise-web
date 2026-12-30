@@ -1,0 +1,21 @@
+STORY: Google DeepMind Exfiltration Incident and Frontier Lab Weight-Security Debate
+verification_status: company_reported
+framing (Google Blog): Company-reported incident disclosure; Google reports code copies were obtained from a standalone testing environment and does not state weights were confirmed safe or stolen.
+framing (Miles Brundage Substack): Author-published policy essay by AI policy researcher Miles Brundage; contextualizes frontier-lab security incentives.
+
+STORY: Anthropic Privacy, Telemetry, and Zero-Data-Retention Backlash
+verification_status: preliminary
+framing (The Verge): Reported journalism quoting Anthropic's support disclosure on the Dec 15–27 Umber Finch test.
+framing (Osano (Arlo Gilbert)): Author-reported account and vendor-risk critique combining first-person cancellation with cited incidents (Little Mochi Scrubs, Stanford protein deletion, METR).
+framing (Marcus on AI): Critical commentary aggregating recent developer and scientist complaints around Umber Finch, research restrictions, and METR's review.
+framing (Daring Fireball): Tech commentary highlighting Seoul National University researcher Martin Steinegger's stated departure from Claude.
+
+STORY: Anthropic Claude Constitution Revisions and Religious Consultation Controversy
+verification_status: unverified_debate
+framing (Anthropic): Company-published December 2026 specification; states severity and reversibility considerations and notes the constitution evolves over time.
+framing (Ground Level AI): Reported interview with Rabbi Mois Navon; confirms he submitted a 35-page critique of Claude's constitution and argued against machine consciousness, without confirming the viral line-removal claim.
+framing (Anthropic): Company blog post describing Anthropic's dialogues with more than 15 religious and cross-cultural wisdom traditions.
+
+STORY: Jeff Dean Launches Personal Site Built With Gemini After Leaving Google for Discovery Loop
+verification_status: author_reported
+framing (jeffdean.info): Author-published personal biography and portfolio page.

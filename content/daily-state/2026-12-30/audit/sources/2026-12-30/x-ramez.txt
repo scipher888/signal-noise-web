@@ -1,0 +1,10 @@
+@ramez: The Google model weights that were stolen (presuming that's what was taken) decline in value every day, as open weight models improve. 
+
+Their value is capped by the highly competitive and open nature of the AI landscape, inclusive of both closed and open models. 
+
+They're
+
+AFFILIATION NOTE (scan): Author and technologist (Ramez Naam); external commentator.
+
+REPLIES:
+

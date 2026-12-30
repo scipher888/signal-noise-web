@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-30",
+  "urls": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://milesbrundage.substack.com/p/why-security-comes-first",
+    "https://x.com/synthwavedd/status/2137919339248472220",
+    "https://x.com/AndrewCurran_/status/2137930633947291908",
+    "https://x.com/TheZvi/status/2137939604754006104",
+    "https://x.com/Hesamation/status/2138035918241951773",
+    "https://x.com/Miles_Brundage/status/2137979243174981788",
+    "https://x.com/ramez/status/2138008289606521326",
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "https://osano.ai/words/anthropic-is-evil",
+    "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+    "https://x.com/kimmonismus/status/2138187152961703945",
+    "https://x.com/choblin29/status/2138186642624331930",
+    "https://x.com/gocacheme/status/2138095993614954539",
+    "https://x.com/hwchase17/status/2138135708644917566",
+    "https://www.anthropic.com/constitution",
+    "https://www.groundlevel-ai.com/p/anthropic-ai-consciousness-new-york-times-rabbi",
+    "https://www.anthropic.com/news/widening-conversation-ai",
+    "https://x.com/wallyrashid/status/2137979876678525100",
+    "https://jeffdean.info",
+    "https://x.com/JeffDean/status/2138070510382821494"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Google DeepMind Exfiltration Incident and Frontier Lab Weight-Security Debate",
+      "outlets": [
+        "Google Blog",
+        "Miles Brundage Substack",
+        "X"
+      ],
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://milesbrundage.substack.com/p/why-security-comes-first",
+        "https://x.com/synthwavedd/status/2137919339248472220",
+        "https://x.com/AndrewCurran_/status/2137930633947291908",
+        "https://x.com/TheZvi/status/2137939604754006104",
+        "https://x.com/Hesamation/status/2138035918241951773",
+        "https://x.com/Miles_Brundage/status/2137979243174981788",
+        "https://x.com/ramez/status/2138008289606521326"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "Anthropic Privacy, Telemetry, and Zero-Data-Retention Backlash",
+      "outlets": [
+        "The Verge",
+        "Osano (Arlo Gilbert)",
+        "Marcus on AI",
+        "Daring Fireball",
+        "X"
+      ],
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "https://osano.ai/words/anthropic-is-evil",
+        "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+        "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+        "https://x.com/kimmonismus/status/2138187152961703945",
+        "https://x.com/choblin29/status/2138186642624331930",
+        "https://x.com/gocacheme/status/2138095993614954539",
+        "https://x.com/hwchase17/status/2138135708644917566"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 3,
+      "title": "Anthropic Claude Constitution Revisions and Religious Consultation Controversy",
+      "outlets": [
+        "Anthropic",
+        "Ground Level AI",
+        "X"
+      ],
+      "urls": [
+        "https://www.anthropic.com/constitution",
+        "https://www.groundlevel-ai.com/p/anthropic-ai-consciousness-new-york-times-rabbi",
+        "https://www.anthropic.com/news/widening-conversation-ai",
+        "https://x.com/wallyrashid/status/2137979876678525100"
+      ],
+      "verification_status": "unverified_debate"
+    },
+    {
+      "index": 4,
+      "title": "Jeff Dean Launches Personal Site Built With Gemini After Leaving Google for Discovery Loop",
+      "outlets": [
+        "jeffdean.info",
+        "X"
+      ],
+      "urls": [
+        "https://jeffdean.info",
+        "https://x.com/JeffDean/status/2138070510382821494"
+      ],
+      "verification_status": "author_reported"
+    }
+  ]
+}
