@@ -65,6 +65,7 @@ AUDIO = {
     40: "https://open.spotify.com/episode/33Zu6rOlctJ5n7jwhRcTba",
     41: "https://open.spotify.com/episode/0JBlQD4WtGtQ7v9b2Ty75k",
     42: "https://open.spotify.com/episode/6os4DHI62d5lh7e1c0rz4o",
+    43: "https://open.spotify.com/episode/28D9bUeHPJGJnFBviyq0fk",
 }
 
 # Machine-row audio companions (Spotify episode pages; issue -> URL). Distinct
@@ -87,6 +88,7 @@ MACHINE_AUDIO = {
     40: "https://open.spotify.com/episode/5htAnY5hIDgQVdmTaQ42Xq",
     41: "https://open.spotify.com/episode/0iCDHApOQVGAxgYjRvq184",
     42: "https://open.spotify.com/episode/68bNd2CfZL0c3eTW0LDRsl",
+    43: "https://open.spotify.com/episode/7qBzJ8lNAvCDNNYrkp8RPJ",
 }
 
 # Video companions (slop core music videos; issue -> public URL). VIDEO is the
@@ -154,6 +156,7 @@ LOCAL_MACHINE = {
     40: "the-only-witness",
     41: "an-education-in-reverse",
     42: "the-end-of-the-favor",
+    43: "rent-your-skills-own-your-ground",
 }
 
 # A separate page, written without AI (issue -> slug). Not a second issue and
@@ -174,6 +177,7 @@ UNAIDED = {
     40: "issue-040-source-material",
     41: "issue-041-source-material",
     42: "issue-042-source-material",
+    43: "issue-043-source-material",
 }
 UNAIDED_LEAF = "Written without AI"
 # Issue 37's source mixes the author's own words with Grok Heavy research, so
@@ -182,7 +186,7 @@ UNAIDED_LEAF = "Written without AI"
 # one private link removed), so it keeps Issue 37's "Source material" name.
 # Issue 39's source is all the author's editorial-run input, published verbatim,
 # so it keeps the same "Source material" name.
-UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material", 40: "Source material", 41: "Source material", 42: "Source material"}
+UNAIDED_LEAF_BY_ISSUE = {37: "Source material", 38: "Source material", 39: "Source material", 40: "Source material", 41: "Source material", 42: "Source material", 43: "Source material"}
 
 # Snapshot audit records that 404. Omit the audit leaf the same way audio is
 # omitted when there is no episode. Issue 31's record is published.
@@ -248,6 +252,7 @@ MANIFEST = {
     "ai-gave-us-a-genie-we-needed-a-fairy-godmother": (40, "drafts/issue-040-web-paste-2026-12-05.html", "2026-12-05", "day"),
     "the-coming-enlightenment-of-the-undisciplined-mind": (41, "drafts/issue-041-web-paste-2026-12-12.html", "2026-12-12", "day"),
     "why-ai-is-gta-6-for-geezers": (42, "drafts/issue-042-web-paste-2026-12-19.html", "2026-12-19", "day"),
+    "there-is-no-ai-proof-career-take-the-license-anyway": (43, "drafts/issue-043-web-paste-2026-12-29.html", "2026-12-29", "day"),
 }
 
 # Pages that belong to an issue but are not its archive row or feed item.
@@ -302,6 +307,10 @@ SIDE_PAGES = {
         42, "machine", "drafts/issue-042-machine-web-paste-2026-12-19.html", "2026-12-19", "day"),
     "issue-042-source-material": (
         42, "unaided", "drafts/issue-042-source-web-paste-2026-12-19.html", "2026-12-19", "day"),
+    "rent-your-skills-own-your-ground": (
+        43, "machine", "drafts/issue-043-machine-web-paste-2026-12-29.html", "2026-12-29", "day"),
+    "issue-043-source-material": (
+        43, "unaided", "drafts/issue-043-source-web-paste-2026-12-29.html", "2026-12-29", "day"),
 
 }
 
@@ -833,6 +842,14 @@ MACHINE_QUESTIONS = {
         f'<a href="{AUDIT_BASE}/issue-042/source/metadata/isolation.json">isolation record</a>), '
         "and anchored on Claude Fable 5.2 (~87% verbatim) with targeted mechanisms from GPT-6.3 Astra and Gemini 4 Neon.",
     ),
+    43: (
+        "At the dawn of the AI and robotics era, how should young people plan their careers and lives when almost no skill moat is permanent and even protected professions need fewer people?",
+        "This question, in the author&rsquo;s own words, is the sole human input. "
+        "An isolated Gemini subagent (never shown the author&rsquo;s thesis, raw notes, or pre-drafting brainstorms) designed an independent essay prompt, "
+        f'ran four models in parallel (<a href="{AUDIT_BASE}/issue-043/development/#machine-question">Full prompt</a>; '
+        f'<a href="{AUDIT_BASE}/issue-043/source/metadata/isolation.json">isolation record</a>), '
+        "and synthesized Claude Opus 5.6 as the primary structural spine with targeted mechanisms from GPT-6.3 Astra, Muse Wonder, and Gemini 4 Neon.",
+    ),
 }
 
 # Cross-picks shown below the essay body (never above it), recording taste divergence
@@ -871,6 +888,19 @@ CROSS_PICKS = {
             "The human author would have picked the sole contrarian machine draft, Muse Wonder&rsquo;s "
             "(<em>The Age of Starting Over</em>), closest in tone and optimism to their own essay "
             f'(<a href="{AUDIT_BASE}/issue-042/development/#machine-muse">read it in the development record</a>).'
+        ),
+    },
+    43: {
+        "author": (
+            "The AI editorial partner would have picked GPT-6.3 Astra&rsquo;s draft "
+            "(<em>Your Profession Can Survive AI Without You</em>) as the strongest single draft from the same four runs "
+            f'(<a href="{AUDIT_BASE}/issue-043/development/#author-astra">read it in the development record</a>).'
+        ),
+        "machine": (
+            "In a first for Signal &amp; Noise (&ldquo;The Bitter Lesson&rdquo; for writing), the human author preferred two machine-only drafts "
+            "over the human/AI essay: picking Gemini 4 Neon&rsquo;s (<em>Own the Liability, Not the Skill</em>) #1 "
+            f'(<a href="{AUDIT_BASE}/issue-043/development/#machine-neon">read it in the development record</a>) '
+            "and Claude Opus 5.6 a close #2 for its insight not to postpone friendship, marriage, children, and home until career security arrives."
         ),
     },
 }
@@ -930,6 +960,26 @@ ISSUE_HUBS = {
         ),
         "author_audio_duration": "7:17",
         "machine_audio_duration": "6:27",
+    },
+    43: {
+        "raw_notes_words": 1428,
+        "raw_notes_excerpt": (
+            "Because AI and robotics will eventually erode almost every skill moat (and compress headcount "
+            "even in protected professions) young people should avoid chasing \"AI-proof careers\" and instead "
+            "treat regulated, low-debt fields as a temporary harvesting window to accumulate ownership, extend "
+            "their runway through system auditing and institutional trust, and simultaneously build the permanent "
+            "human capacities whose worth outlives wages."
+        ),
+        "collision_html": (
+            "Both sides independently chose Claude Opus 5.6 as their structural spine and converged on headcount "
+            "compression behind licenses, low debt, and early ownership. The author&rsquo;s essay argues even "
+            "auditing and institutional trust are temporary extensions and grounds permanent worth in <em>mortal "
+            "limits outside wages</em>. The machine&rsquo;s essay stays inside a sharper <em>economic playbook</em>&mdash;"
+            "treating skill as income, trust and ownership as wealth, and refusing to postpone family and community&mdash;"
+            "producing the author&rsquo;s first &ldquo;Bitter Lesson&rdquo; moment for writing."
+        ),
+        "author_audio_duration": "5:27",
+        "machine_audio_duration": "6:41",
     },
 }
 
