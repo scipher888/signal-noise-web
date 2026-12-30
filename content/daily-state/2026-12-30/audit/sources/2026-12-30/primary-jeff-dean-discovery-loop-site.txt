@@ -1,0 +1,197 @@
+Jeff Dean
+Jeff Dean
+I am the co-founder and CEO of Discovery Loop, which I co-founded in August 2026 with Sanjay Ghemawat, Oriol Vinyals, and Quoc Le. Our mission is to automate machine learning, science, and engineering so that domain experts can be dramatically more productive, with an initial focus on automating ML research, ML engineering, and chip design.
+Previously, I spent 27 years at Google (1999–2026), where I served as a Google Senior Fellow, co-founded Google Brain (2011), led Google AI (2018–2023), and served as Chief Scientist of Google Research and Google DeepMind (2023–2026). Along with many wonderful collaborators, I co-designed and implemented foundational systems and models including Gemini, TensorFlow, TPUs, Pathways, MapReduce, Bigtable, Spanner, Protocol Buffers, and LevelDB, and helped build many Google products, including five generations of Google Search crawling, indexing, and serving systems, and the initial versions of Google's advertising system, AdSense for Content, Gmail, Google News, Google Translate, and Google Trends.
+I received my Ph.D. in Computer Science from the University of Washington in 1996 (advised by Craig Chambers) and my B.S. (summa cum laude) in Computer Science and Economics from the University of Minnesota in 1990. I am a member of the National Academy of Engineering and the American Academy of Arts & Sciences, and a recipient of the IEEE John von Neumann Medal, the ACM Prize in Computing, the ACM SIGOPS Mark Weiser Award, and five SIGOPS Hall of Fame Awards.
+Email
+<first name>@discoveryloop.com×
+/
+Resume
+/
+Scholar
+/
+Papers
+/
+Systems
+/
+Talks
+/
+Personal
+Selected Research Papers
+My research spans large-scale distributed systems, deep learning, foundation models, hardware–software co-design for machine learning, and automated scientific and engineering discovery. Below are some selected research papers. A full list is in my Google Scholar profile.
+460,000+ total citations (289,000+ since 2021)
+h-index: 113 (84 since 2021)
+i10-index: 340 (228 since 2021)
+>450 patents and filings
+All selected papers
+LLMs & Multimodal
+ML Systems & Hardware
+Deep Learning & NLP
+Distributed Systems
+Health & Medicine
+Compilers & Programming Languages
+Sort: Most Cited
+Sort: Newest First
+Sort: Oldest First
+Showing 49 of 49 selected papers
+Selected Systems & Projects
+Discovery Loop
+Co-founder & CEO (2026–present). Automating machine learning research, ML engineering, and chip design with a 43-person founding team ($1.2B seed round announced Dec 2026).
+Gemini Models
+Co-created the Gemini effort and served as co-technical lead across Gemini 1.0, Gemini 1.5 (1M+ token context), Gemini 2.5 (thinking/reasoning), Gemini 3, and Gemini 4.
+ML Systems
+Co-designer and implementer of DistBelief and its successor TensorFlow (GitHub: 180,000+ stars, >40M downloads in >200 countries), and co-initiated Pathways for large-scale multi-pod AI orchestration—the system used for the largest-scale Gemini model training.
+TPUs
+Initiated the TPU program at Google and have been involved in various ways with multiple different generations of TPUs (TPUv1 delivered 30×–80× higher performance/Watt).
+Distributed Systems
+Co-designed and implemented MapReduce, Bigtable (>6B req/s peak, >10 exabytes as of 2023), Spanner, Protocol Buffers, LevelDB, and Performance Hints (with Sanjay Ghemawat).
+Search & Products
+Co-designer and implementer of five generations of Google Search crawling/indexing/serving, and initial versions of Google Ads, AdSense for Content, Google News, Google Translate, Code Search, and Google Trends.
+Selected Talks
+Nov 2026
+Stanford HAI — Confronting Our AI Future: Closing Keynote "Discovery Loop", Closing keynote / Fireside chat with Fei-Fei Li (video)
+Sep 2026
+OpenXLA — Fireside Chat with Jeff Dean, Fireside chat with Bill Jia (video)
+Aug 2026
+ACM SIGKDD (KDD 2026) — Important Trends in AI: How Did We Get Here, What Can We Do Now, and What Will Be Important in the Future? (event)
+Aug 2026
+2026 Frontier & Pioneer Symposium (AASF, Stanford) — Fireside chat moderated by Dawn Song (video)
+Jul 2026
+Y Combinator — The 1% Rule for Building in AI, Talk / Fireside chat (video)
+Jun 2026
+University of Washington Commencement Address — Paul G. Allen School of Computer Science & Engineering (video / news article)
+Mar 2026
+NVIDIA GTC 2026 — Advancing to AI's Next Frontier: Insights From Jeff Dean and Bill Dally, Fireside chat with Bill Dally (video)
+Feb 2026
+New Turing Institute (NTI) — Keynote: Exciting Trends in Machine Learning (video)
+Feb 2026
+Princeton University CS Distinguished Colloquia — Distinguished Colloquium: Jeff Dean (video)
+Dec 2025
+Radical Ventures / NeurIPS 2025 — The Collaboration that Built Modern AI, Fireside chat with Geoffrey Hinton & Jordan Jacobs (video)
+Dec 2025
+Laude Institute at NeurIPS 2025 — AI's Biggest Opportunity Is Still Largely Untouched, Fireside chat (video)
+Nov 2025
+Stanford AI Club — Jeff Dean on Important AI Trends (video)
+May 2025
+Sequoia Capital — On the Coming Transformations in AI (video)
+May 2025
+University of Minnesota Commencement Address — College of Science and Engineering (video / news article)
+Apr 2025
+ETH Zurich — Important Trends in AI: How Did We Get Here, What Can We Do Now and How Can We Shape AI's Future? (slides / video)
+Mar 2025
+Khipu 2025 — Modern AI Architectures & Hardware (slides / video)
+Feb 2025
+Dwarkesh Podcast — 25 Years at Google: From PageRank to AGI, Long-form interview with Noam Shazeer & Dwarkesh Patel (video)
+Dec 2024
+NeurIPS 2024 ML for Systems Workshop — Advances in Machine Learning for Systems (slides / video)
+Dec 2024
+NSF AI for EDA Workshop — AI for Electronic Design Automation and Chip Design (slides)
+May 2024
+MLSys 2024 — Invited Keynote (talk page)
+Apr 2024
+Purdue University College of Engineering — Purdue Engineering Distinguished Lecture (video)
+Feb 2024
+Rice University, Ken Kennedy Institute — Exciting Trends in Machine Learning (video)
+Jan 2023
+DevFest & Android Dev Summit Japan 2022 — ML Keynote: Google Research — Trends from 2021 and Beyond (video)
+Apr 2022
+MIT Climate Symposium — AI and Computing for Climate Science (video)
+Jan 2022
+TED — AI Isn't as Smart as You Think — But It Could Be (video)
+Dec 2021
+58th Design Automation Conference (DAC 2021) — The Potential of Machine Learning for Hardware Design (video)
+Feb 2020
+IEEE ISSCC 2020 — The Deep Learning Revolution and Its Implications for Computer Architecture and Chip Design (video)
+Oct 2019
+University of Washington, Paul G. Allen School — Allen School Distinguished Lecture: Deep Learning to Solve Challenging Problems (event)
+Jun 2019
+Stanford University School of Engineering — Flexible Systems Are the Next Frontier of Machine Learning (video)
+May 2019
+Stanford University School of Medicine — Keynote: Stanford Medicine Big Data | Precision Health (video)
+Nov 2018
+UC Berkeley EECS Colloquium — Deep Learning to Solve Challenging Problems (video)
+Sep 2018
+ETH Zurich — Keynote Lecture: Jeff Dean, Google Senior Fellow (video)
+Sep 2018
+Deep Learning Indaba 2018 (Stellenbosch, South Africa) — TensorFlow and Real Life Machine Learning (video)
+Feb 2018
+SysML 2018 — Systems and Machine Learning Symbiosis (video)
+Dec 2017
+NIPS 2017 ML Systems Workshop — Machine Learning for Systems and Systems for Machine Learning (slides)
+Aug 2017
+IEEE Hot Chips 29 — Recent Advances in Artificial Intelligence via Machine Learning and the Implications for Computer System Design (video)
+Aug 2017
+Y Combinator AI Group — Jeff Dean's Lecture for YC AI (video)
+Jan 2017
+TEDxLA — How Will Artificial Intelligence Affect Your Life (video)
+Mar 2016
+Stanford University CS231n — CS231n Winter 2016: Lecture 15: Invited Talk (video)
+Feb 2016
+ACM WSDM 2016 — Large-Scale Deep Learning for Intelligent Computer Systems (slides)
+Oct 2015
+SOSP History Day 2015 — The Rise of Cloud Computing Systems (slides / video)
+Dec 2014
+NIPS 2014 Workshop: Distributed ML & Matrix Computations — Techniques for Training Neural Networks Quickly (slides)
+Oct 2014
+ACM RecSys 2014 — Large Scale Machine Learning for Predictive Tasks (video)
+Jun 2014
+O'Reilly Velocity 2014 — Achieving Rapid Response Times in Large Online Services (video)
+Oct 2013
+SF Bay Area ACM Chapter — Taming Latency Variability and Scaling Deep Learning (video)
+Sep 2013
+XLDB 2013 (Stanford/SLAC) — Lessons Learned While Building Infrastructure Software at Google (slides / video)
+Mar 2012
+UC Berkeley AMPLab Cloud Seminar — Achieving Rapid Response Times in Large Online Services (slides)
+Nov 2010
+Stanford University EE380 — Building Software Systems at Google and Lessons Learned (slides / video)
+Jun 2010
+ACM SoCC 2010 — Evolution and Future Directions of Large-Scale Storage and Computation Systems at Google (slides)
+Oct 2009
+ACM SIGOPS LADIS 2009 — Designs, Lessons and Advice from Building Large Distributed Systems (slides)
+Feb 2009
+ACM WSDM 2009 (Barcelona) — Challenges in Building Large-Scale Information Retrieval Systems (slides / video)
+Jun 2007
+Google Seattle Conference on Scalability — MapReduce, BigTable, and Other Distributed System Abstractions for Handling Large Datasets (video)
+Spring 2007
+Stanford University CS295 — Software Engineering Advice from Building Large-Scale Distributed Systems (slides)
+Annual AI Reviews (2017–2025)
+For many years I wrote summary blog posts describing our AI progress in the Brain team, Google AI team, or Google as a whole. These are linked below.
+Jan 20252024: A Year of Extraordinary Progress and Advancement in AI
+Dec 20232023: A Year of Groundbreaking Advances in AI and Computing
+Jan 2023Google Research, 2022 & Beyond: Language, Vision and Generative Models
+Jan 2022Google Research: Themes from 2021 and Beyond
+Jan 2021Google Research: Looking Back at 2020, and Forward to 2021
+Jan 2020Google Research: Looking Back at 2019, and Forward to 2020
+Jan 2019Looking Back at Google's Research Efforts in 2018
+Jan 2018The Google Brain Team — Looking Back on 2017
+Jan 2017The Google Brain Team — Looking Back on 2016
+Selected Honors & Awards
+2026ACM SIGOPS Hall of Fame Award (TensorFlow, OSDI '16)
+2025ACM SIGOPS Hall of Fame Award (The Tail at Scale, CACM '13)
+2025ACM SIGMOD Systems Award (Spanner)
+2025Time AI 100
+2023NeurIPS Test of Time Award (word2vec, NeurIPS '13)
+2022ACM SIGOPS Hall of Fame Award (Spanner, OSDI '12)
+2022MLSys Outstanding Paper Award (Pathways)
+2021IEEE John von Neumann Medal
+2018EuroSys Best Paper Award (Dynamic Control Flow in Large-Scale Machine Learning)
+2016Elected to the American Academy of Arts & Sciences
+2016ACM SIGOPS Hall of Fame Award (Bigtable, OSDI '06)
+2015ACM SIGOPS Hall of Fame Award (MapReduce, OSDI '04)
+2013Elected as American Academy for the Advancement of Science Fellow
+2013University of Minnesota College of Science and Engineering Outstanding Achievement Award
+2012ACM Prize in Computing (with Sanjay Ghemawat)
+2012ACM SIGOPS Mark Weiser Award
+2012OSDI Best Paper Award (Spanner)
+2011ACM Fellow
+2009Elected to the National Academy of Engineering
+2007OOPSLA 10-Year Most Influential Paper Award (Call Graph Construction, 1997)
+2007University of Minnesota Dept. of Computer Science and Engineering Distinguished Alumni Award
+2006OSDI Best Paper Award (Bigtable)
+2006University of Washington CSE Diamond Early Career Award
+2005PLDI 10-Year Most Influential Paper Award (Selective Specialization, 1995)
+1997SOSP Best Paper Award (Continuous Profiling)
+Personal
+Growing up and throughout my career, I have lived in Honolulu, HI; Manila, The Philippines; Boston, MA; West Nile District, Uganda; Little Rock, AR; Minneapolis, MN; Mogadishu, Somalia; Atlanta, GA; Geneva, Switzerland; Seattle, WA; and Palo Alto, CA. One of my longtime personal goals is to play soccer and basketball on every continent — I have checked off North America, South America, Europe, Asia, Oceania, and Africa, with only Antarctica left. For a story on my decades-long collaboration with Sanjay Ghemawat, see the 2018 New Yorker profile, The Friendship That Made Google Huge.
+Jeff Dean
+Design inspired by Jon Barron's academic homepage template.

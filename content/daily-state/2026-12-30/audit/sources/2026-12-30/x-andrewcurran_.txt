@@ -1,0 +1,6 @@
+@AndrewCurran_: DeepMind gas been hacked. An attacker "exploited a vulnerability involving an employee credential" to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google also says there have been a number of other exfiltration attempts "from other AI companies." https://t.co/ME2cwisjE5
+
+AFFILIATION NOTE (scan): AI commentator on X; affiliation not independently checked.
+
+REPLIES:
+

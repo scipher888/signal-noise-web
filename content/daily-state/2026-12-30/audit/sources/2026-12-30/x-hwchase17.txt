@@ -1,0 +1,8 @@
+@hwchase17: Getting locked in to a single model provider for anything remotely mission critical is one of the silliest things you can do
+
+Building with a provider sdk (like Claude agent sdk) is the fastest way to get locked in 👎 https://t.co/hxMPYroijV
+
+AFFILIATION NOTE (scan): LangChain CEO (Harrison Chase); commercial competitor in multi-model agent tooling.
+
+REPLIES:
+

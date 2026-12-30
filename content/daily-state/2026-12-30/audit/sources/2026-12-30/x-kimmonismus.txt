@@ -1,0 +1,8 @@
+@kimmonismus: There is now a new discussion about another (newly found) fingerprint software within Claude Code. I tested the latest version of Claude Desktop (20.10192.1) on my own Mac.
+
+Six seconds *before* I submitted my prompt, Claude sent 78 parameters to s-cdn. anthropic. com using Sift, https://t.co/ywHViu8OBy
+
+AFFILIATION NOTE (scan): X user report of local network inspection; not independently verified in fetched primaries.
+
+REPLIES:
+

@@ -1,0 +1,298 @@
+Anthropic removes Claude feature that silently scanned your devices | The Verge
+Skip to main content
+The homepageThe VergeThe Verge logo.
+The VergeThe Verge logo.
+Tech
+Reviews
+Science
+Entertainment
+AI
+Policy
+Notifications
+Notifications
+Hamburger Navigation Button
+The homepageThe VergeThe Verge logo.
+Notifications
+Notifications
+Hamburger Navigation Button
+Navigation Drawer
+The VergeThe Verge logo.
+Login
+/ Sign UpcloseClose
+Search
+LightSystemDark
+TechExpand
+Amazon
+Apple
+Facebook
+Google
+Microsoft
+Samsung
+Business
+See all tech
+ReviewsExpand
+Smart Home Reviews
+Phone Reviews
+Tablet Reviews
+Headphone Reviews
+See all reviews
+ScienceExpand
+Space
+Energy
+Environment
+Health
+See all science
+EntertainmentExpand
+TV Shows
+Movies
+Audio
+See all entertainment
+AIExpand
+OpenAI
+Anthropic
+See all AI
+PolicyExpand
+Antitrust
+Politics
+Law
+Security
+See all policy
+GadgetsExpand
+Laptops
+Phones
+TVs
+Headphones
+Speakers
+Wearables
+See all gadgets
+Verge ShoppingExpand
+Buying Guides
+Deals
+Gift Guides
+See all shopping
+GamingExpand
+Xbox
+PlayStation
+Nintendo
+See all gaming
+StreamingExpand
+Disney
+HBO
+Netflix
+YouTube
+Creators
+See all streaming
+TransportationExpand
+Electric Cars
+Autonomous Cars
+Ride-sharing
+Scooters
+See all transportation
+Features
+Verge VideoExpand
+TikTok
+YouTube
+Instagram
+PodcastsExpand
+Decoder
+The Vergecast
+Version History
+Newsletters
+Archives
+Store
+Verge Product Updates
+Subscribe
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+The VergeThe Verge logo.
+Anthropic removes Claude feature that silently scanned your devices
+Notifications
+Notifications
+Comments Drawer
+Notifications
+Comments
+Loading comments
+Getting the conversation ready...
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+News
+Close
+News
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All News
+Tech
+Close
+Tech
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Tech
+Anthropic removes Claude feature that silently scanned your devices
+The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿
+The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿
+by Jess Weatherbed
+Close
+Jess Weatherbed
+News Reporter
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Jess WeatherbedDec 29, 2026, 11:11 AM UTC
+Link
+Share
+Gift
+Image: The Verge
+Jess Weatherbed
+Close
+Jess Weatherbed
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Jess Weatherbed is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.
+Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices, following backlash that described the inspection feature as “spyware.” The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity.
+In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th on fewer than 10 percent of Free, Pro, Max, and Ultra accounts. The company said the test “did not read your chats, documents, or anything you typed,” and that it was introduced after detecting a spike in account abuse, including fake accounts being created and then sold to users who don’t live in regions that support Claude Desktop, or have previously been banned from the service.
+Anthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it. Users can also remove any inactive code by updating to the latest version of the Claude Desktop app. In the support page update, Anthropic said:
+“Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.”
+Follow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.
+Jess Weatherbed
+Close
+Jess Weatherbed
+News Reporter
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Jess Weatherbed
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+Anthropic
+Close
+Anthropic
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Anthropic
+News
+Close
+News
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All News
+Security
+Close
+Security
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Security
+Tech
+Close
+Tech
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Tech
+Most Popular
+Most Popular
+Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+Anthropic removes Claude feature that silently scanned your devices
+Claude’s office suite is a logical step toward workplace slopification
+Wooting’s 100HE is its next full-size keyboard, coming in 2027
+PlayStation has been training AI on your personal data for months
+The Verge Daily
+A free daily digest of the news that matters most.
+Email (required)
+Sign Up
+By providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+Advertiser Content From
+This is the title for the native ad
+More in AI
+PlayStation has been training AI on your personal data for months
+A guide to Congress’ big plans for Big Tech
+Claude’s office suite is a logical step toward workplace slopification
+Trump refuses to sign tougher AI export control bill — but will let it become law
+I’m ready to hand my inbox over to AI
+The year AI broke our faith in the written world
+PlayStation has been training AI on your personal data for months
+Jess WeatherbedDec 29
+A guide to Congress’ big plans for Big Tech
+Lauren FeinerDec 29
+Claude’s office suite is a logical step toward workplace slopification
+Allison JohnsonDec 29
+Trump refuses to sign tougher AI export control bill — but will let it become law
+Emma RothDec 28
+I’m ready to hand my inbox over to AI
+Allison JohnsonDec 28
+The year AI broke our faith in the written world
+Gaby Del ValleDec 28
+Advertiser Content From
+This is the title for the native ad
+Top Stories
+Dec 29
+A guide to Congress’ big plans for Big Tech
+Dec 29
+Claude’s office suite is a logical step toward workplace slopification
+Dec 28
+The year AI broke our faith in the written world
+Dec 29
+The movies we couldn’t stop talking about in 2026
+Dec 28
+Amazon’s Echo Show 16 is the most useful smart display I’ve tested
+The VergeThe Verge logo.
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+Contact
+Tip Us
+Community Guidelines
+Archives
+About
+Ethics Statement
+How We Rate and Review Products
+Cookie Settings
+Terms of Use
+Privacy Policy
+Your California Privacy Rights
+Your Privacy Choices
+Cookie Notice
+AdChoices
+Licensing FAQ
+Accessibility
+Platform Status
+Penske Media Corporation
+The Verge is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation.
+© 2026 VM Publishing, LLC. All rights reserved.Our Sites
+The American Pavilion
+ARTnews
+Art in America
+Artforum
+Art Week NYC
+Beauty Inc
+Billboard
+Deadline
+Dick Clark Productions
+The Dodo
+Eater
+Flow Space
+FN
+Gold Derby
+Golden Globes
+The Hollywood Reporter
+IndieWire
+Life is Beautiful
+Popsugar
+Punch
+SJ Denim
+Robb Report
+Rolling Stone
+SB Nation
+SHE Media
+She Knows
+Sourcing Journal
+Soaps
+Sportico
+StyleCaster
+SXSW
+Thrillist
+Variety
+The Verge
+Vibe
+WWD
+Notifications Drawer
+The VergeThe Verge logo.
+Sign in to see your notifications or create an account to join the conversation.Sign in

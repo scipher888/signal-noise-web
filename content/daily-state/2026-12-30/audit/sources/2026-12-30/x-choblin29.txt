@@ -1,0 +1,16 @@
+@choblin29: 🚨BREAKING WTF: Anthropic just killed the zero-data-retention guarantee it widely offered on Opus models. Companies that negotiated no-storage deals now hit 400 API errors on Claude Opus 5.6 unless they get an exception or let Anthropic log their prompts and outputs for 30 days.
+
+Enterprise buyers fear Anthropic could learn from their data and copy their business models. Now they are locking Opus 5.6 out:
+
+-Palantir's software blocks every Anthropic model without zero data retention, keeping Opus 5.6 locked out
+-AI startup day ai has no-storage contracts with hundreds of business clients and cannot ship Opus 5.6 unless each client applies to Anthropic individually
+-Twin Sun CEO Dave Lane called it "an erosion of trust" over the sudden shift and is telling clients not to depend on one AI lab
+-Google Cloud hits zero-retention accounts with a 403 block on Opus 5.6 until they turn data sharing on
+-Anthropic's "30-day" window stretches up to 2 years if safety filters flag a prompt, with safety scores stored for 7 years
+
+OpenAI is already moving in to poach them with encrypted Private Inference that its own staff cannot view. Spokesperson Shane Bauer said "Businesses shouldn't have to choose between using the most advanced AI and protecting their intellectual property."
+
+AFFILIATION NOTE (scan): X user report; specific enterprise customer claims are not independently verified in fetched primaries.
+
+REPLIES:
+
