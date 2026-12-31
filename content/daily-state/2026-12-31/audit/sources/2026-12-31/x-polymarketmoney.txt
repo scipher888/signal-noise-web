@@ -1,0 +1,6 @@
+@PolymarketMoney: BREAKING: DeepSeek finds 34 security flaws in a $1,000 test, compared with 10 for OpenAI and 8 for Anthropic.
+
+AFFILIATION NOTE (scan): News/markets aggregator on X; omits Ramp's caveats about U.S.-hosted deployment overhead and frontier per-token quality.
+
+REPLIES:
+

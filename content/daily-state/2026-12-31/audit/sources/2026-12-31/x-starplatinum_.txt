@@ -1,0 +1,35 @@
+@StarPlatinum_: wait you are telling me Elon Musk’s companies:
+
+- use Claude to secretly train Grok for over a year
+- Anthropic revokes xAI’s access in January 2026
+- engineers bypass restrictions using personal accounts and third-party services
+- SpaceX acquires xAI in February
+- Elon admits in court that OpenAI’s models were also used to train Grok
+- hundreds of employees reportedly work on projects using Claude’s outputs
+- one project aims to collect 1M examples of Claude writing code
+- manages to collect 100,000 before being shut down
+
+November 2026
+
+- Anthropic executives find out the scale of the operation
+- complain directly to SpaceX’s leadership
+- SpaceX and Tesla employees lose access to Claude
+- Tesla regains access a few days later
+- SpaceX employees involved in training Grok don’t
+
+Meanwhile:
+
+- Anthropic has a compute agreement with SpaceX worth $120.5B
+- pays SpaceX ~$3.1B/month once all contracted capacity is deployed
+- has no intention of extending the relationship beyond mid-2027
+
+All of this according to today’s NYT investigation btw.
+
+Anthropic is paying Elon Musk billions of dollars to run Claude while his engineers were secretly using Claude to train its own competitor
+
+GG
+
+AFFILIATION NOTE (scan): Independent X commentator; figures restate NYT reporting.
+
+REPLIES:
+

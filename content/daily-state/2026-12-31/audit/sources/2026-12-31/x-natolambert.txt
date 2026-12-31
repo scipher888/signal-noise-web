@@ -1,0 +1,6 @@
+@natolambert: The advantage: building the supply chain, recipe, and tacit knowledge that is hard to steal in it's entirety. Yes,  model weights can be stolen today, but many of the details needed to build the next LLM well are hard to steal and incredibly valuable. https://t.co/yzfje9aeMl
+
+AFFILIATION NOTE (scan): AI researcher (Allen Institute for AI); independent technical perspective.
+
+REPLIES:
+

@@ -1,0 +1,72 @@
+@Ric_RTP: Elon Musk got caught secretly copying Claude to build Grok, and it could cost him serious business.
+
+Anthropic paid SpaceX about $5 billion last quarter, more than SpaceX's entire profit, and in January it can walk away on 90 days' notice.
+
+Here's what happened:
+
+SpaceX engineers spent more than a year using Anthropic's models to improve Grok. They'd give Claude and Grok the same tasks, compare the answers, and feed Claude's responses back into Grok.
+
+One project aimed to pull 1 million step-by-step coding examples out of Claude. It got to roughly 100,000 before it stopped.
+
+Anthropic's terms of service ban exactly this.
+
+So in November, SpaceX and Tesla engineers were told their Claude access was "disabled effective immediately."
+
+SpaceX kept finding workarounds through personal accounts and third-party services.
+
+Tesla got its access back within days, and so did some SpaceX engineers.
+
+But the people who trained Grok are cut off PERMANENTLY, and Anthropic now has the right to audit how SpaceX uses its models.
+
+And this is where it gets really bad:
+
+Anthropic is SpaceX's biggest customer.
+
+SpaceX's last quarterly filing shows one unnamed client, labeled "Customer B," brought in 34.5% of its revenue. Bloomberg reported that Customer B is Anthropic.
+
+SpaceX made $14.58 billion in revenue that quarter and $4.4 billion in profit. So Anthropic's share works out to roughly $5 billion.
+
+That's more than SpaceX's entire profit.
+
+Anthropic's IPO filing says it could pay SpaceX up to $120.5 billion through 2029, or about $3.1 billion a month once all the capacity is delivered.
+
+Then there's THIS clause:
+
+The locked-in periods on those contracts end in January and March. After that, either side can cancel on 90 days' notice.
+
+The company SpaceX got caught copying can start the exit clock in a matter of weeks.
+
+And Elon saw where the real money was before anyone else.
+
+In July he called Anthropic "obviously currently the leader in AI" and promised he wouldn't cut off its compute "in a way that hurt them badly."
+
+In November, the Times reported that he told SpaceX's AI engineers the company was falling behind and that renting out compute paid better. Back in August, he'd renamed their group chat "Sell compute because we can't compete."
+
+That's the most honest thing any AI CEO has said all year.
+
+Then his own AI unit got caught copying the customer that strategy depends on.
+
+But Anthropic isn't walking in with clean hands either:
+
+It paid $1.5 billion to settle claims that it trained Claude on pirated books, after a federal judge found it had downloaded more than 7 million books it "knew had been pirated."
+
+When Anthropic accused Chinese labs of copying Claude in February, Elon called it a hypocrite. And Elon has said under oath that this kind of copying is standard practice across the industry.
+
+So I don't think the copying is what ends this relationship.
+
+The money is what could end it, and both companies are trapped:
+
+SpaceX needs Anthropic's checks to keep its AI business looking like a winner.
+
+Anthropic needs SpaceX's chips too. It took all of Colossus 1, which is more than 300 megawatts and over 220,000 Nvidia GPUs, and nobody replaces that in 90 days.
+
+And SpaceX can cancel just as easily as Anthropic can.
+
+Two companies that can't stand each other are now holding each other's revenue hostage.
+
+So who gets cooked first, Elon or Anthropic?
+
+AFFILIATION NOTE (scan): Independent commentator analyzing public/reported figures.
+
+REPLIES:
+

@@ -1,0 +1,300 @@
+Google’s Gemini AI code breach is being investigated by the FBI | The Verge
+Skip to main content
+The homepageThe VergeThe Verge logo.
+The VergeThe Verge logo.
+Tech
+Reviews
+Science
+Entertainment
+AI
+Policy
+Notifications
+Notifications
+Hamburger Navigation Button
+The homepageThe VergeThe Verge logo.
+Notifications
+Notifications
+Hamburger Navigation Button
+Navigation Drawer
+The VergeThe Verge logo.
+Login
+/ Sign UpcloseClose
+Search
+LightSystemDark
+TechExpand
+Amazon
+Apple
+Facebook
+Google
+Microsoft
+Samsung
+Business
+See all tech
+ReviewsExpand
+Smart Home Reviews
+Phone Reviews
+Tablet Reviews
+Headphone Reviews
+See all reviews
+ScienceExpand
+Space
+Energy
+Environment
+Health
+See all science
+EntertainmentExpand
+TV Shows
+Movies
+Audio
+See all entertainment
+AIExpand
+OpenAI
+Anthropic
+See all AI
+PolicyExpand
+Antitrust
+Politics
+Law
+Security
+See all policy
+GadgetsExpand
+Laptops
+Phones
+TVs
+Headphones
+Speakers
+Wearables
+See all gadgets
+Verge ShoppingExpand
+Buying Guides
+Deals
+Gift Guides
+See all shopping
+GamingExpand
+Xbox
+PlayStation
+Nintendo
+See all gaming
+StreamingExpand
+Disney
+HBO
+Netflix
+YouTube
+Creators
+See all streaming
+TransportationExpand
+Electric Cars
+Autonomous Cars
+Ride-sharing
+Scooters
+See all transportation
+Features
+Verge VideoExpand
+TikTok
+YouTube
+Instagram
+PodcastsExpand
+Decoder
+The Vergecast
+Version History
+Newsletters
+Archives
+Store
+Verge Product Updates
+Subscribe
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+The VergeThe Verge logo.
+Google’s Gemini AI code breach is being investigated by the FBI
+Notifications
+Notifications
+Comments Drawer
+Notifications
+Comments
+Loading comments
+Getting the conversation ready...
+Tech
+Close
+Tech
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Tech
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+News
+Close
+News
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All News
+Google’s Gemini AI code breach is being investigated by the FBI
+Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿
+Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿
+by Jess Weatherbed
+Close
+Jess Weatherbed
+News Reporter
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Jess WeatherbedDec 30, 2026, 2:28 PM UTC
+Link
+Share
+Gift
+Image: The Verge
+Jess Weatherbed
+Close
+Jess Weatherbed
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Jess Weatherbed is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.
+The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.
+In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker. Google didn’t respond to The Verge’s request for comment on exactly what was taken. The company described the attack as “material cybersecurity incidents” in its SEC filing.
+The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting “a cyber intrusion into a standalone cloud testing environment hosting Gemini models.” Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials. The company says it’s working with law enforcement to identify the hacker.
+“Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure. “We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.”
+Gemini 4 Hydrogen and Carbon were both released in November 2026. While Gemini Hydrogen is pitched as a workhorse AI model for Search and everyday tasks, Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.”
+“More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies,” Google said in the disclosure blog. “Countering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”
+Follow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.
+Jess Weatherbed
+Close
+Jess Weatherbed
+News Reporter
+Posts from this author will be added to your daily email digest and your homepage feed.FollowFollow
+See All by Jess Weatherbed
+AI
+Close
+AI
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All AI
+Google
+Close
+Google
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Google
+News
+Close
+News
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All News
+Security
+Close
+Security
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Security
+Tech
+Close
+Tech
+Posts from this topic will be added to your daily email digest and your homepage feed.FollowFollow
+See All Tech
+Most Popular
+Most Popular
+Nvidia funded an explosion of AI companies — now it might leave them hanging
+Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+Claude’s office suite is a logical step toward workplace slopification
+Google’s Gemini AI code breach is being investigated by the FBI
+Google pulls yet another Pixel AI feature that it hyped at launch
+The Verge Daily
+A free daily digest of the news that matters most.
+Email (required)
+Sign Up
+By providing your information, you agree to our Terms of Use and our Privacy Policy. We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+Advertiser Content From
+This is the title for the native ad
+More in Tech
+SwitchBot’s new AI Art Frame made me rethink color E Ink
+Nvidia funded an explosion of AI companies — now it might leave them hanging
+Google pulls yet another Pixel AI feature that it hyped at launch
+Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+Wooting’s 100HE is its next full-size keyboard, coming in 2027
+A new app tries to redefine your relationship with phone calls
+SwitchBot’s new AI Art Frame made me rethink color E Ink
+Sheena VasaniDec 30
+Nvidia funded an explosion of AI companies — now it might leave them hanging
+Elizabeth LopattoDec 30
+Google pulls yet another Pixel AI feature that it hyped at launch
+Jess WeatherbedDec 30
+Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+Richard LawlerDec 29
+Wooting’s 100HE is its next full-size keyboard, coming in 2027
+Stevie BonifieldDec 29
+A new app tries to redefine your relationship with phone calls
+Allison JohnsonDec 29
+Advertiser Content From
+This is the title for the native ad
+Top Stories
+Dec 30
+Nvidia funded an explosion of AI companies — now it might leave them hanging
+Dec 30
+The year AI hacked it all
+Dec 29
+A guide to Congress’ big plans for Big Tech
+Dec 29
+Claude’s office suite is a logical step toward workplace slopification
+Dec 29
+The movies we couldn’t stop talking about in 2026
+The VergeThe Verge logo.
+Facebook
+Threads
+Instagram
+Youtube
+RSS
+Contact
+Tip Us
+Community Guidelines
+Archives
+About
+Ethics Statement
+How We Rate and Review Products
+Cookie Settings
+Terms of Use
+Privacy Policy
+Your California Privacy Rights
+Your Privacy Choices
+Cookie Notice
+AdChoices
+Licensing FAQ
+Accessibility
+Platform Status
+Penske Media Corporation
+The Verge is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation.
+© 2026 VM Publishing, LLC. All rights reserved.Our Sites
+The American Pavilion
+ARTnews
+Art in America
+Artforum
+Art Week NYC
+Beauty Inc
+Billboard
+Deadline
+Dick Clark Productions
+The Dodo
+Eater
+Flow Space
+FN
+Gold Derby
+Golden Globes
+The Hollywood Reporter
+IndieWire
+Life is Beautiful
+Popsugar
+Punch
+SJ Denim
+Robb Report
+Rolling Stone
+SB Nation
+SHE Media
+She Knows
+Sourcing Journal
+Soaps
+Sportico
+StyleCaster
+SXSW
+Thrillist
+Variety
+The Verge
+Vibe
+WWD
+Notifications Drawer
+The VergeThe Verge logo.
+Sign in to see your notifications or create an account to join the conversation.Sign in

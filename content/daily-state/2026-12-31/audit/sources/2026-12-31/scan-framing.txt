@@ -1,0 +1,16 @@
+STORY: SpaceX and Tesla Cut Off From Claude Over Grok Distillation Report
+verification_status: preliminary
+framing (Electrek): Secondary reporting (Electrek summarizing The New York Times) citing current and former employees; SpaceX, Tesla, and Anthropic declined comment or did not respond.
+
+STORY: FBI Investigates Gemini 4 Breach as Dario Amodei Pushes Compute-Linked Security Rules
+verification_status: company_reported
+framing (The Verge): The Verge summarizing Google's disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.
+
+STORY: Anthropic Faces Privacy Class Action and Sift Beacon Evidence Over Claude Desktop Telemetry
+verification_status: preliminary
+framing (Hall Attorneys): Law firm docket page for a proposed class action; complaint contains allegations only with no judicial findings.
+framing (GitHub (DavidBellamy)): User-published GitHub repository of extracted macOS Chromium Simple Cache files; not independently verified.
+
+STORY: Ramp $1,000 Security Audit Finds DeepSeek Scans 3x More Flaws Than Frontier Labs
+verification_status: company_reported
+framing (Ramp Economics Lab): Company-reported internal benchmark by Ramp (CISO Eli Block and Lead Economist Ara Kharazian) on one critical infrastructure repository; not independent replication.

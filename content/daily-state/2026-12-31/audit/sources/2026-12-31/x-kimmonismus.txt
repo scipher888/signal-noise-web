@@ -1,0 +1,10 @@
+@kimmonismus: Holy sh*t Anthropic reportedly cut off SpaceX and Tesla from accessing its AI models last month.
+
+According to the NYT, SpaceX secretly used Claude to train Grok for over a year, repeatedly finding ways around Anthropic’s restrictions.
+
+So Anthropic even cut off SpaceX although Anthropic is leasing their colossus for their Claude models. What a turnaround of events.
+
+AFFILIATION NOTE (scan): Independent X commentator; unverified characterization.
+
+REPLIES:
+
