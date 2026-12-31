@@ -19,7 +19,9 @@
     "sources_sha256": "eae738a03c5a02b1b42efd6bf063cd9e130ac74678f8a4d611e5f94f4226c099",
     "neon_run_sha256": "82b51d644bb55d487820fe973fd0284ace03db1980ff59c10754b3f49723239a",
     "episode_sha256": "4c4edd9a15256ed16f6a6e9fcf047a3a2e3c97953fea7beeed15ba49ad810ad1",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "0d56f973fa29c0f7767b9c117f6e2146f2834ee88124f99dada0a692f7c821de",
+    "audit_short_sha256": "d1f200ad29c9db64f4bc54488c8b54370a67abccecf33e137aa014336500e153"
   },
   "headline": "SpaceX Claude Cutoff and Anthropic Telemetry Lawsuit Shake AI"
 }
