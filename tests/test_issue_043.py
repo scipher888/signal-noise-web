@@ -72,11 +72,33 @@ class Issue43(unittest.TestCase):
 
     def test_source_material_hash(self):
         page = SOURCE.read_text(encoding="utf-8")
-        mix = re.search(r'<div class="src-mix">(.*?)</div>', page, re.S).group(1)
-        text = html.unescape(re.sub(r"<[^>]+>", "", mix))
-        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(), SOURCE_SHA256)
+        mix = re.search(r'<div class="src-mix"[^>]*>(.*?)</div>', page, re.S).group(1)
+        tokens = re.findall(r'<(h3|h4|p)( data-gap="1")?>(.*?)</\1>|(<hr>)', mix, re.S)
+        blocks = []
+        for tag, gap, inner, hr in tokens:
+            if hr:
+                blocks.append("---")
+            else:
+                txt = re.sub(r"<br>\n?", "\n", inner)
+                txt = re.sub(r"<strong>(.*?)</strong>", r"**\1**", txt, flags=re.S)
+                txt = re.sub(r"<em>(.*?)</em>", r"*\1*", txt, flags=re.S)
+                txt = html.unescape(txt)
+                prefix = "\n" if gap else ""
+                if tag == "h3":
+                    blocks.append(f"{prefix}### {txt}")
+                elif tag == "h4":
+                    blocks.append(f"{prefix}#### {txt}")
+                else:
+                    blocks.append(f"{prefix}{txt}")
+        reconstructed = "\n\n".join(blocks) + "\n"
+        self.assertEqual(hashlib.sha256(reconstructed.encode("utf-8")).hexdigest(), SOURCE_SHA256)
         self.assertIn("Verbatim human thesis statement", page)
         self.assertIn("AI summary", page)
+        for path in (SOURCE, HUB):
+            blob = path.read_text(encoding="utf-8")
+            self.assertNotIn("### ", blob, str(path))
+            self.assertNotIn("#### ", blob, str(path))
+            self.assertNotIn("**", blob, str(path))
 
     def test_machine_question_before_body(self):
         self.assertEqual(build.MACHINE_QUESTIONS[43][0], Q)
