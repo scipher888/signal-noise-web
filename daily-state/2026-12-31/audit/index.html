@@ -1,0 +1,1306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2026-12-31 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2026-12-31. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2026-12-31/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=724fc0c7">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2026-12-31">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2026-12-31. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2026-12-31/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2026-12-31">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2026-12-31. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Playground</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2026-12-31</h1>
+<p><time datetime="2026-12-31">December 31, 2026</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 81 PASS / 10 FAIL / 53 NEEDS-HUMAN
+Takeaways 13 PASS / 3 FAIL / 4 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 1 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>9e3bfeec92b461b8e7d5e8a1df51b9ea012f039d85d1e5c94bfea3b83dff795b</code></p>
+<p>First audit: episode 89 PASS / 11 FAIL; takeaways 14 PASS / 3 FAIL<br>Refreshed audit: episode 81 PASS / 10 FAIL; takeaways 13 PASS / 3 FAIL</p>
+<details open>
+<summary>Wrong person or company · broadly backs legislation tying AI research compute to federal security standards</summary>
+<p>The briefing attributes Fateev’s interpretation about federal standards to Amodei, whose post supported tying compute to clear security milestones or standards without specifying federal standards.</p>
+<p>Source quote: Anthropic is also broadly supportive of legislation which ties the amount of available AI R&amp;D compute to clear security milestones or standards, as a way of incentivizing stronger security across the industry.</p>
+<p>Audit row: e53-compute-standards (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>broadly backs legislation tying AI research compute to federal security standards</del><br>after: <ins>broadly backs legislation tying AI research compute to clear security milestones or standards</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · Frontier labs cannot price security tooling at a steep premium when a hosted open model sweeps three times the codebase on the same budget</summary>
+<p>Claim: Frontier labs cannot price security tooling at a steep premium when a hosted open model sweeps three times the codebase on the same budget</p>
+<p>Result: FAIL</p>
+<p>Source quote: DeepSeek identified 3 times as many potential vulnerabilities.</p>
+<p>The pricing prediction is opinion, but its factual premise substitutes three times the code coverage for three times the potential findings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e123-pricing-opinion.py">checks/2026-12-31/e123-pricing-opinion.py</a></p>
+</details>
+<details open>
+<summary>FAIL · a hosted open model sweeps three times the codebase on the same budget</summary>
+<p>Claim: a hosted open model sweeps three times the codebase on the same budget</p>
+<p>Result: FAIL</p>
+<p>Source quote: DeepSeek identified 3 times as many potential vulnerabilities.</p>
+<p>The ratio is for potential vulnerabilities, not the amount of code scanned.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e124-code-coverage-ratio.py">checks/2026-12-31/e124-code-coverage-ratio.py</a></p>
+</details>
+<details open>
+<summary>FAIL · ninety-day exit windows opening early next year</summary>
+<p>Claim: ninety-day exit windows opening early next year</p>
+<p>Result: FAIL</p>
+<p>Source quote: After that, either side can cancel on 90 days&#x27; notice.</p>
+<p>Ninety days is the required notice, not the length of an exit window.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e24-exit-notice.py">checks/2026-12-31/e24-exit-notice.py</a></p>
+</details>
+<details open>
+<summary>FAIL · a two-hundred-dollar weekly cap exempting Grok</summary>
+<p>Claim: a two-hundred-dollar weekly cap exempting Grok</p>
+<p>Result: FAIL</p>
+<p>Source quote: The cap applied to models from Anthropic, OpenAI, and Google, but not to beta versions of Grok.</p>
+<p>The reported exemption is specifically for beta versions of Grok.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e28-beta-exemption.py">checks/2026-12-31/e28-beta-exemption.py</a></p>
+</details>
+<details open>
+<summary>FAIL · arguing democracies lose their lead if models can be stolen</summary>
+<p>Claim: arguing democracies lose their lead if models can be stolen</p>
+<p>Result: FAIL</p>
+<p>Source quote: I continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen.</p>
+<p>The post says a lead would be pointless, not that the lead necessarily disappears.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e49-value-of-lead.py">checks/2026-12-31/e49-value-of-lead.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify this as Ramp’s company-reported internal benchmark.</summary>
+<p>Claim: Identify this as Ramp’s company-reported internal benchmark.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Ramp Economics Lab): Company-reported internal benchmark by Ramp (CISO Eli Block and Lead Economist Ara Kharazian) on one critical infrastructure repository; not independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe12-ramp-internal-benchmark.py">checks/2026-12-31/oe12-ramp-internal-benchmark.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Do not present the internal benchmark as independently replicated.</summary>
+<p>Claim: Do not present the internal benchmark as independently replicated.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Ramp Economics Lab): Company-reported internal benchmark by Ramp (CISO Eli Block and Lead Economist Ara Kharazian) on one critical infrastructure repository; not independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe14-ramp-not-replicated.py">checks/2026-12-31/oe14-ramp-not-replicated.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Disclose the Times’ current and former employee sourcing.</summary>
+<p>Claim: Disclose the Times’ current and former employee sourcing.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Electrek): Secondary reporting (Electrek summarizing The New York Times) citing current and former employees; SpaceX, Tesla, and Anthropic declined comment or did not respond.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe2-employee-sourcing.py">checks/2026-12-31/oe2-employee-sourcing.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Carry the three companies’ comment status on the Times report.</summary>
+<p>Claim: Carry the three companies’ comment status on the Times report.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Electrek): Secondary reporting (Electrek summarizing The New York Times) citing current and former employees; SpaceX, Tesla, and Anthropic declined comment or did not respond.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe3-company-nonresponse.py">checks/2026-12-31/oe3-company-nonresponse.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify the law firm docket as the filing source.</summary>
+<p>Claim: Identify the law firm docket as the filing source.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Hall Attorneys): Law firm docket page for a proposed class action; complaint contains allegations only with no judicial findings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe7-law-firm-docket.py">checks/2026-12-31/oe7-law-firm-docket.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Thursday, December thirty-first, twenty twenty-six</summary>
+<p>Claim: Thursday, December thirty-first, twenty twenty-six</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The snapshot URL dates the scan but the source text does not establish the briefing date and weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e01-briefing-date.py">checks/2026-12-31/e01-briefing-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a New York Times report that SpaceX used Claude to train Grok</summary>
+<p>Claim: a New York Times report that SpaceX used Claude to train Grok</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /SpaceX engineers had been secretly using Anthropic’s AI models to train Grok/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e03-times-report.py">checks/2026-12-31/e03-times-report.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a Ramp security audit comparing DeepSeek against frontier labs</summary>
+<p>Claim: a Ramp security audit comparing DeepSeek against frontier labs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /We gave three models \$1,000 each to scan one of Ramp’s critical infrastructure code repositories/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e06-ramp-comparison.py">checks/2026-12-31/e06-ramp-comparison.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a New York Times investigation covered by Electrek reports SpaceX engineers spent over a year using Anthropic&#x27;s Claude to train Grok</summary>
+<p>Claim: a New York Times investigation covered by Electrek reports SpaceX engineers spent over a year using Anthropic&#x27;s Claude to train Grok</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /The Times reports, citing current and former employees, that SpaceX used Anthropic’s models to improve Grok for more than a year/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e07-electrek-nyt-duration.py">checks/2026-12-31/e07-electrek-nyt-duration.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · spent over a year using Anthropic&#x27;s Claude to train Grok</summary>
+<p>Claim: spent over a year using Anthropic&#x27;s Claude to train Grok</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /The Times reports, citing current and former employees, that SpaceX used Anthropic’s models to improve Grok for more than a year/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e08-over-a-year.py">checks/2026-12-31/e08-over-a-year.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic and Tesla shareholders have the stronger argument</summary>
+<p>Claim: Anthropic and Tesla shareholders have the stronger argument</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: He couldn&#x27;t get the merger done, but Tesla shareholders are getting the downside of it anyway.</p>
+<p>Which argument is stronger is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e100-stronger-argument.py">checks/2026-12-31/e100-stronger-argument.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Musk&#x27;s point about industry copying holds a grain of truth</summary>
+<p>Claim: Musk&#x27;s point about industry copying holds a grain of truth</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: And Elon has said under oath that this kind of copying is standard practice across the industry.</p>
+<p>The source supports the attribution, not the editorial evaluation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e101-industry-copying.py">checks/2026-12-31/e101-industry-copying.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Training a rival coding model on a supplier&#x27;s outputs through proxy workarounds crosses a clear commercial line</summary>
+<p>Claim: Training a rival coding model on a supplier&#x27;s outputs through proxy workarounds crosses a clear commercial line</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The commercial judgment is editorial; the underlying conduct is reported, not adjudicated here.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e102-commercial-line.py">checks/2026-12-31/e102-commercial-line.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · that supplier anchors your compute revenue</summary>
+<p>Claim: that supplier anchors your compute revenue</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: SpaceX&#x27;s last quarterly filing shows one unnamed client, labeled &quot;Customer B,&quot; brought in 34.5% of its revenue.</p>
+<p>Reported share is of total revenue; whether it anchors compute revenue requires judgment and segment data.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e103-revenue-anchor.py">checks/2026-12-31/e103-revenue-anchor.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Tesla engineers lose tools they rely on because a sibling company broke terms</summary>
+<p>Claim: Tesla engineers lose tools they rely on because a sibling company broke terms</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Source qualifier not found.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e104-tools-lost.py">checks/2026-12-31/e104-tools-lost.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · public-company governance breaks down</summary>
+<p>Claim: public-company governance breaks down</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Tesla is a public company with its own shareholders.</p>
+<p>Governance judgment, not a finding in the source.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e105-governance.py">checks/2026-12-31/e105-governance.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Like a manufacturer caught reverse-engineering its biggest customer&#x27;s engine while steering its own mechanics toward an unfinished prototype, that entanglement creates self-inflicted damage</summary>
+<p>Claim: Like a manufacturer caught reverse-engineering its biggest customer&#x27;s engine while steering its own mechanics toward an unfinished prototype, that entanglement creates self-inflicted damage</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Rhetorical analogy and judgment, not a literal factual comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e106-manufacturer-analogy.py">checks/2026-12-31/e106-manufacturer-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · critics like Alexey Fateev win the policy debate</summary>
+<p>Claim: critics like Alexey Fateev win the policy debate</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In effect big incumbents win by default because they control the government</p>
+<p>Who wins the debate is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e107-policy-winner.py">checks/2026-12-31/e107-policy-winner.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Amodei&#x27;s concern about model theft is real</summary>
+<p>Claim: Amodei&#x27;s concern about model theft is real</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: I continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen.</p>
+<p>The post expresses concern; sincerity or the merits of the concern require judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e108-model-theft-concern.py">checks/2026-12-31/e108-model-theft-concern.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Tying research compute to federal security standards days after a competitor&#x27;s breach</summary>
+<p>Claim: Tying research compute to federal security standards days after a competitor&#x27;s breach</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: First: he could not even wait 48 hours after this week&#x27;s hacks to beg Washington for government COMPUTE CAPS and more power!</p>
+<p>Fateev asserts this timing and interprets the proposal as federal standards; the supplied Amodei post does not establish both details directly.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e109-policy-timing.py">checks/2026-12-31/e109-policy-timing.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic cut off xAI in January</summary>
+<p>Claim: Anthropic cut off xAI in January</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Anthropic revokes xAI’s access in January 2026/. X summary of NYT reporting.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e11-january-revocation.py">checks/2026-12-31/e11-january-revocation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · looks far more like regulatory moat-building than neutral defense</summary>
+<p>Claim: looks far more like regulatory moat-building than neutral defense</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In practice: only labs which can comply with federal security standards will be able to raise money.</p>
+<p>Interpretation of policy motives and effects.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e110-regulatory-moat.py">checks/2026-12-31/e110-regulatory-moat.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Across banking and telecom history, compliance hurdles built around incumbent scale routinely freeze out smaller challengers</summary>
+<p>Claim: Across banking and telecom history, compliance hurdles built around incumbent scale routinely freeze out smaller challengers</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No supplied banking or telecom evidence establishes this historical generalization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e111-banking-telecom-history.py">checks/2026-12-31/e111-banking-telecom-history.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Nathan Lambert&#x27;s intuition points to a sturdier defense: protect operational recipes and tacit know-how rather than turning security into a licensing gate that locks out open research</summary>
+<p>Claim: Nathan Lambert&#x27;s intuition points to a sturdier defense: protect operational recipes and tacit know-how rather than turning security into a licensing gate that locks out open research</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @natolambert: The advantage: building the supply chain, recipe, and tacit knowledge that is hard to steal in it&#x27;s entirety.</p>
+<p>Comparative policy judgment; the licensing-gate implication is not Lambert’s stated conclusion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e112-lambert-defense-opinion.py">checks/2026-12-31/e112-lambert-defense-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · users hold the moral high ground regardless of how the court rules</summary>
+<p>Claim: users hold the moral high ground regardless of how the court rules</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Moral judgment independent of legal findings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e113-moral-high-ground.py">checks/2026-12-31/e113-moral-high-ground.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · regardless of how the court rules</summary>
+<p>Claim: regardless of how the court rules</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: The complaint contains allegations only; no findings have been made and no class has been certified.</p>
+<p>This qualifies a moral opinion; it does not assert a court outcome.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e114-court-outcome-qualifier.py">checks/2026-12-31/e114-court-outcome-qualifier.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Even when a subprocessor sits in legal fine print</summary>
+<p>Claim: Even when a subprocessor sits in legal fine print</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift&#x27;s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.</p>
+<p>The listing is reported; whether it constitutes legal fine print is editorial.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e115-legal-fine-print.py">checks/2026-12-31/e115-legal-fine-print.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · loading tracking beacons through first-party subdomains that carry private conversation titles breaks the promise of a confidential workspace</summary>
+<p>Claim: loading tracking beacons through first-party subdomains that carry private conversation titles breaks the promise of a confidential workspace</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift&#x27;s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.</p>
+<p>The interpretation of a confidentiality promise is editorial; the sample is user-published evidence.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e116-confidentiality-promise.py">checks/2026-12-31/e116-confidentiality-promise.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Developers rarely abandon a favorite coding tool over one misstep</summary>
+<p>Claim: Developers rarely abandon a favorite coding tool over one misstep</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @Layton_Gott: i&#x27;m very excited to announce i&#x27;ve finally left Anthropic for good...</p>
+<p>One departure does not establish frequency across developers.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e117-developer-churn-frequency.py">checks/2026-12-31/e117-developer-churn-frequency.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · they defect when silent client telemetry collides with rigid usage rules and opaque bans</summary>
+<p>Claim: they defect when silent client telemetry collides with rigid usage rules and opaque bans</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: between the whole spyware situation, intentionally weakening responses without telling users and everything they&#x27;ve done recently to restrict AI research, i genuinely cannot stand this company anymore.</p>
+<p>A personal explanation does not establish generalized churn causation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e118-churn-causation.py">checks/2026-12-31/e118-churn-causation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Software trust takes years to earn and one leaked beacon to fracture</summary>
+<p>Claim: Software trust takes years to earn and one leaked beacon to fracture</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Rhetorical comparison, not a measured timeframe.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e119-trust-aphorism.py">checks/2026-12-31/e119-trust-aphorism.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · I lean strongly toward Ramp&#x27;s economic takeaway, with one operational caveat</summary>
+<p>Claim: I lean strongly toward Ramp&#x27;s economic takeaway, with one operational caveat</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Most firms will continue to use frontier models, but open-source models will function as an effective cap on what frontier model companies can charge.</p>
+<p>Editorial endorsement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e120-economic-takeaway-opinion.py">checks/2026-12-31/e120-economic-takeaway-opinion.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Once open-weight models clear a baseline competence threshold</summary>
+<p>Claim: Once open-weight models clear a baseline competence threshold</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: But for companies operating on a fixed budget, open-source models work better.</p>
+<p>No baseline or threshold is defined or measured in the source.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e121-competence-threshold.py">checks/2026-12-31/e121-competence-threshold.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · token economics beats marginal frontier quality in high-volume work like repository scanning</summary>
+<p>Claim: token economics beats marginal frontier quality in high-volume work like repository scanning</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>One fixed-budget benchmark does not decide the broader per-token and high-volume claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e122-token-economics.py">checks/2026-12-31/e122-token-economics.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · running open weights safely on isolated servers demands engineering discipline that smaller organizations often lack</summary>
+<p>Claim: running open weights safely on isolated servers demands engineering discipline that smaller organizations often lack</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This setup comes with additional costs and technical overhead and may not work for everyone.</p>
+<p>The engineering judgment and the claim about smaller organizations are not measured.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e125-isolation-discipline.py">checks/2026-12-31/e125-isolation-discipline.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · smaller organizations often lack</summary>
+<p>Claim: smaller organizations often lack</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This setup comes with additional costs and technical overhead and may not work for everyone.</p>
+<p>The source does not identify organization size or quantify how often capability is lacking.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e126-small-org-capacity.py">checks/2026-12-31/e126-small-org-capacity.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · frontier AI shedding its mystique and settling into hard-nosed industrial plumbing</summary>
+<p>Claim: frontier AI shedding its mystique and settling into hard-nosed industrial plumbing</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial metaphor.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e127-industrial-plumbing.py">checks/2026-12-31/e127-industrial-plumbing.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · commercial boundaries, client privacy, and unit economics decide who keeps customers</summary>
+<p>Claim: commercial boundaries, client privacy, and unit economics decide who keeps customers</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial synthesis and causal generalization, not a measured retention result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e128-customer-retention.py">checks/2026-12-31/e128-customer-retention.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Thursday, December thirty-first</summary>
+<p>Claim: Thursday, December thirty-first</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The supplied source text does not state the briefing date and weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e129-closing-date.py">checks/2026-12-31/e129-closing-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Sign-off and future publication promise; no schedule is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e130-tomorrow-signoff.py">checks/2026-12-31/e130-tomorrow-signoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic&#x27;s November complaint</summary>
+<p>Claim: Anthropic&#x27;s November complaint</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Last month, Anthropic’s leaders complained to SpaceX/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e14-november-complaint.py">checks/2026-12-31/e14-november-complaint.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · SpaceX disabled Claude for SpaceX and Tesla</summary>
+<p>Claim: SpaceX disabled Claude for SpaceX and Tesla</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /SpaceX then shut off access for its own employees, and Tesla’s employees lost it too/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e15-spacex-disabled-access.py">checks/2026-12-31/e15-spacex-disabled-access.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · is shifting top researchers to security in January</summary>
+<p>Claim: is shifting top researchers to security in January</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /we’ve been reallocating some of our best capabilities staff to security over the last few months/. January is a planned acceleration of an existing shift.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e46-security-in-january.py">checks/2026-12-31/e46-security-in-january.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Critics pushed back immediately on Amodei&#x27;s policy pitch</summary>
+<p>Claim: Critics pushed back immediately on Amodei&#x27;s policy pitch</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Second, read the very last sentence of his post.</p>
+<p>The snapshot establishes a response by one critic, not multiple critics or the delay after Amodei’s post.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e52-immediate-pushback.py">checks/2026-12-31/e52-immediate-pushback.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Unverified X posts also speculated about timing overlap with Anthropic&#x27;s telemetry test without direct evidence</summary>
+<p>Claim: Unverified X posts also speculated about timing overlap with Anthropic&#x27;s telemetry test without direct evidence</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: AFFILIATION NOTE (scan): Unverified rumor/speculation on X; presented strictly as discourse context, not fact.</p>
+<p>One supplied post juxtaposes the dates and asks a question; multiple posts making this link are not established.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e56-timing-speculation.py">checks/2026-12-31/e56-timing-speculation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic&#x27;s desktop telemetry backlash escalated legally and technically over the last twenty-four hours</summary>
+<p>Claim: Anthropic&#x27;s desktop telemetry backlash escalated legally and technically over the last twenty-four hours</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: 1 · Filed December 30, 2026</p>
+<p>Filing date is known; the publication time of the cache evidence and a common 24-hour window are not established.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e59-legal-technical-escalation.py">checks/2026-12-31/e59-legal-technical-escalation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · over the last twenty-four hours</summary>
+<p>Claim: over the last twenty-four hours</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: 1 · Filed December 30, 2026</p>
+<p>A calendar date does not establish a rolling 24-hour window.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e60-twenty-four-hours.py">checks/2026-12-31/e60-twenty-four-hours.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Critics argue covert tracking and uneven rules break trust</summary>
+<p>Claim: Critics argue covert tracking and uneven rules break trust</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: between the whole spyware situation, intentionally weakening responses without telling users and everything they&#x27;ve done recently to restrict AI research, i genuinely cannot stand this company anymore.</p>
+<p>The sources give individual criticisms; whether this is a fair synthesis of critics’ trust argument requires judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e76-trust-critique.py">checks/2026-12-31/e76-trust-critique.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the company says its patched Umber Finch test never read chats and deleted collected records</summary>
+<p>Claim: the company says its patched Umber Finch test never read chats and deleted collected records</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: • Anthropic says it was a fraud prevention test affecting fewer than 10% of personal desktop accounts.</p>
+<p>The supplied summary does not establish the patch, no-chat-read statement, or deletion of records.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e78-umber-finch-response.py">checks/2026-12-31/e78-umber-finch-response.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · never read chats</summary>
+<p>Claim: never read chats</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: • Anthropic says it was a fraud prevention test affecting fewer than 10% of personal desktop accounts.</p>
+<p>No supplied company statement confirms this about Umber Finch. The separate Sift sample cannot answer it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e79-never-read-chats.py">checks/2026-12-31/e79-never-read-chats.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a viral Polymarket Money X post revived a December twenty-first Ramp Economics Lab audit comparing DeepSeek against OpenAI and Anthropic</summary>
+<p>Claim: a viral Polymarket Money X post revived a December twenty-first Ramp Economics Lab audit comparing DeepSeek against OpenAI and Anthropic</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @PolymarketMoney: BREAKING: DeepSeek finds 34 security flaws in a $1,000 test, compared with 10 for OpenAI and 8 for Anthropic.</p>
+<p>The post repeats the comparison; the snapshots do not establish virality or renewed attention caused by the post.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e80-audit-revival.py">checks/2026-12-31/e80-audit-revival.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · viral Polymarket Money X post</summary>
+<p>Claim: viral Polymarket Money X post</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @PolymarketMoney: BREAKING: DeepSeek finds 34 security flaws in a $1,000 test, compared with 10 for OpenAI and 8 for Anthropic.</p>
+<p>No impression, sharing, or other reach data establish virality.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e81-viral-post.py">checks/2026-12-31/e81-viral-post.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · comparing DeepSeek against OpenAI and Anthropic</summary>
+<p>Claim: comparing DeepSeek against OpenAI and Anthropic</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /OpenAI and Anthropic’s models ran out of budget/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e83-three-model-vendors.py">checks/2026-12-31/e83-three-model-vendors.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Ramp gave each model one thousand dollars to scan a critical code repository</summary>
+<p>Claim: Ramp gave each model one thousand dollars to scan a critical code repository</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /We gave three models \$1,000 each to scan one of Ramp’s critical infrastructure code repositories/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e84-ramp-budget-and-repo.py">checks/2026-12-31/e84-ramp-budget-and-repo.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Ramp&#x27;s article reports DeepSeek found three times as many potential flaws plus more high-severity issues before OpenAI and Anthropic exhausted their budgets</summary>
+<p>Claim: Ramp&#x27;s article reports DeepSeek found three times as many potential flaws plus more high-severity issues before OpenAI and Anthropic exhausted their budgets</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Budget timing not found.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e86-findings-and-budget.py">checks/2026-12-31/e86-findings-and-budget.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · before OpenAI and Anthropic exhausted their budgets</summary>
+<p>Claim: before OpenAI and Anthropic exhausted their budgets</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Budget cutoff statement not found.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e89-order-of-findings.py">checks/2026-12-31/e89-order-of-findings.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · OpenAI and Anthropic models remain stronger per token for security work</summary>
+<p>Claim: OpenAI and Anthropic models remain stronger per token for security work</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Underlying comparison not found.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e94-per-token-quality.py">checks/2026-12-31/e94-per-token-quality.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No source documents the commentary model’s inputs, research process, or configuration.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e99-gemini-commentary-method.py">checks/2026-12-31/e99-gemini-commentary-method.py</a></p>
+</details>
+<details>
+<summary>PASS · Today&#x27;s feeds center on four debates</summary>
+<p>Claim: Today&#x27;s feeds center on four debates</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: SpaceX and Tesla Cut Off From Claude Over Grok Distillation Report … STORY: FBI Investigates Gemini 4 Breach as Dario Amodei Pushes Compute-Linked Security Rules … STORY: Anthropic Faces Privacy Class Action and Sift Beacon Evidence Over Claude Desktop Telemetry … STORY: Ramp $1,000 Security Audit Finds DeepSeek Scans 3x More Flaws Than Frontier Labs</p>
+<p>Four topics in this scan, not a count of all topics across the feeds.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e02-four-debates.py">checks/2026-12-31/e02-four-debates.py</a></p>
+</details>
+<details>
+<summary>PASS · FBI involvement in the Gemini four breach alongside Dario Amodei&#x27;s security policy pitch</summary>
+<p>Claim: FBI involvement in the Gemini four breach alongside Dario Amodei&#x27;s security policy pitch</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: FBI Investigates Gemini 4 Breach as Dario Amodei Pushes Compute-Linked Security Rules … framing (The Verge): The Verge summarizing Google&#x27;s disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e04-fbi-policy.py">checks/2026-12-31/e04-fbi-policy.py</a></p>
+</details>
+<details>
+<summary>PASS · a class action lawsuit and cache evidence over Claude Desktop telemetry</summary>
+<p>Claim: a class action lawsuit and cache evidence over Claude Desktop telemetry</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hall Attorneys): Law firm docket page for a proposed class action; complaint contains allegations only with no judicial findings. … framing (GitHub (DavidBellamy)): User-published GitHub repository of extracted macOS Chromium Simple Cache files; not independently verified. … STORY: Anthropic Faces Privacy Class Action and Sift Beacon Evidence Over Claude Desktop Telemetry</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e05-lawsuit-cache.py">checks/2026-12-31/e05-lawsuit-cache.py</a></p>
+</details>
+<details>
+<summary>PASS · targeting one million coding examples</summary>
+<p>Claim: targeting one million coding examples</p>
+<p>Result: PASS</p>
+<p>Source quote: One project aimed to pull 1 million step-by-step coding examples out of Claude.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e09-million-target.py">checks/2026-12-31/e09-million-target.py</a></p>
+</details>
+<details>
+<summary>PASS · gathering roughly one hundred thousand before stopping</summary>
+<p>Claim: gathering roughly one hundred thousand before stopping</p>
+<p>Result: PASS</p>
+<p>Source quote: One project aimed to pull 1 million step-by-step coding examples out of Claude. … It got to roughly 100,000 before it stopped.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e10-hundred-thousand.py">checks/2026-12-31/e10-hundred-thousand.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX bought xAI in February</summary>
+<p>Claim: SpaceX bought xAI in February</p>
+<p>Result: PASS</p>
+<p>Source quote: - SpaceX acquires xAI in February</p>
+<p>Electrek gives a relative date; the explicit month is from the X summary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e12-february-acquisition.py">checks/2026-12-31/e12-february-acquisition.py</a></p>
+</details>
+<details>
+<summary>PASS · engineers allegedly used personal accounts and proxies like Blackbox AI</summary>
+<p>Claim: engineers allegedly used personal accounts and proxies like Blackbox AI</p>
+<p>Result: PASS</p>
+<p>Source quote: According to a new NYT report released today: … - xAI repeatedly found new ways to circumvent Anthropic&#x27;s anti-distillation measures, like using personal accounts and API proxies like Blackbox AI</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e13-alleged-proxies.py">checks/2026-12-31/e13-alleged-proxies.py</a></p>
+</details>
+<details>
+<summary>PASS · Tesla regained access within days</summary>
+<p>Claim: Tesla regained access within days</p>
+<p>Result: PASS</p>
+<p>Source quote: Tesla got its access back a few days later.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e16-tesla-restored.py">checks/2026-12-31/e16-tesla-restored.py</a></p>
+</details>
+<details>
+<summary>PASS · Grok trainers stay permanently cut off</summary>
+<p>Claim: Grok trainers stay permanently cut off</p>
+<p>Result: PASS</p>
+<p>Source quote: The SpaceX engineers who worked on training Grok are permanently cut off, and Anthropic now has the right to audit how SpaceX uses its models, according to the report.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e17-permanent-cutoff.py">checks/2026-12-31/e17-permanent-cutoff.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic gained audit rights</summary>
+<p>Claim: Anthropic gained audit rights</p>
+<p>Result: PASS</p>
+<p>Source quote: The SpaceX engineers who worked on training Grok are permanently cut off, and Anthropic now has the right to audit how SpaceX uses its models, according to the report.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e18-audit-rights.py">checks/2026-12-31/e18-audit-rights.py</a></p>
+</details>
+<details>
+<summary>PASS · Electrek notes Anthropic expects to pay SpaceX three billion dollars monthly for compute</summary>
+<p>Claim: Electrek notes Anthropic expects to pay SpaceX three billion dollars monthly for compute</p>
+<p>Result: PASS</p>
+<p>Source quote: SpaceX has its own reasons to stay on good terms with Anthropic. … The AI company expects to pay it $3 billion a month to rent computing power, according to the Times.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e19-electrek-compute-payment.py">checks/2026-12-31/e19-electrek-compute-payment.py</a></p>
+</details>
+<details>
+<summary>PASS · three billion dollars monthly for compute</summary>
+<p>Claim: three billion dollars monthly for compute</p>
+<p>Result: PASS</p>
+<p>Source quote: The AI company expects to pay it $3 billion a month to rent computing power, according to the Times.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e20-three-billion-monthly.py">checks/2026-12-31/e20-three-billion-monthly.py</a></p>
+</details>
+<details>
+<summary>PASS · X commentators citing Bloomberg and filings cite roughly five billion dollars last quarter and up to one hundred twenty point five billion dollars through twenty twenty-nine</summary>
+<p>Claim: X commentators citing Bloomberg and filings cite roughly five billion dollars last quarter and up to one hundred twenty point five billion dollars through twenty twenty-nine</p>
+<p>Result: PASS</p>
+<p>Source quote: @Ric_RTP: Elon Musk got caught secretly copying Claude to build Grok, and it could cost him serious business. … SpaceX&#x27;s last quarterly filing shows one unnamed client, labeled &quot;Customer B,&quot; brought in 34.5% of its revenue. … Bloomberg reported that Customer B is Anthropic. … So Anthropic&#x27;s share works out to roughly $5 billion. … Anthropic&#x27;s IPO filing says it could pay SpaceX up to $120.5 billion through 2029, or about $3.1 billion a month once all the capacity is delivered.</p>
+<p>The quarterly amount is an estimate derived by this commentator.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e21-bloomberg-filings.py">checks/2026-12-31/e21-bloomberg-filings.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly five billion dollars last quarter</summary>
+<p>Claim: roughly five billion dollars last quarter</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic paid SpaceX about $5 billion last quarter, more than SpaceX&#x27;s entire profit, and in January it can walk away on 90 days&#x27; notice. … So Anthropic&#x27;s share works out to roughly $5 billion.</p>
+<p>Commentator estimate, not a separately disclosed payment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e22-five-billion-quarter.py">checks/2026-12-31/e22-five-billion-quarter.py</a></p>
+</details>
+<details>
+<summary>PASS · up to one hundred twenty point five billion dollars through twenty twenty-nine</summary>
+<p>Claim: up to one hundred twenty point five billion dollars through twenty twenty-nine</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic&#x27;s IPO filing says it could pay SpaceX up to $120.5 billion through 2029, or about $3.1 billion a month once all the capacity is delivered.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e23-maximum-through-2029.py">checks/2026-12-31/e23-maximum-through-2029.py</a></p>
+</details>
+<details>
+<summary>PASS · Electrek&#x27;s Fred Lambert argues Tesla shareholders took the hit</summary>
+<p>Claim: Electrek&#x27;s Fred Lambert argues Tesla shareholders took the hit</p>
+<p>Result: PASS</p>
+<p>Source quote: Fred Lambert | Dec 30 2026 - 8:08 am PT … He couldn&#x27;t get the merger done, but Tesla shareholders are getting the downside of it anyway.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e25-lambert-shareholders.py">checks/2026-12-31/e25-lambert-shareholders.py</a></p>
+</details>
+<details>
+<summary>PASS · putting two billion dollars into xAI</summary>
+<p>Claim: putting two billion dollars into xAI</p>
+<p>Result: PASS</p>
+<p>Source quote: It invested $2 billion in xAI, the company behind Grok, in January.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e26-xai-investment.py">checks/2026-12-31/e26-xai-investment.py</a></p>
+</details>
+<details>
+<summary>PASS · a two-hundred-dollar weekly cap</summary>
+<p>Claim: a two-hundred-dollar weekly cap</p>
+<p>Result: PASS</p>
+<p>Source quote: In July, Tesla capped employee AI spending at $200 a week unless they get approval to go over.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e27-weekly-cap.py">checks/2026-12-31/e27-weekly-cap.py</a></p>
+</details>
+<details>
+<summary>PASS · engineers prefer Claude</summary>
+<p>Claim: engineers prefer Claude</p>
+<p>Result: PASS</p>
+<p>Source quote: Four people familiar with the matter said Tesla engineers mostly preferred Claude.</p>
+<p>Reported preference among Tesla engineers, not unanimity or a claim about engineers generally.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e29-engineer-preference.py">checks/2026-12-31/e29-engineer-preference.py</a></p>
+</details>
+<details>
+<summary>PASS · Neelesh&#x27;s X summary reports Musk said he cut Anthropic off over data ownership and Tesla signed a long-term deal</summary>
+<p>Claim: Neelesh&#x27;s X summary reports Musk said he cut Anthropic off over data ownership and Tesla signed a long-term deal</p>
+<p>Result: PASS</p>
+<p>Source quote: @gadi_neelesh: 🚨 Anthropic is ending 2026 with arguably the messiest PR crisis in AI. … • Elon Musk disputed the account, saying: &quot;They did not cut us off, I cut them off.&quot; … • He attributed the disagreement to data ownership and said Tesla subsequently signed a long-term agreement with Anthropic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e30-neelesh-musk.py">checks/2026-12-31/e30-neelesh-musk.py</a></p>
+</details>
+<details>
+<summary>PASS · Tesla signed a long-term deal</summary>
+<p>Claim: Tesla signed a long-term deal</p>
+<p>Result: PASS</p>
+<p>Source quote: • He attributed the disagreement to data ownership and said Tesla subsequently signed a long-term agreement with Anthropic.</p>
+<p>Supports the statement as attributed to Musk in the preceding clause, not independent confirmation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e31-tesla-long-term-deal.py">checks/2026-12-31/e31-tesla-long-term-deal.py</a></p>
+</details>
+<details>
+<summary>PASS · commentators note The Information broke distillation months ago</summary>
+<p>Claim: commentators note The Information broke distillation months ago</p>
+<p>Result: PASS</p>
+<p>Source quote: The Information broke the Claude distillation story nearly seven fucking months ago.</p>
+<p>One supplied commentator makes this claim; the original report is not supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e32-information-scoop.py">checks/2026-12-31/e32-information-scoop.py</a></p>
+</details>
+<details>
+<summary>PASS · no compute cuts are announced</summary>
+<p>Claim: no compute cuts are announced</p>
+<p>Result: PASS</p>
+<p>Source quote: Neither company has announced any changes to their $120 billion compute agreements.</p>
+<p>Supports this as the commentator’s account, not a comprehensive search of announcements.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e33-compute-announcements.py">checks/2026-12-31/e33-compute-announcements.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic paid one point five billion dollars to settle pirated-book claims</summary>
+<p>Claim: Anthropic paid one point five billion dollars to settle pirated-book claims</p>
+<p>Result: PASS</p>
+<p>Source quote: But Anthropic isn&#x27;t walking in with clean hands either: … It paid $1.5 billion to settle claims that it trained Claude on pirated books, after a federal judge found it had downloaded more than 7 million books it &quot;knew had been pirated.&quot;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e34-pirated-book-settlement.py">checks/2026-12-31/e34-pirated-book-settlement.py</a></p>
+</details>
+<details>
+<summary>PASS · one point five billion dollars to settle pirated-book claims</summary>
+<p>Claim: one point five billion dollars to settle pirated-book claims</p>
+<p>Result: PASS</p>
+<p>Source quote: It paid $1.5 billion to settle claims that it trained Claude on pirated books, after a federal judge found it had downloaded more than 7 million books it &quot;knew had been pirated.&quot;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e35-settlement-amount.py">checks/2026-12-31/e35-settlement-amount.py</a></p>
+</details>
+<details>
+<summary>PASS · Google&#x27;s disclosure of the December twenty-fourth and twenty-fifth intrusion</summary>
+<p>Claim: Google&#x27;s disclosure of the December twenty-fourth and twenty-fifth intrusion</p>
+<p>Result: PASS</p>
+<p>Source quote: The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting &quot;a cyber intrusion into a standalone cloud testing environment hosting Gemini models.&quot; Google said that &quot;copies of code&quot; from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e36-google-disclosure.py">checks/2026-12-31/e36-google-disclosure.py</a></p>
+</details>
+<details>
+<summary>PASS · December twenty-fourth and twenty-fifth intrusion</summary>
+<p>Claim: December twenty-fourth and twenty-fifth intrusion</p>
+<p>Result: PASS</p>
+<p>Source quote: The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting &quot;a cyber intrusion into a standalone cloud testing environment hosting Gemini models.&quot; Google said that &quot;copies of code&quot; from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e37-intrusion-dates.py">checks/2026-12-31/e37-intrusion-dates.py</a></p>
+</details>
+<details>
+<summary>PASS · The Verge reports via the Financial Times that the FBI is investigating hackers</summary>
+<p>Claim: The Verge reports via the Financial Times that the FBI is investigating hackers</p>
+<p>Result: PASS</p>
+<p>Source quote: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. … Citing &quot;a person familiar with the matter,&quot; the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e38-fbi-report-chain.py">checks/2026-12-31/e38-fbi-report-chain.py</a></p>
+</details>
+<details>
+<summary>PASS · hackers who used employee credentials to copy code from Gemini four Hydrogen and Gemini four Carbon</summary>
+<p>Claim: hackers who used employee credentials to copy code from Gemini four Hydrogen and Gemini four Carbon</p>
+<p>Result: PASS</p>
+<p>Source quote: The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting &quot;a cyber intrusion into a standalone cloud testing environment hosting Gemini models.&quot; Google said that &quot;copies of code&quot; from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e39-code-and-credentials.py">checks/2026-12-31/e39-code-and-credentials.py</a></p>
+</details>
+<details>
+<summary>PASS · in a standalone testing environment</summary>
+<p>Claim: in a standalone testing environment</p>
+<p>Result: PASS</p>
+<p>Source quote: The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting &quot;a cyber intrusion into a standalone cloud testing environment hosting Gemini models.&quot; Google said that &quot;copies of code&quot; from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e40-standalone-testing.py">checks/2026-12-31/e40-standalone-testing.py</a></p>
+</details>
+<details>
+<summary>PASS · Google called the breach material in an SEC filing</summary>
+<p>Claim: Google called the breach material in an SEC filing</p>
+<p>Result: PASS</p>
+<p>Source quote: The company described the attack as &quot;material cybersecurity incidents&quot; in its SEC filing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e41-material-sec-filing.py">checks/2026-12-31/e41-material-sec-filing.py</a></p>
+</details>
+<details>
+<summary>PASS · without confirming whether weights were taken</summary>
+<p>Claim: without confirming whether weights were taken</p>
+<p>Result: PASS</p>
+<p>Source quote: Citing &quot;a person familiar with the matter,&quot; the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. … In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e42-weights-unconfirmed.py">checks/2026-12-31/e42-weights-unconfirmed.py</a></p>
+</details>
+<details>
+<summary>PASS · prompting online speculation</summary>
+<p>Claim: prompting online speculation</p>
+<p>Result: PASS</p>
+<p>Source quote: In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e43-online-speculation.py">checks/2026-12-31/e43-online-speculation.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic chief executive Dario Amodei</summary>
+<p>Claim: Anthropic chief executive Dario Amodei</p>
+<p>Result: PASS</p>
+<p>Source quote: @DarioAmodei: Anthropic is making security its top priority in the new year-we&#x27;ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already. … AFFILIATION NOTE (scan): CEO of Anthropic; direct corporate policy statement, not independent analysis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e44-amodei-role.py">checks/2026-12-31/e44-amodei-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Dario Amodei posted on X that Anthropic avoided compromise</summary>
+<p>Claim: Dario Amodei posted on X that Anthropic avoided compromise</p>
+<p>Result: PASS</p>
+<p>Source quote: @DarioAmodei: Anthropic is making security its top priority in the new year-we&#x27;ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already. … We have avoided being compromised by this week&#x27;s attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e45-amodei-no-compromise.py">checks/2026-12-31/e45-amodei-no-compromise.py</a></p>
+</details>
+<details>
+<summary>PASS · even if it slows models</summary>
+<p>Claim: even if it slows models</p>
+<p>Result: PASS</p>
+<p>Source quote: I believe the right response is to greatly ramp up our investment in security, even if it slows down model development.</p>
+<p>Refers to development pace, not inference speed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e47-development-slowdown.py">checks/2026-12-31/e47-development-slowdown.py</a></p>
+</details>
+<details>
+<summary>PASS · broadly backs legislation tying AI research compute to clear security milestones or standards</summary>
+<p>Claim: broadly backs legislation tying AI research compute to clear security milestones or standards</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic is also broadly supportive of legislation which ties the amount of available AI R&amp;D compute to clear security milestones or standards, as a way of incentivizing stronger security across the industry.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e48-compute-legislation.py">checks/2026-12-31/e48-compute-legislation.py</a></p>
+</details>
+<details>
+<summary>PASS · researcher Nathan Lambert noted that supply chains, recipes, and tacit knowledge remain harder to steal than weights</summary>
+<p>Claim: researcher Nathan Lambert noted that supply chains, recipes, and tacit knowledge remain harder to steal than weights</p>
+<p>Result: PASS</p>
+<p>Source quote: @natolambert: The advantage: building the supply chain, recipe, and tacit knowledge that is hard to steal in it&#x27;s entirety. … AFFILIATION NOTE (scan): AI researcher (Allen Institute for AI); independent technical perspective. … Yes, model weights can be stolen today, but many of the details needed to build the next LLM well are hard to steal and incredibly valuable. https://t.co/yzfje9aeMl</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e50-lambert-attribution.py">checks/2026-12-31/e50-lambert-attribution.py</a></p>
+</details>
+<details>
+<summary>PASS · supply chains, recipes, and tacit knowledge remain harder to steal than weights</summary>
+<p>Claim: supply chains, recipes, and tacit knowledge remain harder to steal than weights</p>
+<p>Result: PASS</p>
+<p>Source quote: @natolambert: The advantage: building the supply chain, recipe, and tacit knowledge that is hard to steal in it&#x27;s entirety. … Yes, model weights can be stolen today, but many of the details needed to build the next LLM well are hard to steal and incredibly valuable. https://t.co/yzfje9aeMl</p>
+<p>Lambert’s qualitative contrast, not a measured finding.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e51-operational-knowledge.py">checks/2026-12-31/e51-operational-knowledge.py</a></p>
+</details>
+<details>
+<summary>PASS · Commentator Alexey Fateev accused him of reversing his recent opposition to compute caps right after a rival&#x27;s hack to lock out startups and open-weight labs</summary>
+<p>Claim: Commentator Alexey Fateev accused him of reversing his recent opposition to compute caps right after a rival&#x27;s hack to lock out startups and open-weight labs</p>
+<p>Result: PASS</p>
+<p>Source quote: @superalesha: This is disgusting … Third, this is an about face from just 30 days ago where in Part 2 of his essay he argued AGAINST hard compute caps. … But now that Google DeepMind gets hacked, he is suddenly willing to weaponize Congress against everyone … And therefore small labs, startups, and open weights models will be doomed … You just want the government to ban everyone else from competing with Anthropic</p>
+<p>Accusation, not verified intent or policy effect.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e53-fateev-critique.py">checks/2026-12-31/e53-fateev-critique.py</a></p>
+</details>
+<details>
+<summary>PASS · right after a rival&#x27;s hack</summary>
+<p>Claim: right after a rival&#x27;s hack</p>
+<p>Result: PASS</p>
+<p>Source quote: First: he could not even wait 48 hours after this week&#x27;s hacks to beg Washington for government COMPUTE CAPS and more power! … But now that Google DeepMind gets hacked, he is suddenly willing to weaponize Congress against everyone</p>
+<p>Supports the timing as alleged by Fateev.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e54-after-rival-hack.py">checks/2026-12-31/e54-after-rival-hack.py</a></p>
+</details>
+<details>
+<summary>PASS · citing Anthropic&#x27;s April Claude Code npm leak and desktop fingerprinting</summary>
+<p>Claim: citing Anthropic&#x27;s April Claude Code npm leak and desktop fingerprinting</p>
+<p>Result: PASS</p>
+<p>Source quote: I am just going to leave this here: Anthropic was caught shipping hidden user fingerprinters in Claude Desktop and iOS apps this week. … And before that they leaked 512,000 lines of Claude Code on npm in April and had a $1.5 billion settlement with authors over the 482,460 pirated books they used to train their models (the largest copyright settlement in history)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e55-fateev-examples.py">checks/2026-12-31/e55-fateev-examples.py</a></p>
+</details>
+<details>
+<summary>PASS · Unverified X posts</summary>
+<p>Claim: Unverified X posts</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Unverified rumor/speculation on X; presented strictly as discourse context, not fact.</p>
+<p>Supports the qualifier for this post; does not establish multiple posts.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e57-unverified-x.py">checks/2026-12-31/e57-unverified-x.py</a></p>
+</details>
+<details>
+<summary>PASS · without direct evidence</summary>
+<p>Claim: without direct evidence</p>
+<p>Result: PASS</p>
+<p>Source quote: @liolio67671: I have a theory nobody wants to say out loud: Anthropic stole Gemini 4. … But just one question: did that unlucky Google employee have Claude Desktop on their computer or not? … AFFILIATION NOTE (scan): Unverified rumor/speculation on X; presented strictly as discourse context, not fact.</p>
+<p>The supplied post asserts a theory and asks a question rather than documenting a connection.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e58-no-direct-evidence.py">checks/2026-12-31/e58-no-direct-evidence.py</a></p>
+</details>
+<details>
+<summary>PASS · A proposed fifty-six-page federal class action lawsuit, Boswell versus Anthropic, was filed in Northern California on December thirtieth over Claude Desktop tracking</summary>
+<p>Claim: A proposed fifty-six-page federal class action lawsuit, Boswell versus Anthropic, was filed in Northern California on December thirtieth over Claude Desktop tracking</p>
+<p>Result: PASS</p>
+<p>Source quote: Anthropic Claude Desktop Privacy Class Action Complaint (N.D. … N.D. Cal. · No. 3:26-cv-17205 · ECF No. 1 · Filed December 30, 2026 … Boswell v. Anthropic, PBC · 56 pages … The complaint contains allegations only; no findings have been made and no class has been certified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e61-boswell-filing.py">checks/2026-12-31/e61-boswell-filing.py</a></p>
+</details>
+<details>
+<summary>PASS · fifty-six-page federal class action lawsuit</summary>
+<p>Claim: fifty-six-page federal class action lawsuit</p>
+<p>Result: PASS</p>
+<p>Source quote: Boswell v. Anthropic, PBC · 56 pages … Anthropic Claude Desktop Privacy Class Action Complaint (N.D. … 3:26-cv-17205) | Hall Attorneys</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e62-complaint-pages.py">checks/2026-12-31/e62-complaint-pages.py</a></p>
+</details>
+<details>
+<summary>PASS · on December thirtieth</summary>
+<p>Claim: on December thirtieth</p>
+<p>Result: PASS</p>
+<p>Source quote: 1 · Filed December 30, 2026</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e63-filing-date.py">checks/2026-12-31/e63-filing-date.py</a></p>
+</details>
+<details>
+<summary>PASS · its claims remain unproven allegations</summary>
+<p>Claim: its claims remain unproven allegations</p>
+<p>Result: PASS</p>
+<p>Source quote: The complaint contains allegations only; no findings have been made and no class has been certified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e64-allegations-only.py">checks/2026-12-31/e64-allegations-only.py</a></p>
+</details>
+<details>
+<summary>PASS · no class certified</summary>
+<p>Claim: no class certified</p>
+<p>Result: PASS</p>
+<p>Source quote: The complaint contains allegations only; no findings have been made and no class has been certified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e65-no-certified-class.py">checks/2026-12-31/e65-no-certified-class.py</a></p>
+</details>
+<details>
+<summary>PASS · developer David Bellamy published raw macOS Claude Desktop cache files on GitHub</summary>
+<p>Claim: developer David Bellamy published raw macOS Claude Desktop cache files on GitHub</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - DavidBellamy/claude-sift-beacon-evidence · GitHub … Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e66-bellamy-published-cache.py">checks/2026-12-31/e66-bellamy-published-cache.py</a></p>
+</details>
+<details>
+<summary>PASS · allegedly showing third-party fraud vendor Sift Science loaded behind Anthropic&#x27;s subdomain via CNAME cloaking</summary>
+<p>Claim: allegedly showing third-party fraud vendor Sift Science loaded behind Anthropic&#x27;s subdomain via CNAME cloaking</p>
+<p>Result: PASS</p>
+<p>Source quote: Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.</p>
+<p>Repository author’s account, not independent verification.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e67-sift-cname.py">checks/2026-12-31/e67-sift-cname.py</a></p>
+</details>
+<details>
+<summary>PASS · A September beacon sample allegedly sent plaintext private chat titles</summary>
+<p>Claim: A September beacon sample allegedly sent plaintext private chat titles</p>
+<p>Result: PASS</p>
+<p>Source quote: Raw HTTP/1.1 200 beacon response (2026-09-11 20:46:34 GMT) from https://s-cdn.anthropic.com/images/497750.gif carrying t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude, /chat/&lt;uuid&gt;, account/session IDs (ui, uu, S), ~75 fingerprint params, 1×1 GIF89a body, and embedded Sift Science, Inc. … Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift&#x27;s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e68-september-beacon.py">checks/2026-12-31/e68-september-beacon.py</a></p>
+</details>
+<details>
+<summary>PASS · including a personal query about vitamin B twelve and pins and needles</summary>
+<p>Claim: including a personal query about vitamin B twelve and pins and needles</p>
+<p>Result: PASS</p>
+<p>Source quote: Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift&#x27;s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. … Raw HTTP/1.1 200 beacon response (2026-09-11 20:46:34 GMT) from https://s-cdn.anthropic.com/images/497750.gif carrying t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude, /chat/&lt;uuid&gt;, account/session IDs (ui, uu, S), ~75 fingerprint params, 1×1 GIF89a body, and embedded Sift Science, Inc.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e69-health-query.py">checks/2026-12-31/e69-health-query.py</a></p>
+</details>
+<details>
+<summary>PASS · alongside account identifiers and roughly seventy-five fingerprint parameters</summary>
+<p>Claim: alongside account identifiers and roughly seventy-five fingerprint parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift&#x27;s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e70-ids-and-fingerprints.py">checks/2026-12-31/e70-ids-and-fingerprints.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly seventy-five fingerprint parameters</summary>
+<p>Claim: roughly seventy-five fingerprint parameters</p>
+<p>Result: PASS</p>
+<p>Source quote: Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift&#x27;s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e71-parameter-count.py">checks/2026-12-31/e71-parameter-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Bellamy notes message body text was absent</summary>
+<p>Claim: Bellamy notes message body text was absent</p>
+<p>Result: PASS</p>
+<p>Source quote: GitHub - DavidBellamy/claude-sift-beacon-evidence · GitHub … Message body text was not in this beacon.</p>
+<p>Limited to the sample beacon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e72-body-absent.py">checks/2026-12-31/e72-body-absent.py</a></p>
+</details>
+<details>
+<summary>PASS · commentators stress independent verification is still needed</summary>
+<p>Claim: commentators stress independent verification is still needed</p>
+<p>Result: PASS</p>
+<p>Source quote: • The findings require independent verification, but the published sample dates back to September.</p>
+<p>One supplied commentator explicitly says this; the scan separately notes the material has not been independently verified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e73-independent-verification.py">checks/2026-12-31/e73-independent-verification.py</a></p>
+</details>
+<details>
+<summary>PASS · Paying user Layton Gott also drew attention leaving Claude for OpenAI and Google over telemetry, strict guardrails, and research limits</summary>
+<p>Claim: Paying user Layton Gott also drew attention leaving Claude for OpenAI and Google over telemetry, strict guardrails, and research limits</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Paying Claude user announcing churn; personal experience. … @Layton_Gott: i&#x27;m very excited to announce i&#x27;ve finally left Anthropic for good... … obviously they still have great models now but the &quot;guardrails&quot; they&#x27;ve put in place have gotten absolutely unbearable. … between the whole spyware situation, intentionally weakening responses without telling users and everything they&#x27;ve done recently to restrict AI research, i genuinely cannot stand this company anymore. … as far as what i&#x27;m switching to, i just upgraded my $100 OpenAI plan to the $200 plan. … i also have about 2 months left of Google&#x27;s $20 plan at $5/month. once that&#x27;s over i plan on upgrading to the $100 Google plan and dropping back down to the $100 OpenAI plan.</p>
+<p>Supports the departure and stated reasons; does not measure public attention.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e74-gott-switch.py">checks/2026-12-31/e74-gott-switch.py</a></p>
+</details>
+<details>
+<summary>PASS · while internal models stay exempt</summary>
+<p>Claim: while internal models stay exempt</p>
+<p>Result: PASS</p>
+<p>Source quote: especially considering they&#x27;ve already admitted to intentionally limiting those capabilities in their publicly released models while exempting their own internal research models.</p>
+<p>Attributed to Gott and scoped to research capabilities, not all rules.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e75-internal-exemption.py">checks/2026-12-31/e75-internal-exemption.py</a></p>
+</details>
+<details>
+<summary>PASS · Sift Science is listed on its public Subprocessor List for fraud detection</summary>
+<p>Claim: Sift Science is listed on its public Subprocessor List for fraud detection</p>
+<p>Result: PASS</p>
+<p>Source quote: Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift&#x27;s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.</p>
+<p>Reported by the repository author; the list itself is not supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e77-sift-subprocessor.py">checks/2026-12-31/e77-sift-subprocessor.py</a></p>
+</details>
+<details>
+<summary>PASS · December twenty-first Ramp Economics Lab audit</summary>
+<p>Claim: December twenty-first Ramp Economics Lab audit</p>
+<p>Result: PASS</p>
+<p>Source quote: Back to Ramp Economics Lab … December 21, 2026 … We gave three models $1,000 each to scan one of Ramp&#x27;s critical infrastructure code repositories.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e82-ramp-date.py">checks/2026-12-31/e82-ramp-date.py</a></p>
+</details>
+<details>
+<summary>PASS · each model one thousand dollars</summary>
+<p>Claim: each model one thousand dollars</p>
+<p>Result: PASS</p>
+<p>Source quote: We gave three models $1,000 each to scan one of Ramp&#x27;s critical infrastructure code repositories.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e85-budget-per-model.py">checks/2026-12-31/e85-budget-per-model.py</a></p>
+</details>
+<details>
+<summary>PASS · three times as many potential flaws</summary>
+<p>Claim: three times as many potential flaws</p>
+<p>Result: PASS</p>
+<p>Source quote: DeepSeek identified 3 times as many potential vulnerabilities.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e87-potential-flaw-ratio.py">checks/2026-12-31/e87-potential-flaw-ratio.py</a></p>
+</details>
+<details>
+<summary>PASS · more high-severity issues</summary>
+<p>Claim: more high-severity issues</p>
+<p>Result: PASS</p>
+<p>Source quote: DeepSeek also found more high-severity vulnerabilities.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e88-high-severity-count.py">checks/2026-12-31/e88-high-severity-count.py</a></p>
+</details>
+<details>
+<summary>PASS · Polymarket Money broke down as thirty-four flaws for DeepSeek versus ten for OpenAI and eight for Anthropic</summary>
+<p>Claim: Polymarket Money broke down as thirty-four flaws for DeepSeek versus ten for OpenAI and eight for Anthropic</p>
+<p>Result: PASS</p>
+<p>Source quote: @PolymarketMoney: BREAKING: DeepSeek finds 34 security flaws in a $1,000 test, compared with 10 for OpenAI and 8 for Anthropic.</p>
+<p>Aggregator’s figures; not independently verified counts.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e90-polymarket-breakdown.py">checks/2026-12-31/e90-polymarket-breakdown.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-four flaws for DeepSeek versus ten for OpenAI and eight for Anthropic</summary>
+<p>Claim: thirty-four flaws for DeepSeek versus ten for OpenAI and eight for Anthropic</p>
+<p>Result: PASS</p>
+<p>Source quote: @PolymarketMoney: BREAKING: DeepSeek finds 34 security flaws in a $1,000 test, compared with 10 for OpenAI and 8 for Anthropic.</p>
+<p>Matches the X post, not a count established by the supplied Ramp article.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e91-exact-flaw-counts.py">checks/2026-12-31/e91-exact-flaw-counts.py</a></p>
+</details>
+<details>
+<summary>PASS · Ramp argues cheap open-weight models put a ceiling on what frontier labs can charge for cybersecurity</summary>
+<p>Claim: Ramp argues cheap open-weight models put a ceiling on what frontier labs can charge for cybersecurity</p>
+<p>Result: PASS</p>
+<p>Source quote: Cost-sensitive businesses can switch to open-source models for many tasks, including cybersecurity. … Most firms will continue to use frontier models, but open-source models will function as an effective cap on what frontier model companies can charge.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e92-price-ceiling.py">checks/2026-12-31/e92-price-ceiling.py</a></p>
+</details>
+<details>
+<summary>PASS · Ramp&#x27;s report includes caveats omitted on X</summary>
+<p>Claim: Ramp&#x27;s report includes caveats omitted on X</p>
+<p>Result: PASS</p>
+<p>Source quote: This setup comes with additional costs and technical overhead and may not work for everyone.</p>
+<p>Deployment overhead is in the report, not in the cited X post.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e93-omitted-caveats.py">checks/2026-12-31/e93-omitted-caveats.py</a></p>
+</details>
+<details>
+<summary>PASS · open models carry misalignment risks</summary>
+<p>Claim: open models carry misalignment risks</p>
+<p>Result: PASS</p>
+<p>Source quote: Still, firms should note that open-source models come with other risks, including misalignment and odd behavior.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e95-misalignment-risk.py">checks/2026-12-31/e95-misalignment-risk.py</a></p>
+</details>
+<details>
+<summary>PASS · Ramp ran DeepSeek on United States hosted servers with restricted tools</summary>
+<p>Claim: Ramp ran DeepSeek on United States hosted servers with restricted tools</p>
+<p>Result: PASS</p>
+<p>Source quote: We used a version of DeepSeek hosted entirely on servers in the U.S., with limitations on the tools available to the model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e96-us-hosting.py">checks/2026-12-31/e96-us-hosting.py</a></p>
+</details>
+<details>
+<summary>PASS · with restricted tools</summary>
+<p>Claim: with restricted tools</p>
+<p>Result: PASS</p>
+<p>Source quote: We used a version of DeepSeek hosted entirely on servers in the U.S., with limitations on the tools available to the model.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e97-tool-limitations.py">checks/2026-12-31/e97-tool-limitations.py</a></p>
+</details>
+<details>
+<summary>PASS · adding technical overhead that may not suit every organization</summary>
+<p>Claim: adding technical overhead that may not suit every organization</p>
+<p>Result: PASS</p>
+<p>Source quote: This setup comes with additional costs and technical overhead and may not work for everyone.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/e98-deployment-overhead.py">checks/2026-12-31/e98-deployment-overhead.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Electrek): Secondary reporting (Electrek summarizing The New York Times) citing current and former employees; SpaceX, Tesla, and Anthropic declined comment or did not respond.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe1-secondary-reporting.py">checks/2026-12-31/oe1-secondary-reporting.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (DavidBellamy)): User-published GitHub repository of extracted macOS Chromium Simple Cache files; not independently verified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe10-user-published-cache.py">checks/2026-12-31/oe10-user-published-cache.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (DavidBellamy)): User-published GitHub repository of extracted macOS Chromium Simple Cache files; not independently verified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe11-cache-not-verified.py">checks/2026-12-31/oe11-cache-not-verified.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Ramp Economics Lab): Company-reported internal benchmark by Ramp (CISO Eli Block and Lead Economist Ara Kharazian) on one critical infrastructure repository; not independent replication.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe13-single-repository.py">checks/2026-12-31/oe13-single-repository.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Verge): The Verge summarizing Google&#x27;s disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe4-google-company-disclosure.py">checks/2026-12-31/oe4-google-company-disclosure.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Verge): The Verge summarizing Google&#x27;s disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe5-fbi-secondary-report.py">checks/2026-12-31/oe5-fbi-secondary-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Verge): The Verge summarizing Google&#x27;s disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe6-breach-extent-unconfirmed.py">checks/2026-12-31/oe6-breach-extent-unconfirmed.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hall Attorneys): Law firm docket page for a proposed class action; complaint contains allegations only with no judicial findings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe8-proposed-class.py">checks/2026-12-31/oe8-proposed-class.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Hall Attorneys): Law firm docket page for a proposed class action; complaint contains allegations only with no judicial findings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/oe9-allegations-no-findings.py">checks/2026-12-31/oe9-allegations-no-findings.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Disclose the Times’ current and former employee sourcing.</summary>
+<p>Claim: Disclose the Times’ current and former employee sourcing.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Electrek): Secondary reporting (Electrek summarizing The New York Times) citing current and former employees; SpaceX, Tesla, and Anthropic declined comment or did not respond.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/ot2-employee-sourcing.py">checks/2026-12-31/ot2-employee-sourcing.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Carry the three companies’ comment status on the Times report.</summary>
+<p>Claim: Carry the three companies’ comment status on the Times report.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Electrek): Secondary reporting (Electrek summarizing The New York Times) citing current and former employees; SpaceX, Tesla, and Anthropic declined comment or did not respond.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/ot3-company-nonresponse.py">checks/2026-12-31/ot3-company-nonresponse.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Identify Google’s company disclosure and SEC filing as sources.</summary>
+<p>Claim: Identify Google’s company disclosure and SEC filing as sources.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (The Verge): The Verge summarizing Google&#x27;s disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/ot4-google-company-disclosure.py">checks/2026-12-31/ot4-google-company-disclosure.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · A New York Times report covered by Electrek says SpaceX disabled Claude for SpaceX and Tesla</summary>
+<p>Claim: A New York Times report covered by Electrek says SpaceX disabled Claude for SpaceX and Tesla</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /SpaceX then shut off access for its own employees, and Tesla’s employees lost it too/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t02-times-cutoff.py">checks/2026-12-31/t02-times-cutoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · SpaceX disabled Claude for SpaceX and Tesla in November</summary>
+<p>Claim: SpaceX disabled Claude for SpaceX and Tesla in November</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /SpaceX then shut off access for its own employees, and Tesla’s employees lost it too/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t03-november-cutoff.py">checks/2026-12-31/t03-november-cutoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · over alleged Grok distillation</summary>
+<p>Claim: over alleged Grok distillation</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /The Times reports, citing current and former employees, that SpaceX used Anthropic’s models to improve Grok/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t04-alleged-distillation.py">checks/2026-12-31/t04-alleged-distillation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Google has not confirmed whether model weights were taken</summary>
+<p>Claim: Google has not confirmed whether model weights were taken</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Google didn’t respond to The Verge’s request for comment on exactly what was taken/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t12-weights-not-confirmed.py">checks/2026-12-31/t12-weights-not-confirmed.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Electrek): Secondary reporting (Electrek summarizing The New York Times) citing current and former employees; SpaceX, Tesla, and Anthropic declined comment or did not respond.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/ot1-secondary-reporting.py">checks/2026-12-31/ot1-secondary-reporting.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Verge): The Verge summarizing Google&#x27;s disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/ot5-fbi-secondary-report.py">checks/2026-12-31/ot5-fbi-secondary-report.py</a></p>
+</details>
+<details>
+<summary>PASS · The artifact carries the caveat this check looks for.</summary>
+<p>Claim: The artifact carries the caveat this check looks for.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (The Verge): The Verge summarizing Google&#x27;s disclosure blog and SEC filing alongside Financial Times reporting on an FBI investigation; extent of stolen code remains unconfirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/ot6-breach-extent-unconfirmed.py">checks/2026-12-31/ot6-breach-extent-unconfirmed.py</a></p>
+</details>
+<details>
+<summary>PASS · A New York Times report covered by Electrek</summary>
+<p>Claim: A New York Times report covered by Electrek</p>
+<p>Result: PASS</p>
+<p>Source quote: Tesla&#x27;s engineers lost access to Anthropic&#x27;s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. … Tesla lost Claude AI for days after SpaceX used it to train Grok: report | Electrek</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t01-report-chain.py">checks/2026-12-31/t01-report-chain.py</a></p>
+</details>
+<details>
+<summary>PASS · Tesla regained access within days</summary>
+<p>Claim: Tesla regained access within days</p>
+<p>Result: PASS</p>
+<p>Source quote: Tesla got its access back a few days later.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t05-tesla-restoration.py">checks/2026-12-31/t05-tesla-restoration.py</a></p>
+</details>
+<details>
+<summary>PASS · within days</summary>
+<p>Claim: within days</p>
+<p>Result: PASS</p>
+<p>Source quote: Tesla got its access back a few days later.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t06-days-to-restore.py">checks/2026-12-31/t06-days-to-restore.py</a></p>
+</details>
+<details>
+<summary>PASS · Elon Musk reportedly disputed the account</summary>
+<p>Claim: Elon Musk reportedly disputed the account</p>
+<p>Result: PASS</p>
+<p>Source quote: • The New York Times reported that SpaceX secretly used Claude to improve Grok for over a year. … • Elon Musk disputed the account, saying: &quot;They did not cut us off, I cut them off.&quot;</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t07-musk-dispute.py">checks/2026-12-31/t07-musk-dispute.py</a></p>
+</details>
+<details>
+<summary>PASS · reportedly</summary>
+<p>Claim: reportedly</p>
+<p>Result: PASS</p>
+<p>Source quote: • Elon Musk disputed the account, saying: &quot;They did not cut us off, I cut them off.&quot; … AFFILIATION NOTE (scan): Independent X thread summarizing recent filings and developer claims.</p>
+<p>The supplied evidence is a secondary account, not Musk’s original statement.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t08-dispute-qualifier.py">checks/2026-12-31/t08-dispute-qualifier.py</a></p>
+</details>
+<details>
+<summary>PASS · The Verge reports via the Financial Times that the FBI is investigating the December breach of Google&#x27;s Gemini four Hydrogen and Carbon code</summary>
+<p>Claim: The Verge reports via the Financial Times that the FBI is investigating the December breach of Google&#x27;s Gemini four Hydrogen and Carbon code</p>
+<p>Result: PASS</p>
+<p>Source quote: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. … Citing &quot;a person familiar with the matter,&quot; the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. … The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting &quot;a cyber intrusion into a standalone cloud testing environment hosting Gemini models.&quot; Google said that &quot;copies of code&quot; from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t09-verge-ft-breach.py">checks/2026-12-31/t09-verge-ft-breach.py</a></p>
+</details>
+<details>
+<summary>PASS · the FBI is investigating the December breach of Google&#x27;s Gemini four Hydrogen and Carbon code</summary>
+<p>Claim: the FBI is investigating the December breach of Google&#x27;s Gemini four Hydrogen and Carbon code</p>
+<p>Result: PASS</p>
+<p>Source quote: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. … The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting &quot;a cyber intrusion into a standalone cloud testing environment hosting Gemini models.&quot; Google said that &quot;copies of code&quot; from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.</p>
+<p>Supports investigation as reported, not as independently confirmed.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t10-fbi-investigating.py">checks/2026-12-31/t10-fbi-investigating.py</a></p>
+</details>
+<details>
+<summary>PASS · the December breach of Google&#x27;s Gemini four Hydrogen and Carbon code</summary>
+<p>Claim: the December breach of Google&#x27;s Gemini four Hydrogen and Carbon code</p>
+<p>Result: PASS</p>
+<p>Source quote: The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting &quot;a cyber intrusion into a standalone cloud testing environment hosting Gemini models.&quot; Google said that &quot;copies of code&quot; from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/t11-december-code-scope.py">checks/2026-12-31/t11-december-code-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/tc01-citation.py">checks/2026-12-31/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2026-12-31/audit/checks/2026-12-31/tc02-citation.py">checks/2026-12-31/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Playground</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-31",
+  "urls": [
+    "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+    "https://x.com/synthwavedd/status/2138305556473319664",
+    "https://x.com/StarPlatinum_/status/2138302234307752107",
+    "https://x.com/kimmonismus/status/2138305950477881835",
+    "https://x.com/Ric_RTP/status/2138327815506334154",
+    "https://x.com/Houseofyogi/status/2138308094727799210",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "https://x.com/DarioAmodei/status/2138418069097906601",
+    "https://x.com/superalesha/status/2138432482727116916",
+    "https://x.com/natolambert/status/2138387031772328426",
+    "https://x.com/liolio67671/status/2138311512636977350",
+    "https://www.hallattorneys.com/dockets/anthropic",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://x.com/Layton_Gott/status/2138324506456273399",
+    "https://x.com/TheProfInvestor/status/2138308904522240316",
+    "https://x.com/gadi_neelesh/status/2138594130121101567",
+    "https://ramp.com/data/open-source-models-for-enterprise-cybersecurity",
+    "https://x.com/PolymarketMoney/status/2138277174163726759"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "SpaceX and Tesla Cut Off From Claude Over Grok Distillation Report",
+      "outlets": [
+        "Electrek",
+        "X"
+      ],
+      "urls": [
+        "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+        "https://x.com/synthwavedd/status/2138305556473319664",
+        "https://x.com/StarPlatinum_/status/2138302234307752107",
+        "https://x.com/kimmonismus/status/2138305950477881835",
+        "https://x.com/Ric_RTP/status/2138327815506334154",
+        "https://x.com/Houseofyogi/status/2138308094727799210"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 2,
+      "title": "FBI Investigates Gemini 4 Breach as Dario Amodei Pushes Compute-Linked Security Rules",
+      "outlets": [
+        "The Verge",
+        "X"
+      ],
+      "urls": [
+        "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "https://x.com/DarioAmodei/status/2138418069097906601",
+        "https://x.com/superalesha/status/2138432482727116916",
+        "https://x.com/natolambert/status/2138387031772328426",
+        "https://x.com/liolio67671/status/2138311512636977350"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "Anthropic Faces Privacy Class Action and Sift Beacon Evidence Over Claude Desktop Telemetry",
+      "outlets": [
+        "Hall Attorneys",
+        "GitHub (DavidBellamy)",
+        "X"
+      ],
+      "urls": [
+        "https://www.hallattorneys.com/dockets/anthropic",
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "https://x.com/Layton_Gott/status/2138324506456273399",
+        "https://x.com/TheProfInvestor/status/2138308904522240316",
+        "https://x.com/gadi_neelesh/status/2138594130121101567"
+      ],
+      "verification_status": "preliminary"
+    },
+    {
+      "index": 4,
+      "title": "Ramp $1,000 Security Audit Finds DeepSeek Scans 3x More Flaws Than Frontier Labs",
+      "outlets": [
+        "Ramp Economics Lab",
+        "X"
+      ],
+      "urls": [
+        "https://ramp.com/data/open-source-models-for-enterprise-cybersecurity",
+        "https://x.com/PolymarketMoney/status/2138277174163726759"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

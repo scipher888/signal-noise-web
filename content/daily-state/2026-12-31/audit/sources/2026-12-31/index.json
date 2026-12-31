@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-31",
+ "bundle_sha256": "3c6715969f0c1997cd443c381f19b9182ec22b8b345cef4ccf8b9c2b6054ee3f",
+ "sources": {
+  "primary-spacex-tesla-claude-cutoff": {
+   "file": "primary-spacex-tesla-claude-cutoff.txt",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+   "title": "Tesla lost Claude AI for days after SpaceX used it to train Grok: report",
+   "kind": "primary",
+   "sha256": "b8e5090e405081e378c94a33cc05f2084e61f795d75184e2fef2c2788f5bfeae"
+  },
+  "x-synthwavedd": {
+   "file": "x-synthwavedd.txt",
+   "url": "https://x.com/synthwavedd/status/2138305556473319664",
+   "title": "X post by @synthwavedd (leo \ud83d\udc3e)",
+   "kind": "x_post",
+   "sha256": "3a7766f1b37f547d37a4e5677119f5ea16f01cbed59fa002730ccd40b1babd7b"
+  },
+  "x-starplatinum_": {
+   "file": "x-starplatinum_.txt",
+   "url": "https://x.com/StarPlatinum_/status/2138302234307752107",
+   "title": "X post by @StarPlatinum_ (StarPlatinum)",
+   "kind": "x_post",
+   "sha256": "033373b1f054452bbf1532b58dcc596c825bbbc463b6bd0ff8323d446066105f"
+  },
+  "x-kimmonismus": {
+   "file": "x-kimmonismus.txt",
+   "url": "https://x.com/kimmonismus/status/2138305950477881835",
+   "title": "X post by @kimmonismus (Chubby\u2668\ufe0f)",
+   "kind": "x_post",
+   "sha256": "a9ec101eca2ca1ad8fcc5d09ef35bac111cc0e43034daed02c9edb055c12d23d"
+  },
+  "x-ric_rtp": {
+   "file": "x-ric_rtp.txt",
+   "url": "https://x.com/Ric_RTP/status/2138327815506334154",
+   "title": "X post by @Ric_RTP (Ricardo)",
+   "kind": "x_post",
+   "sha256": "186450637e653cd4509faea657f27473feacafc2c33cb1a4241d92614098cdd8"
+  },
+  "x-houseofyogi": {
+   "file": "x-houseofyogi.txt",
+   "url": "https://x.com/Houseofyogi/status/2138308094727799210",
+   "title": "X post by @Houseofyogi (Yogi)",
+   "kind": "x_post",
+   "sha256": "15189a38531d8d3630aa94287adffb933f16089edfe248acc929fe7ad258a9c9"
+  },
+  "primary-gemini-breach-fbi-amodei-security": {
+   "file": "primary-gemini-breach-fbi-amodei-security.txt",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+   "kind": "primary",
+   "sha256": "8e6eb12b5daec79f48a34bd421167a1d7673f0b75ac5862ea057a9e5ca505737"
+  },
+  "x-darioamodei": {
+   "file": "x-darioamodei.txt",
+   "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+   "title": "X post by @DarioAmodei (Dario Amodei)",
+   "kind": "x_post",
+   "sha256": "cca67adc6975c0177fbd2e9fb4783a361cf9626fb47be5f751dbc8ceddc4783d"
+  },
+  "x-superalesha": {
+   "file": "x-superalesha.txt",
+   "url": "https://x.com/superalesha/status/2138432482727116916",
+   "title": "X post by @superalesha (Alexey Fateev)",
+   "kind": "x_post",
+   "sha256": "eb16e16ccee4440cf79b883c4bb3b08e2a44ccc5bd40ec46b4c798629dc17fb5"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2138387031772328426",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "b643deace59e7fb73ed169418d6b8e9f1c740064bc9b1dbc77f580aa3b5d4969"
+  },
+  "x-liolio67671": {
+   "file": "x-liolio67671.txt",
+   "url": "https://x.com/liolio67671/status/2138311512636977350",
+   "title": "X post by @liolio67671 (Lily)",
+   "kind": "x_post",
+   "sha256": "61c5476b940ab5dc45e377bb60d30ccaccd1ee161d415d57e271acc1a7075ef9"
+  },
+  "primary-anthropic-privacy-lawsuit-sift": {
+   "file": "primary-anthropic-privacy-lawsuit-sift.txt",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint (N.D. Cal. No. 3:26-cv-17205)",
+   "kind": "primary",
+   "sha256": "059775adabdd0ce9e9dcdfcccaa8e1569e922bf43606baf81cad8aac14e817d4"
+  },
+  "primary-anthropic-privacy-lawsuit-sift-1": {
+   "file": "primary-anthropic-privacy-lawsuit-sift-1.txt",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "title": "Raw Claude Desktop Cache Evidence: Sift Science (s-cdn.anthropic.com)",
+   "kind": "primary",
+   "sha256": "2eaa1a4e77a77d4b80f6034818e147e6523fd0c4d3ffca3c85af573aa6425d25"
+  },
+  "x-layton_gott": {
+   "file": "x-layton_gott.txt",
+   "url": "https://x.com/Layton_Gott/status/2138324506456273399",
+   "title": "X post by @Layton_Gott (Layton Gott)",
+   "kind": "x_post",
+   "sha256": "a5a186004f8a33cba1a0385a9167e4874153180385da2c5bb1c35c89241955e7"
+  },
+  "x-theprofinvestor": {
+   "file": "x-theprofinvestor.txt",
+   "url": "https://x.com/TheProfInvestor/status/2138308904522240316",
+   "title": "X post by @TheProfInvestor (Prof)",
+   "kind": "x_post",
+   "sha256": "493e792eb566b7eb9c0e137c1a92f2415301aa7f2bfec96d32e7136cc901ed52"
+  },
+  "x-gadi_neelesh": {
+   "file": "x-gadi_neelesh.txt",
+   "url": "https://x.com/gadi_neelesh/status/2138594130121101567",
+   "title": "X post by @gadi_neelesh (Neelesh)",
+   "kind": "x_post",
+   "sha256": "5be80bf8006c9350e02a71ae991115288e6558178dbd92965cf070cf1bbe6a8c"
+  },
+  "primary-ramp-deepseek-security-audit": {
+   "file": "primary-ramp-deepseek-security-audit.txt",
+   "url": "https://ramp.com/data/open-source-models-for-enterprise-cybersecurity",
+   "title": "Cheap, open-source models are a cost-effective option for enterprise cybersecurity",
+   "kind": "primary",
+   "sha256": "afc2f91c88ba1d1972d92eb3fcb5c3d9769bcd1303d408277baffdea8087cd1b"
+  },
+  "x-polymarketmoney": {
+   "file": "x-polymarketmoney.txt",
+   "url": "https://x.com/PolymarketMoney/status/2138277174163726759",
+   "title": "X post by @PolymarketMoney (Polymarket Money)",
+   "kind": "x_post",
+   "sha256": "ed0603a3ede06b182bb3f15172802ec9220b3857c2b304ec54bbbc05ddf54388"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2026-12-31/audit/sources/2026-12-31/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "8aa7eec87a7253659f8215ffa048b08b9d904fa6e8406309d98f51dc3c221c79"
+  }
+ }
+}

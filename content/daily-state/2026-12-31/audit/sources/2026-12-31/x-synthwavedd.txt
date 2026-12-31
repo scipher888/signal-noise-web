@@ -1,0 +1,11 @@
+@synthwavedd: Wow. According to a new NYT report released today:
+
+- For over a year, "hundreds of workers" worked on distilling Claude models to train Grok
+- When Anthropic noticed last month, execs complained to SpaceX, who then pulled the plug on Claude access at SpaceX & Tesla entirely
+- xAI repeatedly found new ways to circumvent Anthropic's anti-distillation measures, like using personal accounts and API proxies like Blackbox AI
+- The distillation team was aiming to collect "one million step-by-step examples of Anthropic’s A.I. completing coding tasks"
+
+AFFILIATION NOTE (scan): Independent X commentator summarizing NYT reporting; affiliation not independently verified.
+
+REPLIES:
+

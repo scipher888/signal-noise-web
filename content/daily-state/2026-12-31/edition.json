@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2026-12-31",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2026-12-31/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2026-12-31/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2026-12-31/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "c31d9246bec5eb39cf644ecf718bd0b8c361ed56e2804f46c9b86cb8b30258b3",
+    "sources_sha256": "eae738a03c5a02b1b42efd6bf063cd9e130ac74678f8a4d611e5f94f4226c099",
+    "neon_run_sha256": "82b51d644bb55d487820fe973fd0284ace03db1980ff59c10754b3f49723239a",
+    "episode_sha256": "4c4edd9a15256ed16f6a6e9fcf047a3a2e3c97953fea7beeed15ba49ad810ad1",
+    "short_sha256": null
+  },
+  "headline": "SpaceX Claude Cutoff and Anthropic Telemetry Lawsuit Shake AI"
+}

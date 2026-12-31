@@ -1,0 +1,26 @@
+@superalesha: This is disgusting
+
+And I do not think it is an overstatement when I call out Dario Amodei for being unworthy of leading Anthropic based on his recent actions
+
+First: he could not even wait 48 hours after this week's hacks to beg Washington for government COMPUTE CAPS and more power! What are you thinking man?!
+
+Second, read the very last sentence of his post. He is essentially saying that we must tie AI R&D compute to federal security standards. In practice: only labs which can comply with federal security standards will be able to raise money. And therefore small labs, startups, and open weights models will be doomed
+
+In effect big incumbents win by default because they control the government
+
+Third, this is an about face from just 30 days ago where in Part 2 of his essay he argued AGAINST hard compute caps. He was fine letting everyone else compete without them
+
+But now that Google DeepMind gets hacked, he is suddenly willing to weaponize Congress against everyone
+
+Fourth, who are you to lecture people about stolen IP and cybersecurity? I am just going to leave this here: Anthropic was caught shipping hidden user fingerprinters in Claude Desktop and iOS apps this week. And before that they leaked 512,000 lines of Claude Code on npm in April and had a $1.5 billion settlement with authors over the 482,460 pirated books they used to train their models (the largest copyright settlement in history)
+
+You can't just act like you are above this when you have been caught doing these exact things
+
+Fifth, drop the safety and democracy act because it is obvious that you do not care about any of this. You just want the government to ban everyone else from competing with Anthropic
+
+https://t.co/uxRMoCwqn6
+
+AFFILIATION NOTE (scan): Independent critic on X; adversarial policy interpretation.
+
+REPLIES:
+

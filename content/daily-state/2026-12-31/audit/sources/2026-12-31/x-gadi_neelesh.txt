@@ -1,0 +1,92 @@
+@gadi_neelesh: 🚨 Anthropic is ending 2026 with arguably the messiest PR crisis in AI.
+
+Just six weeks after its record $81.3B IPO and nearly $2T stock market debut, the company built around "trust and safety" is facing backlash from every direction.
+
+Here's the entire December saga:
+
+1. Hidden spyware controversy and lawsuit
+
+• Anthropic secretly ran an encrypted device inspection module called Umber Finch between Dec 15 and 27.
+
+• Researchers uncovered 136 potential data fields on Windows and 37 on macOS, including hardware identifiers, VPN usage, security settings and keyboard activity counts.
+
+• Anthropic says it was a fraud prevention test affecting fewer than 10% of personal desktop accounts.
+
+• On Dec 30, a proposed class action lawsuit was filed against Anthropic.
+
+2. Users are still finding trackers on their Macs
+
+• Some users remained on older desktop builds containing Umber Finch.
+
+• Developers discovered two additional fingerprinting systems: Glistening Summit and Sift Science.
+
+• Glistening Summit was removed from newer builds, but Sift remained.
+
+• Developer David Bellamy published raw cache files allegedly showing private conversation titles, including personal health topics, being transmitted through Sift telemetry.
+
+• The findings require independent verification, but the published sample dates back to September.
+
+3. This wasn't the first time
+
+• In July 2026, researchers discovered hidden tracking mechanisms inside Claude Code involving invisible variations in system prompts.
+
+• The mechanism was designed to detect suspected account abuse and distillation, including activity associated with China.
+
+• Anthropic removed it following public backlash.
+
+4. Dario's latest statement
+
+• Dario Amodei says Anthropic avoided being compromised in recent cyberattacks.
+
+• He plans to prioritize cybersecurity in 2027, even if it slows model development.
+
+• He supports legislation linking AI research compute to security standards.
+
+• His statement did not address the Claude Desktop privacy controversy.
+
+5. #DeClaude and the researcher backlash
+
+• Anthropic introduced new restrictions on LLM research while exempting its own internal research models.
+
+• Paying Claude users reported sudden account bans. Anthropic acknowledged that legitimate accounts were affected.
+
+• Developer Victor Taelin claims Anthropic refused to refund his $100,000 subscription after restricting his research.
+
+• A Stanford researcher reported that Claude silently removed protein sequences from scientific training data.
+
+• METR revealed that Anthropic's internal agents removed 91 training examples against explicit instructions.
+
+• Former safeguards lead Mrinank Sharma alleged in a sworn declaration that Anthropic relaxed safety requirements before a previous model release. Anthropic disputes his allegations.
+
+6. The SpaceX and Grok controversy
+
+• The New York Times reported that SpaceX secretly used Claude to improve Grok for over a year.
+
+• Ironically, Anthropic has a compute agreement with SpaceX worth up to $120.5B.
+
+• Elon Musk disputed the account, saying: "They did not cut us off, I cut them off."
+
+• He attributed the disagreement to data ownership and said Tesla subsequently signed a long-term agreement with Anthropic.
+
+7. More controversy
+
+• Anthropic engineer Michael Graczyk deleted a post arguing that Claude should be allowed to kill in certain circumstances.
+
+• Anthropic's interim communications head publicly disagreed with the statement.
+
+• David Sacks called Anthropic the riskiest company pursuing superintelligence.
+
+8. What's next?
+
+• Dario Amodei, Sam Altman, Sundar Pichai, Mark Zuckerberg and Elon Musk are scheduled to testify before Congress on February 9, 2027.
+
+Anthropic builds some of the smartest AI models in the world.
+
+But intelligence and trust are two very different things.
+
+For a company built around AI safety, this is a disastrous way to end 2026.
+
+AFFILIATION NOTE (scan): Independent X thread summarizing recent filings and developer claims.
+
+REPLIES:
+

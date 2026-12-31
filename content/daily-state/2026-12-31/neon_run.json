@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-31",
+ "status": "ok",
+ "pipeline": "neon",
+ "model": "antigravity/gemini-4-neon",
+ "reasoning_effort": "high",
+ "system_prompt": null,
+ "editor": null,
+ "qa": null,
+ "edits_after_generation": "ethical floor fix: 1 surgical edit(s) before TTS for 1 floor violation(s); before/after text in audit/audit.json ethical_floor",
+ "fallback": "none (fail closed)",
+ "prompts": {
+  "episode": "Here are today's top 1 to 4 hottest AI debates on X, along with recent aired episodes for 24-hour delta context.\n\nWrite Part A of today's Daily State of AI spoken audio episode: a strictly source-grounded report covering these 1 to 4 debates (~650 to 800 words). For each debate, report what actually happened, dropped, or shifted in the last 24 hours—even if the broader story ran yesterday, focus tightly on today's new details and claims—and lay out the strongest, fairest arguments on both sides. Do NOT include your own opinion or take yet; Part B will handle that separately.\n\nEnd Part A cleanly with: That is where today's debates stand in the sources.\nPlain spoken text only, no markdown, no em dashes, no bullet lists.\n",
+  "critique": "Review this Part A debate brief against today's sources. List the most important factual, attribution, 24-hour delta, or steelmanning problems (including any uneven representation of either side or leaked editorializing that belongs in Part B) and say what to change.",
+  "revise": "Revise using the critique. Reply with only the revised episode."
+ },
+ "model_attempts": [
+  {
+   "stage": "episode",
+   "model": "antigravity/gemini-4-neon",
+   "reasoning_effort": "high",
+   "outcome": "ok",
+   "cost_usd": 0.0
+  }
+ ],
+ "words": 1191,
+ "duration_seconds": 482.31,
+ "bundle_sha256": "3c6715969f0c1997cd443c381f19b9182ec22b8b345cef4ccf8b9c2b6054ee3f",
+ "script_sha256": "c31d9246bec5eb39cf644ecf718bd0b8c361ed56e2804f46c9b86cb8b30258b3",
+ "ethical_floor": {
+  "version": 1,
+  "checked": true,
+  "triggered": true,
+  "status": "fixed",
+  "error": null,
+  "audit_runs": 2,
+  "fail_rows_reviewed": 14,
+  "audit_counts": {
+   "initial": {
+    "episode": {
+     "PASS": 89,
+     "FAIL": 11,
+     "NEEDS-HUMAN": 58,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 14,
+     "FAIL": 3,
+     "NEEDS-HUMAN": 2,
+     "ERROR": 0
+    }
+   },
+   "final": {
+    "episode": {
+     "PASS": 81,
+     "FAIL": 10,
+     "NEEDS-HUMAN": 53,
+     "ERROR": 0
+    },
+    "takeaways": {
+     "PASS": 13,
+     "FAIL": 3,
+     "NEEDS-HUMAN": 4,
+     "ERROR": 0
+    }
+   }
+  },
+  "pre_fix": {
+   "script_sha256": "9e3bfeec92b461b8e7d5e8a1df51b9ea012f039d85d1e5c94bfea3b83dff795b",
+   "takeaways_sha256": "52d52f1146f6da2f7f08bb60ae4cfb5c72368a95734c131f87236cd3574f6d4b",
+   "audit_sha256": "b45a87128c13fc3151194ea11c1ea4100f48d6e70e7933acd9c61cd4b700ceb4",
+   "files": "audit/pre_floor/"
+  },
+  "post_fix": {
+   "script_sha256": "c31d9246bec5eb39cf644ecf718bd0b8c361ed56e2804f46c9b86cb8b30258b3",
+   "takeaways_sha256": "54185783771e3e257259d8ff942d1a5a4991233b5cd9bd826ce1404af6b021ff"
+  },
+  "cost_usd": 0.569236,
+  "seconds": 0.0,
+  "violations": [
+   {
+    "id": "e53-compute-standards",
+    "category": "misattribution",
+    "artifact": "episode",
+    "quote": "broadly backs legislation tying AI research compute to federal security standards"
+   }
+  ],
+  "edits": 1
+ },
+ "script_sha256_before_ethical_floor": "9e3bfeec92b461b8e7d5e8a1df51b9ea012f039d85d1e5c94bfea3b83dff795b",
+ "material": {
+  "source": "box_material",
+  "sha256": "1666739921813aac1721ddc5ce321628e645a18ac2c48e925f88d7c2a09dcf5a",
+  "chars": 56803
+ },
+ "audit": {
+  "gate": false,
+  "status": "ran before TTS (ethical floor check)"
+ }
+}

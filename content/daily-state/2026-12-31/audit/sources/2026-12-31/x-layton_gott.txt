@@ -1,0 +1,44 @@
+@Layton_Gott: i'm very excited to announce i've finally left Anthropic for good...
+
+i picked up Claude Code back in February of last year when it first came out and i just remember having the most insane feeling ever that it could code for me. 
+
+i remember sitting at my desk just staring at my computer in amazement because before that i was copying and pasting code from ChatGPT like every other person at the time lol.
+
+it really gave me a feeling for the first time ever of where the future of coding was headed and it's also what made coding so enjoyable for me.
+
+since then i've stuck with Claude, talked to a lot of great people at Anthropic and absolutely loved their models.
+
+they always felt more honest than ChatGPT's models did and had significantly less of a bias towards agreeing with the user in my opinion. 
+
+obviously they still have great models now but the "guardrails" they've put in place have gotten absolutely unbearable.
+
+between the whole spyware situation, intentionally weakening responses without telling users and everything they've done recently to restrict AI research, i genuinely cannot stand this company anymore.
+
+i don't agree with all these people talking about how we need to pace the development of AI either.
+
+but i think something that needs to be taken far more seriously is what happens when a company like Anthropic is one of the only labs in the world with access to AI significantly more capable of advancing AI research than anything available to the general public.
+
+especially considering they've already admitted to intentionally limiting those capabilities in their publicly released models while exempting their own internal research models.
+
+this has gotten far beyond the point where you can say “it's not that deep, i just use the best model available which is Claude.”
+
+there are plenty of other great models out there and tbh even if the best alternative was only 50-75% as good as Claude i'd still switch at this point.
+
+as far as what i'm switching to, i just upgraded my $100 OpenAI plan to the $200 plan.
+
+i also have about 2 months left of Google's $20 plan at $5/month. once that's over i plan on upgrading to the $100 Google plan and dropping back down to the $100 OpenAI plan.
+
+to all the Anthropic employees i've gotten to know over the past year, i really appreciate you guys listening to our feedback and improving things.
+
+i genuinely hope a lot of you end up at Google or OpenAI or better yet some open source lab.
+
+i'll be honest, i'm going to miss their models and that feeling Claude Code gave me for the very first time.
+
+but i simply cannot support this terrible company anymore.
+
+if you're still subscribed to Claude, i hope at the very least you'll reconsider.
+
+AFFILIATION NOTE (scan): Paying Claude user announcing churn; personal experience.
+
+REPLIES:
+
