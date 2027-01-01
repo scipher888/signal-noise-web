@@ -1,0 +1,10 @@
+@HarshithLucky3: 🚨 BREAKING: Looks like Antigravity is cleaner compared to what Codex and Claude Desktop apps collect
+
+I did the same deep audit with Gemini Neon on Antigravity (v44.9.1) on my Windows laptop and here is why it came out cleaner:
+
+&gt; No covert hardware or OS spyware modules (no
+
+AFFILIATION NOTE (scan): External user; self-reported Windows audit with no independently fetched primary report.
+
+REPLIES:
+

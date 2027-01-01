@@ -1,0 +1,8 @@
+@SemiAnalysis_: Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).
+
+It scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus https://t.co/mHSAuJKYhk
+
+AFFILIATION NOTE (scan): Independent evaluator SemiAnalysis.
+
+REPLIES:
+

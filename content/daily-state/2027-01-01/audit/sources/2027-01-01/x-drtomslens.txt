@@ -1,0 +1,24 @@
+@DrTomsLens: Holy shit, what did we just witness on New Year's Eve 👀
+
+A team of literally 4 people at River AI, led by Igor Babuschkin (cofounder of xAI, previously at OpenAI and Google DeepMind), just trained a 2.66T parameter open model from scratch in 60 days on less than $8M of $NVDA hardware. 
+
+And it beats every other open model they tested, even ones trained with up to 10x more compute.
+
+And this is just the raw brain before it even gets to end users. Here is where River is right now:
+
+• Pretraining (done): building the raw foundation from scratch.
+
+• Post training and RL (in progress): teaching it how to think, reason, and follow instructions.
+
+• Release (next): shipping the finished model to the public.
+
+On top of that, they are already kicking off their next model from scratch with way more hardware. So this is literally just the warm up.
+
+And honestly, if 4 people can build something like this for under $8M, closed AI labs could be in serious trouble. So if it feels like some of those labs are going full doom and capture mode lately, it might be because it's 5 to midnight for their business models. 
+
+I imagine somewhere out there, a man in a black leather jacket is pouring a glass of very expensive champagne, smiling, and raising a toast to every member of the open model rebellion 🍾
+
+AFFILIATION NOTE (scan): External commentator; repeats River AI's self-reported benchmarks and cost figures.
+
+REPLIES:
+

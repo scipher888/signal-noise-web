@@ -1,0 +1,17 @@
+@AnthropicAI: Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.
+
+My personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.
+
+Here's what you can expect from us over the next few days and weeks:
+
+- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.
+- We’re auditing all our vendor relationships right now, and will report any findings.
+- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.
+- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.
+
+It’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.
+
+AFFILIATION NOTE (scan): Official Anthropic company account speaking for engineering leadership; primary corporate response.
+
+REPLIES:
+

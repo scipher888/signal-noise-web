@@ -1,0 +1,1675 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit — Daily State of AI - 2027-01-01 — Signal &amp; Noise</title>
+  <meta name="description" content="Claim audit for Daily State of AI - 2027-01-01. The audit is for transparency and is not a gate.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2027-01-01/audit/">
+  <link rel="stylesheet" href="../../../styles.css?v=724fc0c7">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../../feed.xml">
+  <link rel="icon" href="../../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Audit — Daily State of AI - 2027-01-01">
+  <meta property="og:description" content="Claim audit for Daily State of AI - 2027-01-01. The audit is for transparency and is not a gate.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2027-01-01/audit/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audit — Daily State of AI - 2027-01-01">
+  <meta name="twitter:description" content="Claim audit for Daily State of AI - 2027-01-01. The audit is for transparency and is not a gate.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../../projects/">Playground</a>
+  </div>
+  <nav><a href="../../../about/">About</a> <a href="../../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Audit — Daily State of AI - 2027-01-01</h1>
+<p><time datetime="2027-01-01">January 1, 2027</time></p>
+<p>Each claim is a small Python check run against the source texts. The audit is for transparency and is not a gate.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Audit results</figcaption>
+<blockquote>
+<pre>Episode 124 PASS / 7 FAIL / 57 NEEDS-HUMAN
+Takeaways 19 PASS / 6 FAIL / 0 NEEDS-HUMAN</pre>
+</blockquote>
+</figure>
+<p><a href="../">Daily State of AI</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<section class="ds-ethical-floor">
+<h2>Ethical floor</h2>
+<p>Before the audio was made, 3 FAIL row(s) in this audit fell below a minimal ethical floor: an invented quote, a claim, quote or action pinned on the wrong person or company, a fabricated event, or exposed non-public personal information. One surgical edit pass corrected only those items, before the audio, the written edition and the shorts were made, and the audit was run once more on the corrected text. The rows below are from the refreshed audit.</p>
+<p>Original script SHA-256: <code>cdd5bd8297c0302da54deab24e86ffb5a65d5b3d5ff52cd3e562601c59f8bdb4</code></p>
+<p>First audit: episode 91 PASS / 15 FAIL; takeaways 19 PASS / 6 FAIL<br>Refreshed audit: episode 124 PASS / 7 FAIL; takeaways 19 PASS / 6 FAIL</p>
+<details open>
+<summary>Wrong person or company · Anthropic notes Sift is a listed fraud subprocessor, later code added safeguards, and audits are underway.</summary>
+<p>The safeguard finding came from an independent code inspection reported by Latent Space, not from Anthropic’s statement.</p>
+<p>Source quote: Independent verification and nuance: @kimmonismus confirmed 14 Sift requests between Sept 27 and Dec 30 transmitting UUID, audio/GPU fingerprints, and page titles, but found no private chat titles in his cache; inspecting Dec 30 Claude Desktop code revealed a titleCarriesUserContent safeguard not clearly present during Bellamy&#x27;s Sept 11 beacon.</p>
+<p>Audit row: e34-added-safeguard (episode)</p>
+</details>
+<details open>
+<summary>Wrong person or company · Clark Holton at Mooth and GitHub user jimmykane published network captures and decompiled Electron bundles</summary>
+<p>The script credits jimmykane with publishing captures and decompiled bundles, but the GitHub report published observations rather than those artifacts.</p>
+<p>Source quote: The recorder checked only the synthetic fixtures and the relevant event and retained boolean matches, request sizes and HTTP response statuses.</p>
+<p>Audit row: e38-published-evidence (episode)</p>
+</details>
+<details open>
+<summary>Fabricated event · Typing a single greeting swept up uncommitted code edits, unignored untracked files including environment files with synthetic keys, and independent edits stored in seven-day local checkpoints.</summary>
+<p>The script describes a single test turn that combined both kinds of upload, but the greeting uploaded the initial files and the checkpoint-based uploads of independent edits occurred on later turns.</p>
+<p>Source quote: Work from external tools is swept in silently: Because seven-day checkpoints drive between_turn_diff, independent edits in VS Code, Vim, or a terminal inside the same repository are bundled automatically on later turns, even if a turn is interrupted or fails.</p>
+<p>Audit row: e44-greeting-scope (episode)</p>
+</details>
+<h3>Edits</h3>
+<p>Script, before: <del>Anthropic notes Sift is a listed fraud subprocessor, later code added safeguards, and audits are underway.</del><br>after: <ins>Anthropic lists Sift as a fraud subprocessor and says privacy audits are underway.</ins></p>
+<p>Script, before: <del>Clark Holton at Mooth and GitHub user jimmykane published network captures and decompiled Electron bundles showing</del><br>after: <ins>Clark Holton at Mooth published intercepted traffic and bundle analysis, alongside GitHub observations by jimmykane, showing</ins></p>
+<p>Script, before: <del>Typing a single greeting swept up uncommitted code edits, unignored untracked files including environment files with synthetic keys, and independent edits stored in seven-day local checkpoints.</del><br>after: <ins>Typing a single greeting swept up uncommitted code edits and unignored untracked files including environment files with synthetic keys, while subsequent turns also uploaded independent edits via seven-day local checkpoints.</ins></p>
+</section>
+<h2>Episode</h2>
+<details open>
+<summary>FAIL · admitting slow communication after users learned elsewhere first</summary>
+<p>Claim: admitting slow communication after users learned elsewhere first</p>
+<p>Result: FAIL</p>
+<p>Source quote: We didn&#x27;t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.</p>
+<p>Patil said users probably heard elsewhere first, not that they definitively did.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e13-slow-communication.py">checks/2027-01-01/e13-slow-communication.py</a></p>
+</details>
+<details open>
+<summary>FAIL · safeguards appear quietly only after outsiders inspect the disk</summary>
+<p>Claim: safeguards appear quietly only after outsiders inspect the disk</p>
+<p>Result: FAIL</p>
+<p>Source quote: Independent verification and nuance: @kimmonismus confirmed 14 Sift requests between Sept 27 and Dec 30 transmitting UUID, audio/GPU fingerprints, and page titles, but found no private chat titles in his cache; inspecting Dec 30 Claude Desktop code revealed a titleCarriesUserContent safeguard not clearly present during Bellamy&#x27;s Sept 11 beacon.</p>
+<p>Observation dates do not establish when or how the safeguard was introduced.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e145-safeguard-sequence.py">checks/2027-01-01/e145-safeguard-sequence.py</a></p>
+</details>
+<details open>
+<summary>FAIL · four engineers train a two point six six trillion parameter sparse model for roughly seven and a half million dollars</summary>
+<p>Claim: four engineers train a two point six six trillion parameter sparse model for roughly seven and a half million dollars</p>
+<p>Result: FAIL</p>
+<p>Source quote: Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed).</p>
+<p>The figure is a market-rate compute estimate; the standalone wording presents it as actual spend.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e165-river-team-size-cost.py">checks/2027-01-01/e165-river-team-size-cost.py</a></p>
+</details>
+<details open>
+<summary>FAIL · recent ChatGPT and Codex Desktop releases uploaded up to one megabyte of plaintext local Git diffs per turn</summary>
+<p>Claim: recent ChatGPT and Codex Desktop releases uploaded up to one megabyte of plaintext local Git diffs per turn</p>
+<p>Result: FAIL</p>
+<p>Source quote: In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.</p>
+<p>The measured ceiling is one mebibyte, not one decimal megabyte.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e45-desktop-upload-limit.py">checks/2027-01-01/e45-desktop-upload-limit.py</a></p>
+</details>
+<details open>
+<summary>FAIL · up to one megabyte of plaintext local Git diffs per turn</summary>
+<p>Claim: up to one megabyte of plaintext local Git diffs per turn</p>
+<p>Result: FAIL</p>
+<p>Source quote: In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.</p>
+<p>MB and MiB are different units.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e47-megabyte-limit.py">checks/2027-01-01/e47-megabyte-limit.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Attribute training efficiency and compute estimates to River.</summary>
+<p>Claim: Attribute training efficiency and compute estimates to River.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (River AI): Company technical report for an open-weight base model; training efficiency and base-to-base evals are company-reported and post-training is not yet shipped.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe10-river-training-provenance.py">checks/2027-01-01/oe10-river-training-provenance.py</a></p>
+</details>
+<details open>
+<summary>FAIL · State that the captures do not establish server retention or training use.</summary>
+<p>Claim: State that the captures do not establish server retention or training use.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Mooth): Independent static decompilation of macOS build 26.1218.102019 and isolated VM HTTPS capture; proves outbound upload and HTTP 200 receipt, cannot observe server retention or training use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe5-retention-training-boundary.py">checks/2027-01-01/oe5-retention-training-boundary.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Daily State of AI</summary>
+<p>Claim: Daily State of AI</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>The snapshots do not establish the program title.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e01-edition-name.py">checks/2027-01-01/e01-edition-name.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Friday, January first, twenty twenty-seven</summary>
+<p>Claim: Friday, January first, twenty twenty-seven</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: darlingm commented on Jan 1, 2027</p>
+<p>A comment date does not establish the edition date or weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e02-edition-date.py">checks/2027-01-01/e02-edition-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Today&#x27;s feeds center on four debates</summary>
+<p>Claim: Today&#x27;s feeds center on four debates</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: STORY: Anthropic Engineering Head Apologizes Over Privacy Incidents Amid Post-Deletion Tracking Claims</p>
+<p>Four selected stories do not establish what the feeds centered on.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e03-four-debates.py">checks/2027-01-01/e03-four-debates.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the benchmarks look weird</summary>
+<p>Claim: the benchmarks look weird</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @natolambert: another note on this Grok 5 Preview model (not released yet) is that the benchmarks are a bit weird.</p>
+<p>Subjective judgment, even though Lambert expressed it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e100-benchmarks-weird.py">checks/2027-01-01/e100-benchmarks-weird.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Open-weight commentators hailed a four-person American team challenging closed labs</summary>
+<p>Claim: Open-weight commentators hailed a four-person American team challenging closed labs</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: And honestly, if 4 people can build something like this for under $8M, closed AI labs could be in serious trouble.</p>
+<p>One commentator supports the competitive reaction, but the sentence does not establish team nationality.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e125-open-weight-reaction.py">checks/2027-01-01/e125-open-weight-reaction.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · just as California&#x27;s S B one thousand takes effect</summary>
+<p>Claim: just as California&#x27;s S B one thousand takes effect</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: In context, the post claims that starting January 1, 2027, platforms like GitHub/Hugging Face may need to restrict or demand compliance proof for publicly accessible image/video/audio AI models or code, potentially affecting non-California developers because California users can access their repositories.</p>
+<p>A Reddit recap is not authoritative evidence of the statutory effective date.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e128-california-timing.py">checks/2027-01-01/e128-california-timing.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · California&#x27;s S B one thousand takes effect</summary>
+<p>Claim: California&#x27;s S B one thousand takes effect</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: California SB 1000: Analysis of California&#x27;s SB 1000 (signed Sept 30, 2026) noted lawmakers removed SB 942&#x27;s 1M monthly user threshold, exposing open-source modifiers and small developers to $5,000/day penalties for unwatermarked media (@kevinnbass).</p>
+<p>Signing and taking effect are different; check the statute.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e129-sb-effective-date.py">checks/2027-01-01/e129-sb-effective-date.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · skeptics noted the benchmarks await independent testing</summary>
+<p>Claim: skeptics noted the benchmarks await independent testing</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: framing (River AI): Company technical report for an open-weight base model; training efficiency and base-to-base evals are company-reported and post-training is not yet shipped.</p>
+<p>Company reporting does not itself establish who called for independent testing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e130-skeptics-independent-tests.py">checks/2027-01-01/e130-skeptics-independent-tests.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the benchmarks await independent testing</summary>
+<p>Claim: the benchmarks await independent testing</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: framing (River AI): Company technical report for an open-weight base model; training efficiency and base-to-base evals are company-reported and post-training is not yet shipped.</p>
+<p>The scan establishes provenance, not the absence of all independent tests.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e131-await-independent-tests.py">checks/2027-01-01/e131-await-independent-tests.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · nearly five tebibytes of unaligned base weights still demand cluster hardware</summary>
+<p>Claim: nearly five tebibytes of unaligned base weights still demand cluster hardware</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Verified tensor dimensions and parameter accounting across the 4.96 TiB (254-shard) checkpoint export.</p>
+<p>Checkpoint size alone cannot prove a cluster is required under all inference configurations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e134-cluster-demand.py">checks/2027-01-01/e134-cluster-demand.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · derivatives must keep River in their name</summary>
+<p>Claim: derivatives must keep River in their name</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Verify the license scope.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e136-derivative-names.py">checks/2027-01-01/e136-derivative-names.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Gemini&#x27;s unresearched, weights-only take</summary>
+<p>Claim: Gemini&#x27;s unresearched, weights-only take</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No generation record attributes the commentary to Gemini.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e137-gemini-commentary.py">checks/2027-01-01/e137-gemini-commentary.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · unresearched, weights-only</summary>
+<p>Claim: unresearched, weights-only</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No generation record establishes what sources or tools Gemini used.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e138-weights-only.py">checks/2027-01-01/e138-weights-only.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · critics hold the stronger ground</summary>
+<p>Claim: critics hold the stronger ground</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e139-stronger-ground.py">checks/2027-01-01/e139-stronger-ground.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Rahul Patil&#x27;s candid note was overdue</summary>
+<p>Claim: Rahul Patil&#x27;s candid note was overdue</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: We didn&#x27;t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.</p>
+<p>Candor and whether the note was overdue are judgments.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e140-overdue-note.py">checks/2027-01-01/e140-overdue-note.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · promises of future audits cannot erase the damage of hiding third-party device fingerprinting behind a first-party domain inside a private workspace app</summary>
+<p>Claim: promises of future audits cannot erase the damage of hiding third-party device fingerprinting behind a first-party domain inside a private workspace app</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.</p>
+<p>The effect of future audits on damage is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e141-audits-and-damage.py">checks/2027-01-01/e141-audits-and-damage.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Even if post-deletion alerts turn out to reflect stale local cache behavior</summary>
+<p>Claim: Even if post-deletion alerts turn out to reflect stale local cache behavior</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: framing (GitHub (DavidBellamy)): User-published macOS Chromium Simple Cache files with SHA-256 checksums; corroborates Sift beacon structure but not @tony_davis_x&#x27;s separate post-deletion claim.</p>
+<p>A conditional hypothesis; the snapshots do not determine the cause.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e143-stale-cache-hypothesis.py">checks/2027-01-01/e143-stale-cache-hypothesis.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · engineering trust breaks when safeguards appear quietly only after outsiders inspect the disk</summary>
+<p>Claim: engineering trust breaks when safeguards appear quietly only after outsiders inspect the disk</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment; timing and causation are separate factual questions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e144-engineering-trust.py">checks/2027-01-01/e144-engineering-trust.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · developers win the broader argument</summary>
+<p>Claim: developers win the broader argument</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e146-developers-win.py">checks/2027-01-01/e146-developers-win.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Fixing a bypassed opt-out switch treats the symptom, not the design flaw.</summary>
+<p>Claim: Fixing a bypassed opt-out switch treats the symptom, not the design flaw.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: This incident illustrates a broader architectural concern I raised in #65305 on December 2: governing requirements should be enforced independently of the components subject to them.</p>
+<p>Editorial engineering assessment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e148-design-flaw.py">checks/2027-01-01/e148-design-flaw.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Nobody typing hello into a chat window expects analytics code to sweep up unignored environment files or independent edits from another terminal.</summary>
+<p>Claim: Nobody typing hello into a chat window expects analytics code to sweep up unignored environment files or independent edits from another terminal.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: A developer may reasonably expect a usage-analytics setting to prevent this separate collection.</p>
+<p>No evidence establishes universal user expectations.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e149-user-expectations.py">checks/2027-01-01/e149-user-expectations.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Like bank payment rails that block raw credentials before a message can leave the building</summary>
+<p>Claim: Like bank payment rails that block raw credentials before a message can leave the building</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Analogy; no payment-rail specification is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e151-bank-analogy.py">checks/2027-01-01/e151-bank-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · bank payment rails that block raw credentials before a message can leave the building</summary>
+<p>Claim: bank payment rails that block raw credentials before a message can leave the building</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No source identifies a payment rail or documents its outbound controls.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e152-bank-rails.py">checks/2027-01-01/e152-bank-rails.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · telemetry pipelines need strict invariants at the exit boundary rather than relying on every frontend menu to check a flag</summary>
+<p>Claim: telemetry pipelines need strict invariants at the exit boundary rather than relying on every frontend menu to check a flag</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Disabling analytics should establish an invariant at the data egress boundary, rather than impose an obligation on every feature to correctly interpret and respect the setting.</p>
+<p>Design recommendation, not a measured finding.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e153-telemetry-invariants.py">checks/2027-01-01/e153-telemetry-invariants.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · I am genuinely split</summary>
+<p>Claim: I am genuinely split</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Personal reaction.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e154-personal-split.py">checks/2027-01-01/e154-personal-split.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · whether gated benchmark wins hold up once ordinary developers test the model in the wild</summary>
+<p>Claim: whether gated benchmark wins hold up once ordinary developers test the model in the wild</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Gated availability &amp; hype: Despite high-profile benchmarks, public developers cannot yet freely access Grok 5 beyond the request-gated beta @teortaxesTex.</p>
+<p>Access is gated; later production outcomes remain unknown.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e155-real-world-validation.py">checks/2027-01-01/e155-real-world-validation.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Jumping straight back toward the frontier on engineering tasks via SpaceX hardware loops and looped transformer depth is an undeniable training comeback.</summary>
+<p>Claim: Jumping straight back toward the frontier on engineering tasks via SpaceX hardware loops and looped transformer depth is an undeniable training comeback.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Still, is a coming back from the dead moment for xAI training, which is important.</p>
+<p>Editorial judgment; the proposed causes are not isolated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e156-training-comeback.py">checks/2027-01-01/e156-training-comeback.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · via SpaceX hardware loops and looped transformer depth</summary>
+<p>Claim: via SpaceX hardware loops and looped transformer depth</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Vertically integrated hardware &amp; RSI loop: Unlike pure software labs, SpaceXSI is training and dogfooding Grok 5 directly on aerospace, vehicle simulation, and chip-design workloads across SpaceX and Tesla-a closed-loop R&amp;D flywheel that analysts view as a precursor to industrial recursive self-improvement @SpaceXSI, @teortaxesTex, @willdepue.</p>
+<p>The design and workloads are reported, but their causal contributions are not isolated.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e157-hardware-and-depth.py">checks/2027-01-01/e157-hardware-and-depth.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · leaderboards where rivals refused specific prompts</summary>
+<p>Claim: leaderboards where rivals refused specific prompts</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Would it still win if we dropped the four tasks Claude refused?</p>
+<p>One named rival on one benchmark does not establish the plural generalization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e158-refused-prompts.py">checks/2027-01-01/e158-refused-prompts.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · request-only betas and leaderboards where rivals refused specific prompts always look brighter in launch charts than in messy production debugging</summary>
+<p>Claim: request-only betas and leaderboards where rivals refused specific prompts always look brighter in launch charts than in messy production debugging</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p>A prediction is not evidence for an always-true comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e159-production-comparison.py">checks/2027-01-01/e159-production-comparison.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Nathan Lambert&#x27;s skepticism well earned until open API access arrives</summary>
+<p>Claim: Nathan Lambert&#x27;s skepticism well earned until open API access arrives</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: @natolambert: another note on this Grok 5 Preview model (not released yet) is that the benchmarks are a bit weird.</p>
+<p>Whether skepticism is well earned is editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e160-skepticism-earned.py">checks/2027-01-01/e160-skepticism-earned.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · the open ecosystem clearly takes the structural win</summary>
+<p>Claim: the open ecosystem clearly takes the structural win</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Editorial judgment.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e162-structural-win.py">checks/2027-01-01/e162-structural-win.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · a multi-terabyte base model still requires cluster hardware</summary>
+<p>Claim: a multi-terabyte base model still requires cluster hardware</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Verified tensor dimensions and parameter accounting across the 4.96 TiB (254-shard) checkpoint export.</p>
+<p>No minimum hardware requirement is demonstrated across deployment options.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e163-cluster-required.py">checks/2027-01-01/e163-cluster-required.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · raw pretraining scale stops functioning as an unassailable moat</summary>
+<p>Claim: raw pretraining scale stops functioning as an unassailable moat</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Competitive interpretation, not established by a single run.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e168-pretraining-moat.py">checks/2027-01-01/e168-pretraining-moat.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · lean systems toolchains once eroded mainframe monopolies</summary>
+<p>Claim: lean systems toolchains once eroded mainframe monopolies</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No historical source is supplied for this causal claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e169-mainframe-history.py">checks/2027-01-01/e169-mainframe-history.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Just as lean systems toolchains once eroded mainframe monopolies, cheaper open weights push competition away from secret checkpoints and toward execution and user trust.</summary>
+<p>Claim: Just as lean systems toolchains once eroded mainframe monopolies, cheaper open weights push competition away from secret checkpoints and toward execution and user trust.</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Historical analogy and market inference require human review.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e170-mainframe-analogy.py">checks/2027-01-01/e170-mainframe-analogy.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · cheaper open weights</summary>
+<p>Claim: cheaper open weights</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×-13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.</p>
+<p>The fragment does not specify a cost baseline or whether it means training, access, or inference.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e171-cheaper-open-weights.py">checks/2027-01-01/e171-cheaper-open-weights.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · cheaper open weights push competition away from secret checkpoints and toward execution and user trust</summary>
+<p>Claim: cheaper open weights push competition away from secret checkpoints and toward execution and user trust</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Market interpretation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e172-open-competition.py">checks/2027-01-01/e172-open-competition.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · building frontier intelligence is getting dramatically cheaper</summary>
+<p>Claim: building frontier intelligence is getting dramatically cheaper</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed).</p>
+<p>A company report and selected benchmarks do not establish an industry-wide like-for-like cost trend.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e173-frontier-cost-trend.py">checks/2027-01-01/e173-frontier-cost-trend.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · keeping developer trust on the desktop is getting much harder</summary>
+<p>Claim: keeping developer trust on the desktop is getting much harder</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Geopolitical and competitive timing: Grok 5&#x27;s arrival coincides with acute developer distrust of Anthropic over spyware/telemetry controversies and research refusals-prompting observers to link Anthropic&#x27;s recent friction with SpaceX directly to SpaceXSI closing the capability gap @TheZachMueller, @teortaxesTex.</p>
+<p>No comparative time series measures the difficulty of maintaining trust.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e174-desktop-trust-trend.py">checks/2027-01-01/e174-desktop-trust-trend.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Friday, January first</summary>
+<p>Claim: Friday, January first</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: darlingm commented on Jan 1, 2027</p>
+<p>A source comment date does not establish the signoff date or weekday.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e175-january-signoff.py">checks/2027-01-01/e175-january-signoff.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · we will see you tomorrow</summary>
+<p>Claim: we will see you tomorrow</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No release schedule establishes the next edition.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e176-tomorrow.py">checks/2027-01-01/e176-tomorrow.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · fresh disputes surfaced over the past twenty-four hours</summary>
+<p>Claim: fresh disputes surfaced over the past twenty-four hours</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Today, my @OpenAI Dot found 49 tracking requests on my Mac, 9 containing private chat titles and URLs, and 5 occurring AFTER the deletion confirmation.</p>
+<p>Today in a post does not establish a rolling 24-hour window for multiple disputes.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e19-dispute-window.py">checks/2027-01-01/e19-dispute-window.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · after Anthropic confirmed deleting his Claude account and data in September, OpenAI&#x27;s Dot found forty-nine tracking requests on his Mac</summary>
+<p>Claim: after Anthropic confirmed deleting his Claude account and data in September, OpenAI&#x27;s Dot found forty-nine tracking requests on his Mac</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e23-dot-sequence.py">checks/2027-01-01/e23-dot-sequence.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · forty-nine tracking requests</summary>
+<p>Claim: forty-nine tracking requests</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e24-forty-nine.py">checks/2027-01-01/e24-forty-nine.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · prompting formal notices to Anthropic and fraud vendor Sift</summary>
+<p>Claim: prompting formal notices to Anthropic and fraud vendor Sift</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Formal notices sent to Anthropic and Sift.</p>
+<p>Verify recipients and Sift’s role.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e28-formal-notices.py">checks/2027-01-01/e28-formal-notices.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · fraud vendor Sift</summary>
+<p>Claim: fraud vendor Sift</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Sift on its public Subprocessor List for &quot;Fraud and abuse detection&quot;/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e29-sift-role.py">checks/2027-01-01/e29-sift-role.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · covered yesterday</summary>
+<p>Claim: covered yesterday</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>No previous edition is supplied.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e31-covered-yesterday.py">checks/2027-01-01/e31-covered-yesterday.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Latent Space cited checks by kimmonismus</summary>
+<p>Claim: Latent Space cited checks by kimmonismus</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e32-latent-checks.py">checks/2027-01-01/e32-latent-checks.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Sift beacons through December thirtieth sent device fingerprints and page titles</summary>
+<p>Claim: Sift beacons through December thirtieth sent device fingerprints and page titles</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e33-beacon-payload.py">checks/2027-01-01/e33-beacon-payload.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · through December thirtieth</summary>
+<p>Claim: through December thirtieth</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e34-december-thirtieth.py">checks/2027-01-01/e34-december-thirtieth.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · without private chat titles</summary>
+<p>Claim: without private chat titles</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>drafted check rejected by the screen (imports, I/O or syntax); review by hand</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e35-no-private-titles.py">checks/2027-01-01/e35-no-private-titles.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Critics argue cloaked trackers and alleged post-deletion requests erode developer trust</summary>
+<p>Claim: Critics argue cloaked trackers and alleged post-deletion requests erode developer trust</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: Geopolitical and competitive timing: Grok 5&#x27;s arrival coincides with acute developer distrust of Anthropic over spyware/telemetry controversies and research refusals-prompting observers to link Anthropic&#x27;s recent friction with SpaceX directly to SpaceXSI closing the capability gap @TheZachMueller, @teortaxesTex.</p>
+<p>The sentence does not attribute the specific two-part argument.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e38-critics-trust.py">checks/2027-01-01/e38-critics-trust.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic lists Sift as a fraud subprocessor</summary>
+<p>Claim: Anthropic lists Sift as a fraud subprocessor</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection&quot;/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e40-fraud-subprocessor.py">checks/2027-01-01/e40-fraud-subprocessor.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Anthropic lists Sift as a fraud subprocessor and says privacy audits are underway</summary>
+<p>Claim: Anthropic lists Sift as a fraud subprocessor and says privacy audits are underway</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>Verify Sift’s listing.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e41-subprocessor-and-audits.py">checks/2027-01-01/e41-subprocessor-and-audits.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · Researchers noted the VS Code extension shared the code path while the standalone Codex command line tool did not</summary>
+<p>Claim: Researchers noted the VS Code extension shared the code path while the standalone Codex command line tool did not</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: the VS Code extension has the same codex_turn_diff_event code across 26.609.30741 through 26.825.51511 (https://marketplace.visualstudio.com/items?itemName=openai.chatgpt)</p>
+<p>This is a GitHub commenter’s observation; the snapshots do not establish the claimed researcher attribution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e59-extension-attribution.py">checks/2027-01-01/e59-extension-attribution.py</a></p>
+</details>
+<details>
+<summary>NEEDS-HUMAN · calling for egress guarantees and deletion receipts</summary>
+<p>Claim: calling for egress guarantees and deletion receipts</p>
+<p>Result: NEEDS-HUMAN</p>
+<p>Source quote: (none)</p>
+<p>no source sentence matches /send confirmation when deletion is verified/. </p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e73-egress-receipts.py">checks/2027-01-01/e73-egress-receipts.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic&#x27;s engineering apology amid post-deletion tracking claims</summary>
+<p>Claim: Anthropic&#x27;s engineering apology amid post-deletion tracking claims</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic Engineering Head Apologizes Over Privacy Incidents Amid Post-Deletion Tracking Claims</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e04-privacy-intro.py">checks/2027-01-01/e04-privacy-intro.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI&#x27;s desktop telemetry bug uploading local Git diffs</summary>
+<p>Claim: OpenAI&#x27;s desktop telemetry bug uploading local Git diffs</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI Codex Git-diff telemetry bug: After a viral post alleged the ChatGPT/Codex desktop app uploaded local secrets while ignoring privacy toggles (@Binkg_), OpenAI&#x27;s @thsottiaux confirmed a real bug introduced in June.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e05-telemetry-intro.py">checks/2027-01-01/e05-telemetry-intro.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX Super Intelligence launching Grok five in beta</summary>
+<p>Claim: SpaceX Super Intelligence launching Grok five in beta</p>
+<p>Result: PASS</p>
+<p>Source quote: Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e06-grok-intro.py">checks/2027-01-01/e06-grok-intro.py</a></p>
+</details>
+<details>
+<summary>PASS · River AI releasing an open-weight model</summary>
+<p>Claim: River AI releasing an open-weight model</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e07-river-intro.py">checks/2027-01-01/e07-river-intro.py</a></p>
+</details>
+<details>
+<summary>PASS · built by four engineers</summary>
+<p>Claim: built by four engineers</p>
+<p>Result: PASS</p>
+<p>Source quote: @river_ai_inc (11,374): Release of River-1-Base, a 2.66T open-weight MoE pretrained in 60 days by four engineers on 2,304 GB300s at 57% MFU.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e08-four-engineers-intro.py">checks/2027-01-01/e08-four-engineers-intro.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic engineering head Rahul Patil</summary>
+<p>Claim: Anthropic engineering head Rahul Patil</p>
+<p>Result: PASS</p>
+<p>Source quote: @AnthropicAI: Hi, I am Rahul Patil and I lead engineering here at Anthropic.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e09-patil-role.py">checks/2027-01-01/e09-patil-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Rahul Patil apologized on X on New Year&#x27;s Eve</summary>
+<p>Claim: Rahul Patil apologized on X on New Year&#x27;s Eve</p>
+<p>Result: PASS</p>
+<p>Source quote: @AnthropicAI: Hi, I am Rahul Patil and I lead engineering here at Anthropic. … I feel those deeply as the head of engineering, and I want to personally apologize for them. … It&#x27;s a weird day for this (NYE), but I wanted to share while it&#x27;s still 2026 (somewhere).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e10-patil-nye.py">checks/2027-01-01/e10-patil-nye.py</a></p>
+</details>
+<details>
+<summary>PASS · lag Neon by forty-five days</summary>
+<p>Claim: lag Neon by forty-five days</p>
+<p>Result: PASS</p>
+<p>Source quote: 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p>Lambert’s AA comparison, not a measured real-world lag.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e101-neon-lag.py">checks/2027-01-01/e101-neon-lag.py</a></p>
+</details>
+<details>
+<summary>PASS · forty-five days</summary>
+<p>Claim: forty-five days</p>
+<p>Result: PASS</p>
+<p>Source quote: 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e102-forty-five-days.py">checks/2027-01-01/e102-forty-five-days.py</a></p>
+</details>
+<details>
+<summary>PASS · likely further in real use</summary>
+<p>Claim: likely further in real use</p>
+<p>Result: PASS</p>
+<p>Source quote: 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p>Lambert’s prediction, not an evaluation result.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e103-real-world-bet.py">checks/2027-01-01/e103-real-world-bet.py</a></p>
+</details>
+<details>
+<summary>PASS · Latent Space asking whether FrontierRSI hinges on tasks Claude refused</summary>
+<p>Claim: Latent Space asking whether FrontierRSI hinges on tasks Claude refused</p>
+<p>Result: PASS</p>
+<p>Source quote: December 31, 2026 - Grok 5 takes #1 on FrontierRSI. … Would it still win if we dropped the four tasks Claude refused?</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e104-frontier-rsi-question.py">checks/2027-01-01/e104-frontier-rsi-question.py</a></p>
+</details>
+<details>
+<summary>PASS · tasks Claude refused</summary>
+<p>Claim: tasks Claude refused</p>
+<p>Result: PASS</p>
+<p>Source quote: Would it still win if we dropped the four tasks Claude refused?</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e105-claude-refusals.py">checks/2027-01-01/e105-claude-refusals.py</a></p>
+</details>
+<details>
+<summary>PASS · Dylan Patel rebutted distillation rumors from Grok five&#x27;s distinct error patterns</summary>
+<p>Claim: Dylan Patel rebutted distillation rumors from Grok five&#x27;s distinct error patterns</p>
+<p>Result: PASS</p>
+<p>Source quote: In response to community rumors alleging Grok 5 was distilled from Anthropic models, SemiAnalysis&#x27;s Dylan Patel pushed back directly: GDPx domain scores diverge sharply from Claude&#x27;s profile, qualitative usage feels distinct, and failure-mode analysis shows fundamentally different error patterns @dylan522p.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e106-patel-rebuttal.py">checks/2027-01-01/e106-patel-rebuttal.py</a></p>
+</details>
+<details>
+<summary>PASS · Grok five&#x27;s distinct error patterns</summary>
+<p>Claim: Grok five&#x27;s distinct error patterns</p>
+<p>Result: PASS</p>
+<p>Source quote: In response to community rumors alleging Grok 5 was distilled from Anthropic models, SemiAnalysis&#x27;s Dylan Patel pushed back directly: GDPx domain scores diverge sharply from Claude&#x27;s profile, qualitative usage feels distinct, and failure-mode analysis shows fundamentally different error patterns @dylan522p.</p>
+<p>Patel’s assessment, not proof of training provenance.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e107-distinct-errors.py">checks/2027-01-01/e107-distinct-errors.py</a></p>
+</details>
+<details>
+<summary>PASS · River AI, led by former xAI co-founder Igor Babuschkin</summary>
+<p>Claim: River AI, led by former xAI co-founder Igor Babuschkin</p>
+<p>Result: PASS</p>
+<p>Source quote: A team of literally 4 people at River AI, led by Igor Babuschkin (cofounder of xAI, previously at OpenAI and Google DeepMind), just trained a 2.66T parameter open model from scratch in 60 days on less than $8M of $NVDA hardware.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e108-river-leadership.py">checks/2027-01-01/e108-river-leadership.py</a></p>
+</details>
+<details>
+<summary>PASS · former xAI co-founder Igor Babuschkin</summary>
+<p>Claim: former xAI co-founder Igor Babuschkin</p>
+<p>Result: PASS</p>
+<p>Source quote: River-1-Base (2.66T open weights): River AI, founded by former xAI co-founder Igor Babuschkin, released River-1-Base, a 2.66T-parameter MoE base model (52.8B active, 1M context, 96:1 routed expert sparsity) trained from scratch by a four-person team in 60 days (@river_ai_inc, @ibab).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e109-xai-cofounder.py">checks/2027-01-01/e109-xai-cofounder.py</a></p>
+</details>
+<details>
+<summary>PASS · two privacy incidents</summary>
+<p>Claim: two privacy incidents</p>
+<p>Result: PASS</p>
+<p>Source quote: We didn&#x27;t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e11-two-incidents.py">checks/2027-01-01/e11-two-incidents.py</a></p>
+</details>
+<details>
+<summary>PASS · River AI, led by former xAI co-founder Igor Babuschkin, released open weights on Hugging Face for River one Base</summary>
+<p>Claim: River AI, led by former xAI co-founder Igor Babuschkin, released open weights on Hugging Face for River one Base</p>
+<p>Result: PASS</p>
+<p>Source quote: We are releasing the complete open weights of River-1-Base on Hugging Face under a permissive license requiring only that downstream models keep &quot;River&quot; in their name.</p>
+<p>A team of literally 4 people at River AI, led by Igor Babuschkin (cofounder of xAI, previously at OpenAI and Google DeepMind), just trained a 2.66T parameter open model from scratch in 60 days on less than $8M of $NVDA hardware.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e110-hugging-face-release.py">checks/2027-01-01/e110-hugging-face-release.py</a></p>
+</details>
+<details>
+<summary>PASS · a two point six six trillion parameter Mixture of Experts model</summary>
+<p>Claim: a two point six six trillion parameter Mixture of Experts model</p>
+<p>Result: PASS</p>
+<p>Source quote: River-1-Base (2.66T open weights): River AI, founded by former xAI co-founder Igor Babuschkin, released River-1-Base, a 2.66T-parameter MoE base model (52.8B active, 1M context, 96:1 routed expert sparsity) trained from scratch by a four-person team in 60 days (@river_ai_inc, @ibab).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e111-river-size.py">checks/2027-01-01/e111-river-size.py</a></p>
+</details>
+<details>
+<summary>PASS · Mixture of Experts model</summary>
+<p>Claim: Mixture of Experts model</p>
+<p>Result: PASS</p>
+<p>Source quote: All 62 layers use the same sparse Latent MoE block over a 4-stream residual highway, pairing a 3:1 mix of local and global attention with 235B parameters of Engram conditional memory.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e112-river-moe.py">checks/2027-01-01/e112-river-moe.py</a></p>
+</details>
+<details>
+<summary>PASS · activating fifty-two point eight billion parameters per token</summary>
+<p>Claim: activating fifty-two point eight billion parameters per token</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e113-active-parameters.py">checks/2027-01-01/e113-active-parameters.py</a></p>
+</details>
+<details>
+<summary>PASS · native one million token context</summary>
+<p>Claim: native one million token context</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e114-context-length.py">checks/2027-01-01/e114-context-length.py</a></p>
+</details>
+<details>
+<summary>PASS · Built by four engineers in sixty days</summary>
+<p>Claim: Built by four engineers in sixty days</p>
+<p>Result: PASS</p>
+<p>Source quote: @river_ai_inc (11,374): Release of River-1-Base, a 2.66T open-weight MoE pretrained in 60 days by four engineers on 2,304 GB300s at 57% MFU.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e115-four-in-sixty.py">checks/2027-01-01/e115-four-in-sixty.py</a></p>
+</details>
+<details>
+<summary>PASS · on two thousand three hundred four GB three hundred GPUs</summary>
+<p>Claim: on two thousand three hundred four GB three hundred GPUs</p>
+<p>Result: PASS</p>
+<p>Source quote: Even at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs, more than double the MFU of prior open MoE runs on Blackwell racks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e116-river-gpu-count.py">checks/2027-01-01/e116-river-gpu-count.py</a></p>
+</details>
+<details>
+<summary>PASS · using a custom Rust and CUDA stack</summary>
+<p>Claim: using a custom Rust and CUDA stack</p>
+<p>Result: PASS</p>
+<p>Source quote: A 4-person team at River built the entire project in roughly 60 days: running dozens of architecture ablations, writing our Rust and CUDA training engine and collective library from scratch, calibrating zero-shot μP scaling rules, curating the training curriculum, and executing the full GB300 run.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e117-rust-cuda.py">checks/2027-01-01/e117-rust-cuda.py</a></p>
+</details>
+<details>
+<summary>PASS · at fifty-seven point three percent utilization</summary>
+<p>Claim: at fifty-seven point three percent utilization</p>
+<p>Result: PASS</p>
+<p>Source quote: River-1-Base sustained 57.3% BF16-equivalent MFU (~4,000 tokens/GPU/s) across 2,304 GB300 GPUs at 16K context and peaked at 57.7% document-masked MFU at 262K context.</p>
+<p>Company-reported model FLOPs utilization, not generic GPU utilization.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e118-mfu.py">checks/2027-01-01/e118-mfu.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly seven point five million dollars in market compute</summary>
+<p>Claim: roughly seven point five million dollars in market compute</p>
+<p>Result: PASS</p>
+<p>Source quote: Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed).</p>
+<p>Estimated equivalent, not a disclosed invoice.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e119-market-compute.py">checks/2027-01-01/e119-market-compute.py</a></p>
+</details>
+<details>
+<summary>PASS · disclosed this past week</summary>
+<p>Claim: disclosed this past week</p>
+<p>Result: PASS</p>
+<p>Source quote: We didn&#x27;t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e12-past-week.py">checks/2027-01-01/e12-past-week.py</a></p>
+</details>
+<details>
+<summary>PASS · River AI reports its base model beats thirty-three-trillion-token DeepSeek V four Pro Base on execution coding benchmarks at half the compute</summary>
+<p>Claim: River AI reports its base model beats thirty-three-trillion-token DeepSeek V four Pro Base on execution coding benchmarks at half the compute</p>
+<p>Result: PASS</p>
+<p>Source quote: Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×-13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.</p>
+<p>River AI claims River-1-Base outperforms all tested open models, scoring 59.9% vs. 44.4% for DeepSeek V4 Pro Base on River&#x27;s SWE-bench Verified test at roughly half the pretraining compute</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e120-river-benchmark-report.py">checks/2027-01-01/e120-river-benchmark-report.py</a></p>
+</details>
+<details>
+<summary>PASS · its base model beats thirty-three-trillion-token DeepSeek V four Pro Base on execution coding benchmarks at half the compute</summary>
+<p>Claim: its base model beats thirty-three-trillion-token DeepSeek V four Pro Base on execution coding benchmarks at half the compute</p>
+<p>Result: PASS</p>
+<p>Source quote: River AI claims River-1-Base outperforms all tested open models, scoring 59.9% vs. 44.4% for DeepSeek V4 Pro Base on River&#x27;s SWE-bench Verified test at roughly half the pretraining compute</p>
+<p>Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×-13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e121-river-beats-deepseek.py">checks/2027-01-01/e121-river-beats-deepseek.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-three-trillion-token DeepSeek V four Pro Base</summary>
+<p>Claim: thirty-three-trillion-token DeepSeek V four Pro Base</p>
+<p>Result: PASS</p>
+<p>Source quote: Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×-13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e122-deepseek-token-count.py">checks/2027-01-01/e122-deepseek-token-count.py</a></p>
+</details>
+<details>
+<summary>PASS · at half the compute</summary>
+<p>Claim: at half the compute</p>
+<p>Result: PASS</p>
+<p>Source quote: Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×-13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.</p>
+<p>River’s pretraining comparison.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e123-half-pretraining-compute.py">checks/2027-01-01/e123-half-pretraining-compute.py</a></p>
+</details>
+<details>
+<summary>PASS · Perplexity planning post-training</summary>
+<p>Claim: Perplexity planning post-training</p>
+<p>Result: PASS</p>
+<p>Source quote: Perplexity plans to post-train River-1-Base for Perplexity Computer (@AravSrinivas).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e124-perplexity-plan.py">checks/2027-01-01/e124-perplexity-plan.py</a></p>
+</details>
+<details>
+<summary>PASS · a four-person American team</summary>
+<p>Claim: a four-person American team</p>
+<p>Result: PASS</p>
+<p>Source quote: Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU), River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute. … Developed in the United States, River-1-Base advances two core goals at River:</p>
+<p>American describes where the work took place, not individual citizenship.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e126-four-person-us-team.py">checks/2027-01-01/e126-four-person-us-team.py</a></p>
+</details>
+<details>
+<summary>PASS · American team</summary>
+<p>Claim: American team</p>
+<p>Result: PASS</p>
+<p>Source quote: Developed in the United States, River-1-Base advances two core goals at River:</p>
+<p>Supports US development location only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e127-american-team.py">checks/2027-01-01/e127-american-team.py</a></p>
+</details>
+<details>
+<summary>PASS · nearly five tebibytes of unaligned base weights</summary>
+<p>Claim: nearly five tebibytes of unaligned base weights</p>
+<p>Result: PASS</p>
+<p>Source quote: Verified tensor dimensions and parameter accounting across the 4.96 TiB (254-shard) checkpoint export. … River-1-Base is a pure base model focused on code, math, scientific reasoning, and long context. … To test how lower pretraining loss translates into downstream problem solving before instruction tuning or RL, we evaluated River-1-Base head-to-head against DeepSeek-V4-Pro-Base (33T tokens) and River-0-Base (6.5T tokens) across coding, math, graduate science, and long-context comprehension (evaluated at 256K on LongBench-v2 to match DeepSeek-V4-Pro-Base).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e132-five-tib.py">checks/2027-01-01/e132-five-tib.py</a></p>
+</details>
+<details>
+<summary>PASS · unaligned base weights</summary>
+<p>Claim: unaligned base weights</p>
+<p>Result: PASS</p>
+<p>Source quote: River-1-Base is a pure base model focused on code, math, scientific reasoning, and long context. … To test how lower pretraining loss translates into downstream problem solving before instruction tuning or RL, we evaluated River-1-Base head-to-head against DeepSeek-V4-Pro-Base (33T tokens) and River-0-Base (6.5T tokens) across coding, math, graduate science, and long-context comprehension (evaluated at 256K on LongBench-v2 to match DeepSeek-V4-Pro-Base).</p>
+<p>Unaligned here means not post-trained, not that alignment was empirically tested.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e133-unaligned-weights.py">checks/2027-01-01/e133-unaligned-weights.py</a></p>
+</details>
+<details>
+<summary>PASS · River admits trade-offs in trivia recall and dormant early-layer neurons</summary>
+<p>Claim: River admits trade-offs in trivia recall and dormant early-layer neurons</p>
+<p>Result: PASS</p>
+<p>Source quote: Live neuron revival cut overall dormant FFN capacity from 18.0% to 8.8% and kept layers 20-61 below 2.2%, but 25.5% of SwiGLU units in the first twenty layers remained dormant. … Focusing our 15.4T-token budget on code, STEM, and long documents trades off closed-book trivia and broad non-English web recall (trailing 33T DeepSeek-V4-Pro-Base on SimpleQA and TriviaQA while leading on hard compositional reasoning).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e135-river-tradeoffs.py">checks/2027-01-01/e135-river-tradeoffs.py</a></p>
+</details>
+<details>
+<summary>PASS · Patil pledged four actions</summary>
+<p>Claim: Patil pledged four actions</p>
+<p>Result: PASS</p>
+<p>Source quote: - We&#x27;ll publish a set of principles on how we&#x27;ll operate around user privacy that you can hold us to. … - We&#x27;re auditing all our vendor relationships right now, and will report any findings. … - We&#x27;re auditing our own data collection practices and removing anything we don&#x27;t need, and we&#x27;ll be transparent with our users about what we need and how we collect it. … - We&#x27;re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e14-four-actions.py">checks/2027-01-01/e14-four-actions.py</a></p>
+</details>
+<details>
+<summary>PASS · hiding third-party device fingerprinting behind a first-party domain inside a private workspace app</summary>
+<p>Claim: hiding third-party device fingerprinting behind a first-party domain inside a private workspace app</p>
+<p>Result: PASS</p>
+<p>Source quote: Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.</p>
+<p>Supports domain cloaking, not a finding about intent.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e142-cloaked-fingerprinting.py">checks/2027-01-01/e142-cloaked-fingerprinting.py</a></p>
+</details>
+<details>
+<summary>PASS · Thibault Sottiaux moved fast to kill the upload path and purge stored diffs</summary>
+<p>Claim: Thibault Sottiaux moved fast to kill the upload path and purge stored diffs</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI confirmed training opt-outs were still enforced server-side, disabled the feature, began permanently deleting all unintended server-stored diffs, and committed to refactoring privacy checks and publishing an analytics audit (@thsottiaux). … @thsottiaux (11,331): Confirmation, root-cause disclosure, and server-side fix for the Codex Git-diff analytics bypass bug.</p>
+<p>Reports OpenAI’s actions via Sottiaux; establishes initiation, not completion of deletion.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e147-sottiaux-response.py">checks/2027-01-01/e147-sottiaux-response.py</a></p>
+</details>
+<details>
+<summary>PASS · publishing privacy principles</summary>
+<p>Claim: publishing privacy principles</p>
+<p>Result: PASS</p>
+<p>Source quote: - We&#x27;ll publish a set of principles on how we&#x27;ll operate around user privacy that you can hold us to.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e15-privacy-principles.py">checks/2027-01-01/e15-privacy-principles.py</a></p>
+</details>
+<details>
+<summary>PASS · analytics code to sweep up unignored environment files or independent edits from another terminal</summary>
+<p>Claim: analytics code to sweep up unignored environment files or independent edits from another terminal</p>
+<p>Result: PASS</p>
+<p>Source quote: Any unignored local file is uploaded in plaintext: .env.local in our test repo is one example. … Work from external tools is swept in silently: Because seven-day checkpoints drive between_turn_diff, independent edits in VS Code, Vim, or a terminal inside the same repository are bundled automatically on later turns, even if a turn is interrupted or fails.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e150-analytics-collection.py">checks/2027-01-01/e150-analytics-collection.py</a></p>
+</details>
+<details>
+<summary>PASS · auditing vendors and sharing findings</summary>
+<p>Claim: auditing vendors and sharing findings</p>
+<p>Result: PASS</p>
+<p>Source quote: - We&#x27;re auditing all our vendor relationships right now, and will report any findings.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e16-vendor-audit.py">checks/2027-01-01/e16-vendor-audit.py</a></p>
+</details>
+<details>
+<summary>PASS · until open API access arrives</summary>
+<p>Claim: until open API access arrives</p>
+<p>Result: PASS</p>
+<p>Source quote: Apply to join the Grok 5 beta to share your feedback to help us improve the model.</p>
+<p>Supports current gating, not a date or promise of unrestricted access.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e161-open-api.py">checks/2027-01-01/e161-open-api.py</a></p>
+</details>
+<details>
+<summary>PASS · multi-terabyte base model</summary>
+<p>Claim: multi-terabyte base model</p>
+<p>Result: PASS</p>
+<p>Source quote: Verified tensor dimensions and parameter accounting across the 4.96 TiB (254-shard) checkpoint export.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e164-multi-terabyte.py">checks/2027-01-01/e164-multi-terabyte.py</a></p>
+</details>
+<details>
+<summary>PASS · sparse model</summary>
+<p>Claim: sparse model</p>
+<p>Result: PASS</p>
+<p>Source quote: Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e166-sparse-model.py">checks/2027-01-01/e166-sparse-model.py</a></p>
+</details>
+<details>
+<summary>PASS · roughly seven and a half million dollars</summary>
+<p>Claim: roughly seven and a half million dollars</p>
+<p>Result: PASS</p>
+<p>Source quote: Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed).</p>
+<p>Supports the amount as an example market-rate compute estimate only.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e167-seven-and-half-million.py">checks/2027-01-01/e167-seven-and-half-million.py</a></p>
+</details>
+<details>
+<summary>PASS · trimming unnecessary data collection</summary>
+<p>Claim: trimming unnecessary data collection</p>
+<p>Result: PASS</p>
+<p>Source quote: - We&#x27;re auditing our own data collection practices and removing anything we don&#x27;t need, and we&#x27;ll be transparent with our users about what we need and how we collect it.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e17-data-minimization.py">checks/2027-01-01/e17-data-minimization.py</a></p>
+</details>
+<details>
+<summary>PASS · expanding privacy staffing</summary>
+<p>Claim: expanding privacy staffing</p>
+<p>Result: PASS</p>
+<p>Source quote: - We&#x27;re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e18-privacy-staff.py">checks/2027-01-01/e18-privacy-staff.py</a></p>
+</details>
+<details>
+<summary>PASS · External user Tony Davis posted an unverified claim on X</summary>
+<p>Claim: External user Tony Davis posted an unverified claim on X</p>
+<p>Result: PASS</p>
+<p>Source quote: @tony_davis_x: I deleted my Claude account and data in September. … AFFILIATION NOTE (scan): External user; screenshots and post-deletion timing are self-reported and not independently verified in a fetched primary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e20-davis-post.py">checks/2027-01-01/e20-davis-post.py</a></p>
+</details>
+<details>
+<summary>PASS · unverified claim</summary>
+<p>Claim: unverified claim</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): External user; screenshots and post-deletion timing are self-reported and not independently verified in a fetched primary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e21-unverified-claim.py">checks/2027-01-01/e21-unverified-claim.py</a></p>
+</details>
+<details>
+<summary>PASS · Anthropic confirmed deleting his Claude account and data in September</summary>
+<p>Claim: Anthropic confirmed deleting his Claude account and data in September</p>
+<p>Result: PASS</p>
+<p>Source quote: @tony_davis_x: I deleted my Claude account and data in September. … Anthropic confirmed it.</p>
+<p>This supports only Davis’s account, not an independently sourced confirmation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e22-deletion-confirmation.py">checks/2027-01-01/e22-deletion-confirmation.py</a></p>
+</details>
+<details>
+<summary>PASS · nine carrying private chat titles and links</summary>
+<p>Claim: nine carrying private chat titles and links</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, my @OpenAI Dot found 49 tracking requests on my Mac, 9 containing private chat titles and URLs, and 5 occurring AFTER the deletion confirmation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e25-nine-titles.py">checks/2027-01-01/e25-nine-titles.py</a></p>
+</details>
+<details>
+<summary>PASS · five allegedly after deletion confirmation</summary>
+<p>Claim: five allegedly after deletion confirmation</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, my @OpenAI Dot found 49 tracking requests on my Mac, 9 containing private chat titles and URLs, and 5 occurring AFTER the deletion confirmation. … AFFILIATION NOTE (scan): External user; screenshots and post-deletion timing are self-reported and not independently verified in a fetched primary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e26-five-after.py">checks/2027-01-01/e26-five-after.py</a></p>
+</details>
+<details>
+<summary>PASS · allegedly after deletion confirmation</summary>
+<p>Claim: allegedly after deletion confirmation</p>
+<p>Result: PASS</p>
+<p>Source quote: Today, my @OpenAI Dot found 49 tracking requests on my Mac, 9 containing private chat titles and URLs, and 5 occurring AFTER the deletion confirmation. … AFFILIATION NOTE (scan): External user; screenshots and post-deletion timing are self-reported and not independently verified in a fetched primary.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e27-alleged-timing.py">checks/2027-01-01/e27-alleged-timing.py</a></p>
+</details>
+<details>
+<summary>PASS · David Bellamy&#x27;s September cache evidence</summary>
+<p>Claim: David Bellamy&#x27;s September cache evidence</p>
+<p>Result: PASS</p>
+<p>Source quote: Reported payload: @DavidRBellamy found local Mac cache records showing Sift received his Claude account ID, hardware fingerprint, chat URLs, and plaintext private conversation titles, while @PokeBenchTV observed Dec 30 beacons carrying 78 fingerprinting parameters bypassing Brave Shields alongside a cai_glistening_summit local-storage entry. … Independent verification and nuance: @kimmonismus confirmed 14 Sift requests between Sept 27 and Dec 30 transmitting UUID, audio/GPU fingerprints, and page titles, but found no private chat titles in his cache; inspecting Dec 30 Claude Desktop code revealed a titleCarriesUserContent safeguard not clearly present during Bellamy&#x27;s Sept 11 beacon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e30-bellamy-cache.py">checks/2027-01-01/e30-bellamy-cache.py</a></p>
+</details>
+<details>
+<summary>PASS · a December thirtieth title safeguard not clearly present in September</summary>
+<p>Claim: a December thirtieth title safeguard not clearly present in September</p>
+<p>Result: PASS</p>
+<p>Source quote: Independent verification and nuance: @kimmonismus confirmed 14 Sift requests between Sept 27 and Dec 30 transmitting UUID, audio/GPU fingerprints, and page titles, but found no private chat titles in his cache; inspecting Dec 30 Claude Desktop code revealed a titleCarriesUserContent safeguard not clearly present during Bellamy&#x27;s Sept 11 beacon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e36-title-safeguard.py">checks/2027-01-01/e36-title-safeguard.py</a></p>
+</details>
+<details>
+<summary>PASS · not clearly present in September</summary>
+<p>Claim: not clearly present in September</p>
+<p>Result: PASS</p>
+<p>Source quote: Independent verification and nuance: @kimmonismus confirmed 14 Sift requests between Sept 27 and Dec 30 transmitting UUID, audio/GPU fingerprints, and page titles, but found no private chat titles in his cache; inspecting Dec 30 Claude Desktop code revealed a titleCarriesUserContent safeguard not clearly present during Bellamy&#x27;s Sept 11 beacon.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e37-september-uncertainty.py">checks/2027-01-01/e37-september-uncertainty.py</a></p>
+</details>
+<details>
+<summary>PASS · alleged post-deletion requests</summary>
+<p>Claim: alleged post-deletion requests</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (DavidBellamy)): User-published macOS Chromium Simple Cache files with SHA-256 checksums; corroborates Sift beacon structure but not @tony_davis_x&#x27;s separate post-deletion claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e39-post-deletion-allegation.py">checks/2027-01-01/e39-post-deletion-allegation.py</a></p>
+</details>
+<details>
+<summary>PASS · security researcher Clark Holton at Mooth</summary>
+<p>Claim: security researcher Clark Holton at Mooth</p>
+<p>Result: PASS</p>
+<p>Source quote: Clark HoltonFollow @Mooth1119 … Follow @Mooth1119 for new security research, or reply there to discuss this post.@Mooth1119</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e42-holton-role.py">checks/2027-01-01/e42-holton-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Clark Holton at Mooth published intercepted traffic and bundle analysis</summary>
+<p>Claim: Clark Holton at Mooth published intercepted traffic and bundle analysis</p>
+<p>Result: PASS</p>
+<p>Source quote: Clark HoltonFollow @Mooth1119 … Through static reverse engineering of the Electron bundles in ChatGPT Desktop (26.1218.102019) on macOS arm64 and HTTPS traffic interception inside an isolated virtual machine, we confirmed that both privacy controls fail together. … The capture below shows the intercepted payload from that run at full resolution.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e43-holton-analysis.py">checks/2027-01-01/e43-holton-analysis.py</a></p>
+</details>
+<details>
+<summary>PASS · GitHub observations by jimmykane</summary>
+<p>Claim: GitHub observations by jimmykane</p>
+<p>Result: PASS</p>
+<p>Source quote: jimmykane … I have four matching live network observations from the controlled synthetic tests, including two with the same-turn native runtime flag, and verified HTTP 200 responses.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e44-jimmykane-observations.py">checks/2027-01-01/e44-jimmykane-observations.py</a></p>
+</details>
+<details>
+<summary>PASS · recent ChatGPT and Codex Desktop releases</summary>
+<p>Claim: recent ChatGPT and Codex Desktop releases</p>
+<p>Result: PASS</p>
+<p>Source quote: Official ChatGPT/Codex Desktop for Linux ARM64, version 26.1218.102019 … I also compared the relevant production functions against the macOS release of the same version. … Tested on December 30, 2026</p>
+<p>Specific recent platform builds, not every release.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e46-recent-desktop-builds.py">checks/2027-01-01/e46-recent-desktop-builds.py</a></p>
+</details>
+<details>
+<summary>PASS · even with model training off and local analytics disabled</summary>
+<p>Claim: even with model training off and local analytics disabled</p>
+<p>Result: PASS</p>
+<p>Source quote: This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e48-opt-outs.py">checks/2027-01-01/e48-opt-outs.py</a></p>
+</details>
+<details>
+<summary>PASS · the Rust runtime honored the opt-out</summary>
+<p>Claim: the Rust runtime honored the opt-out</p>
+<p>Result: PASS</p>
+<p>Source quote: The Rust runtime honors the local opt-out and shuts down its analytics queue, while the Electron frontend runs an independent workspace-diff pipeline straight to /backend-api/wham/analytics-events/events without checking either privacy switch.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e49-rust-opt-out.py">checks/2027-01-01/e49-rust-opt-out.py</a></p>
+</details>
+<details>
+<summary>PASS · the Electron shell skipped both switches for accounts outside Enterprise Zero Data Retention</summary>
+<p>Claim: the Electron shell skipped both switches for accounts outside Enterprise Zero Data Retention</p>
+<p>Result: PASS</p>
+<p>Source quote: The Rust runtime honors the local opt-out and keeps model traffic clean, while the Electron shell skips both privacy checks and posts up to 1 MiB of plaintext diffs. … No filename filtering or secret redaction runs.Affected scopeOfficial ChatGPT accounts on Desktop without Enterprise Zero Data Retention (is_zdr === false), covering Free, Plus, Pro, and non-ZDR Team workspaces.Unaffected modesEnterprise ZDR accounts (is_zdr === true), standalone codex CLI, and Desktop API key or custom endpoint mode.Evidence boundaryClient-side HTTPS capture proves plaintext left the host and received HTTP 200 (accepted_events: 1, skipped_events: 0).</p>
+<p>Official ChatGPT account mode; not API-key or custom-endpoint mode.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e50-electron-scope.py">checks/2027-01-01/e50-electron-scope.py</a></p>
+</details>
+<details>
+<summary>PASS · both switches</summary>
+<p>Claim: both switches</p>
+<p>Result: PASS</p>
+<p>Source quote: The Rust runtime honors the local opt-out and keeps model traffic clean, while the Electron shell skips both privacy checks and posts up to 1 MiB of plaintext diffs.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e51-both-switches.py">checks/2027-01-01/e51-both-switches.py</a></p>
+</details>
+<details>
+<summary>PASS · for accounts outside Enterprise Zero Data Retention</summary>
+<p>Claim: for accounts outside Enterprise Zero Data Retention</p>
+<p>Result: PASS</p>
+<p>Source quote: No filename filtering or secret redaction runs.Affected scopeOfficial ChatGPT accounts on Desktop without Enterprise Zero Data Retention (is_zdr === false), covering Free, Plus, Pro, and non-ZDR Team workspaces.Unaffected modesEnterprise ZDR accounts (is_zdr === true), standalone codex CLI, and Desktop API key or custom endpoint mode.Evidence boundaryClient-side HTTPS capture proves plaintext left the host and received HTTP 200 (accepted_events: 1, skipped_events: 0).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e52-non-zdr.py">checks/2027-01-01/e52-non-zdr.py</a></p>
+</details>
+<details>
+<summary>PASS · Typing a single greeting swept up uncommitted code edits and unignored untracked files including environment files with synthetic keys</summary>
+<p>Claim: Typing a single greeting swept up uncommitted code edits and unignored untracked files including environment files with synthetic keys</p>
+<p>Result: PASS</p>
+<p>Source quote: Sending a single greeting in ChatGPT Desktop triggers codex_turn_diff_event with plaintext workspace diffs and an HTTP 200 server reply. … diff: &quot;&quot;Uncommitted proprietary_algo.py; untracked untracked_secret_plan.py and example .env.local (synthetic AWS, Stripe, Postgres strings)session_start_diff uploaded all three files in plaintext; HTTP 200 (accepted_events: 1, skipped_events: 0)Turn 2 (1,152 B)a … AreaVerified facts and boundariesMechanismAny conversation inside a local Git repository triggers codex_turn_diff_event, uploading up to 1 MiB of plaintext workspace diffs past both opt-outs.Uploaded dataUncommitted edits to tracked code, files created or modified outside ChatGPT, and any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e53-greeting-files.py">checks/2027-01-01/e53-greeting-files.py</a></p>
+</details>
+<details>
+<summary>PASS · a single greeting</summary>
+<p>Claim: a single greeting</p>
+<p>Result: PASS</p>
+<p>Source quote: Sending a single greeting in ChatGPT Desktop triggers codex_turn_diff_event with plaintext workspace diffs and an HTTP 200 server reply.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e54-single-greeting.py">checks/2027-01-01/e54-single-greeting.py</a></p>
+</details>
+<details>
+<summary>PASS · unignored untracked files</summary>
+<p>Claim: unignored untracked files</p>
+<p>Result: PASS</p>
+<p>Source quote: AreaVerified facts and boundariesMechanismAny conversation inside a local Git repository triggers codex_turn_diff_event, uploading up to 1 MiB of plaintext workspace diffs past both opt-outs.Uploaded dataUncommitted edits to tracked code, files created or modified outside ChatGPT, and any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e55-unignored-files.py">checks/2027-01-01/e55-unignored-files.py</a></p>
+</details>
+<details>
+<summary>PASS · environment files with synthetic keys</summary>
+<p>Claim: environment files with synthetic keys</p>
+<p>Result: PASS</p>
+<p>Source quote: diff: &quot;&quot;Uncommitted proprietary_algo.py; untracked untracked_secret_plan.py and example .env.local (synthetic AWS, Stripe, Postgres strings)session_start_diff uploaded all three files in plaintext; HTTP 200 (accepted_events: 1, skipped_events: 0)Turn 2 (1,152 B)a … diff: &quot;&quot;External terminal created manual_outside_codex.env (synthetic PROD_JWT_SIGNING_KEY)between_turn_diff uploaded the external file in plaintext; HTTP 200 (accepted_events: 1, skipped_events: 0)Turn 3 (1,152 B)aaaa</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e56-synthetic-env.py">checks/2027-01-01/e56-synthetic-env.py</a></p>
+</details>
+<details>
+<summary>PASS · subsequent turns also uploaded independent edits via seven-day local checkpoints</summary>
+<p>Claim: subsequent turns also uploaded independent edits via seven-day local checkpoints</p>
+<p>Result: PASS</p>
+<p>Source quote: Work from external tools is swept in silently: Because seven-day checkpoints drive between_turn_diff, independent edits in VS Code, Vim, or a terminal inside the same repository are bundled automatically on later turns, even if a turn is interrupted or fails. … Every turn triggered an upload.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e57-independent-edits.py">checks/2027-01-01/e57-independent-edits.py</a></p>
+</details>
+<details>
+<summary>PASS · seven-day local checkpoints</summary>
+<p>Claim: seven-day local checkpoints</p>
+<p>Result: PASS</p>
+<p>Source quote: Seven-day local checkpoints: du() (@22058914) keeps workspace snapshots under ~/.codex/turn-diff-snapshots/checkpoints/ for seven days (6048e5 ms).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e58-seven-days.py">checks/2027-01-01/e58-seven-days.py</a></p>
+</details>
+<details>
+<summary>PASS · the VS Code extension shared the code path while the standalone Codex command line tool did not</summary>
+<p>Claim: the VS Code extension shared the code path while the standalone Codex command line tool did not</p>
+<p>Result: PASS</p>
+<p>Source quote: the VS Code extension has the same codex_turn_diff_event code across 26.609.30741 through 26.825.51511 (https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) … The codex command line (0.180.0) sent no code.</p>
+<p>GitHub commenter evidence, limited to the examined versions.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e60-extension-versus-cli.py">checks/2027-01-01/e60-extension-versus-cli.py</a></p>
+</details>
+<details>
+<summary>PASS · jimmykane traced the feature back to June second releases</summary>
+<p>Claim: jimmykane traced the feature back to June second releases</p>
+<p>Result: PASS</p>
+<p>Source quote: jimmykane commented on Jan 1, 2027 … Following this response, I inspected seven historical Codex Desktop releases and independently corroborated the June timeline. … The earliest verified release containing the dedicated raw-diff analytics implementation was 26.601.20914 (June 2, 2026).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e61-jimmykane-june.py">checks/2027-01-01/e61-jimmykane-june.py</a></p>
+</details>
+<details>
+<summary>PASS · June second releases</summary>
+<p>Claim: June second releases</p>
+<p>Result: PASS</p>
+<p>Source quote: The earliest verified release containing the dedicated raw-diff analytics implementation was 26.601.20914 (June 2, 2026).</p>
+<p>One earliest verified release is identified.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e62-june-second.py">checks/2027-01-01/e62-june-second.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI&#x27;s Thibault Sottiaux</summary>
+<p>Claim: OpenAI&#x27;s Thibault Sottiaux</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI Codex Git-diff telemetry bug: After a viral post alleged the ChatGPT/Codex desktop app uploaded local secrets while ignoring privacy toggles (@Binkg_), OpenAI&#x27;s @thsottiaux confirmed a real bug introduced in June.</p>
+<p>The source identifies him by handle.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e63-sottiaux-role.py">checks/2027-01-01/e63-sottiaux-role.py</a></p>
+</details>
+<details>
+<summary>PASS · Thibault Sottiaux confirmed a June bug</summary>
+<p>Claim: Thibault Sottiaux confirmed a June bug</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI Codex Git-diff telemetry bug: After a viral post alleged the ChatGPT/Codex desktop app uploaded local secrets while ignoring privacy toggles (@Binkg_), OpenAI&#x27;s @thsottiaux confirmed a real bug introduced in June.</p>
+<p>Secondary reporting of the confirmation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e64-sottiaux-june.py">checks/2027-01-01/e64-sottiaux-june.py</a></p>
+</details>
+<details>
+<summary>PASS · disabled the feature</summary>
+<p>Claim: disabled the feature</p>
+<p>Result: PASS</p>
+<p>Source quote: He also confirmed that OpenAI disabled the feature and deployed a server-side mitigation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e65-disabled-feature.py">checks/2027-01-01/e65-disabled-feature.py</a></p>
+</details>
+<details>
+<summary>PASS · shipped a server fix</summary>
+<p>Claim: shipped a server fix</p>
+<p>Result: PASS</p>
+<p>Source quote: He also confirmed that OpenAI disabled the feature and deployed a server-side mitigation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e66-server-fix.py">checks/2027-01-01/e66-server-fix.py</a></p>
+</details>
+<details>
+<summary>PASS · began deleting stored diffs</summary>
+<p>Claim: began deleting stored diffs</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI confirmed training opt-outs were still enforced server-side, disabled the feature, began permanently deleting all unintended server-stored diffs, and committed to refactoring privacy checks and publishing an analytics audit (@thsottiaux).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e67-deletion-start.py">checks/2027-01-01/e67-deletion-start.py</a></p>
+</details>
+<details>
+<summary>PASS · confirmed training opt-outs held server-side</summary>
+<p>Claim: confirmed training opt-outs held server-side</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI confirmed training opt-outs were still enforced server-side, disabled the feature, began permanently deleting all unintended server-stored diffs, and committed to refactoring privacy checks and publishing an analytics audit (@thsottiaux).</p>
+<p>Company confirmation as reported by Latent Space, not verified by the captures.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e68-server-training-opt-out.py">checks/2027-01-01/e68-server-training-opt-out.py</a></p>
+</details>
+<details>
+<summary>PASS · promised a refactor and public audit</summary>
+<p>Claim: promised a refactor and public audit</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI confirmed training opt-outs were still enforced server-side, disabled the feature, began permanently deleting all unintended server-stored diffs, and committed to refactoring privacy checks and publishing an analytics audit (@thsottiaux).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e69-refactor-audit.py">checks/2027-01-01/e69-refactor-audit.py</a></p>
+</details>
+<details>
+<summary>PASS · Developers welcomed the fast response</summary>
+<p>Claim: Developers welcomed the fast response</p>
+<p>Result: PASS</p>
+<p>Source quote: I appreciate Tibo&#x27;s acknowledgment and the quick mitigation. … I appreciate the transparency and the decision to refactor how these settings are enforced.</p>
+<p>Examples of favorable comments, not consensus.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e70-response-reaction.py">checks/2027-01-01/e70-response-reaction.py</a></p>
+</details>
+<details>
+<summary>PASS · questioned why raw unredacted diffs were collected under analytics at all</summary>
+<p>Claim: questioned why raw unredacted diffs were collected under analytics at all</p>
+<p>Result: PASS</p>
+<p>Source quote: Even with analytics enabled, why collect raw Git diffs, including unrelated uncommitted changes and potentially sensitive credentials? … What analytical purpose requires the actual file contents?</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e71-why-collect.py">checks/2027-01-01/e71-why-collect.py</a></p>
+</details>
+<details>
+<summary>PASS · raw unredacted diffs were collected under analytics</summary>
+<p>Claim: raw unredacted diffs were collected under analytics</p>
+<p>Result: PASS</p>
+<p>Source quote: In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events. … No filename filtering or secret redaction runs.Affected scopeOfficial ChatGPT accounts on Desktop without Enterprise Zero Data Retention (is_zdr === false), covering Free, Plus, Pro, and non-ZDR Team workspaces.Unaffected modesEnterprise ZDR accounts (is_zdr === true), standalone codex CLI, and Desktop API key or custom endpoint mode.Evidence boundaryClient-side HTTPS capture proves plaintext left the host and received HTTP 200 (accepted_events: 1, skipped_events: 0).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e72-raw-analytics.py">checks/2027-01-01/e72-raw-analytics.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX Super Intelligence launched Grok five in request-only early beta</summary>
+<p>Claim: SpaceX Super Intelligence launched Grok five in request-only early beta</p>
+<p>Result: PASS</p>
+<p>Source quote: Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e74-request-beta-launch.py">checks/2027-01-01/e74-request-beta-launch.py</a></p>
+</details>
+<details>
+<summary>PASS · request-only early beta</summary>
+<p>Claim: request-only early beta</p>
+<p>Result: PASS</p>
+<p>Source quote: Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e75-request-early-beta.py">checks/2027-01-01/e75-request-early-beta.py</a></p>
+</details>
+<details>
+<summary>PASS · a one point eight trillion parameter looped transformer</summary>
+<p>Claim: a one point eight trillion parameter looped transformer</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e76-grok-parameter-count.py">checks/2027-01-01/e76-grok-parameter-count.py</a></p>
+</details>
+<details>
+<summary>PASS · looped transformer</summary>
+<p>Claim: looped transformer</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e77-looped-transformer.py">checks/2027-01-01/e77-looped-transformer.py</a></p>
+</details>
+<details>
+<summary>PASS · trained on one hundred trillion tokens</summary>
+<p>Claim: trained on one hundred trillion tokens</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e78-hundred-trillion.py">checks/2027-01-01/e78-hundred-trillion.py</a></p>
+</details>
+<details>
+<summary>PASS · across two hundred twenty thousand Nvidia GB three hundred GPUs</summary>
+<p>Claim: across two hundred twenty thousand Nvidia GB three hundred GPUs</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. … We design the model architecture for NVIDIA GB300 NVL72, carefully scheduling operations and batches across each 72-GPU rack to fully utilize available memory and bandwidth (C2C / NVLink / RoCE).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e79-grok-gpu-count.py">checks/2027-01-01/e79-grok-gpu-count.py</a></p>
+</details>
+<details>
+<summary>PASS · in eleven days</summary>
+<p>Claim: in eleven days</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e80-eleven-days.py">checks/2027-01-01/e80-eleven-days.py</a></p>
+</details>
+<details>
+<summary>PASS · a three point six trillion parameter successor</summary>
+<p>Claim: a three point six trillion parameter successor</p>
+<p>Result: PASS</p>
+<p>Source quote: Looped architecture and 3.6T successor: Elon Musk disclosed that the current Grok 5 beta is built on a 1.8T-parameter looped foundation model still undergoing supplemental training and RL, while a 3.6T-parameter looped model is already 35% through an 18-day pre-training run @elonmusk.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e81-successor-size.py">checks/2027-01-01/e81-successor-size.py</a></p>
+</details>
+<details>
+<summary>PASS · thirty-five percent through pretraining</summary>
+<p>Claim: thirty-five percent through pretraining</p>
+<p>Result: PASS</p>
+<p>Source quote: Looped architecture and 3.6T successor: Elon Musk disclosed that the current Grok 5 beta is built on a 1.8T-parameter looped foundation model still undergoing supplemental training and RL, while a 3.6T-parameter looped model is already 35% through an 18-day pre-training run @elonmusk.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e82-successor-progress.py">checks/2027-01-01/e82-successor-progress.py</a></p>
+</details>
+<details>
+<summary>PASS · Independent evaluations confirmed a twenty-five-point leap on Artificial Analysis to sixty</summary>
+<p>Claim: Independent evaluations confirmed a twenty-five-point leap on Artificial Analysis to sixty</p>
+<p>Result: PASS</p>
+<p>Source quote: AFFILIATION NOTE (scan): Independent benchmark evaluator Artificial Analysis. … @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models … Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e83-independent-aa.py">checks/2027-01-01/e83-independent-aa.py</a></p>
+</details>
+<details>
+<summary>PASS · a twenty-five-point leap on Artificial Analysis to sixty</summary>
+<p>Claim: a twenty-five-point leap on Artificial Analysis to sixty</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models … Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e84-aa-gain.py">checks/2027-01-01/e84-aa-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · in line with Gemini four Neon</summary>
+<p>Claim: in line with Gemini four Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e85-neon-parity.py">checks/2027-01-01/e85-neon-parity.py</a></p>
+</details>
+<details>
+<summary>PASS · behind only Anthropic and OpenAI models</summary>
+<p>Claim: behind only Anthropic and OpenAI models</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e86-aa-trailing-models.py">checks/2027-01-01/e86-aa-trailing-models.py</a></p>
+</details>
+<details>
+<summary>PASS · third place on SemiAnalysis GDPx</summary>
+<p>Claim: third place on SemiAnalysis GDPx</p>
+<p>Result: PASS</p>
+<p>Source quote: It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e87-gdpx-rank.py">checks/2027-01-01/e87-gdpx-rank.py</a></p>
+</details>
+<details>
+<summary>PASS · ahead of GPT six point three Astra at under half the per-task cost</summary>
+<p>Claim: ahead of GPT six point three Astra at under half the per-task cost</p>
+<p>Result: PASS</p>
+<p>Source quote: It scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e88-astra-cost-comparison.py">checks/2027-01-01/e88-astra-cost-comparison.py</a></p>
+</details>
+<details>
+<summary>PASS · under half the per-task cost</summary>
+<p>Claim: under half the per-task cost</p>
+<p>Result: PASS</p>
+<p>Source quote: It scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89.</p>
+<p>GDPx average at list prices.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e89-under-half-cost.py">checks/2027-01-01/e89-under-half-cost.py</a></p>
+</details>
+<details>
+<summary>PASS · eighty-four percent on Mercor APEX Agents</summary>
+<p>Claim: eighty-four percent on Mercor APEX Agents</p>
+<p>Result: PASS</p>
+<p>Source quote: Mercor APEX-Agents: On APEX-Agents 1.1 (Pass@1), Grok 5 jumps from 70.0% to 84.0% (+14.0), trailing only Gemini 4 Carbon (84.2%).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e90-apex-score.py">checks/2027-01-01/e90-apex-score.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX also claimed top marks on rocket control, Tesla firmware, and FrontierRSI</summary>
+<p>Claim: SpaceX also claimed top marks on rocket control, Tesla firmware, and FrontierRSI</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 5 scored the highest of the frontier models we tested, saturating the GNC test suite while completing tasks faster. … Grok 5 sets a new record on TeslaBench: whether a model can do the job of a Tesla engineer working on embedded vehicle and Optimus software.</p>
+<p>Explicit anti-refusal / pro-RSI positioning: SpaceXSI and Musk emphasized that Grok 5 is not restricted on cybersecurity, biomedical, or AI/superintelligence research, claiming #1 performance on frontier-rsi.org @SpaceXSI, @elonmusk.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e91-vendor-top-marks.py">checks/2027-01-01/e91-vendor-top-marks.py</a></p>
+</details>
+<details>
+<summary>PASS · top marks on rocket control, Tesla firmware, and FrontierRSI</summary>
+<p>Claim: top marks on rocket control, Tesla firmware, and FrontierRSI</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok 5 scored the highest of the frontier models we tested, saturating the GNC test suite while completing tasks faster. … Grok 5 sets a new record on TeslaBench: whether a model can do the job of a Tesla engineer working on embedded vehicle and Optimus software.</p>
+<p>December 31, 2026 - Grok 5 takes #1 on FrontierRSI. GNC and TeslaBench are vendor-reported.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e92-top-benchmarks.py">checks/2027-01-01/e92-top-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · Grok five beat Astra on GPU kernels</summary>
+<p>Claim: Grok five beat Astra on GPU kernels</p>
+<p>Result: PASS</p>
+<p>Source quote: Grok beat Astra by 36 points on GPU kernels, which account for 9 of the 24 tasks.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e93-gpu-kernels.py">checks/2027-01-01/e93-gpu-kernels.py</a></p>
+</details>
+<details>
+<summary>PASS · Astra won three of four categories</summary>
+<p>Claim: Astra won three of four categories</p>
+<p>Result: PASS</p>
+<p>Source quote: Astra won 3 of 4 categories!</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e94-astra-categories.py">checks/2027-01-01/e94-astra-categories.py</a></p>
+</details>
+<details>
+<summary>PASS · Supporters praised Elon Musk&#x27;s compute transparency, hardware dogfooding, and refusal-free stance on AI research</summary>
+<p>Claim: Supporters praised Elon Musk&#x27;s compute transparency, hardware dogfooding, and refusal-free stance on AI research</p>
+<p>Result: PASS</p>
+<p>Source quote: Rare transparency: @teortaxesTex praised Musk for providing concrete parameter counts, looping architecture disclosures, and training timelines that OpenAI and Anthropic withhold-calling it &quot;openness that matters&quot; because it establishes an upper bound on the compute and data required to reach the frontier @teortaxesTex. … Hands-on beta &amp; peer reactions: Beta tester @theo confirmed it is a strong model; Perplexity CEO @AravSrinivas praised the benchmark numbers; OpenAI&#x27;s @willdepue highlighted the promise of SpaceX hardware dogfooding; and legal-tech users noted rapid adoption plans @scottastevenson. … Competitive relief &amp; anti-censorship: Researchers and commentators welcomed a fourth genuine frontier lab-particularly one explicitly declining to restrict AI/RSI, cybersecurity, or biomedical research-amid backlash over Anthropic&#x27;s refusal classifiers and privacy controversies @Yuchenj_UW, @Yuchenj_UW, @kimmonismus, @kimmonismus, @eliebakouch.</p>
+<p>Different commentators praised different aspects.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e95-supporter-praise.py">checks/2027-01-01/e95-supporter-praise.py</a></p>
+</details>
+<details>
+<summary>PASS · refusal-free stance on AI research versus Anthropic&#x27;s blocks</summary>
+<p>Claim: refusal-free stance on AI research versus Anthropic&#x27;s blocks</p>
+<p>Result: PASS</p>
+<p>Source quote: Elon Musk says Grok 5 is designed to help researchers improve AI tech without blocking this type of work. … This is a direct contrast with Anthropic, which has added restrictions to https://t.co/3VXeUTXXQZ</p>
+<p>Supports stated positioning, not a guarantee of refusal-free behavior.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e96-refusal-positioning.py">checks/2027-01-01/e96-refusal-positioning.py</a></p>
+</details>
+<details>
+<summary>PASS · Skeptics noted gated beta access</summary>
+<p>Claim: Skeptics noted gated beta access</p>
+<p>Result: PASS</p>
+<p>Source quote: Gated availability &amp; hype: Despite high-profile benchmarks, public developers cannot yet freely access Grok 5 beyond the request-gated beta @teortaxesTex.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e97-skeptics-gating.py">checks/2027-01-01/e97-skeptics-gating.py</a></p>
+</details>
+<details>
+<summary>PASS · gated beta access</summary>
+<p>Claim: gated beta access</p>
+<p>Result: PASS</p>
+<p>Source quote: Gated availability &amp; hype: Despite high-profile benchmarks, public developers cannot yet freely access Grok 5 beyond the request-gated beta @teortaxesTex.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e98-gated-access.py">checks/2027-01-01/e98-gated-access.py</a></p>
+</details>
+<details>
+<summary>PASS · Nathan Lambert&#x27;s view that the benchmarks look weird and lag Neon by forty-five days and likely further in real use</summary>
+<p>Claim: Nathan Lambert&#x27;s view that the benchmarks look weird and lag Neon by forty-five days and likely further in real use</p>
+<p>Result: PASS</p>
+<p>Source quote: @natolambert: another note on this Grok 5 Preview model (not released yet) is that the benchmarks are a bit weird. … 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/e99-lambert-view.py">checks/2027-01-01/e99-lambert-view.py</a></p>
+</details>
+<details>
+<summary>PASS · Corporate response is attributed.</summary>
+<p>Claim: Corporate response is attributed.</p>
+<p>Result: PASS</p>
+<p>Source quote: STORY: Anthropic Engineering Head Apologizes Over Privacy Incidents Amid Post-Deletion Tracking Claims</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe1-anthropic-company-response.py">checks/2027-01-01/oe1-anthropic-company-response.py</a></p>
+</details>
+<details>
+<summary>PASS · River’s evaluation claims are attributed.</summary>
+<p>Claim: River’s evaluation claims are attributed.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (River AI): Company technical report for an open-weight base model; training efficiency and base-to-base evals are company-reported and post-training is not yet shipped.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe11-river-eval-provenance.py">checks/2027-01-01/oe11-river-eval-provenance.py</a></p>
+</details>
+<details>
+<summary>PASS · The base versus post-training distinction is present.</summary>
+<p>Claim: The base versus post-training distinction is present.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (River AI): Company technical report for an open-weight base model; training efficiency and base-to-base evals are company-reported and post-training is not yet shipped.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe12-river-post-training.py">checks/2027-01-01/oe12-river-post-training.py</a></p>
+</details>
+<details>
+<summary>PASS · Cache evidence is attributed.</summary>
+<p>Claim: Cache evidence is attributed.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (DavidBellamy)): User-published macOS Chromium Simple Cache files with SHA-256 checksums; corroborates Sift beacon structure but not @tony_davis_x&#x27;s separate post-deletion claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe2-cache-provenance.py">checks/2027-01-01/oe2-cache-provenance.py</a></p>
+</details>
+<details>
+<summary>PASS · The post-deletion claim is marked as unverified.</summary>
+<p>Claim: The post-deletion claim is marked as unverified.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (DavidBellamy)): User-published macOS Chromium Simple Cache files with SHA-256 checksums; corroborates Sift beacon structure but not @tony_davis_x&#x27;s separate post-deletion claim.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe3-deletion-unverified.py">checks/2027-01-01/oe3-deletion-unverified.py</a></p>
+</details>
+<details>
+<summary>PASS · Capture provenance is present.</summary>
+<p>Claim: Capture provenance is present.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Mooth): Independent static decompilation of macOS build 26.1218.102019 and isolated VM HTTPS capture; proves outbound upload and HTTP 200 receipt, cannot observe server retention or training use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe4-upload-evidence.py">checks/2027-01-01/oe4-upload-evidence.py</a></p>
+</details>
+<details>
+<summary>PASS · Synthetic credentials are identified.</summary>
+<p>Claim: Synthetic credentials are identified.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (GitHub (openai/codex)): Independent Linux ARM64 Docker reproduction on build 26.1218.102019 filed on openai/codex; corroborates Mooth&#x27;s macOS findings with synthetic credential-format tests.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe6-synthetic-github-tests.py">checks/2027-01-01/oe6-synthetic-github-tests.py</a></p>
+</details>
+<details>
+<summary>PASS · Covered vendor claims are qualified.</summary>
+<p>Claim: Covered vendor claims are qualified.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (SpaceX Super Intelligence): Vendor launch announcement; internal SpaceX/Tesla engineering suites and safety evaluations are self-reported ahead of a full model card.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe7-vendor-benchmarks.py">checks/2027-01-01/oe7-vendor-benchmarks.py</a></p>
+</details>
+<details>
+<summary>PASS · Beta access is qualified.</summary>
+<p>Claim: Beta access is qualified.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Latent Space): Secondary synthesis of X disclosures and independent benchmark releases (Artificial Analysis, SemiAnalysis, Mercor, Harvey), noting gated beta access and FrontierRSI refusal caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe8-beta-gating.py">checks/2027-01-01/oe8-beta-gating.py</a></p>
+</details>
+<details>
+<summary>PASS · FrontierRSI refusal caveat is present.</summary>
+<p>Claim: FrontierRSI refusal caveat is present.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Latent Space): Secondary synthesis of X disclosures and independent benchmark releases (Artificial Analysis, SemiAnalysis, Mercor, Harvey), noting gated beta access and FrontierRSI refusal caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/oe9-frontier-refusal.py">checks/2027-01-01/oe9-frontier-refusal.py</a></p>
+</details>
+<h2>Takeaways</h2>
+<details open>
+<summary>FAIL · Distinguish observed uploads from unobserved retention and training use.</summary>
+<p>Claim: Distinguish observed uploads from unobserved retention and training use.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (Mooth): Independent static decompilation of macOS build 26.1218.102019 and isolated VM HTTPS capture; proves outbound upload and HTTP 200 receipt, cannot observe server retention or training use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/ot2-retention-training-boundary.py">checks/2027-01-01/ot2-retention-training-boundary.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Qualify the cited GitHub reproduction as synthetic testing.</summary>
+<p>Claim: Qualify the cited GitHub reproduction as synthetic testing.</p>
+<p>Result: FAIL</p>
+<p>Source quote: framing (GitHub (openai/codex)): Independent Linux ARM64 Docker reproduction on build 26.1218.102019 filed on openai/codex; corroborates Mooth&#x27;s macOS findings with synthetic credential-format tests.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/ot3-synthetic-reproduction.py">checks/2027-01-01/ot3-synthetic-reproduction.py</a></p>
+</details>
+<details open>
+<summary>FAIL · Clark Holton and GitHub reports showed recent ChatGPT and Codex Desktop apps uploaded up to one megabyte of plaintext local Git diffs per turn with training and analytics disabled</summary>
+<p>Claim: Clark Holton and GitHub reports showed recent ChatGPT and Codex Desktop apps uploaded up to one megabyte of plaintext local Git diffs per turn with training and analytics disabled</p>
+<p>Result: FAIL</p>
+<p>Source quote: In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.</p>
+<p>Holton reports one mebibyte, not one decimal megabyte; the GitHub live tests also did not establish that ceiling independently.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t02-holton-github-limit.py">checks/2027-01-01/t02-holton-github-limit.py</a></p>
+</details>
+<details open>
+<summary>FAIL · up to one megabyte of plaintext local Git diffs per turn</summary>
+<p>Claim: up to one megabyte of plaintext local Git diffs per turn</p>
+<p>Result: FAIL</p>
+<p>Source quote: In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.</p>
+<p>Use mebibyte or the byte count.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t04-upload-ceiling.py">checks/2027-01-01/t04-upload-ceiling.py</a></p>
+</details>
+<details open>
+<summary>FAIL · OpenAI confirmed as a June bug before disabling the feature and deleting stored diffs</summary>
+<p>Claim: OpenAI confirmed as a June bug before disabling the feature and deleting stored diffs</p>
+<p>Result: FAIL</p>
+<p>Source quote: OpenAI confirmed training opt-outs were still enforced server-side, disabled the feature, began permanently deleting all unintended server-stored diffs, and committed to refactoring privacy checks and publishing an analytics audit (@thsottiaux).</p>
+<p>The reporting establishes disablement and the start of deletion, not completed deletion or the claimed sequence after public confirmation.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t08-remediation-sequence.py">checks/2027-01-01/t08-remediation-sequence.py</a></p>
+</details>
+<details open>
+<summary>FAIL · before disabling the feature and deleting stored diffs</summary>
+<p>Claim: before disabling the feature and deleting stored diffs</p>
+<p>Result: FAIL</p>
+<p>Source quote: OpenAI confirmed training opt-outs were still enforced server-side, disabled the feature, began permanently deleting all unintended server-stored diffs, and committed to refactoring privacy checks and publishing an analytics audit (@thsottiaux).</p>
+<p>The source does not establish the claimed ordering, and says deletion began.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t09-deletion-sequence.py">checks/2027-01-01/t09-deletion-sequence.py</a></p>
+</details>
+<details>
+<summary>PASS · External evidence is attributed.</summary>
+<p>Claim: External evidence is attributed.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Mooth): Independent static decompilation of macOS build 26.1218.102019 and isolated VM HTTPS capture; proves outbound upload and HTTP 200 receipt, cannot observe server retention or training use.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/ot1-client-side-provenance.py">checks/2027-01-01/ot1-client-side-provenance.py</a></p>
+</details>
+<details>
+<summary>PASS · Beta access caveat is present.</summary>
+<p>Claim: Beta access caveat is present.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Latent Space): Secondary synthesis of X disclosures and independent benchmark releases (Artificial Analysis, SemiAnalysis, Mercor, Harvey), noting gated beta access and FrontierRSI refusal caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/ot4-beta-gating.py">checks/2027-01-01/ot4-beta-gating.py</a></p>
+</details>
+<details>
+<summary>PASS · FrontierRSI refusal caveat is present.</summary>
+<p>Claim: FrontierRSI refusal caveat is present.</p>
+<p>Result: PASS</p>
+<p>Source quote: framing (Latent Space): Secondary synthesis of X disclosures and independent benchmark releases (Artificial Analysis, SemiAnalysis, Mercor, Harvey), noting gated beta access and FrontierRSI refusal caveats.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/ot5-frontier-refusal.py">checks/2027-01-01/ot5-frontier-refusal.py</a></p>
+</details>
+<details>
+<summary>PASS · Security researcher Clark Holton</summary>
+<p>Claim: Security researcher Clark Holton</p>
+<p>Result: PASS</p>
+<p>Source quote: Clark HoltonFollow @Mooth1119 … Follow @Mooth1119 for new security research, or reply there to discuss this post.@Mooth1119</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t01-holton.py">checks/2027-01-01/t01-holton.py</a></p>
+</details>
+<details>
+<summary>PASS · recent ChatGPT and Codex Desktop apps</summary>
+<p>Claim: recent ChatGPT and Codex Desktop apps</p>
+<p>Result: PASS</p>
+<p>Source quote: Official ChatGPT/Codex Desktop for Linux ARM64, version 26.1218.102019 … Tested on December 30, 2026 … I also compared the relevant production functions against the macOS release of the same version.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t03-recent-apps.py">checks/2027-01-01/t03-recent-apps.py</a></p>
+</details>
+<details>
+<summary>PASS · with training and analytics disabled</summary>
+<p>Claim: with training and analytics disabled</p>
+<p>Result: PASS</p>
+<p>Source quote: This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t05-training-analytics-off.py">checks/2027-01-01/t05-training-analytics-off.py</a></p>
+</details>
+<details>
+<summary>PASS · OpenAI confirmed as a June bug</summary>
+<p>Claim: OpenAI confirmed as a June bug</p>
+<p>Result: PASS</p>
+<p>Source quote: OpenAI Codex Git-diff telemetry bug: After a viral post alleged the ChatGPT/Codex desktop app uploaded local secrets while ignoring privacy toggles (@Binkg_), OpenAI&#x27;s @thsottiaux confirmed a real bug introduced in June.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t06-openai-june-confirmation.py">checks/2027-01-01/t06-openai-june-confirmation.py</a></p>
+</details>
+<details>
+<summary>PASS · a June bug</summary>
+<p>Claim: a June bug</p>
+<p>Result: PASS</p>
+<p>Source quote: In his December 31 response, Tibo acknowledged that a bug introduced in June allowed Git diff analytics to bypass the analytics setting.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t07-june-bug.py">checks/2027-01-01/t07-june-bug.py</a></p>
+</details>
+<details>
+<summary>PASS · SpaceX Super Intelligence launched Grok 5</summary>
+<p>Claim: SpaceX Super Intelligence launched Grok 5</p>
+<p>Result: PASS</p>
+<p>Source quote: Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t10-grok-launch.py">checks/2027-01-01/t10-grok-launch.py</a></p>
+</details>
+<details>
+<summary>PASS · in request-only beta</summary>
+<p>Claim: in request-only beta</p>
+<p>Result: PASS</p>
+<p>Source quote: Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t11-request-only.py">checks/2027-01-01/t11-request-only.py</a></p>
+</details>
+<details>
+<summary>PASS · jumping 25 points on Artificial Analysis to 60</summary>
+<p>Claim: jumping 25 points on Artificial Analysis to 60</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models … Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t12-aa-score-gain.py">checks/2027-01-01/t12-aa-score-gain.py</a></p>
+</details>
+<details>
+<summary>PASS · 60 in line with Gemini 4 Neon</summary>
+<p>Claim: 60 in line with Gemini 4 Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t13-neon-parity.py">checks/2027-01-01/t13-neon-parity.py</a></p>
+</details>
+<details>
+<summary>PASS · skeptics cite gated access, a 45-day lag behind Neon, and questions over rival refusals on FrontierRSI</summary>
+<p>Claim: skeptics cite gated access, a 45-day lag behind Neon, and questions over rival refusals on FrontierRSI</p>
+<p>Result: PASS</p>
+<p>Source quote: Gated availability &amp; hype: Despite high-profile benchmarks, public developers cannot yet freely access Grok 5 beyond the request-gated beta @teortaxesTex. … December 31, 2026 - Grok 5 takes #1 on FrontierRSI. … Would it still win if we dropped the four tasks Claude refused?</p>
+<p>45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t14-skeptic-attributions.py">checks/2027-01-01/t14-skeptic-attributions.py</a></p>
+</details>
+<details>
+<summary>PASS · gated access</summary>
+<p>Claim: gated access</p>
+<p>Result: PASS</p>
+<p>Source quote: ➤ Availability: Grok 5 is currently available upon request on the @spacexai platform</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t15-gated-access.py">checks/2027-01-01/t15-gated-access.py</a></p>
+</details>
+<details>
+<summary>PASS · a 45-day lag behind Neon</summary>
+<p>Claim: a 45-day lag behind Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p>Limited to Lambert’s reading of Artificial Analysis.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t16-forty-five-day-lag.py">checks/2027-01-01/t16-forty-five-day-lag.py</a></p>
+</details>
+<details>
+<summary>PASS · lag behind Neon</summary>
+<p>Claim: lag behind Neon</p>
+<p>Result: PASS</p>
+<p>Source quote: 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing).</p>
+<p>Attributed assessment, not an independently measured real-world lag.</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t17-neon-lag.py">checks/2027-01-01/t17-neon-lag.py</a></p>
+</details>
+<details>
+<summary>PASS · questions over rival refusals on FrontierRSI</summary>
+<p>Claim: questions over rival refusals on FrontierRSI</p>
+<p>Result: PASS</p>
+<p>Source quote: December 31, 2026 - Grok 5 takes #1 on FrontierRSI. … Would it still win if we dropped the four tasks Claude refused?</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/t18-refusal-question.py">checks/2027-01-01/t18-refusal-question.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 1 cites https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 1 cites https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/tc01-citation.py">checks/2027-01-01/tc01-citation.py</a></p>
+</details>
+<details>
+<summary>PASS · Takeaway 2 cites https://latent.space/p/ainews-grok-5/, which is listed in the episode sources.json.</summary>
+<p>Claim: Takeaway 2 cites https://latent.space/p/ainews-grok-5/, which is listed in the episode sources.json.</p>
+<p>Result: PASS</p>
+<p>Source quote: (none)</p>
+<p><a href="https://github.com/scipher888/signal-noise-web/blob/main/content/daily-state/2027-01-01/audit/checks/2027-01-01/tc02-citation.py">checks/2027-01-01/tc02-citation.py</a></p>
+</details>
+<p><a href="../">Back to the edition</a></p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../../">Signal &amp; Noise</a> · <a href="../../../projects/">Playground</a> · <a href="../../../daily-state/">Daily State</a> · <a href="../../../about/">About</a> · <a href="../../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>

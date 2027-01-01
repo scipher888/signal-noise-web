@@ -1,0 +1,17 @@
+STORY: Anthropic Engineering Head Apologizes Over Privacy Incidents Amid Post-Deletion Tracking Claims
+verification_status: company_reported
+framing (GitHub (DavidBellamy)): User-published macOS Chromium Simple Cache files with SHA-256 checksums; corroborates Sift beacon structure but not @tony_davis_x's separate post-deletion claim.
+
+STORY: ChatGPT and Codex Desktop Apps Upload Local Code and Git Diffs With Analytics Off
+verification_status: author_reported
+framing (Mooth): Independent static decompilation of macOS build 26.1218.102019 and isolated VM HTTPS capture; proves outbound upload and HTTP 200 receipt, cannot observe server retention or training use.
+framing (GitHub (openai/codex)): Independent Linux ARM64 Docker reproduction on build 26.1218.102019 filed on openai/codex; corroborates Mooth's macOS findings with synthetic credential-format tests.
+
+STORY: SpaceXSI Launches Grok 5 Beta Scoring 60 on Artificial Analysis Amid Real-World Debate
+verification_status: company_reported
+framing (SpaceX Super Intelligence): Vendor launch announcement; internal SpaceX/Tesla engineering suites and safety evaluations are self-reported ahead of a full model card.
+framing (Latent Space): Secondary synthesis of X disclosures and independent benchmark releases (Artificial Analysis, SemiAnalysis, Mercor, Harvey), noting gated beta access and FrontierRSI refusal caveats.
+
+STORY: River AI Four-Person Team Releases 2.66T Open-Weight River-1-Base Trained Under $8M
+verification_status: company_reported
+framing (River AI): Company technical report for an open-weight base model; training efficiency and base-to-base evals are company-reported and post-training is not yet shipped.

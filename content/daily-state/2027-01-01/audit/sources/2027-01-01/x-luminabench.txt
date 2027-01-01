@@ -1,0 +1,12 @@
+@LuminaBench: 🚨 BREAKING: ChatGPT's desktop app is secretly uploading private code to OpenAI even with training and analytics turned off
+
+Typing just "hi" in a local project folder sends up to 1 MB of uncommitted code and untracked files straight to their servers in plaintext
+
+It sweeps up unignored .env keys, local secrets, and code edited in other apps
+
+In the past week we have had Anthropic getting sued over Claude Desktop spyware, now OpenAI is doing this, wtf is going on
+
+AFFILIATION NOTE (scan): External commentator amplifying Mooth's client-side network capture and bundle analysis.
+
+REPLIES:
+

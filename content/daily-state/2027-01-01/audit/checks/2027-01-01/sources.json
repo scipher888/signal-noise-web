@@ -1,0 +1,21 @@
+{
+ "anthropic": "primary-anthropic-privacy-apology",
+ "anthropicai": "x-anthropicai",
+ "tony_davis_x": "x-tony_davis_x",
+ "chatgpt": "primary-chatgpt-codex-desktop-diff-upload",
+ "chatgpt2": "primary-chatgpt-codex-desktop-diff-upload-1",
+ "luminabench": "x-luminabench",
+ "harshithlucky3": "x-harshithlucky3",
+ "spacexsi": "primary-spacexsi-grok-5-launch",
+ "spacexsi2": "primary-spacexsi-grok-5-launch-1",
+ "artificialanlys": "x-artificialanlys",
+ "sawyermerritt": "x-sawyermerritt",
+ "semianalysis_": "x-semianalysis_",
+ "natolambert": "x-natolambert",
+ "pirat_nation": "x-pirat_nation",
+ "river": "primary-river-ai-river-1-base",
+ "drtomslens": "x-drtomslens",
+ "perrymetzger": "x-perrymetzger",
+ "ramez": "x-ramez",
+ "framing": "scan-framing"
+}
