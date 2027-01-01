@@ -19,7 +19,9 @@
     "sources_sha256": "101bcbab4f81a3e5165e47bc98dc3128b6c70d3848e7448c0cd12901dd59f5e0",
     "neon_run_sha256": "01eb74ffe0e5a6f43cb302e4f473939c1abd56099550a610ddeb796282730f2f",
     "episode_sha256": "b8541a863a1327592dfcd7e6df91430c336d655da57da54f8ed0f32677c6e432",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "2431454da1df3bde2d33fafebc03d8e7651c3aaaf58e35cb290ff1a4d3eec521",
+    "audit_short_sha256": "96a36b7e6179612a4c0178e2b55b4a6d1b1b3408942e60037324ff0a065ab19c"
   },
   "headline": "Codex Diff Leaks Shadow Grok 5 and River Launch"
 }
