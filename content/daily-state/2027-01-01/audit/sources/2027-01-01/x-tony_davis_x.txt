@@ -1,0 +1,14 @@
+@tony_davis_x: I deleted my Claude account and data in September. Anthropic confirmed it.
+
+Today, my @OpenAI Dot found 49 tracking requests on my Mac, 9 containing private chat titles and URLs, and 5 occurring AFTER the deletion confirmation.
+
+Formal notices sent to Anthropic and Sift.
+
+Thanks @thsottiaux for Dot’s help finding more of Claude’s malware and thanks @DavidSacks @DavidRBellamy for bringing to my attention. 
+
+@samsabin923 @BleepinComputer
+
+AFFILIATION NOTE (scan): External user; screenshots and post-deletion timing are self-reported and not independently verified in a fetched primary.
+
+REPLIES:
+

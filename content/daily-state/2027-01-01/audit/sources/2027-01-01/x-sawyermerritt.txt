@@ -1,0 +1,10 @@
+@SawyerMerritt: SpaceX has just officially introduced Grok 5, its most powerful AI model to date.
+
+Highlights:
+• Scored 94.8% on SpaceX’s rocket guidance, navigation and control benchmark, up from 33.1% for Grok 4.7
+• Set a new record of 85.3% on TeslaBench, which tests Tesla vehicle and https://t.co/t49QLjwyQS
+
+AFFILIATION NOTE (scan): External commentator citing vendor-reported internal SpaceX and Tesla benchmarks.
+
+REPLIES:
+

@@ -1,0 +1,139 @@
+{
+ "date": "2027-01-01",
+ "bundle_sha256": "9bc2b60ae5ef900f5add4ee63430bb3ef7cdaf404882a0483593691fe669a260",
+ "sources": {
+  "primary-anthropic-privacy-apology": {
+   "file": "primary-anthropic-privacy-apology.txt",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "title": "Raw Claude Desktop Cache Evidence: Sift Science (s-cdn.anthropic.com)",
+   "kind": "primary",
+   "sha256": "adf073995f6bbff7b38c8ac8580c99fb0520b241380175a5e1162cc29c7e0c13"
+  },
+  "x-anthropicai": {
+   "file": "x-anthropicai.txt",
+   "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+   "title": "X post by @AnthropicAI (Anthropic)",
+   "kind": "x_post",
+   "sha256": "ef2133cac8a0a28ea41e413ea65c0a121ecad7137375d98b8a11f0215a3ac60f"
+  },
+  "x-tony_davis_x": {
+   "file": "x-tony_davis_x.txt",
+   "url": "https://x.com/tony_davis_x/status/2138671954911527152",
+   "title": "X post by @tony_davis_x (Tony Davis)",
+   "kind": "x_post",
+   "sha256": "0c3305754b63ed28730d0a5aa00409c4f5da0601b9604b1ff2f3c9a4ad328759"
+  },
+  "primary-chatgpt-codex-desktop-diff-upload": {
+   "file": "primary-chatgpt-codex-desktop-diff-upload.txt",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "kind": "primary",
+   "sha256": "7895206a029bcc1474aba5b8b48d98af6c6d3b8b8e46fb945a97bd57fc02f42a"
+  },
+  "primary-chatgpt-codex-desktop-diff-upload-1": {
+   "file": "primary-chatgpt-codex-desktop-diff-upload-1.txt",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902",
+   "kind": "primary",
+   "sha256": "c39a36bd66dcd1fd900571bac7afe26df8906794508d10abeca2213de319da25"
+  },
+  "x-luminabench": {
+   "file": "x-luminabench.txt",
+   "url": "https://x.com/LuminaBench/status/2138665871597854956",
+   "title": "X post by @LuminaBench (Lumina)",
+   "kind": "x_post",
+   "sha256": "077a630bab0002b79c0571006e627eae9df8b2a5b5de10a27ff7306ce496ef1a"
+  },
+  "x-harshithlucky3": {
+   "file": "x-harshithlucky3.txt",
+   "url": "https://x.com/HarshithLucky3/status/2138678364751970339",
+   "title": "X post by @HarshithLucky3 (Harshith)",
+   "kind": "x_post",
+   "sha256": "3b9f467f62166fa54b1d05a7538c5f701766f625da48a0ea0049fbc9e9d7d0a5"
+  },
+  "primary-spacexsi-grok-5-launch": {
+   "file": "primary-spacexsi-grok-5-launch.txt",
+   "url": "https://spacexsi.com/news/grok-5",
+   "title": "Introducing Grok 5",
+   "kind": "primary",
+   "sha256": "40a5e89be45fd5a6a9a2a6437d38cb7433ee792c727d4fdb523a781580ab23bd"
+  },
+  "primary-spacexsi-grok-5-launch-1": {
+   "file": "primary-spacexsi-grok-5-launch-1.txt",
+   "url": "https://latent.space/p/ainews-grok-5/",
+   "title": "Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "kind": "primary",
+   "sha256": "6a20685b0a05f709827e7c305c2195d909ac6375218cf351703c77ea363090c7"
+  },
+  "x-artificialanlys": {
+   "file": "x-artificialanlys.txt",
+   "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+   "title": "X post by @ArtificialAnlys (Artificial Analysis)",
+   "kind": "x_post",
+   "sha256": "f13135f9e790266760ea86bdbb514479f46417458305c56d7c16a02cfa40de94"
+  },
+  "x-sawyermerritt": {
+   "file": "x-sawyermerritt.txt",
+   "url": "https://x.com/SawyerMerritt/status/2138739974723813555",
+   "title": "X post by @SawyerMerritt (Sawyer Merritt)",
+   "kind": "x_post",
+   "sha256": "05124464f48aee0e45df78d6eb384b3cbe2c971145f875c1b247e745f4cca6d7"
+  },
+  "x-semianalysis_": {
+   "file": "x-semianalysis_.txt",
+   "url": "https://x.com/SemiAnalysis_/status/2138743159324660041",
+   "title": "X post by @SemiAnalysis_ (SemiAnalysis)",
+   "kind": "x_post",
+   "sha256": "9017c50ddf8f3b1edb838cc5c7943b2e1382dcb5c8054f2a34d21a2129e572ca"
+  },
+  "x-natolambert": {
+   "file": "x-natolambert.txt",
+   "url": "https://x.com/natolambert/status/2138749925655515338",
+   "title": "X post by @natolambert (Nathan Lambert)",
+   "kind": "x_post",
+   "sha256": "f0b12f2c41cd1b739149e1648feb906c22202def3a7c8cde841f683c48c6056b"
+  },
+  "x-pirat_nation": {
+   "file": "x-pirat_nation.txt",
+   "url": "https://x.com/Pirat_Nation/status/2138801190578053320",
+   "title": "X post by @Pirat_Nation (Pirat_Nation 🔴)",
+   "kind": "x_post",
+   "sha256": "36ef252978fea4d0966f4d84df6bbda3a78974aa9ace8d1704536b2a2fbe7af0"
+  },
+  "primary-river-ai-river-1-base": {
+   "file": "primary-river-ai-river-1-base.txt",
+   "url": "https://river.ai/river-1-base",
+   "title": "Introducing River-1-Base: Beyond Frontier Efficiency",
+   "kind": "primary",
+   "sha256": "62ba5987284b16034e1b1742eeb127d688fca52de4235145cf6c451e9b491867"
+  },
+  "x-drtomslens": {
+   "file": "x-drtomslens.txt",
+   "url": "https://x.com/DrTomsLens/status/2138724762478313979",
+   "title": "X post by @DrTomsLens (Tomislav Marinovic)",
+   "kind": "x_post",
+   "sha256": "86eea4dcb2811f0bb343d1107785f413942ef8fb80482eaf967b4f3239108f67"
+  },
+  "x-perrymetzger": {
+   "file": "x-perrymetzger.txt",
+   "url": "https://x.com/perrymetzger/status/2138717506634465674",
+   "title": "X post by @perrymetzger (Perry E. Metzger)",
+   "kind": "x_post",
+   "sha256": "8853bbf5801cd56a8187f6ace73edbe3ce795ae84a0857d417bbd3778ca5c06c"
+  },
+  "x-ramez": {
+   "file": "x-ramez.txt",
+   "url": "https://x.com/ramez/status/2138854053140644310",
+   "title": "X post by @ramez (Ramez Naam)",
+   "kind": "x_post",
+   "sha256": "b4dd1fe596fbd4baa4c60735e707dc303b4da122c5e7e979cfe473528d7066fe"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2027-01-01/audit/sources/2027-01-01/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "cc32510264a7ed9ed833317d05f0c238e0d1e918a9c982fd9c6e3a3a5b61b89c"
+  }
+ }
+}

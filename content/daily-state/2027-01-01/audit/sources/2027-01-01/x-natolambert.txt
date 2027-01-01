@@ -1,0 +1,6 @@
+@natolambert: another note on this Grok 5 Preview model (not released yet) is that the benchmarks are a bit weird. 45 days behind neon on AA and I bet much further behind in real world usage (the hardest thing). Still, is a coming back from the dead moment for xAI training, which is important.
+
+AFFILIATION NOTE (scan): Independent AI researcher (Ai2); not affiliated with SpaceXSI.
+
+REPLIES:
+

@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "urls": [
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://x.com/AnthropicAI/status/2138823724597948788",
+    "https://x.com/tony_davis_x/status/2138671954911527152",
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "https://github.com/openai/codex/issues/71902",
+    "https://x.com/LuminaBench/status/2138665871597854956",
+    "https://x.com/HarshithLucky3/status/2138678364751970339",
+    "https://spacexsi.com/news/grok-5",
+    "https://latent.space/p/ainews-grok-5/",
+    "https://x.com/ArtificialAnlys/status/2138740972381184323",
+    "https://x.com/SawyerMerritt/status/2138739974723813555",
+    "https://x.com/SemiAnalysis_/status/2138743159324660041",
+    "https://x.com/natolambert/status/2138749925655515338",
+    "https://x.com/Pirat_Nation/status/2138801190578053320",
+    "https://river.ai/river-1-base",
+    "https://x.com/DrTomsLens/status/2138724762478313979",
+    "https://x.com/perrymetzger/status/2138717506634465674",
+    "https://x.com/ramez/status/2138854053140644310"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "Anthropic Engineering Head Apologizes Over Privacy Incidents Amid Post-Deletion Tracking Claims",
+      "outlets": [
+        "GitHub (DavidBellamy)",
+        "X"
+      ],
+      "urls": [
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "https://x.com/AnthropicAI/status/2138823724597948788",
+        "https://x.com/tony_davis_x/status/2138671954911527152"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 2,
+      "title": "ChatGPT and Codex Desktop Apps Upload Local Code and Git Diffs With Analytics Off",
+      "outlets": [
+        "Mooth",
+        "GitHub (openai/codex)",
+        "X"
+      ],
+      "urls": [
+        "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "https://github.com/openai/codex/issues/71902",
+        "https://x.com/LuminaBench/status/2138665871597854956",
+        "https://x.com/HarshithLucky3/status/2138678364751970339"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 3,
+      "title": "SpaceXSI Launches Grok 5 Beta Scoring 60 on Artificial Analysis Amid Real-World Debate",
+      "outlets": [
+        "SpaceX Super Intelligence",
+        "Latent Space",
+        "X"
+      ],
+      "urls": [
+        "https://spacexsi.com/news/grok-5",
+        "https://latent.space/p/ainews-grok-5/",
+        "https://x.com/ArtificialAnlys/status/2138740972381184323",
+        "https://x.com/SawyerMerritt/status/2138739974723813555",
+        "https://x.com/SemiAnalysis_/status/2138743159324660041",
+        "https://x.com/natolambert/status/2138749925655515338",
+        "https://x.com/Pirat_Nation/status/2138801190578053320"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 4,
+      "title": "River AI Four-Person Team Releases 2.66T Open-Weight River-1-Base Trained Under $8M",
+      "outlets": [
+        "River AI",
+        "X"
+      ],
+      "urls": [
+        "https://river.ai/river-1-base",
+        "https://x.com/DrTomsLens/status/2138724762478313979",
+        "https://x.com/perrymetzger/status/2138717506634465674",
+        "https://x.com/ramez/status/2138854053140644310"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

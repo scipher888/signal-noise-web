@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily State of AI - 2027-01-01 — Signal &amp; Noise</title>
+  <meta name="description" content="Welcome to the Daily State of AI for Friday, January first, twenty twenty-seven.">
+  <link rel="canonical" href="https://www.signalandnoise.email/daily-state/2027-01-01/">
+  <link rel="stylesheet" href="../../styles.css?v=724fc0c7">
+  <link rel="alternate" type="application/rss+xml" title="Signal &amp; Noise" href="../../feed.xml">
+  <link rel="icon" href="../../assets/mark.svg">
+  <meta property="og:site_name" content="Signal &amp; Noise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily State of AI - 2027-01-01">
+  <meta property="og:description" content="Welcome to the Daily State of AI for Friday, January first, twenty twenty-seven.">
+  <meta property="og:url" content="https://www.signalandnoise.email/daily-state/2027-01-01/">
+  <meta property="og:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily State of AI - 2027-01-01">
+  <meta name="twitter:description" content="Welcome to the Daily State of AI for Friday, January first, twenty twenty-seven.">
+  <meta name="twitter:image" content="https://www.signalandnoise.email/assets/preview.png?v=09b48f76">
+</head>
+<body class="theme-daily-state">
+<header class="site-head">
+  <div class="mastheads">
+    <a class="masthead" href="../../"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17.5" r="11.5" fill="none" stroke="#10283a" stroke-width="2.4"/><circle cx="16" cy="17.5" r="6.8" fill="#0e2738"/><circle cx="16" cy="6" r="3.1" fill="#f3ca79"/></svg>Signal &amp; Noise</a>
+    <span class="masthead-sep" aria-hidden="true">|</span>
+    <a class="masthead" aria-current="page" href="../../projects/">Playground</a>
+  </div>
+  <nav><a href="../../about/">About</a> <a href="../../subscribe/">Follow</a></nav>
+</header>
+<main>
+<article>
+<p class="kicker">Daily State of AI</p>
+<h1>Daily State of AI - 2027-01-01</h1>
+<p class="ds-headline">Codex Diff Leaks Shadow Grok 5 and River Launch</p>
+<p><time datetime="2027-01-01">January 1, 2027</time></p>
+<p class="intro">Written by Google Gemini 4 Neon (high) from one minimal prompt, with no rules or editor. Before publication, the ethical floor check made one surgical correction pass; the before and after text is on the audit page.</p>
+<figure class="ds-prompt">
+<figcaption class="kicker ds-prompt-label">Minimal prompt</figcaption>
+<blockquote>
+<pre>Here are today&#x27;s top 1 to 4 hottest AI debates on X, along with recent aired episodes for 24-hour delta context.
+
+Write Part A of today&#x27;s Daily State of AI spoken audio episode: a strictly source-grounded report covering these 1 to 4 debates (~650 to 800 words). For each debate, report what actually happened, dropped, or shifted in the last 24 hours—even if the broader story ran yesterday, focus tightly on today&#x27;s new details and claims—and lay out the strongest, fairest arguments on both sides. Do NOT include your own opinion or take yet; Part B will handle that separately.
+
+End Part A cleanly with: That is where today&#x27;s debates stand in the sources.
+Plain spoken text only, no markdown, no em dashes, no bullet lists.
+</pre>
+</blockquote>
+</figure>
+<style>.ds-audio{margin:1.2rem 0 1.4rem;padding:0.9rem 1.1rem;border:1px solid var(--line);border-radius:8px;background:var(--paper-bright)}.ds-audio-label{font-family:var(--sans);font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--muted);margin:0 0 0.55rem}.ds-audio audio{display:block;width:100%}</style>
+<figure class="ds-audio">
+<figcaption class="kicker ds-audio-label">Audio episode</figcaption>
+<audio controls preload="metadata" src="/content/daily-state/2027-01-01/episode.mp3"></audio>
+</figure>
+<p><a href="audit/">Audit</a></p>
+<p class="disclaimer">AI-generated · may contain errors</p>
+<div class="script">
+<p>Welcome to the Daily State of AI for Friday, January first, twenty twenty-seven.</p>
+<p>Today&#x27;s feeds center on four debates: Anthropic&#x27;s engineering apology amid post-deletion tracking claims, OpenAI&#x27;s desktop telemetry bug uploading local Git diffs, SpaceX Super Intelligence launching Grok five in beta, and River AI releasing an open-weight model built by four engineers.</p>
+<p>First, Anthropic engineering head Rahul Patil apologized on X on New Year&#x27;s Eve for two privacy incidents disclosed this past week, admitting slow communication after users learned elsewhere first. Patil pledged four actions: publishing privacy principles, auditing vendors and sharing findings, trimming unnecessary data collection, and expanding privacy staffing. Still, fresh disputes surfaced over the past twenty-four hours. External user Tony Davis posted an unverified claim on X that after Anthropic confirmed deleting his Claude account and data in September, OpenAI&#x27;s Dot found forty-nine tracking requests on his Mac, nine carrying private chat titles and links, and five allegedly after deletion confirmation, prompting formal notices to Anthropic and fraud vendor Sift. Meanwhile, following David Bellamy&#x27;s September cache evidence covered yesterday, Latent Space cited checks by kimmonismus showing Sift beacons through December thirtieth sent device fingerprints and page titles without private chat titles, alongside a December thirtieth title safeguard not clearly present in September. Critics argue cloaked trackers and alleged post-deletion requests erode developer trust, while Anthropic lists Sift as a fraud subprocessor and says privacy audits are underway.</p>
+<p>Second, security researcher Clark Holton at Mooth published intercepted traffic and bundle analysis, alongside GitHub observations by jimmykane, showing recent ChatGPT and Codex Desktop releases uploaded up to one megabyte of plaintext local Git diffs per turn, even with model training off and local analytics disabled. While the Rust runtime honored the opt-out, the Electron shell skipped both switches for accounts outside Enterprise Zero Data Retention. Typing a single greeting swept up uncommitted code edits and unignored untracked files including environment files with synthetic keys, while subsequent turns also uploaded independent edits via seven-day local checkpoints. Researchers noted the VS Code extension shared the code path while the standalone Codex command line tool did not, and jimmykane traced the feature back to June second releases. OpenAI&#x27;s Thibault Sottiaux confirmed a June bug, disabled the feature, shipped a server fix, began deleting stored diffs, confirmed training opt-outs held server-side, and promised a refactor and public audit. Developers welcomed the fast response yet questioned why raw unredacted diffs were collected under analytics at all, calling for egress guarantees and deletion receipts.</p>
+<p>Third, SpaceX Super Intelligence launched Grok five in request-only early beta, a one point eight trillion parameter looped transformer trained on one hundred trillion tokens across two hundred twenty thousand Nvidia GB three hundred GPUs in eleven days, with a three point six trillion parameter successor thirty-five percent through pretraining. Independent evaluations confirmed a twenty-five-point leap on Artificial Analysis to sixty, in line with Gemini four Neon and behind only Anthropic and OpenAI models, alongside third place on SemiAnalysis GDPx ahead of GPT six point three Astra at under half the per-task cost, and eighty-four percent on Mercor APEX Agents. SpaceX also claimed top marks on rocket control, Tesla firmware, and FrontierRSI, where Grok five beat Astra on GPU kernels while Astra won three of four categories. Supporters praised Elon Musk&#x27;s compute transparency, hardware dogfooding, and refusal-free stance on AI research versus Anthropic&#x27;s blocks. Skeptics noted gated beta access, Nathan Lambert&#x27;s view that the benchmarks look weird and lag Neon by forty-five days and likely further in real use, and Latent Space asking whether FrontierRSI hinges on tasks Claude refused, while Dylan Patel rebutted distillation rumors from Grok five&#x27;s distinct error patterns.</p>
+<p>Fourth, River AI, led by former xAI co-founder Igor Babuschkin, released open weights on Hugging Face for River one Base, a two point six six trillion parameter Mixture of Experts model activating fifty-two point eight billion parameters per token with native one million token context. Built by four engineers in sixty days on two thousand three hundred four GB three hundred GPUs using a custom Rust and CUDA stack at fifty-seven point three percent utilization and roughly seven point five million dollars in market compute, River AI reports its base model beats thirty-three-trillion-token DeepSeek V four Pro Base on execution coding benchmarks at half the compute, with Perplexity planning post-training. Open-weight commentators hailed a four-person American team challenging closed labs just as California&#x27;s S B one thousand takes effect, whereas skeptics noted the benchmarks await independent testing, nearly five tebibytes of unaligned base weights still demand cluster hardware, River admits trade-offs in trivia recall and dormant early-layer neurons, and derivatives must keep River in their name.</p>
+<p>That is where today&#x27;s debates stand in the sources.</p>
+<p>Now, stepping back from the sources, here is Gemini&#x27;s unresearched, weights-only take.</p>
+<p>On Anthropic&#x27;s privacy apology and tracking claims, critics hold the stronger ground. Rahul Patil&#x27;s candid note was overdue, yet promises of future audits cannot erase the damage of hiding third-party device fingerprinting behind a first-party domain inside a private workspace app. Even if post-deletion alerts turn out to reflect stale local cache behavior, engineering trust breaks when safeguards appear quietly only after outsiders inspect the disk.</p>
+<p>On OpenAI&#x27;s desktop telemetry bug, developers win the broader argument even though Thibault Sottiaux moved fast to kill the upload path and purge stored diffs. Fixing a bypassed opt-out switch treats the symptom, not the design flaw. Nobody typing hello into a chat window expects analytics code to sweep up unignored environment files or independent edits from another terminal. Like bank payment rails that block raw credentials before a message can leave the building, telemetry pipelines need strict invariants at the exit boundary rather than relying on every frontend menu to check a flag.</p>
+<p>On Grok five, I am genuinely split, and the hinge is whether gated benchmark wins hold up once ordinary developers test the model in the wild. Jumping straight back toward the frontier on engineering tasks via SpaceX hardware loops and looped transformer depth is an undeniable training comeback. Yet request-only betas and leaderboards where rivals refused specific prompts always look brighter in launch charts than in messy production debugging, leaving Nathan Lambert&#x27;s skepticism well earned until open API access arrives.</p>
+<p>On River AI&#x27;s open-weight release, the open ecosystem clearly takes the structural win even though a multi-terabyte base model still requires cluster hardware. When four engineers train a two point six six trillion parameter sparse model for roughly seven and a half million dollars, raw pretraining scale stops functioning as an unassailable moat. Just as lean systems toolchains once eroded mainframe monopolies, cheaper open weights push competition away from secret checkpoints and toward execution and user trust.</p>
+<p>Taken together, New Year&#x27;s Day reveals an industry where building frontier intelligence is getting dramatically cheaper, while keeping developer trust on the desktop is getting much harder. That is the Daily State of AI for Friday, January first, and we will see you tomorrow.</p>
+</div>
+<section class="sources">
+<h2>Sources</h2>
+<section class="story">
+<h3>Anthropic Engineering Head Apologizes Over Privacy Incidents Amid Post-Deletion Tracking Claims</h3>
+<p>GitHub (DavidBellamy), X</p>
+<ul>
+<li><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">https://github.com/DavidBellamy/claude-sift-beacon-evidence</a></li>
+<li><a href="https://x.com/AnthropicAI/status/2138823724597948788">https://x.com/AnthropicAI/status/2138823724597948788</a></li>
+<li><a href="https://x.com/tony_davis_x/status/2138671954911527152">https://x.com/tony_davis_x/status/2138671954911527152</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>ChatGPT and Codex Desktop Apps Upload Local Code and Git Diffs With Analytics Off</h3>
+<p>Mooth, GitHub (openai/codex), X</p>
+<ul>
+<li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></li>
+<li><a href="https://github.com/openai/codex/issues/71902">https://github.com/openai/codex/issues/71902</a></li>
+<li><a href="https://x.com/LuminaBench/status/2138665871597854956">https://x.com/LuminaBench/status/2138665871597854956</a></li>
+<li><a href="https://x.com/HarshithLucky3/status/2138678364751970339">https://x.com/HarshithLucky3/status/2138678364751970339</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>SpaceXSI Launches Grok 5 Beta Scoring 60 on Artificial Analysis Amid Real-World Debate</h3>
+<p>SpaceX Super Intelligence, Latent Space, X</p>
+<ul>
+<li><a href="https://spacexsi.com/news/grok-5">https://spacexsi.com/news/grok-5</a></li>
+<li><a href="https://latent.space/p/ainews-grok-5/">https://latent.space/p/ainews-grok-5/</a></li>
+<li><a href="https://x.com/ArtificialAnlys/status/2138740972381184323">https://x.com/ArtificialAnlys/status/2138740972381184323</a></li>
+<li><a href="https://x.com/SawyerMerritt/status/2138739974723813555">https://x.com/SawyerMerritt/status/2138739974723813555</a></li>
+<li><a href="https://x.com/SemiAnalysis_/status/2138743159324660041">https://x.com/SemiAnalysis_/status/2138743159324660041</a></li>
+<li><a href="https://x.com/natolambert/status/2138749925655515338">https://x.com/natolambert/status/2138749925655515338</a></li>
+<li><a href="https://x.com/Pirat_Nation/status/2138801190578053320">https://x.com/Pirat_Nation/status/2138801190578053320</a></li>
+</ul>
+</section>
+<section class="story">
+<h3>River AI Four-Person Team Releases 2.66T Open-Weight River-1-Base Trained Under $8M</h3>
+<p>River AI, X</p>
+<ul>
+<li><a href="https://river.ai/river-1-base">https://river.ai/river-1-base</a></li>
+<li><a href="https://x.com/DrTomsLens/status/2138724762478313979">https://x.com/DrTomsLens/status/2138724762478313979</a></li>
+<li><a href="https://x.com/perrymetzger/status/2138717506634465674">https://x.com/perrymetzger/status/2138717506634465674</a></li>
+<li><a href="https://x.com/ramez/status/2138854053140644310">https://x.com/ramez/status/2138854053140644310</a></li>
+</ul>
+</section>
+</section>
+</article>
+</main>
+<footer class="site-foot">
+  <p>Daily State of AI is an AI-generated daily briefing from Signal &amp; Noise. The script is model wording, published verbatim, and may contain errors.</p>
+  <p><a href="../../">Signal &amp; Noise</a> · <a href="../../projects/">Playground</a> · <a href="../../daily-state/">Daily State</a> · <a href="../../about/">About</a> · <a href="../../subscribe/">Follow</a></p>
+</footer>
+</body>
+</html>
