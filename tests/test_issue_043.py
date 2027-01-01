@@ -99,6 +99,7 @@ class Issue43(unittest.TestCase):
             self.assertNotIn("### ", blob, str(path))
             self.assertNotIn("#### ", blob, str(path))
             self.assertNotIn("**", blob, str(path))
+            self.assertNotIn("<li>1. ", blob, str(path))
 
     def test_machine_question_before_body(self):
         self.assertEqual(build.MACHINE_QUESTIONS[43][0], Q)
