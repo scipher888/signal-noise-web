@@ -1,0 +1,373 @@
+GitHub - odysseus-dev/odysseus: Self-hosted AI workspace. · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+odysseus-dev
+odysseus
+Repository navigation
+Code
+Issues1.2k (1.2k)
+Pull requests608 (608)
+Discussions
+Actions
+Projects
+Security and quality44 (44)
+Insights
+More items
+odysseusPublic
+NotificationsYou must be signed in to change notification settings
+Fork2.4k (2.4k)
+Star99.4k (99.4k)You must be signed in to star a repository
+About
+Self-hosted AI workspace.
+odysseus-dev.github.io/odysseus
+Resources
+Readme
+AGPL-3.0 license
+Contributing
+Contributing
+Security policy
+Security policy
+Activity
+Custom properties
+Stars
+99.4k stars
+Watchers
+509 watching
+Forks
+2.4k forks
+Report repository
+dev
+BranchesTags
+Go to fileCode
+Open more actions menu
+Latest commit
+History4,206 Commits
+4,206 Commits
+Folders and files
+NameName
+Last commit message
+Last commit date
+.github
+.github
+assets/branding
+assets/branding
+backend
+backend
+companion
+companion
+config/searxng
+config/searxng
+core
+core
+docker
+docker
+docs
+docs
+evaluation/e02
+evaluation/e02
+frontend
+frontend
+installer
+installer
+integrations
+integrations
+licenses
+licenses
+mcp_servers
+mcp_servers
+plans
+plans
+resources/skills
+resources/skills
+routes
+routes
+scripts
+scripts
+services
+services
+specs
+specs
+src
+src
+static
+static
+swift/odysseus-mlx-image-bridge
+swift/odysseus-mlx-image-bridge
+tests
+tests
+website
+website
+.dockerignore
+.dockerignore
+.env.example
+.env.example
+.gitattributes
+.gitattributes
+.gitignore
+.gitignore
+.gitleaks.toml
+.gitleaks.toml
+ACKNOWLEDGMENTS.md
+ACKNOWLEDGMENTS.md
+AGENTS.md
+AGENTS.md
+CONTRIBUTING.md
+CONTRIBUTING.md
+Dockerfile
+Dockerfile
+HARNESS_VERSION
+HARNESS_VERSION
+LICENSE
+LICENSE
+Odysseus.spec
+Odysseus.spec
+PUBLICATION_ASSET_DECISIONS.md
+PUBLICATION_ASSET_DECISIONS.md
+README.md
+README.md
+ROADMAP.md
+ROADMAP.md
+SECURITY.md
+SECURITY.md
+THIRD_PARTY_PROVENANCE.json
+THIRD_PARTY_PROVENANCE.json
+THREAT_MODEL.md
+THREAT_MODEL.md
+app.py
+app.py
+build-macos-app.sh
+build-macos-app.sh
+build-windows-installer.ps1
+build-windows-installer.ps1
+build-windows-portable.ps1
+build-windows-portable.ps1
+docker-compose.gpu-amd.yml
+docker-compose.gpu-amd.yml
+docker-compose.gpu-nvidia.yml
+docker-compose.gpu-nvidia.yml
+docker-compose.yml
+docker-compose.yml
+install-service.sh
+install-service.sh
+launch-windows.ps1
+launch-windows.ps1
+launcher.py
+launcher.py
+odysseus-ui.service
+odysseus-ui.service
+package-lock.json
+package-lock.json
+package.json
+package.json
+pyproject.toml
+pyproject.toml
+requirements-bootstrap.txt
+requirements-bootstrap.txt
+requirements-dev.txt
+requirements-dev.txt
+requirements-optional.txt
+requirements-optional.txt
+requirements.txt
+requirements.txt
+setup.py
+setup.py
+start-macos.sh
+start-macos.sh
+update_windows.bat
+update_windows.bat
+View all files
+Repository files navigation
+README
+Contributing
+AGPL-3.0 license
+Security
+More items
+Private, optimized, fast AI on your own computer
+Run local models, easy and uncompromised.
+Quick Start ·
+What You Get ·
+Setup Guide ·
+Contributing ·
+Roadmap
+Your choice of model. Run one on your own computer, or connect an API.
+Your data stays with you. Chats, notes and files are stored on your machine. With a local model, your messages to it stay there too.
+Fast. Optimized for local models, with tested settings already filled in for Ajax.
+Quick Start
+You need Docker.
+git clone -b main https://github.com/odysseus-dev/odysseus.git
+cd odysseus
+cp .env.example .env
+docker compose up -d --build
+Open http://localhost:7011 when the containers are healthy and create your account.
+For native installs, Windows, macOS, GPUs, HTTPS and production setups, see the setup guide. If something doesn't start, see the container startup guide.
+dev is the default branch and gets changes first. Use main for the more curated version.
+What You Get
+Cookbook
+See which models your computer can run, then download and start one.
+Browser
+Browse yourself, or let the AI take over while you watch.
+Email
+Let the agent help handle your inbox. It writes the draft, you press send.
+Document editor
+Ask for a change and watch the AI edit your text, or write it yourself.
+Private search
+Search the web through your own SearXNG. It comes built in, with no account or API key.
+Ajax
+Our own 9B model, trained for Odysseus. Start it from Cookbook. How to run Ajax
+Can my computer run Ajax?
+Your computer
+Pick this in Cookbook
+What to expect
+NVIDIA card, 24 GB (Linux or WSL2)
+GPTQ 4-bit
+More room for long chats
+NVIDIA card, 12 GB or more
+GGUF 4-bit
+Comfortable
+NVIDIA card, 8 GB
+GGUF 4-bit
+Tight, so keep chats short
+Mac with Apple Silicon, 32 GB or more
+MLX 8-bit
+Comfortable
+Mac with Apple Silicon, 16 GB
+MLX 4-bit
+Works with other apps closed
+Graphics card under 8 GB, or none
+GGUF 4-bit
+Works, but slow: a web search can take minutes
+The download is 7 to 12 GB, depending on the version. Longer chats need more memory. All versions are in the setup guide.
+Everything else, if you want it
+Chat and agents: local or API models, with tools, MCP, files, shell, skills and memory.
+Deep Research: searches the web, reads the sources and writes a report.
+Compare: test models side by side without seeing which is which.
+Documents: a writing-first editor with AI edits and suggestions.
+Photostop: edit photos with layers and masks, or let AI do the retouching.
+Notes: checklists and reminders, with sharing and version history.
+Calendar and tasks: CalDAV sync, reminders and scheduled agents.
+And more: image gallery, themes, web search, presets and 2FA.
+Don't need something? Hide it in Settings → Appearance.
+Contributing
+Help is welcome. The best entry points are fresh-install testing, provider setup bugs, mobile/editor polish, docs, and small focused refactors. See CONTRIBUTING.md and ROADMAP.md.
+Security
+Odysseus is a self-hosted workspace with powerful local tools. Keep auth enabled, keep private data out of Git, and do not expose raw model/service ports publicly.
+Keep AUTH_ENABLED=true for any network-accessible deployment.
+Keep LOCALHOST_BYPASS=false outside local development.
+Deployment details are in the setup guide.
+Community & Growth
+License
+AGPL-3.0-or-later -- see LICENSE and ACKNOWLEDGMENTS.md.
+About
+Self-hosted AI workspace.
+odysseus-dev.github.io/odysseus
+Resources
+Readme
+AGPL-3.0 license
+Contributing
+Contributing
+Security policy
+Security policy
+Activity
+Custom properties
+Stars
+99.4k stars
+Watchers
+509 watching
+Forks
+2.4k forks
+Report repository
+Releases
+Packages
+Used by
+Contributors
+Languages
+Footer
+© 2027 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

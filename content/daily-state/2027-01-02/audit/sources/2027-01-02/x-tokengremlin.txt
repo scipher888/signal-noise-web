@@ -1,0 +1,16 @@
+@TokenGremlin: This is the biggest risk of using Grok 5, and this catch has been there since the previous Groks. Be careful:
+
+Everything you send to Grok (text, code, files, folders) gives SpaceXSI an "irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide" right to use, modify, distribute, publish and even "display in public forums" that content "for any purpose." You still own it. But that license never goes away.
+
+And the model is phenomenal, which makes it even harder to walk away. On visual work, Grok 5 is already almost on par with GPT-Ada. A team fed GPT-Ada's public clips to Grok 5 and gave it 5 hours to recreate them from scratch. The rainy rally track, the steering wheel, even the gear shifts came out nearly identical. And GPT-Ada isn't even public yet.
+
+Against the rest of the frontier it's just as scary. Same open-world San Francisco racing prompt: Grok 5 took 2 minutes and $1, Gemini 4 Neon took 35 minutes and $58. It has the lowest hallucination rate on Artificial Analysis, 6.15% against 31% for Opus 5.6. At the same coding score, a task costs $2.29 on Grok 5 and $15.62 on Opus 5.6. Opus still wins on raw intelligence, 65 to 60, but nobody comes close on price.
+
+Of course there had to be a catch to get all of this. Every prompt, every file and every line of code you paste into the consumer app is SpaceXSI's to use forever.
+
+(Based on SpaceXSI's consumer Terms of Service, updated October 27, 2026, SpaceXSI's launch data, Artificial Analysis, and side-by-side tests shared on X.)
+
+AFFILIATION NOTE (scan): Independent X commentator; legal quote matches SpaceXSI's Terms of Service while side-by-side coding/video cost comparisons are unverified third-party claims.
+
+REPLIES:
+

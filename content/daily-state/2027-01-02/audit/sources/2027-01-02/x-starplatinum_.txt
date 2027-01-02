@@ -1,0 +1,32 @@
+@StarPlatinum_: wait you are telling me PewDiePie:
+
+- decides to build his own local AI
+- gets banned twice by OpenAI for allegedly distilling its models
+- appeals, gets his access restored
+- claims OpenAI bans him at least 12 more times
+- switches to Chinese open-weight models
+- uses Alibaba’s Qwen 3.5 9B as its base
+- uses DeepSeek V4 Flash to generate training data
+- removes refusal mechanisms directly from the model’s weights
+- improves its GAIA benchmark from 26.2% to 54.7% in his own tests
+
+December 31, 2026
+
+- officially releases Ajax
+- 9 billion parameters
+- 262,144 token context window
+- runs locally on consumer hardware
+- downloadable versions starting at 5.8GB
+- releases the weights under an Apache 2.0 license
+- charges absolutely nothing
+
+He even admits that 99.99% of the model comes from Qwen and that half of the benchmark improvement comes from his own AI 
+
+While American companies restrict access to their models’ reasoning, a YouTuber is building his own AI using technology released by two Chinese companies
+
+GG
+
+AFFILIATION NOTE (scan): Independent X commentator; claims about OpenAI bans and benchmarks rely on the creator's video and model release.
+
+REPLIES:
+

@@ -1,0 +1,31 @@
+@vishalsingh2972: PewDiePie says OpenAI repeatedly banned him while he was trying to train his own AI model.
+
+Now he's released it for FREE, with open weights 😭
+
+It's called Ajax 9B. Built on Alibaba's Qwen 3.5 9B, it was trained using DeepSeek V4 Flash to power his self-hosted AI workspace, Odysseus.
+
+Look at how its GAIA score improved:
+- 26.2% with the untuned base model in OpenClaw
+- 39.7% with the same model in Odysseus
+- 54.7% after fine-tuning Ajax
+
+Almost half the improvement came from better agent software alone.
+
+🔥 DeepSeek generated 98% of the 5,360 training examples they kept. When they tried Qwen4-Max as the teacher instead, the resulting model scored 9.2 points lower on GAIA in one test.
+
+They also built a tiny 0.8B model to select the right tools and removed the base model's built-in refusals.
+
+Odysseus already has over 97K GitHub stars. It can search the web, read files, do deep research and manage emails and calendars.
+
+The smallest GGUF version is just 5.8 GB, plus a 350 MB adapter. The weights are available under Apache 2.0, and the benchmark results are from his team.
+
+What a wild start to 2027 for local AI 😂 Love this!!!
+
+Technical details: https://t.co/3AzLmmrCli
+Weights: https://t.co/rO6NPwF9uF
+GitHub: https://t.co/d2esdQ9QCg
+
+AFFILIATION NOTE (scan): Independent X commentator linking directly to data.pewdiepie.com, Hugging Face, and GitHub.
+
+REPLIES:
+

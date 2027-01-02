@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "mode": "audit",
+  "variant": null,
+  "title": "Daily State of AI - 2027-01-02",
+  "canonical_url": "https://www.signalandnoise.email/daily-state/2027-01-02/",
+  "model": "antigravity/gemini-4-neon",
+  "reasoning_effort": "high",
+  "audio_url": "/content/daily-state/2027-01-02/episode.mp3",
+  "video_url": null,
+  "sources_url": "/daily-state/2027-01-02/sources/",
+  "audit": {
+    "gate": false,
+    "attach": "after_publish"
+  },
+  "hashes": {
+    "script_sha256": "e9e288934229cb4d1022e716727effe3ec5776255b0a11cabc4967b139e552ff",
+    "sources_sha256": "83f128ed2a4f381c635eabebfc3c0a62d242fec427e77f2923095f6ec922411c",
+    "neon_run_sha256": "6d8d65564bf9f1bf56a1c72302e53cace098038d1e099143708efb7424a6052c",
+    "episode_sha256": "4e2f17da0e6e03e8e2f30271d451e33dcdeba00aaf5cc1bdec6c7de668bed0ef",
+    "short_sha256": null
+  },
+  "headline": "Open Local Agents Gain Amid Closed AI Harness Scrutiny"
+}

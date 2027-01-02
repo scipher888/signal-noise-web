@@ -1,0 +1,6 @@
+@simonw: Every year I attempt to summarize everything that happened in the world of LLMs in the past 12 months - 2026 was a LOT! Here's this year's round-up, which I'm calling "The year of tools in a loop" https://t.co/i2PZ9zsOVI
+
+AFFILIATION NOTE (scan): Independent developer and AI commentator (Simon Willison); links to his own annual synthesis post.
+
+REPLIES:
+

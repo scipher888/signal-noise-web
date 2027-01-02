@@ -1,0 +1,25 @@
+@blueemi99: 🚨 OpenAI has now banned PewDiePie over a dozen times for training his own local AI model - and one of the ban emails literally flagged him for "recidivism."
+
+Now he's telling 2.1 million viewers:
+
+"I'm team Chinese AI all day."
+
+He just dropped a new video releasing his own open-source 9B model (Ajax-9B), and showed the wall of OpenAI ban emails he kept getting along the way.
+
+BANNED FOR "RECIDIVISM" AND "ABUSIVE BEHAVIOR"
+
+After getting banned twice earlier for trying to decrypt OpenAI's thinking tokens, he says OpenAI banned him "at least a dozen more times" - mostly for "abusive behavior" and even "recidivism," a word he literally had to Google while laughing on camera.
+
+"Abusive behavior?! xQc screams at them, I'm so nice!"
+
+SO HE SWITCHED TO CHINESE OPEN MODELS AND ACTUALLY COOKED
+
+He built Ajax-9B at home on a single RTX PRO 6000 (96 GB) using Qwen 3.5 9B as the base and DeepSeek V4 Flash as the teacher, with 3 LoRA rounds and GRPO reinforcement learning:
+- More than doubled GAIA score (26.2% -> 54.7%)
+- 4x'd BrowseComp (8.0% -> 35.3% in 4-bit)
+- Runs locally on a Mac (7.5 GB) and released fully Apache-2.0 open source on HuggingFace
+
+AFFILIATION NOTE (scan): Independent X commentator summarizing the creator's video; not independently verified.
+
+REPLIES:
+
