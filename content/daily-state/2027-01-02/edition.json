@@ -19,7 +19,9 @@
     "sources_sha256": "83f128ed2a4f381c635eabebfc3c0a62d242fec427e77f2923095f6ec922411c",
     "neon_run_sha256": "6d8d65564bf9f1bf56a1c72302e53cace098038d1e099143708efb7424a6052c",
     "episode_sha256": "4e2f17da0e6e03e8e2f30271d451e33dcdeba00aaf5cc1bdec6c7de668bed0ef",
-    "short_sha256": null
+    "short_sha256": null,
+    "daily_short_sha256": "cef6302599bc72482c9983dbbe60f198db0e7b510548497655bd447a303e2e00",
+    "audit_short_sha256": "2142fabe1832294bae78d73a77ae93f4f98a049519a87a6f45d5493325ca4101"
   },
   "headline": "Open Local Agents Gain Amid Closed AI Harness Scrutiny"
 }
