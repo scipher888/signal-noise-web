@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-02",
+  "urls": [
+    "https://huggingface.co/pewdsiepie/Ajax-9B",
+    "https://data.pewdiepie.com",
+    "https://github.com/odysseus-dev/odysseus",
+    "https://x.com/StarPlatinum_/status/2139091141962379597",
+    "https://x.com/blueemi99/status/2139036568698470500",
+    "https://x.com/vishalsingh2972/status/2138999761227178129",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "https://github.com/openai/codex/issues/71902",
+    "https://x.com/GergelyOrosz/status/2139013640665571631",
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "https://x.com/simonw/status/2139168975951196548",
+    "https://spacexsi.com/legal/terms-of-service",
+    "https://x.com/TokenGremlin/status/2139092389834727653"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "title": "PewDiePie Releases Open-Weight Ajax-9B and Odysseus After OpenAI Bans",
+      "outlets": [
+        "Hugging Face (pewdsiepie)",
+        "data.pewdiepie.com",
+        "GitHub (odysseus-dev)",
+        "X"
+      ],
+      "urls": [
+        "https://huggingface.co/pewdsiepie/Ajax-9B",
+        "https://data.pewdiepie.com",
+        "https://github.com/odysseus-dev/odysseus",
+        "https://x.com/StarPlatinum_/status/2139091141962379597",
+        "https://x.com/blueemi99/status/2139036568698470500",
+        "https://x.com/vishalsingh2972/status/2138999761227178129"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 2,
+      "title": "Closed-Source AI Harnesses Face Scrutiny Over Undisclosed Uploads and Sift Beacon",
+      "outlets": [
+        "The Verge",
+        "GitHub (openai/codex)",
+        "X"
+      ],
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "https://github.com/openai/codex/issues/71902",
+        "https://x.com/GergelyOrosz/status/2139013640665571631"
+      ],
+      "verification_status": "company_reported"
+    },
+    {
+      "index": 3,
+      "title": "Simon Willison Reviews 2026 in LLMs as the Year of Tools in a Loop",
+      "outlets": [
+        "Simon Willison’s Weblog",
+        "X"
+      ],
+      "urls": [
+        "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "https://x.com/simonw/status/2139168975951196548"
+      ],
+      "verification_status": "author_reported"
+    },
+    {
+      "index": 4,
+      "title": "Grok 5 Terms of Service Grant SpaceXSI Broad Perpetual Rights Over User Inputs",
+      "outlets": [
+        "SpaceX Super Intelligence",
+        "X"
+      ],
+      "urls": [
+        "https://spacexsi.com/legal/terms-of-service",
+        "https://x.com/TokenGremlin/status/2139092389834727653"
+      ],
+      "verification_status": "company_reported"
+    }
+  ]
+}

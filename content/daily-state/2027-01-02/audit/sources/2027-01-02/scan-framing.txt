@@ -1,0 +1,18 @@
+STORY: PewDiePie Releases Open-Weight Ajax-9B and Odysseus After OpenAI Bans
+verification_status: author_reported
+framing (Hugging Face (pewdsiepie)): Author-reported model card and self-reported benchmarks; not independently replicated.
+framing (data.pewdiepie.com): Author-reported benchmark breakdown; not independently replicated.
+framing (GitHub (odysseus-dev)): Public repository snapshot; AGPL-3.0 license and star count observed directly on GitHub.
+
+STORY: Closed-Source AI Harnesses Face Scrutiny Over Undisclosed Uploads and Sift Beacon
+verification_status: company_reported
+framing (The Verge): Company admission reported by The Verge; deletion work and non-training assurances are company-reported.
+framing (GitHub (openai/codex)): Independent security researcher reproduction on GitHub using synthetic fixtures; server-side retention unverified externally.
+
+STORY: Simon Willison Reviews 2026 in LLMs as the Year of Tools in a Loop
+verification_status: author_reported
+framing (Simon Willison’s Weblog): Author-synthesized retrospective citing public lab announcements, IPO filings, NSA/CISA notices, and personal API logs; individual lab claims vary in verification.
+
+STORY: Grok 5 Terms of Service Grant SpaceXSI Broad Perpetual Rights Over User Inputs
+verification_status: company_reported
+framing (SpaceX Super Intelligence): Primary consumer Terms of Service published by SpaceX Super Intelligence LLC; Enterprise Terms of Service are governed separately.

@@ -1,0 +1,104 @@
+{
+ "date": "2027-01-02",
+ "bundle_sha256": "5d2414965926277fc1be73a2ee3e1c9bfdff23b44478a1d0bb3f040037d8d68f",
+ "sources": {
+  "primary-pewdiepie-ajax-9b-open-weights": {
+   "file": "primary-pewdiepie-ajax-9b-open-weights.txt",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+   "title": "pewdsiepie/Ajax-9B",
+   "kind": "primary",
+   "sha256": "aae1dd07f10b47d594b5b92bedf8ed90bce165598be617daf6aa3f1bb6d17f8e"
+  },
+  "primary-pewdiepie-ajax-9b-open-weights-1": {
+   "file": "primary-pewdiepie-ajax-9b-open-weights-1.txt",
+   "url": "https://data.pewdiepie.com",
+   "title": "Ajax \u2014 A small model but a strong agent",
+   "kind": "primary",
+   "sha256": "18d4a52b2264067f2dd25610ec45f133b3f326b4cc1078fadd769f9bcc10a910"
+  },
+  "primary-pewdiepie-ajax-9b-open-weights-2": {
+   "file": "primary-pewdiepie-ajax-9b-open-weights-2.txt",
+   "url": "https://github.com/odysseus-dev/odysseus",
+   "title": "odysseus-dev/odysseus: Self-hosted AI workspace",
+   "kind": "primary",
+   "sha256": "b778afcbbe4a2a8de8f6f5eac951e872be681723a6dc7fc60e4e8e55845f7a80"
+  },
+  "x-starplatinum_": {
+   "file": "x-starplatinum_.txt",
+   "url": "https://x.com/StarPlatinum_/status/2139091141962379597",
+   "title": "X post by @StarPlatinum_ (StarPlatinum)",
+   "kind": "x_post",
+   "sha256": "cf8f3ccefa6404c8a00e232c08d20ae8fedba599fa5c7a820291d391cd23c9b7"
+  },
+  "x-blueemi99": {
+   "file": "x-blueemi99.txt",
+   "url": "https://x.com/blueemi99/status/2139036568698470500",
+   "title": "X post by @blueemi99 (bluedev)",
+   "kind": "x_post",
+   "sha256": "88301b0d856d6fa363aa41f17c9d7619a03bb9bc73b53655ff7d755cc62ee8e1"
+  },
+  "x-vishalsingh2972": {
+   "file": "x-vishalsingh2972.txt",
+   "url": "https://x.com/vishalsingh2972/status/2138999761227178129",
+   "title": "X post by @vishalsingh2972 (Vishal Singh)",
+   "kind": "x_post",
+   "sha256": "c5b4ffc3d8fcfaadce603b4d015f18b84df73f6b3fa56e11f177b7520b711b26"
+  },
+  "primary-closed-harness-telemetry-sift": {
+   "file": "primary-closed-harness-telemetry-sift.txt",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+   "kind": "primary",
+   "sha256": "03dd1c7c01519ff9ffd402e196f6255fbdd1f8c92f016a9b372afc4545dbfd5a"
+  },
+  "primary-closed-harness-telemetry-sift-1": {
+   "file": "primary-closed-harness-telemetry-sift-1.txt",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+   "kind": "primary",
+   "sha256": "2dccf2b6a79c2d8aa8ba5fdf608dccf8c1d01d35abe12c90534c866f0cf43c4b"
+  },
+  "x-gergelyorosz": {
+   "file": "x-gergelyorosz.txt",
+   "url": "https://x.com/GergelyOrosz/status/2139013640665571631",
+   "title": "X post by @GergelyOrosz (Gergely Orosz)",
+   "kind": "x_post",
+   "sha256": "8f69bf16b1a947f65eecf34eaff5de7649d027a8ce205c5b3630018574df7410"
+  },
+  "primary-simonw-2026-tools-in-a-loop": {
+   "file": "primary-simonw-2026-tools-in-a-loop.txt",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "kind": "primary",
+   "sha256": "d93008538ac4737146242344b18e6dfdec43816de83b8cb287e8a72ae59fe2b6"
+  },
+  "x-simonw": {
+   "file": "x-simonw.txt",
+   "url": "https://x.com/simonw/status/2139168975951196548",
+   "title": "X post by @simonw (Simon Willison)",
+   "kind": "x_post",
+   "sha256": "75eee2771446af4f73f258795446f60115f6d6574d7689a5df3a0c2f84b459a7"
+  },
+  "primary-grok5-tou-input-rights": {
+   "file": "primary-grok5-tou-input-rights.txt",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "title": "Terms of Service - Consumer",
+   "kind": "primary",
+   "sha256": "c3f214460a387213a855b8122ca81f3112b0ee25fc6061d5ca8980999e3baf83"
+  },
+  "x-tokengremlin": {
+   "file": "x-tokengremlin.txt",
+   "url": "https://x.com/TokenGremlin/status/2139092389834727653",
+   "title": "X post by @TokenGremlin (Token Gremlin)",
+   "kind": "x_post",
+   "sha256": "79eed764b88431687b37f677fe145bfa8c6883b662942234cc18e402437e0dda"
+  },
+  "scan-framing": {
+   "file": "scan-framing.txt",
+   "url": "https://www.signalandnoise.email/content/daily-state/2027-01-02/audit/sources/2027-01-02/scan-framing.txt",
+   "title": "Morning X-first scan: verification framing per story",
+   "kind": "scan",
+   "sha256": "09342c29836e1f10a8c88a89bb496d6414864ea120b630d4e3c1345c763d2933"
+  }
+ }
+}

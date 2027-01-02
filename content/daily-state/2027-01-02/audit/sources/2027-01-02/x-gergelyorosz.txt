@@ -1,0 +1,46 @@
+@GergelyOrosz: Closed source AI harness apps (Claude apps, Codex desktop, earlier Grok CLI)  all uploaded data they never told you they did until caught red handed 
+
+Using a closed source harness is a simply a risk
+
+I cannot see enterprises serious about security not move to open source ones (they can audit) and/or build their own
+
+“Trust me bro” clearly doesn’t work not with Anthropic, now with OpenAI, not with SpaceX
+
+Codex CLI is trustworthy exactly because it’s open source (and thus auditable)
+
+OpenCode, T3Code, Pi and others gaining rapid popularity also because of this. You don’t get surprises with them like the closed apps regularly deliver
+
+AFFILIATION NOTE (scan): Independent software engineering writer (Gergely Orosz); no disclosed lab affiliation.
+
+REPLIES:
+@anshaldwivedi (0 likes): @GergelyOrosz Open source helps, but an audit only holds till the next auto update. Curious how many of these tools support reproducible builds and let you run a binary pinned to a specific commit.
+@kimptoc (0 likes): @GergelyOrosz Wonder if @kilocode helps here
+@desbakr (0 likes): @GergelyOrosz auditable is the whole point, security reviews mean little when the client can quietly change what it sends
+@droso_eth (0 likes): @GergelyOrosz Just wrote about this too. I use Openclaw, but any self hosted open source harness would do.
+
+https://t.co/3S1H2uUHZv
+@hellhax (0 likes): @metruzanca @GergelyOrosz Clearly you have a different understanding of how telemetry should be done than most people.
+@cyberSM7 (0 likes): @CrasperJoome @GergelyOrosz @AmpCode What do you enjoy most about AmpCode ?
+@rcpeddada (0 likes): @GergelyOrosz I stopped using codex and claude when i heard about @t3dotcodes
+@Srinidhi_04 (0 likes): @GergelyOrosz right frame, the harness decides which files get pulled into context, so that's the real leak surface.
+but open source only makes it auditable, context still hits the model api. do enterprises end up caring more about egress controls and zero-retention terms than the license?
+@vip777swag (0 likes): @GergelyOrosz This is the exact reason I run local Qwen models on my Mac for anything touching client work under NDA. Cloud models are great for brainstorming, but once real schematics or private repos are involved, local or open-source is the only way I sleep well.
+@rene_cannao (0 likes): @GergelyOrosz The lesson keeps repeating: if the app has access to your data, assume it uploads it. Clear disclosure and an easy opt-out should be table stakes.
+@Kwarkly (0 likes): OpenCode and pi are two solid open-source starting points — both talk cleanly to any local OpenAI-compatible server without sending data out. On the Mac mini side, if you're running Muse Glimmer 1.5, Routey (free local app) serves it locally on 127.0.0.1, speeds it up ~2.7× on M3+ Macs using Splash + DFlash2, and also lets you use your Mac mini from your laptop over your own network with zero cloud in the middle: https://t.co/CkEQ60UhBa
+@Yuanchaoniann (0 likes): @GergelyOrosz open source harness doesnt help much if the provider logs everything server side anyway
+@garygao100 (0 likes): @GergelyOrosz Trust is the issue. If a harness can read your whole repo, enterprises need auditable data flows — open source makes that verification possible.
+@shipfridays (0 likes): @GergelyOrosz auditable code tells you what the harness could do. enterprises also need a record of what it actually did, every call and every upload, kept outside the agent's own process. open source plus an independent log is the combo
+@amanverasia (0 likes): @GergelyOrosz Closed harness plus sensitive code is the problem. Enterprises audit the model and forget the client uploading context, titles and telemetry around it.
+@shubhamstack (0 likes): @GergelyOrosz How can a wrapper of agents be trustworthy when underlying agents themselves are not?
+@toankhontech (0 likes): @GergelyOrosz transparent uploads should be the baseline, but i doubt most big companies will actually audit the harness themselves. they'll still care more about having a vendor they can sue and network controls that catch uploads either way
+@hello4111 (0 likes): @GergelyOrosz Trust needs receipts. Enterprises should be able to inspect what leaves the machine, where it goes and how long it stays there.
+@JamesMalsawm (0 likes): @GergelyOrosz Now t3 code is doing way better the cursor
+@4ppz_ (0 likes): @GergelyOrosz Either way, I'd give the agent a copy of one project folder, without client lists or API keys.
+Open source helps people who audit it. Most users would also benefit from a plain log showing every upload.
+@abhilashvs (0 likes): @GergelyOrosz Once an agent acts on your behalf, trust becomes the product. It's hard to delegate to something you can't check on.
+
+Open source makes the checking possible. For enterprises, auditability may end up worth more than a few points on a benchmark.
+@leonrennz (0 likes): @GergelyOrosz Open source helps, but I'd pair it with network monitoring and clear egress controls. Being able to audit the code doesn't guarantee the shipped binary behaves the same way.
+@shunen110 (0 likes): @GergelyOrosz Once you have a closed Electron wrapper sitting on your work repo, privacy toggles are basically honor system. Running a thin open-source CLI straight against raw API keys is the only setup you can actually audit.
+@viraj_bagal (0 likes): @GergelyOrosz Most teams won't actually read the harness code. The practical test is whether you can route every outbound request through your own proxy and see it, and open source at least lets you.
+@dharmeshgurnani (0 likes): @GergelyOrosz Do you think the same shift hits the rest of the agent stack, like code review bots that read every private diff? That was our reasoning for making CodeOtter AGPL and self-hosted: teams can audit exactly what runs on their code.

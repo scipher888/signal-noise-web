@@ -1,0 +1,307 @@
+pewdsiepie/Ajax-9B · Hugging Face
+Hugging Face
+Search models, datasets, users... Ctrl K
+Models
+Datasets
+Spaces
+Buckets
+Docs
+Enterprise
+Pricing
+More
+Website
+Tasks
+HuggingChat
+Container Repos
+Kernels
+Collections
+Organizations
+Community
+Blog
+Posts
+Daily Papers
+Hardware
+Learn
+Discord
+Forum
+GitHub
+Solutions
+Team & Enterprise
+Hugging Face PRO
+Enterprise Support
+Inference Providers
+Inference Endpoints
+Storage Buckets
+Log In
+Sign Up
+pewdsiepie
+/
+Ajax-9B
+Like 288
+Image-Text-to-Text
+Transformers
+Safetensors
+qwen3_5
+agent
+tool-use
+conversational
+License: apache-2.0
+Model card Files Files and versions
+Xet Community
+6
+More actions
+Deploy
+Run this model with HF Jobs
+Run pewdsiepie/Ajax-9B on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.
+Paste one of these prompts into your coding agent: Fine-tune on my dataset Use HF Jobs and TRL to fine-tune https://huggingface.co/pewdsiepie/Ajax-9B. Ask me which dataset to train on, then push the fine-tuned model to a new model repo. Run `hf jobs --help` first to learn the CLI.Run batch inference Use HF Jobs to run batch inference with https://huggingface.co/pewdsiepie/Ajax-9B on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI.Evaluate on a benchmark Use HF Jobs to evaluate https://huggingface.co/pewdsiepie/Ajax-9B. Ask me which benchmark to run, then save the scores and the per-example results to a new dataset repo. Run `hf jobs --help` first to learn the CLI.Quantize for lower memory use Use HF Jobs to create a 4-bit version of https://huggingface.co/pewdsiepie/Ajax-9B. Push it to a new model repo, then reload it from there and report its memory footprint. Run `hf jobs --help` first to learn the CLI.
+Copy to bucket
+Use this model
+Instructions to use pewdsiepie/Ajax-9B with libraries, inference providers, notebooks, and local apps. Follow these links to get started.
+Libraries
+Transformers
+How to use pewdsiepie/Ajax-9B with Transformers: # Use a pipeline as a high-level helper
+from transformers import pipeline
+pipe = pipeline("image-text-to-text", model="pewdsiepie/Ajax-9B")
+messages = [
+{
+"role": "user",
+"content": [
+{"type": "image", "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/p-blog/candy.JPG"},
+{"type": "text", "text": "What animal is on the candy?"}
+]
+},
+]
+pipe(text=messages) # pip install -U transformers accelerate
+# Load model directly
+from transformers import AutoProcessor, AutoModelForMultimodalLM
+processor = AutoProcessor.from_pretrained("pewdsiepie/Ajax-9B")
+model = AutoModelForMultimodalLM.from_pretrained("pewdsiepie/Ajax-9B", device_map="auto")
+messages = [
+{
+"role": "user",
+"content": [
+{"type": "image", "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/p-blog/candy.JPG"},
+{"type": "text", "text": "What animal is on the candy?"}
+]
+},
+]
+inputs = processor.apply_chat_template(
+messages,
+add_generation_prompt=True,
+tokenize=True,
+return_dict=True,
+return_tensors="pt",
+).to(model.device)
+outputs = model.generate(**inputs, max_new_tokens=256)
+print(processor.decode(outputs[0][inputs["input_ids"].shape[-1]:]))
+Notebooks
+Google Colab
+Kaggle
+Local Apps Settings
+vLLM
+How to use pewdsiepie/Ajax-9B with vLLM: Install from pip and serve model # Install vLLM from pip:
+pip install vllm
+# Start the vLLM server:
+vllm serve "pewdsiepie/Ajax-9B"
+# Call the server using curl (OpenAI-compatible API):
+curl -X POST "http://localhost:8000/v1/chat/completions" \
+-H "Content-Type: application/json" \
+--data '{
+"model": "pewdsiepie/Ajax-9B",
+"messages": [
+{
+"role": "user",
+"content": [
+{
+"type": "text",
+"text": "Describe this image in one sentence."
+},
+{
+"type": "image_url",
+"image_url": {
+"url": "https://cdn.britannica.com/61/93061-050-99147DCE/Statue-of-Liberty-Island-New-York-Bay.jpg"
+}
+}
+]
+}
+]
+}'Use Docker docker model run hf.co/pewdsiepie/Ajax-9B
+SGLang
+How to use pewdsiepie/Ajax-9B with SGLang: Install from pip and serve model # Install SGLang from pip:
+pip install sglang
+# Start the SGLang server:
+python3 -m sglang.launch_server \
+--model-path "pewdsiepie/Ajax-9B" \
+--host 0.0.0.0 \
+--port 30000
+# Call the server using curl (OpenAI-compatible API):
+curl -X POST "http://localhost:30000/v1/chat/completions" \
+-H "Content-Type: application/json" \
+--data '{
+"model": "pewdsiepie/Ajax-9B",
+"messages": [
+{
+"role": "user",
+"content": [
+{
+"type": "text",
+"text": "Describe this image in one sentence."
+},
+{
+"type": "image_url",
+"image_url": {
+"url": "https://cdn.britannica.com/61/93061-050-99147DCE/Statue-of-Liberty-Island-New-York-Bay.jpg"
+}
+}
+]
+}
+]
+}'Use Docker images docker run --gpus all \
+--shm-size 32g \
+-p 30000:30000 \
+-v ~/.cache/huggingface:/root/.cache/huggingface \
+--env "HF_TOKEN=<secret>" \
+--ipc=host \
+lmsysorg/sglang:latest \
+python3 -m sglang.launch_server \
+--model-path "pewdsiepie/Ajax-9B" \
+--host 0.0.0.0 \
+--port 30000
+# Call the server using curl (OpenAI-compatible API):
+curl -X POST "http://localhost:30000/v1/chat/completions" \
+-H "Content-Type: application/json" \
+--data '{
+"model": "pewdsiepie/Ajax-9B",
+"messages": [
+{
+"role": "user",
+"content": [
+{
+"type": "text",
+"text": "Describe this image in one sentence."
+},
+{
+"type": "image_url",
+"image_url": {
+"url": "https://cdn.britannica.com/61/93061-050-99147DCE/Statue-of-Liberty-Island-New-York-Bay.jpg"
+}
+}
+]
+}
+]
+}'
+Docker Model Runner
+How to use pewdsiepie/Ajax-9B with Docker Model Runner: docker model run hf.co/pewdsiepie/Ajax-9B
+Browse
+Quantizations to use this model in llama.cpp, Ollama, LM Studio, or any compatible app.
+Ajax 9B
+Results
+Versions
+How it was made
+Start
+Credits
+Ajax 9B
+A small but strong model. Ajax is a fine-tuned Qwen 3.5 9B, trained to be better at searching the web and agent tasks, specifically for and best run via Odysseus.
+Made for Odysseus. We don't recommend using Ajax in other apps, because it was trained specifically for the tools in Odysseus.
+Recommended version: Ajax-9B-GPTQ-Int4
+Results
+Base in OpenClaw
+Base in Odysseus
+Ajax
+Ajax 4-bit
+GAIA
+26.2
+39.7
+54.7
+52.2
+BrowseComp
+8.0
+13.0
+31.0
+35.3
+WideSearch (item F1)
+32.3
+44.3
+51.3
+49.3
+Base = Qwen 3.5 9B with refusals removed, no training.
+Versions
+Size
+For
+Ajax-9B
+19.3 GB
+full size, 48 GB card
+Ajax-9B-GPTQ-Int4
+11.9 GB
+NVIDIA cards
+Ajax-9B-GGUF
+5.8 or 9.8 GB
+Macs and smaller cards
+Ajax-9B-MLX-4bit
+7.5 GB
+Macs, with MLX
+Ajax-9B-MLX-8bit
+10.4 GB
+Macs, with MLX
+Each also needs its 0.35 GB adapter, which is included.
+How it was made
+Base: Qwen 3.5 9B.
+Ablated: refusals removed by editing the weights (KL 0.042 on harmless prompts).
+Tool Router: a 0.8B model offers the 9B the 8 best tools at each step.
+Synth: training tasks built from real sources, with answers derived in code.
+Teacher: DeepSeek V4 Flash solved 98% of the 5,360 training rows. Only correct runs were kept.
+Fine-tune: three LoRA rounds.
+GRPO: 336 tasks, 8 tries each, rewarding right answers.
+Quantize: GPTQ 4-bit, with 74 sensitive layers kept at 16-bit.
+Start
+Run inside the folder, with vLLM 0.36.0 (older versions can lose your prompt with this command):
+VLLM_USE_FLASHINFER_SAMPLER=0 vllm serve . --served-model-name ajax-without-adapter \
+--enable-lora --max-lora-rank 32 --max-loras 1 --lora-modules Ajax=ajax-adapter \
+--host 127.0.0.1 --port 8000 --dtype bfloat16 --max-model-len 262144 --gpu-memory-utilization 0.80 --max-num-seqs 8 \
+--gdn-prefill-backend triton --attention-backend TRITON_ATTN \
+--enable-prefix-caching --kv-cache-dtype fp8 \
+--speculative-config '{"method":"mtp","num_speculative_tokens":2}' \
+--enable-auto-tool-choice --tool-call-parser qwen3_coder
+In Odysseus, Cookbook does all of this for you, including the router.
+Credits
+Qwen 3.5 9B by the Qwen team: the base model
+Heretic, ARA version: refusal removal
+DeepSeek V4 Flash: solved the training tasks
+LLaMA-Factory and llm-compressor: training and 4-bit compression
+vLLM, llama.cpp and MLX: running the model
+Qwen 3.5 0.8B, in the version tuned by Jeff and run with his open-source code: the base for Ajax Router
+Downloads last month 54
+Safetensors
+Model size
+9B params
+Tensor type
+BF16
+·
+Chat template
+Files info
+Inference Providers NEW
+Image-Text-to-Text
+This model isn't deployed. 🙋 Ask for provider support
+Model tree for pewdsiepie/Ajax-9B
+Base model
+Qwen/Qwen3.5-9B-Base
+Finetuned
+Qwen/Qwen3.5-9B
+Finetuned (2,073)
+this model
+Adapters
+1 model
+Finetunes
+1 model
+Quantizations
+25 models
+Spaces using pewdsiepie/Ajax-9B 3
+📈
+VIDraft/AI-Model-Market
+🚀
+HereticEvalBench/heretic-eval-registry
+📈
+qcbegin/AI-Model-Market
+System theme
+Company TOS Privacy About Careers
+Website Models Datasets Spaces Pricing Docs
